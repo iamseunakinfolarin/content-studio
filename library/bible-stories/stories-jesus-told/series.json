@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "slug": "stories-jesus-told",
+ "title": "Stories Jesus Told",
+ "description": "The parables: short stories Jesus told about sheep and coins, seeds and builders, and what God is like.",
+ "bible_ref": "Luke 15:1-7",
+ "storyteller": "sean",
+ "episodes_planned": [
+  "the-lost-sheep",
+  "the-lost-coin",
+  "the-sower"
+ ]
+}

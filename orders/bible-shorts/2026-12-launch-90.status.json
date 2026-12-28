@@ -1,0 +1,282 @@
+{
+ "version": 1,
+ "order": "2026-12-launch-90",
+ "app": "bible-shorts",
+ "note": "Written by the studio only.",
+ "episodes": {
+  "1": {
+   "status": "in production",
+   "since": "2026-12-28"
+  },
+  "2": {
+   "status": "in production",
+   "since": "2026-12-28"
+  },
+  "3": {
+   "status": "in production",
+   "since": "2026-12-28"
+  },
+  "4": {
+   "status": "ordered"
+  },
+  "5": {
+   "status": "ordered"
+  },
+  "6": {
+   "status": "ordered"
+  },
+  "7": {
+   "status": "ordered"
+  },
+  "8": {
+   "status": "ordered"
+  },
+  "9": {
+   "status": "ordered"
+  },
+  "10": {
+   "status": "ordered"
+  },
+  "11": {
+   "status": "ordered"
+  },
+  "12": {
+   "status": "ordered"
+  },
+  "13": {
+   "status": "ordered"
+  },
+  "14": {
+   "status": "ordered"
+  },
+  "15": {
+   "status": "ordered"
+  },
+  "16": {
+   "status": "ordered"
+  },
+  "17": {
+   "status": "ordered"
+  },
+  "18": {
+   "status": "ordered"
+  },
+  "19": {
+   "status": "ordered"
+  },
+  "20": {
+   "status": "ordered"
+  },
+  "21": {
+   "status": "ordered"
+  },
+  "59": {
+   "status": "ordered"
+  },
+  "60": {
+   "status": "ordered"
+  },
+  "61": {
+   "status": "ordered"
+  },
+  "62": {
+   "status": "ordered"
+  },
+  "63": {
+   "status": "ordered"
+  },
+  "64": {
+   "status": "ordered"
+  },
+  "65": {
+   "status": "ordered"
+  },
+  "66": {
+   "status": "ordered"
+  },
+  "67": {
+   "status": "ordered"
+  },
+  "68": {
+   "status": "ordered"
+  },
+  "69": {
+   "status": "ordered"
+  },
+  "70": {
+   "status": "ordered"
+  },
+  "71": {
+   "status": "ordered"
+  },
+  "72": {
+   "status": "ordered"
+  },
+  "73": {
+   "status": "ordered"
+  },
+  "74": {
+   "status": "ordered"
+  },
+  "75": {
+   "status": "ordered"
+  },
+  "76": {
+   "status": "ordered"
+  },
+  "77": {
+   "status": "ordered"
+  },
+  "78": {
+   "status": "ordered"
+  },
+  "79": {
+   "status": "ordered"
+  },
+  "80": {
+   "status": "ordered"
+  },
+  "81": {
+   "status": "ordered"
+  },
+  "82": {
+   "status": "ordered"
+  },
+  "83": {
+   "status": "ordered"
+  },
+  "84": {
+   "status": "ordered"
+  },
+  "85": {
+   "status": "ordered"
+  },
+  "86": {
+   "status": "ordered"
+  },
+  "87": {
+   "status": "ordered"
+  },
+  "88": {
+   "status": "ordered"
+  },
+  "89": {
+   "status": "ordered"
+  },
+  "90": {
+   "status": "ordered"
+  },
+  "22": {
+   "status": "ordered"
+  },
+  "23": {
+   "status": "ordered"
+  },
+  "24": {
+   "status": "ordered"
+  },
+  "25": {
+   "status": "ordered"
+  },
+  "26": {
+   "status": "ordered"
+  },
+  "27": {
+   "status": "ordered"
+  },
+  "28": {
+   "status": "ordered"
+  },
+  "29": {
+   "status": "ordered"
+  },
+  "30": {
+   "status": "ordered"
+  },
+  "31": {
+   "status": "ordered"
+  },
+  "32": {
+   "status": "ordered"
+  },
+  "33": {
+   "status": "ordered"
+  },
+  "34": {
+   "status": "ordered"
+  },
+  "35": {
+   "status": "ordered"
+  },
+  "36": {
+   "status": "ordered"
+  },
+  "37": {
+   "status": "ordered"
+  },
+  "38": {
+   "status": "ordered"
+  },
+  "39": {
+   "status": "ordered"
+  },
+  "40": {
+   "status": "ordered"
+  },
+  "41": {
+   "status": "ordered"
+  },
+  "42": {
+   "status": "ordered"
+  },
+  "43": {
+   "status": "ordered"
+  },
+  "44": {
+   "status": "ordered"
+  },
+  "45": {
+   "status": "ordered"
+  },
+  "46": {
+   "status": "ordered"
+  },
+  "47": {
+   "status": "ordered"
+  },
+  "48": {
+   "status": "ordered"
+  },
+  "49": {
+   "status": "ordered"
+  },
+  "50": {
+   "status": "ordered"
+  },
+  "51": {
+   "status": "ordered"
+  },
+  "52": {
+   "status": "ordered"
+  },
+  "53": {
+   "status": "ordered"
+  },
+  "54": {
+   "status": "ordered"
+  },
+  "55": {
+   "status": "ordered"
+  },
+  "56": {
+   "status": "ordered"
+  },
+  "57": {
+   "status": "ordered"
+  },
+  "58": {
+   "status": "ordered"
+  }
+ },
+ "updated": "2026-12-28"
+}
