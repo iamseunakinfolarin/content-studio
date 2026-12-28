@@ -1,0 +1,9 @@
+{
+ "version": 1,
+ "subject": "african-history",
+ "title": "African history",
+ "status": "Rulebook not written yet. Second subject, after Bible stories.",
+ "check": { "kind": "cited sources per episode, read by a human reviewer", "needs_human_reviewer": true, "reviewer": null },
+ "hold_all_episodes": true,
+ "hold_reason": "No history reviewer has been named. Episodes may be produced but stay held until one is."
+}

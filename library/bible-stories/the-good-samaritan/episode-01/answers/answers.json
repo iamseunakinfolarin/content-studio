@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "who-were-the-samaritans",
+   "question": "Who were the Samaritans, and why was that a surprise?",
+   "storyteller": "sean",
+   "audio": "answers/A01-who-were-the-samaritans.mp3",
+   "duration_ms": 23641,
+   "verse_refs": [
+    "John 4:9",
+    "Luke 10:33"
+   ],
+   "transcript": "Samaritans and Jews were neighbors by land, and strangers by choice. They shared old roots, but they worshiped in different places, and had distrusted each other for centuries. John's Gospel says it plainly: Jews have no dealings with Samaritans. So when Jesus made a Samaritan the one who stopped, the whole crowd felt it."
+  },
+  {
+   "id": "A02",
+   "slug": "why-did-they-walk-past",
+   "question": "Why did the priest and the Levite walk past?",
+   "storyteller": "sean",
+   "audio": "answers/A02-why-did-they-walk-past.mp3",
+   "duration_ms": 20193,
+   "verse_refs": [
+    "Luke 10:31-32"
+   ],
+   "transcript": "Jesus does not tell us. Some think they feared the robbers were still near. Some think they feared touching a dead body, which would have made them unclean for their duties. But the story gives them no excuse, and maybe that is the point. Whatever the reason was, the man was still lying there."
+  },
+  {
+   "id": "A03",
+   "slug": "how-much-was-two-denarii",
+   "question": "How much was two denarii?",
+   "storyteller": "sean",
+   "audio": "answers/A03-how-much-was-two-denarii.mp3",
+   "duration_ms": 19148,
+   "verse_refs": [
+    "Luke 10:35",
+    "Matthew 20:2"
+   ],
+   "transcript": "A denarius was about a day's wage for a working man. In another story Jesus told, workers in a vineyard agree to a denarius a day. So two denarii was two days' pay, handed over for a stranger. And then he promised to cover whatever more it cost."
+  },
+  {
+   "id": "A04",
+   "slug": "did-the-lawyer-change",
+   "question": "Did the lawyer change?",
+   "storyteller": "sean",
+   "audio": "answers/A04-did-the-lawyer-change.mp3",
+   "duration_ms": 24189,
+   "verse_refs": [
+    "Luke 10:29",
+    "Luke 10:37"
+   ],
+   "transcript": "We are not told. Luke says he first asked his question wanting to justify himself. At the end, he does not say the word Samaritan. He says, He who showed mercy on him. Then Jesus sends him off with four words: Go and do likewise. What he did next is left open. Perhaps so that we would finish it."
+  },
+  {
+   "id": "A05",
+   "slug": "who-is-my-neighbor-today",
+   "question": "Who is my neighbor today?",
+   "storyteller": "sean",
+   "audio": "answers/A05-who-is-my-neighbor-today.mp3",
+   "duration_ms": 20428,
+   "verse_refs": [
+    "Luke 10:29",
+    "Luke 10:36-37"
+   ],
+   "transcript": "Notice how Jesus turned it. The lawyer asked, who is my neighbor? Who do I have to love? Jesus asked, who was a neighbor? So the question is not where the line is. It is who is lying beside your road today, and whether you will cross over to them, or pass by."
+  }
+ ]
+}

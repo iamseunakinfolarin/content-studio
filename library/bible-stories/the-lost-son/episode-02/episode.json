@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "series": "the-lost-son",
+ "slug": "placeholder-episode",
+ "number": 2,
+ "title": "Placeholder episode",
+ "series_title": "The Lost Son",
+ "description": "A placeholder for testing subscriptions. It reuses the video of Episode 1 and is not a real episode. Unpublish it before launch.",
+ "honest_line": "Placeholder. Not a real episode.",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 15:25-32",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 140750,
+ "video": "video/placeholder.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "The Lost Son",
+  "subtitle": "Episode 2 · Placeholder episode"
+ },
+ "end_credit": {
+  "start_ms": 138605,
+  "end_ms": 140750
+ },
+ "verses": [],
+ "questions": [],
+ "answers_file": "answers/answers.json",
+ "scenes": []
+}

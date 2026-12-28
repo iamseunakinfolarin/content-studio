@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "note": "Who gets what. An app may pull only the subjects on its line. For now this is a rule the pull command follows; a real lock (storage with per-app read access) can be added later without changing this file's shape. No hosting details and no keys belong here.",
+ "apps": {
+  "bible-shorts": {
+   "owner": "Seun",
+   "repository": "iamseunakinfolarin/bible-shorts-app",
+   "subjects": ["bible-stories"],
+   "approves_orders_and_episodes": "Seun"
+  },
+  "sankofa": {
+   "owner": "Sahara",
+   "repository": null,
+   "subjects": ["african-history"],
+   "approves_orders_and_episodes": null,
+   "status": "Future customer. Its thread is at its Phase 1 plan and it has no repository yet. Approver not yet named."
+  }
+ }
+}

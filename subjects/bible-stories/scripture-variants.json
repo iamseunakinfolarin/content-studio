@@ -1,0 +1,17 @@
+{
+  "note": "Scripture quotations that deliberately differ from the imported World English Bible text. Ingest refuses any other difference. Each entry is a recorded line that matches an earlier edition of the WEB; remove the entry when the line is re-recorded.",
+  "variants": [
+    {
+      "episode": "the-road-home",
+      "ref": "Luke 15:20",
+      "quoted_text": "While he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him.",
+      "reason": "Recorded from an earlier WEB edition. Current text: \"saw him and was moved with compassion, and ran, fell on his neck\"."
+    },
+    {
+      "episode": "the-road-home",
+      "ref": "Luke 15:22",
+      "quoted_text": "Bring out the best robe, and put it on him. Put a ring on his hand, and shoes on his feet.",
+      "reason": "Recorded from an earlier WEB edition. Current text: \"the best robe and put it on him. Put a ring on his hand and sandals on his feet\"."
+    }
+  ]
+}

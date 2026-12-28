@@ -1,0 +1,292 @@
+{
+ "version": 1,
+ "series": "the-good-samaritan",
+ "slug": "who-is-my-neighbor",
+ "number": 1,
+ "title": "Who Is My Neighbor?",
+ "series_title": "The Good Samaritan",
+ "description": "A lawyer asks Jesus who counts as his neighbor. Jesus answers with a man left for dead on the Jericho road, two who pass by, and the one nobody expected to stop.",
+ "honest_line": "A dramatized retelling of Luke 10:29-37",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 10:29-37",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": true,
+ "duration_ms": 126886,
+ "video": "video/episode-01-app-clean.mp4",
+ "video_master_captioned": "video/episode-01-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "The Good Samaritan",
+  "subtitle": "Episode 1 · Who Is My Neighbor?"
+ },
+ "end_credit": {
+  "start_ms": 124756,
+  "end_ms": 126886
+ },
+ "verses": [
+  {
+   "ref": "Luke 10:29",
+   "translation": "WEB",
+   "quoted_text": "Who is my neighbor?",
+   "line": 2
+  },
+  {
+   "ref": "Luke 10:30",
+   "translation": "WEB",
+   "quoted_text": "A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead.",
+   "line": 3
+  },
+  {
+   "ref": "Luke 10:31",
+   "translation": "WEB",
+   "quoted_text": "By chance a certain priest was going down that way. When he saw him, he passed by on the other side.",
+   "line": 5
+  },
+  {
+   "ref": "Luke 10:32",
+   "translation": "WEB",
+   "quoted_text": "In the same way a Levite also, when he came to the place and saw him, passed by on the other side.",
+   "line": 6
+  },
+  {
+   "ref": "Luke 10:33",
+   "translation": "WEB",
+   "quoted_text": "But a certain Samaritan, as he traveled, came where he was. When he saw him, he was moved with compassion,",
+   "line": 9
+  },
+  {
+   "ref": "Luke 10:34",
+   "translation": "WEB",
+   "quoted_text": "came to him, and bound up his wounds, pouring on oil and wine. He set him on his own animal, brought him to an inn, and took care of him.",
+   "line": 10
+  },
+  {
+   "ref": "Luke 10:35",
+   "translation": "WEB",
+   "quoted_text": "he took out two denarii, gave them to the host,",
+   "line": 11
+  },
+  {
+   "ref": "Luke 10:35",
+   "translation": "WEB",
+   "quoted_text": "Take care of him. Whatever you spend beyond that, I will repay you when I return.",
+   "line": 12
+  },
+  {
+   "ref": "Luke 10:36",
+   "translation": "WEB",
+   "quoted_text": "Now which of these three do you think seemed to be a neighbor to him who fell among the robbers?",
+   "line": 13
+  },
+  {
+   "ref": "Luke 10:37",
+   "translation": "WEB",
+   "quoted_text": "He who showed mercy on him.",
+   "line": 14
+  },
+  {
+   "ref": "Luke 10:37",
+   "translation": "WEB",
+   "quoted_text": "Go and do likewise.",
+   "line": 15
+  }
+ ],
+ "questions": [
+  "who-were-the-samaritans",
+  "why-did-they-walk-past",
+  "how-much-was-two-denarii",
+  "did-the-lawyer-change",
+  "who-is-my-neighbor-today"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "courtyard-lawyer-stands",
+   "start_ms": 0,
+   "end_ms": 9021,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "who-is-my-neighbor",
+   "start_ms": 9021,
+   "end_ms": 11477,
+   "clip": "clips/02.mp4",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "traveler-on-the-road",
+   "start_ms": 11477,
+   "end_ms": 18307,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "robbers-on-the-rocks",
+   "start_ms": 18307,
+   "end_ms": 20067,
+   "clip": "clips/04.mp4",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "torn-cloak",
+   "start_ms": 20067,
+   "end_ms": 23587,
+   "clip": "clips/05.mp4",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "left-half-dead",
+   "start_ms": 23587,
+   "end_ms": 32596,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "priest-footsteps",
+   "start_ms": 32596,
+   "end_ms": 38626,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "priest-passes-by",
+   "start_ms": 38626,
+   "end_ms": 42293,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "levite-looks",
+   "start_ms": 42293,
+   "end_ms": 49283,
+   "clip": "clips/09.mp4",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "levite-walks-on",
+   "start_ms": 49283,
+   "end_ms": 51729,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "empty-road",
+   "start_ms": 51729,
+   "end_ms": 60497,
+   "clip": "clips/11.mp4",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "samaritan-arrives",
+   "start_ms": 60497,
+   "end_ms": 67783,
+   "clip": "clips/12.mp4",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "moved-with-compassion",
+   "start_ms": 67783,
+   "end_ms": 74645,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "kneels-beside-him",
+   "start_ms": 74645,
+   "end_ms": 77435,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "oil-and-wine",
+   "start_ms": 77435,
+   "end_ms": 79875,
+   "clip": "clips/15.mp4",
+   "still": "stills/15b.png"
+  },
+  {
+   "number": 16,
+   "slug": "on-his-own-animal",
+   "start_ms": 79875,
+   "end_ms": 81995,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "the-inn",
+   "start_ms": 81995,
+   "end_ms": 86596,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "two-denarii",
+   "start_ms": 86596,
+   "end_ms": 92135,
+   "clip": "clips/18.mp4",
+   "still": "stills/18b.png"
+  },
+  {
+   "number": 19,
+   "slug": "take-care-of-him",
+   "start_ms": 92135,
+   "end_ms": 98136,
+   "clip": "clips/19.mp4",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 20,
+   "slug": "question-turned",
+   "start_ms": 98136,
+   "end_ms": 107330,
+   "clip": "clips/20.mp4",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 21,
+   "slug": "he-who-showed-mercy",
+   "start_ms": 107330,
+   "end_ms": 112338,
+   "clip": "clips/21.mp4",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 22,
+   "slug": "open-gate",
+   "start_ms": 112338,
+   "end_ms": 115534,
+   "clip": "clips/22.mp4",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 23,
+   "slug": "road-goes-on",
+   "start_ms": 115534,
+   "end_ms": 126886,
+   "clip": "clips/23.mp4",
+   "still": "stills/23.png"
+  }
+ ]
+}

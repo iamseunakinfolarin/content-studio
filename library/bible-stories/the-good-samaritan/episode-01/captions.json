@@ -1,0 +1,360 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 126886,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4900,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. A lawyer once stood up to test",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4900,
+   "end_ms": 8771,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Jesus, and in the end he asked him one question.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9371,
+   "end_ms": 10677,
+   "line": 2,
+   "speaker": "lawyer",
+   "text": "“Who is my neighbor?”",
+   "verse_ref": "Luke 10:29"
+  },
+  {
+   "start_ms": 11577,
+   "end_ms": 14457,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Jesus answered with a story.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 14457,
+   "end_ms": 17257,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“A certain man was going down from Jerusalem",
+   "verse_ref": "Luke 10:30"
+  },
+  {
+   "start_ms": 17257,
+   "end_ms": 20217,
+   "line": 3,
+   "speaker": "sean",
+   "text": "to Jericho, and he fell among robbers,",
+   "verse_ref": "Luke 10:30"
+  },
+  {
+   "start_ms": 20217,
+   "end_ms": 22724,
+   "line": 3,
+   "speaker": "sean",
+   "text": "who both stripped him and beat him,",
+   "verse_ref": "Luke 10:30"
+  },
+  {
+   "start_ms": 22724,
+   "end_ms": 25370,
+   "line": 3,
+   "speaker": "sean",
+   "text": "and departed, leaving him half dead.”",
+   "verse_ref": "Luke 10:30"
+  },
+  {
+   "start_ms": 25820,
+   "end_ms": 28780,
+   "line": 4,
+   "speaker": "sean",
+   "text": "The road was steep and empty.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 28780,
+   "end_ms": 32246,
+   "line": 4,
+   "speaker": "sean",
+   "text": "The sun climbed. He could not lift his head.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 32696,
+   "end_ms": 34936,
+   "line": 5,
+   "speaker": "sean",
+   "text": "Then, footsteps.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 34936,
+   "end_ms": 37776,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“By chance a certain priest was going down",
+   "verse_ref": "Luke 10:31"
+  },
+  {
+   "start_ms": 37776,
+   "end_ms": 41056,
+   "line": 5,
+   "speaker": "sean",
+   "text": "that way. When he saw him, he passed by on the",
+   "verse_ref": "Luke 10:31"
+  },
+  {
+   "start_ms": 41056,
+   "end_ms": 41943,
+   "line": 5,
+   "speaker": "sean",
+   "text": "other side.”",
+   "verse_ref": "Luke 10:31"
+  },
+  {
+   "start_ms": 42393,
+   "end_ms": 44473,
+   "line": 6,
+   "speaker": "sean",
+   "text": "Later, another.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 44473,
+   "end_ms": 47113,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“In the same way a Levite also,",
+   "verse_ref": "Luke 10:32"
+  },
+  {
+   "start_ms": 47113,
+   "end_ms": 49433,
+   "line": 6,
+   "speaker": "sean",
+   "text": "when he came to the place and saw him,",
+   "verse_ref": "Luke 10:32"
+  },
+  {
+   "start_ms": 49433,
+   "end_ms": 51379,
+   "line": 6,
+   "speaker": "sean",
+   "text": "passed by on the other side.”",
+   "verse_ref": "Luke 10:32"
+  },
+  {
+   "start_ms": 51829,
+   "end_ms": 54469,
+   "line": 7,
+   "speaker": "sean",
+   "text": "Two men who served in the temple.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 54469,
+   "end_ms": 57707,
+   "line": 7,
+   "speaker": "sean",
+   "text": "Two sets of footsteps, fading down the road.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 58407,
+   "end_ms": 60647,
+   "line": 8,
+   "speaker": "sean",
+   "text": "Now notice who comes next.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 60647,
+   "end_ms": 63607,
+   "line": 8,
+   "speaker": "sean",
+   "text": "A Samaritan. To the people listening,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 63607,
+   "end_ms": 65643,
+   "line": 8,
+   "speaker": "sean",
+   "text": "the last man they expected.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 66093,
+   "end_ms": 69213,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“But a certain Samaritan, as he traveled,",
+   "verse_ref": "Luke 10:33"
+  },
+  {
+   "start_ms": 69213,
+   "end_ms": 72173,
+   "line": 9,
+   "speaker": "sean",
+   "text": "came where he was. When he saw him,",
+   "verse_ref": "Luke 10:33"
+  },
+  {
+   "start_ms": 72173,
+   "end_ms": 74295,
+   "line": 9,
+   "speaker": "sean",
+   "text": "he was moved with compassion,”",
+   "verse_ref": "Luke 10:33"
+  },
+  {
+   "start_ms": 74745,
+   "end_ms": 77585,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“came to him, and bound up his wounds,",
+   "verse_ref": "Luke 10:34"
+  },
+  {
+   "start_ms": 77585,
+   "end_ms": 80025,
+   "line": 10,
+   "speaker": "sean",
+   "text": "pouring on oil and wine.",
+   "verse_ref": "Luke 10:34"
+  },
+  {
+   "start_ms": 80025,
+   "end_ms": 82745,
+   "line": 10,
+   "speaker": "sean",
+   "text": "He set him on his own animal, brought him to",
+   "verse_ref": "Luke 10:34"
+  },
+  {
+   "start_ms": 82745,
+   "end_ms": 84776,
+   "line": 10,
+   "speaker": "sean",
+   "text": "an inn, and took care of him.”",
+   "verse_ref": "Luke 10:34"
+  },
+  {
+   "start_ms": 85226,
+   "end_ms": 87786,
+   "line": 11,
+   "speaker": "sean",
+   "text": "He stayed the night. And in the morning",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 87786,
+   "end_ms": 91146,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“he took out two denarii, gave them to the host,”",
+   "verse_ref": "Luke 10:35"
+  },
+  {
+   "start_ms": 91146,
+   "end_ms": 91835,
+   "line": 11,
+   "speaker": "sean",
+   "text": "and said:",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 92285,
+   "end_ms": 95005,
+   "line": 12,
+   "speaker": "samaritan",
+   "text": "“Take care of him. Whatever you spend beyond",
+   "verse_ref": "Luke 10:35"
+  },
+  {
+   "start_ms": 95005,
+   "end_ms": 97536,
+   "line": 12,
+   "speaker": "samaritan",
+   "text": "that, I will repay you when I return.”",
+   "verse_ref": "Luke 10:35"
+  },
+  {
+   "start_ms": 98236,
+   "end_ms": 101196,
+   "line": 13,
+   "speaker": "sean",
+   "text": "Then Jesus turned the question around.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 101196,
+   "end_ms": 103876,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“Now which of these three do you think seemed",
+   "verse_ref": "Luke 10:36"
+  },
+  {
+   "start_ms": 103876,
+   "end_ms": 106830,
+   "line": 13,
+   "speaker": "sean",
+   "text": "to be a neighbor to him who fell among the robbers?”",
+   "verse_ref": "Luke 10:36"
+  },
+  {
+   "start_ms": 107630,
+   "end_ms": 109668,
+   "line": 14,
+   "speaker": "lawyer",
+   "text": "“He who showed mercy on him.”",
+   "verse_ref": "Luke 10:37"
+  },
+  {
+   "start_ms": 110568,
+   "end_ms": 112488,
+   "line": 15,
+   "speaker": "sean",
+   "text": "And Jesus said to him,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 112488,
+   "end_ms": 114434,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“Go and do likewise.”",
+   "verse_ref": "Luke 10:37"
+  },
+  {
+   "start_ms": 115634,
+   "end_ms": 119074,
+   "line": 16,
+   "speaker": "sean",
+   "text": "The lawyer asked who counted as his neighbor.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 119074,
+   "end_ms": 121433,
+   "line": 16,
+   "speaker": "sean",
+   "text": "Jesus asked him who had been one.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 122233,
+   "end_ms": 124506,
+   "line": 17,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

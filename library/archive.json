@@ -1,0 +1,37 @@
+{
+ "version": 1,
+ "note": "One entry per finished episode. Written by the production run, read by npm run episodes:download.",
+ "higgsfield": {
+  "workspace_id": "82d1a33b-cdd1-4c89-bc3b-70037322e14a",
+  "project_id": "03b25cf3-e32c-4643-b97b-c73cb4478957",
+  "project_name": "Bible Shorts episodes"
+ },
+ "episodes": [
+  {
+   "label": "000_the-good-samaritan_e01_who-is-my-neighbor",
+   "number": 0,
+   "series": "the-good-samaritan",
+   "episode": 1,
+   "slug": "who-is-my-neighbor",
+   "title": "Who Is My Neighbor?",
+   "folder": "content/series/the-good-samaritan/episode-01",
+   "archived": "2026-12-25",
+   "higgsfield_folder": "b7f071be-1759-41a2-83a4-8a48329ad689",
+   "episode_zip": {
+    "file": "000_the-good-samaritan_e01_who-is-my-neighbor.zip",
+    "bytes": 81279547,
+    "sha256": "e63bdf62d3dc9ec96dae2b99e9ea5266414bfadf7f3f0f7a141602c3e268e8e2",
+    "files": 10,
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/009e9ee8-e2da-4dbf-b705-ffff54bfca17.zip"
+   },
+   "sources_zip": {
+    "file": "000_the-good-samaritan_e01_who-is-my-neighbor_sources.zip",
+    "bytes": 288313991,
+    "sha256": "2347f48d8d83919cc8794dac4ebfe47e05a7bfbf0af22c120778a93f1da1d782",
+    "files": 77,
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/ee7fb6cc-3c37-430e-a51d-27bcd37d792c.zip"
+   },
+   "uploaded_to_app": true
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "subject": "bible-stories",
+ "title": "Bible stories",
+ "source_of_truth": "World English Bible, edition engwebp. Files and checksums: subjects/bible-stories/source/README.md",
+ "check": {
+  "kind": "exact quotation",
+  "command": "npm run check:bible -- <episode folder>",
+  "needs_human_reviewer": false
+ },
+ "source_tag": "WEB",
+ "credit_line": "Scripture: World English Bible",
+ "honest_line_required": true,
+ "reference_on_screen": { "shown": true, "colour": "#F5D07A" },
+ "caption_font": "Liberation Serif",
+ "never": [
+  "New words for God, Jesus or angels. Their words are exact quotation only.",
+  "The face of Jesus. Jesus is never voiced.",
+  "A picture of God.",
+  "Invented miracles or events, or anything that changes what happened.",
+  "The storyteller inside the story video file.",
+  "More than one storyteller in a series."
+ ],
+ "rules_file": "subjects/bible-stories/rules.md"
+}

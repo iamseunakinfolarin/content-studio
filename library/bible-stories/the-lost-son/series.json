@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "slug": "the-lost-son",
+ "title": "The Lost Son",
+ "description": "The story Jesus told about a father and his two sons.",
+ "bible_ref": "Luke 15:11-32",
+ "storyteller": "sean",
+ "episodes_planned": [
+  "the-road-home",
+  "the-older-brother"
+ ]
+}

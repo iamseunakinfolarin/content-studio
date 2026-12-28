@@ -1,0 +1,245 @@
+{
+ "version": 1,
+ "series": "the-lost-son",
+ "slug": "the-road-home",
+ "number": 1,
+ "title": "The Road Home",
+ "series_title": "The Lost Son",
+ "description": "A younger son takes his share, loses everything in a far country, and starts the long walk home, not knowing who is watching the road. Scripture quotations are from an earlier edition of the World English Bible.",
+ "honest_line": "A dramatized retelling of Luke 15",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 15:11-24",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": true,
+ "duration_ms": 140750,
+ "video": "video/episode-01-app-clean.mp4",
+ "video_master_captioned": "video/episode-01-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "The Lost Son",
+  "subtitle": "Episode 1 · The Road Home"
+ },
+ "end_credit": {
+  "start_ms": 138605,
+  "end_ms": 140750
+ },
+ "verses": [
+  {
+   "ref": "Luke 15:11",
+   "translation": "WEB",
+   "quoted_text": "A certain man had two sons.",
+   "line": 1
+  },
+  {
+   "ref": "Luke 15:12",
+   "translation": "WEB",
+   "quoted_text": "Father, give me my share of your property.",
+   "line": 3
+  },
+  {
+   "ref": "Luke 15:13",
+   "translation": "WEB",
+   "quoted_text": "traveled into a far country.",
+   "line": 5
+  },
+  {
+   "ref": "Luke 15:16",
+   "translation": "WEB",
+   "quoted_text": "but no one gave him any.",
+   "line": 7
+  },
+  {
+   "ref": "Luke 15:17",
+   "translation": "WEB",
+   "quoted_text": "he came to himself.",
+   "line": 8
+  },
+  {
+   "ref": "Luke 15:17",
+   "translation": "WEB",
+   "quoted_text": "How many hired servants of my father's have bread enough to spare, and I'm dying with hunger!",
+   "line": 9
+  },
+  {
+   "ref": "Luke 15:18-19",
+   "translation": "WEB",
+   "quoted_text": "I will get up and go to my father, and will tell him, ‘Father, I have sinned against heaven and in your sight. I am no more worthy to be called your son. Make me as one of your hired servants.’",
+   "line": 10
+  },
+  {
+   "ref": "Luke 15:20",
+   "translation": "WEB",
+   "quoted_text": "While he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him.",
+   "line": 12
+  },
+  {
+   "ref": "Luke 15:21",
+   "translation": "WEB",
+   "quoted_text": "Father, I have sinned against heaven and in your sight. I am no longer worthy to be called your son.",
+   "line": 13
+  },
+  {
+   "ref": "Luke 15:22",
+   "translation": "WEB",
+   "quoted_text": "Bring out the best robe, and put it on him. Put a ring on his hand, and shoes on his feet.",
+   "line": 14
+  },
+  {
+   "ref": "Luke 15:24",
+   "translation": "WEB",
+   "quoted_text": "For this, my son, was dead and is alive again. He was lost and is found.",
+   "line": 15
+  }
+ ],
+ "questions": [
+  "why-did-the-father-run",
+  "was-it-wrong-to-ask-for-the-inheritance",
+  "what-does-he-came-to-himself-mean",
+  "did-the-son-finish-his-apology",
+  "what-if-i-feel-too-far-gone"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "farm-two-sons",
+   "start_ms": 0,
+   "end_ms": 9952,
+   "clip": "clips/01-farm-two-sons.mp4",
+   "still": "stills/01-farm-two-sons.png"
+  },
+  {
+   "number": 2,
+   "slug": "doorway-request",
+   "start_ms": 9952,
+   "end_ms": 18924,
+   "clip": "clips/02-doorway-request.mp4",
+   "still": "stills/02-doorway-request.png"
+  },
+  {
+   "number": 3,
+   "slug": "dividing-the-share",
+   "start_ms": 18924,
+   "end_ms": 25722,
+   "clip": "clips/03-dividing-the-share.mp4",
+   "still": "stills/03-dividing-the-share.png"
+  },
+  {
+   "number": 4,
+   "slug": "departure",
+   "start_ms": 25722,
+   "end_ms": 32322,
+   "clip": "clips/04-departure.mp4",
+   "still": "stills/04-departure.png"
+  },
+  {
+   "number": 5,
+   "slug": "far-country-tavern",
+   "start_ms": 32322,
+   "end_ms": 39416,
+   "clip": "clips/05-far-country-tavern.mp4",
+   "still": "stills/05-far-country-tavern.png"
+  },
+  {
+   "number": 6,
+   "slug": "famine",
+   "start_ms": 39416,
+   "end_ms": 45665,
+   "clip": "clips/06-famine.mp4",
+   "still": "stills/06-famine.png"
+  },
+  {
+   "number": 7,
+   "slug": "pig-pen",
+   "start_ms": 45665,
+   "end_ms": 58158,
+   "clip": "clips/07-pig-pen.mp4",
+   "still": "stills/07-pig-pen.png"
+  },
+  {
+   "number": 8,
+   "slug": "he-came-to-himself",
+   "start_ms": 58158,
+   "end_ms": 62657,
+   "clip": "clips/08-he-came-to-himself.mp4",
+   "still": "stills/08-he-came-to-himself.png"
+  },
+  {
+   "number": 9,
+   "slug": "fence-at-sunset",
+   "start_ms": 62657,
+   "end_ms": 73233,
+   "clip": "clips/09-fence-at-sunset.mp4",
+   "still": "stills/09-fence-at-sunset.png"
+  },
+  {
+   "number": 10,
+   "slug": "leaving-the-pen",
+   "start_ms": 73233,
+   "end_ms": 83227,
+   "clip": "clips/10-leaving-the-pen.mp4",
+   "still": "stills/10-leaving-the-pen.png"
+  },
+  {
+   "number": 11,
+   "slug": "road-home",
+   "start_ms": 83227,
+   "end_ms": 90756,
+   "clip": "clips/11-road-home.mp4",
+   "still": "stills/11-road-home.png"
+  },
+  {
+   "number": 12,
+   "slug": "father-sees-him",
+   "start_ms": 90756,
+   "end_ms": 96596,
+   "clip": "clips/12-father-sees-him.mp4",
+   "still": "stills/12-father-sees-him.png"
+  },
+  {
+   "number": 13,
+   "slug": "father-runs",
+   "start_ms": 96596,
+   "end_ms": 102596,
+   "clip": "clips/13-father-runs.mp4",
+   "still": "stills/13-father-runs.png"
+  },
+  {
+   "number": 14,
+   "slug": "embrace",
+   "start_ms": 102596,
+   "end_ms": 110203,
+   "clip": "clips/14-embrace.mp4",
+   "still": "stills/14-embrace.png"
+  },
+  {
+   "number": 15,
+   "slug": "robe-ring-sandals",
+   "start_ms": 110203,
+   "end_ms": 116922,
+   "clip": "clips/15-robe-ring-sandals.mp4",
+   "still": "stills/15-robe-ring-sandals.png"
+  },
+  {
+   "number": 16,
+   "slug": "feast",
+   "start_ms": 116922,
+   "end_ms": 125888,
+   "clip": "clips/16-feast.mp4",
+   "still": "stills/16-feast.png"
+  },
+  {
+   "number": 17,
+   "slug": "older-brother-in-field",
+   "start_ms": 125888,
+   "end_ms": 140750,
+   "clip": "clips/17-older-brother-in-field.mp4",
+   "still": "stills/17-older-brother-in-field.png"
+  }
+ ],
+ "next_episode_teaser": "The older brother hears the music from the field."
+}

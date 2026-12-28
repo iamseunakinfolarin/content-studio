@@ -1,0 +1,392 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 140750,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4725,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus once told a story,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4725,
+   "end_ms": 6888,
+   "line": 1,
+   "speaker": "sean",
+   "text": "and it begins like this:",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 6888,
+   "end_ms": 9502,
+   "line": 1,
+   "speaker": "sean",
+   "text": "“A certain man had two sons.”",
+   "verse_ref": "Luke 15:11"
+  },
+  {
+   "start_ms": 9952,
+   "end_ms": 12681,
+   "line": 2,
+   "speaker": "sean",
+   "text": "One morning the younger son stood in his",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 12681,
+   "end_ms": 14863,
+   "line": 2,
+   "speaker": "sean",
+   "text": "father's doorway with a request.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 15313,
+   "end_ms": 18474,
+   "line": 3,
+   "speaker": "son",
+   "text": "“Father, give me my share of your property.”",
+   "verse_ref": "Luke 15:12"
+  },
+  {
+   "start_ms": 18924,
+   "end_ms": 22174,
+   "line": 4,
+   "speaker": "sean",
+   "text": "The father looked at him for a long moment.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 22174,
+   "end_ms": 25272,
+   "line": 4,
+   "speaker": "sean",
+   "text": "Then he divided what he had between them.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 25722,
+   "end_ms": 29483,
+   "line": 5,
+   "speaker": "sean",
+   "text": "Not many days after, the son packed everything",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 29483,
+   "end_ms": 30464,
+   "line": 5,
+   "speaker": "sean",
+   "text": "he owned and",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 30464,
+   "end_ms": 32916,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“traveled into a far country.”",
+   "verse_ref": "Luke 15:13"
+  },
+  {
+   "start_ms": 32916,
+   "end_ms": 36350,
+   "line": 5,
+   "speaker": "sean",
+   "text": "The city was loud and bright and generous,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 36350,
+   "end_ms": 38966,
+   "line": 5,
+   "speaker": "sean",
+   "text": "for as long as the money lasted.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 39416,
+   "end_ms": 42806,
+   "line": 6,
+   "speaker": "sean",
+   "text": "It did not last. A severe famine came,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 42806,
+   "end_ms": 45215,
+   "line": 6,
+   "speaker": "sean",
+   "text": "and he began to be in need.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 45665,
+   "end_ms": 49139,
+   "line": 7,
+   "speaker": "sean",
+   "text": "He hired himself out to a man who sent him to",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 49139,
+   "end_ms": 51378,
+   "line": 7,
+   "speaker": "sean",
+   "text": "feed pigs. Dust in his mouth.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 51378,
+   "end_ms": 54697,
+   "line": 7,
+   "speaker": "sean",
+   "text": "The smell of the pen. He wanted to eat what",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 54697,
+   "end_ms": 55701,
+   "line": 7,
+   "speaker": "sean",
+   "text": "the pigs ate,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 55701,
+   "end_ms": 57708,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“but no one gave him any.”",
+   "verse_ref": "Luke 15:16"
+  },
+  {
+   "start_ms": 58158,
+   "end_ms": 60398,
+   "line": 8,
+   "speaker": "sean",
+   "text": "And there, the story says,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 60398,
+   "end_ms": 62207,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“he came to himself.”",
+   "verse_ref": "Luke 15:17"
+  },
+  {
+   "start_ms": 62657,
+   "end_ms": 65665,
+   "line": 9,
+   "speaker": "son",
+   "text": "“How many hired servants of my father's have",
+   "verse_ref": "Luke 15:17"
+  },
+  {
+   "start_ms": 65665,
+   "end_ms": 69083,
+   "line": 9,
+   "speaker": "son",
+   "text": "bread enough to spare, and I'm dying with hunger!”",
+   "verse_ref": "Luke 15:17"
+  },
+  {
+   "start_ms": 69533,
+   "end_ms": 71947,
+   "line": 10,
+   "speaker": "son",
+   "text": "“I will get up and go to my father,",
+   "verse_ref": "Luke 15:18-19"
+  },
+  {
+   "start_ms": 71947,
+   "end_ms": 74775,
+   "line": 10,
+   "speaker": "son",
+   "text": "and will tell him, ‘Father, I have sinned",
+   "verse_ref": "Luke 15:18-19"
+  },
+  {
+   "start_ms": 74775,
+   "end_ms": 77121,
+   "line": 10,
+   "speaker": "son",
+   "text": "against heaven and in your sight.",
+   "verse_ref": "Luke 15:18-19"
+  },
+  {
+   "start_ms": 77121,
+   "end_ms": 80018,
+   "line": 10,
+   "speaker": "son",
+   "text": "I am no more worthy to be called your son.",
+   "verse_ref": "Luke 15:18-19"
+  },
+  {
+   "start_ms": 80018,
+   "end_ms": 82777,
+   "line": 10,
+   "speaker": "son",
+   "text": "Make me as one of your hired servants.’”",
+   "verse_ref": "Luke 15:18-19"
+  },
+  {
+   "start_ms": 83227,
+   "end_ms": 86421,
+   "line": 11,
+   "speaker": "sean",
+   "text": "So he got up. The road home was long,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 86421,
+   "end_ms": 90306,
+   "line": 11,
+   "speaker": "sean",
+   "text": "and he practiced those words with every step.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 90756,
+   "end_ms": 92058,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Now notice this.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 92058,
+   "end_ms": 95556,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“While he was still far off, his father saw",
+   "verse_ref": "Luke 15:20"
+  },
+  {
+   "start_ms": 95556,
+   "end_ms": 98403,
+   "line": 12,
+   "speaker": "sean",
+   "text": "him, and was moved with compassion,",
+   "verse_ref": "Luke 15:20"
+  },
+  {
+   "start_ms": 98403,
+   "end_ms": 100844,
+   "line": 12,
+   "speaker": "sean",
+   "text": "and ran, and fell on his neck,",
+   "verse_ref": "Luke 15:20"
+  },
+  {
+   "start_ms": 100844,
+   "end_ms": 102146,
+   "line": 12,
+   "speaker": "sean",
+   "text": "and kissed him.”",
+   "verse_ref": "Luke 15:20"
+  },
+  {
+   "start_ms": 102596,
+   "end_ms": 105288,
+   "line": 13,
+   "speaker": "son",
+   "text": "“Father, I have sinned against heaven",
+   "verse_ref": "Luke 15:21"
+  },
+  {
+   "start_ms": 105288,
+   "end_ms": 108548,
+   "line": 13,
+   "speaker": "son",
+   "text": "and in your sight. I am no longer worthy to be",
+   "verse_ref": "Luke 15:21"
+  },
+  {
+   "start_ms": 108548,
+   "end_ms": 109753,
+   "line": 13,
+   "speaker": "son",
+   "text": "called your son.”",
+   "verse_ref": "Luke 15:21"
+  },
+  {
+   "start_ms": 110203,
+   "end_ms": 113234,
+   "line": 14,
+   "speaker": "father",
+   "text": "“Bring out the best robe, and put it on him.",
+   "verse_ref": "Luke 15:22"
+  },
+  {
+   "start_ms": 113234,
+   "end_ms": 116472,
+   "line": 14,
+   "speaker": "father",
+   "text": "Put a ring on his hand, and shoes on his feet.”",
+   "verse_ref": "Luke 15:22"
+  },
+  {
+   "start_ms": 116922,
+   "end_ms": 120621,
+   "line": 15,
+   "speaker": "father",
+   "text": "“For this, my son, was dead and is alive",
+   "verse_ref": "Luke 15:24"
+  },
+  {
+   "start_ms": 120621,
+   "end_ms": 123688,
+   "line": 15,
+   "speaker": "father",
+   "text": "again. He was lost and is found.”",
+   "verse_ref": "Luke 15:24"
+  },
+  {
+   "start_ms": 124138,
+   "end_ms": 127250,
+   "line": 16,
+   "speaker": "sean",
+   "text": "That night the house was full of music.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 127250,
+   "end_ms": 130602,
+   "line": 16,
+   "speaker": "sean",
+   "text": "But out in the field, one man heard it and",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 130602,
+   "end_ms": 133395,
+   "line": 16,
+   "speaker": "sean",
+   "text": "stopped walking. The older brother.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 133395,
+   "end_ms": 135789,
+   "line": 16,
+   "speaker": "sean",
+   "text": "That is where we go next time.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 136239,
+   "end_ms": 138355,
+   "line": 17,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

@@ -1,0 +1,1594 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. A lawyer once stood up to test Jesus, and in the end he asked him one question.",
+  "duration_secs": 7.44,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "me.",
+    "start": 0.56,
+    "end": 1.16
+   },
+   {
+    "text": "A",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "lawyer",
+    "start": 1.76,
+    "end": 2.16
+   },
+   {
+    "text": "once",
+    "start": 2.24,
+    "end": 2.48
+   },
+   {
+    "text": "stood",
+    "start": 2.56,
+    "end": 2.8
+   },
+   {
+    "text": "up",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "text": "to",
+    "start": 3.04,
+    "end": 3.2
+   },
+   {
+    "text": "test",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "text": "Jesus,",
+    "start": 3.6,
+    "end": 4.48
+   },
+   {
+    "text": "and",
+    "start": 4.56,
+    "end": 4.64
+   },
+   {
+    "text": "in",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "the",
+    "start": 4.84,
+    "end": 4.88
+   },
+   {
+    "text": "end",
+    "start": 4.96,
+    "end": 5.28
+   },
+   {
+    "text": "he",
+    "start": 5.52,
+    "end": 5.68
+   },
+   {
+    "text": "asked",
+    "start": 5.76,
+    "end": 6.08
+   },
+   {
+    "text": "him",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "text": "one",
+    "start": 6.48,
+    "end": 6.64
+   },
+   {
+    "text": "question.",
+    "start": 6.8,
+    "end": 7.52
+   }
+  ]
+ },
+ "L02-lawyer": {
+  "text": "Who is my neighbor?",
+  "duration_secs": 1.28,
+  "words": [
+   {
+    "text": "Who",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "is",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "my",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "neighbor?",
+    "start": 0.64,
+    "end": 1.36
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "Jesus answered with a story. A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead.",
+  "duration_secs": 13.76,
+  "words": [
+   {
+    "text": "Jesus",
+    "start": 0.0,
+    "end": 0.432
+   },
+   {
+    "text": "answered",
+    "start": 0.48,
+    "end": 0.99
+   },
+   {
+    "text": "with",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "a",
+    "start": 1.32,
+    "end": 1.36
+   },
+   {
+    "text": "story.",
+    "start": 1.44,
+    "end": 2.44
+   },
+   {
+    "text": "A",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "text": "certain",
+    "start": 3.04,
+    "end": 3.36
+   },
+   {
+    "text": "man",
+    "start": 3.44,
+    "end": 3.76
+   },
+   {
+    "text": "was",
+    "start": 3.88,
+    "end": 4.0
+   },
+   {
+    "text": "going",
+    "start": 4.16,
+    "end": 4.32
+   },
+   {
+    "text": "down",
+    "start": 4.4,
+    "end": 4.64
+   },
+   {
+    "text": "from",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "Jerusalem",
+    "start": 4.96,
+    "end": 5.6
+   },
+   {
+    "text": "to",
+    "start": 5.68,
+    "end": 5.76
+   },
+   {
+    "text": "Jericho,",
+    "start": 5.84,
+    "end": 6.68
+   },
+   {
+    "text": "and",
+    "start": 6.88,
+    "end": 6.96
+   },
+   {
+    "text": "he",
+    "start": 7.08,
+    "end": 7.2
+   },
+   {
+    "text": "fell",
+    "start": 7.32,
+    "end": 7.44
+   },
+   {
+    "text": "among",
+    "start": 7.52,
+    "end": 7.76
+   },
+   {
+    "text": "robbers,",
+    "start": 7.84,
+    "end": 8.48
+   },
+   {
+    "text": "who",
+    "start": 8.64,
+    "end": 8.8
+   },
+   {
+    "text": "both",
+    "start": 8.96,
+    "end": 9.12
+   },
+   {
+    "text": "stripped",
+    "start": 9.24,
+    "end": 9.52
+   },
+   {
+    "text": "him",
+    "start": 9.72,
+    "end": 9.92
+   },
+   {
+    "text": "and",
+    "start": 10.0,
+    "end": 10.16
+   },
+   {
+    "text": "beat",
+    "start": 10.32,
+    "end": 10.56
+   },
+   {
+    "text": "him,",
+    "start": 10.8,
+    "end": 11.093
+   },
+   {
+    "text": "and",
+    "start": 11.147,
+    "end": 11.2
+   },
+   {
+    "text": "departed,",
+    "start": 11.4,
+    "end": 12.12
+   },
+   {
+    "text": "leaving",
+    "start": 12.16,
+    "end": 12.48
+   },
+   {
+    "text": "him",
+    "start": 12.6,
+    "end": 12.72
+   },
+   {
+    "text": "half",
+    "start": 12.8,
+    "end": 13.04
+   },
+   {
+    "text": "dead.",
+    "start": 13.2,
+    "end": 13.84
+   }
+  ]
+ },
+ "L04-sean": {
+  "text": "The road was steep and empty. The sun climbed. He could not lift his head.",
+  "duration_secs": 6.4,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "road",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "was",
+    "start": 0.68,
+    "end": 0.8
+   },
+   {
+    "text": "steep",
+    "start": 0.96,
+    "end": 1.36
+   },
+   {
+    "text": "and",
+    "start": 1.6,
+    "end": 1.76
+   },
+   {
+    "text": "empty.",
+    "start": 1.84,
+    "end": 2.4
+   },
+   {
+    "text": "The",
+    "start": 2.96,
+    "end": 3.04
+   },
+   {
+    "text": "sun",
+    "start": 3.12,
+    "end": 3.44
+   },
+   {
+    "text": "climbed.",
+    "start": 3.52,
+    "end": 4.16
+   },
+   {
+    "text": "He",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "text": "could",
+    "start": 4.8,
+    "end": 4.96
+   },
+   {
+    "text": "not",
+    "start": 5.04,
+    "end": 5.28
+   },
+   {
+    "text": "lift",
+    "start": 5.36,
+    "end": 5.52
+   },
+   {
+    "text": "his",
+    "start": 5.6,
+    "end": 5.76
+   },
+   {
+    "text": "head.",
+    "start": 5.84,
+    "end": 6.48
+   }
+  ]
+ },
+ "L05-sean": {
+  "text": "Then, footsteps. By chance a certain priest was going down that way. When he saw him, he passed by on the other side.",
+  "duration_secs": 9.2,
+  "words": [
+   {
+    "text": "Then,",
+    "start": 0.0,
+    "end": 0.48
+   },
+   {
+    "text": "footsteps.",
+    "start": 0.88,
+    "end": 1.92
+   },
+   {
+    "text": "By",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "chance",
+    "start": 2.48,
+    "end": 2.88
+   },
+   {
+    "text": "a",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "certain",
+    "start": 3.28,
+    "end": 3.6
+   },
+   {
+    "text": "priest",
+    "start": 3.76,
+    "end": 4.16
+   },
+   {
+    "text": "was",
+    "start": 4.24,
+    "end": 4.4
+   },
+   {
+    "text": "going",
+    "start": 4.48,
+    "end": 4.72
+   },
+   {
+    "text": "down",
+    "start": 4.84,
+    "end": 4.96
+   },
+   {
+    "text": "that",
+    "start": 5.08,
+    "end": 5.2
+   },
+   {
+    "text": "way.",
+    "start": 5.36,
+    "end": 5.8
+   },
+   {
+    "text": "When",
+    "start": 6.08,
+    "end": 6.16
+   },
+   {
+    "text": "he",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "text": "saw",
+    "start": 6.44,
+    "end": 6.64
+   },
+   {
+    "text": "him,",
+    "start": 6.76,
+    "end": 7.2
+   },
+   {
+    "text": "he",
+    "start": 7.28,
+    "end": 7.36
+   },
+   {
+    "text": "passed",
+    "start": 7.44,
+    "end": 7.68
+   },
+   {
+    "text": "by",
+    "start": 7.76,
+    "end": 8.0
+   },
+   {
+    "text": "on",
+    "start": 8.08,
+    "end": 8.16
+   },
+   {
+    "text": "the",
+    "start": 8.2,
+    "end": 8.24
+   },
+   {
+    "text": "other",
+    "start": 8.36,
+    "end": 8.48
+   },
+   {
+    "text": "side.",
+    "start": 8.56,
+    "end": 9.28
+   }
+  ]
+ },
+ "L06-sean": {
+  "text": "Later, another. In the same way a Levite also, when he came to the place and saw him, passed by on the other side.",
+  "duration_secs": 8.96,
+  "words": [
+   {
+    "text": "Later,",
+    "start": 0.0,
+    "end": 0.64
+   },
+   {
+    "text": "another.",
+    "start": 0.88,
+    "end": 1.76
+   },
+   {
+    "text": "In",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "text": "the",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "same",
+    "start": 2.56,
+    "end": 2.72
+   },
+   {
+    "text": "way",
+    "start": 2.88,
+    "end": 3.04
+   },
+   {
+    "text": "a",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "Levite",
+    "start": 3.44,
+    "end": 3.92
+   },
+   {
+    "text": "also,",
+    "start": 4.2,
+    "end": 4.64
+   },
+   {
+    "text": "when",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "he",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "came",
+    "start": 5.08,
+    "end": 5.2
+   },
+   {
+    "text": "to",
+    "start": 5.28,
+    "end": 5.36
+   },
+   {
+    "text": "the",
+    "start": 5.4,
+    "end": 5.44
+   },
+   {
+    "text": "place",
+    "start": 5.52,
+    "end": 5.84
+   },
+   {
+    "text": "and",
+    "start": 5.96,
+    "end": 6.08
+   },
+   {
+    "text": "saw",
+    "start": 6.12,
+    "end": 6.32
+   },
+   {
+    "text": "him,",
+    "start": 6.44,
+    "end": 6.96
+   },
+   {
+    "text": "passed",
+    "start": 7.04,
+    "end": 7.36
+   },
+   {
+    "text": "by",
+    "start": 7.52,
+    "end": 7.68
+   },
+   {
+    "text": "on",
+    "start": 7.76,
+    "end": 7.84
+   },
+   {
+    "text": "the",
+    "start": 7.88,
+    "end": 7.92
+   },
+   {
+    "text": "other",
+    "start": 8.08,
+    "end": 8.32
+   },
+   {
+    "text": "side.",
+    "start": 8.4,
+    "end": 9.04
+   }
+  ]
+ },
+ "L07-sean": {
+  "text": "Two men who served in the temple. Two sets of footsteps, fading down the road.",
+  "duration_secs": 5.84,
+  "words": [
+   {
+    "text": "Two",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "men",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "who",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "text": "served",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "text": "in",
+    "start": 1.32,
+    "end": 1.36
+   },
+   {
+    "text": "the",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "temple.",
+    "start": 1.6,
+    "end": 2.32
+   },
+   {
+    "text": "Two",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "sets",
+    "start": 2.88,
+    "end": 3.12
+   },
+   {
+    "text": "of",
+    "start": 3.2,
+    "end": 3.28
+   },
+   {
+    "text": "footsteps,",
+    "start": 3.44,
+    "end": 4.32
+   },
+   {
+    "text": "fading",
+    "start": 4.4,
+    "end": 4.8
+   },
+   {
+    "text": "down",
+    "start": 4.88,
+    "end": 5.04
+   },
+   {
+    "text": "the",
+    "start": 5.12,
+    "end": 5.16
+   },
+   {
+    "text": "road.",
+    "start": 5.2,
+    "end": 5.92
+   }
+  ]
+ },
+ "L08-sean": {
+  "text": "Now notice who comes next. A Samaritan. To the people listening, the last man they expected.",
+  "duration_secs": 7.2,
+  "words": [
+   {
+    "text": "Now",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "notice",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "who",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "comes",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "next.",
+    "start": 1.28,
+    "end": 2.0
+   },
+   {
+    "text": "A",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "Samaritan.",
+    "start": 2.4,
+    "end": 3.48
+   },
+   {
+    "text": "To",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "text": "the",
+    "start": 3.92,
+    "end": 4.0
+   },
+   {
+    "text": "people",
+    "start": 4.08,
+    "end": 4.32
+   },
+   {
+    "text": "listening,",
+    "start": 4.4,
+    "end": 5.12
+   },
+   {
+    "text": "the",
+    "start": 5.2,
+    "end": 5.28
+   },
+   {
+    "text": "last",
+    "start": 5.44,
+    "end": 5.84
+   },
+   {
+    "text": "man",
+    "start": 5.92,
+    "end": 6.08
+   },
+   {
+    "text": "they",
+    "start": 6.16,
+    "end": 6.24
+   },
+   {
+    "text": "expected.",
+    "start": 6.32,
+    "end": 7.28
+   }
+  ]
+ },
+ "L09-sean": {
+  "text": "But a certain Samaritan, as he traveled, came where he was. When he saw him, he was moved with compassion,",
+  "duration_secs": 8.16,
+  "words": [
+   {
+    "text": "But",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "a",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "certain",
+    "start": 0.36,
+    "end": 0.64
+   },
+   {
+    "text": "Samaritan,",
+    "start": 0.72,
+    "end": 1.76
+   },
+   {
+    "text": "as",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "he",
+    "start": 2.0,
+    "end": 2.08
+   },
+   {
+    "text": "traveled,",
+    "start": 2.16,
+    "end": 2.96
+   },
+   {
+    "text": "came",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "where",
+    "start": 3.36,
+    "end": 3.44
+   },
+   {
+    "text": "he",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "was.",
+    "start": 3.68,
+    "end": 4.16
+   },
+   {
+    "text": "When",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "text": "he",
+    "start": 4.96,
+    "end": 5.12
+   },
+   {
+    "text": "saw",
+    "start": 5.2,
+    "end": 5.36
+   },
+   {
+    "text": "him,",
+    "start": 5.44,
+    "end": 6.0
+   },
+   {
+    "text": "he",
+    "start": 6.08,
+    "end": 6.16
+   },
+   {
+    "text": "was",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "text": "moved",
+    "start": 6.56,
+    "end": 6.96
+   },
+   {
+    "text": "with",
+    "start": 7.04,
+    "end": 7.2
+   },
+   {
+    "text": "compassion,",
+    "start": 7.48,
+    "end": 8.24
+   }
+  ]
+ },
+ "L10-sean": {
+  "text": "came to him, and bound up his wounds, pouring on oil and wine. He set him on his own animal, brought him to an inn, and took care of him.",
+  "duration_secs": 10.0,
+  "words": [
+   {
+    "text": "came",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "to",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "him,",
+    "start": 0.6,
+    "end": 0.96
+   },
+   {
+    "text": "and",
+    "start": 1.08,
+    "end": 1.2
+   },
+   {
+    "text": "bound",
+    "start": 1.36,
+    "end": 1.52
+   },
+   {
+    "text": "up",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "his",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "wounds,",
+    "start": 2.0,
+    "end": 2.72
+   },
+   {
+    "text": "pouring",
+    "start": 2.84,
+    "end": 3.12
+   },
+   {
+    "text": "on",
+    "start": 3.2,
+    "end": 3.44
+   },
+   {
+    "text": "oil",
+    "start": 3.52,
+    "end": 3.92
+   },
+   {
+    "text": "and",
+    "start": 4.0,
+    "end": 4.08
+   },
+   {
+    "text": "wine.",
+    "start": 4.16,
+    "end": 4.96
+   },
+   {
+    "text": "He",
+    "start": 5.28,
+    "end": 5.44
+   },
+   {
+    "text": "set",
+    "start": 5.52,
+    "end": 5.6
+   },
+   {
+    "text": "him",
+    "start": 5.68,
+    "end": 5.76
+   },
+   {
+    "text": "on",
+    "start": 5.84,
+    "end": 5.92
+   },
+   {
+    "text": "his",
+    "start": 6.04,
+    "end": 6.16
+   },
+   {
+    "text": "own",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "text": "animal,",
+    "start": 6.56,
+    "end": 7.36
+   },
+   {
+    "text": "brought",
+    "start": 7.4,
+    "end": 7.6
+   },
+   {
+    "text": "him",
+    "start": 7.68,
+    "end": 7.76
+   },
+   {
+    "text": "to",
+    "start": 7.84,
+    "end": 7.92
+   },
+   {
+    "text": "an",
+    "start": 8.0,
+    "end": 8.08
+   },
+   {
+    "text": "inn,",
+    "start": 8.16,
+    "end": 8.72
+   },
+   {
+    "text": "and",
+    "start": 8.8,
+    "end": 8.88
+   },
+   {
+    "text": "took",
+    "start": 9.0,
+    "end": 9.12
+   },
+   {
+    "text": "care",
+    "start": 9.24,
+    "end": 9.36
+   },
+   {
+    "text": "of",
+    "start": 9.44,
+    "end": 9.52
+   },
+   {
+    "text": "him.",
+    "start": 9.64,
+    "end": 10.08
+   }
+  ]
+ },
+ "L11-sean": {
+  "text": "He stayed the night. And in the morning he took out two denarii, gave them to the host, and said:",
+  "duration_secs": 6.56,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "stayed",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "the",
+    "start": 0.52,
+    "end": 0.56
+   },
+   {
+    "text": "night.",
+    "start": 0.64,
+    "end": 1.28
+   },
+   {
+    "text": "And",
+    "start": 1.52,
+    "end": 1.68
+   },
+   {
+    "text": "in",
+    "start": 1.72,
+    "end": 1.76
+   },
+   {
+    "text": "the",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "morning",
+    "start": 2.0,
+    "end": 2.32
+   },
+   {
+    "text": "he",
+    "start": 2.56,
+    "end": 2.72
+   },
+   {
+    "text": "took",
+    "start": 2.84,
+    "end": 2.96
+   },
+   {
+    "text": "out",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "two",
+    "start": 3.4,
+    "end": 3.52
+   },
+   {
+    "text": "denarii,",
+    "start": 3.6,
+    "end": 4.56
+   },
+   {
+    "text": "gave",
+    "start": 4.6,
+    "end": 4.8
+   },
+   {
+    "text": "them",
+    "start": 4.88,
+    "end": 4.96
+   },
+   {
+    "text": "to",
+    "start": 5.04,
+    "end": 5.12
+   },
+   {
+    "text": "the",
+    "start": 5.16,
+    "end": 5.2
+   },
+   {
+    "text": "host,",
+    "start": 5.28,
+    "end": 5.84
+   },
+   {
+    "text": "and",
+    "start": 5.92,
+    "end": 6.0
+   },
+   {
+    "text": "said:",
+    "start": 6.08,
+    "end": 6.64
+   }
+  ]
+ },
+ "L12-samaritan": {
+  "text": "Take care of him. Whatever you spend beyond that, I will repay you when I return.",
+  "duration_secs": 5.2,
+  "words": [
+   {
+    "text": "Take",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "care",
+    "start": 0.36,
+    "end": 0.48
+   },
+   {
+    "text": "of",
+    "start": 0.56,
+    "end": 0.64
+   },
+   {
+    "text": "him.",
+    "start": 0.76,
+    "end": 1.16
+   },
+   {
+    "text": "Whatever",
+    "start": 1.44,
+    "end": 1.76
+   },
+   {
+    "text": "you",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "spend",
+    "start": 2.0,
+    "end": 2.24
+   },
+   {
+    "text": "beyond",
+    "start": 2.32,
+    "end": 2.64
+   },
+   {
+    "text": "that,",
+    "start": 2.72,
+    "end": 3.28
+   },
+   {
+    "text": "I",
+    "start": 3.36,
+    "end": 3.44
+   },
+   {
+    "text": "will",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "repay",
+    "start": 3.72,
+    "end": 4.0
+   },
+   {
+    "text": "you",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "when",
+    "start": 4.24,
+    "end": 4.32
+   },
+   {
+    "text": "I",
+    "start": 4.4,
+    "end": 4.48
+   },
+   {
+    "text": "return.",
+    "start": 4.72,
+    "end": 5.28
+   }
+  ]
+ },
+ "L13-sean": {
+  "text": "Then Jesus turned the question around. Now which of these three do you think seemed to be a neighbor to him who fell among the robbers?",
+  "duration_secs": 8.56,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "Jesus",
+    "start": 0.4,
+    "end": 0.8
+   },
+   {
+    "text": "turned",
+    "start": 0.88,
+    "end": 1.12
+   },
+   {
+    "text": "the",
+    "start": 1.16,
+    "end": 1.2
+   },
+   {
+    "text": "question",
+    "start": 1.28,
+    "end": 1.68
+   },
+   {
+    "text": "around.",
+    "start": 1.96,
+    "end": 2.32
+   },
+   {
+    "text": "Now",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "which",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "of",
+    "start": 3.6,
+    "end": 3.68
+   },
+   {
+    "text": "these",
+    "start": 3.76,
+    "end": 4.0
+   },
+   {
+    "text": "three",
+    "start": 4.08,
+    "end": 4.32
+   },
+   {
+    "text": "do",
+    "start": 4.4,
+    "end": 4.64
+   },
+   {
+    "text": "you",
+    "start": 4.72,
+    "end": 4.88
+   },
+   {
+    "text": "think",
+    "start": 4.96,
+    "end": 5.28
+   },
+   {
+    "text": "seemed",
+    "start": 5.36,
+    "end": 5.6
+   },
+   {
+    "text": "to",
+    "start": 5.64,
+    "end": 5.68
+   },
+   {
+    "text": "be",
+    "start": 5.76,
+    "end": 5.84
+   },
+   {
+    "text": "a",
+    "start": 5.88,
+    "end": 5.92
+   },
+   {
+    "text": "neighbor",
+    "start": 6.08,
+    "end": 6.4
+   },
+   {
+    "text": "to",
+    "start": 6.48,
+    "end": 6.64
+   },
+   {
+    "text": "him",
+    "start": 6.76,
+    "end": 6.88
+   },
+   {
+    "text": "who",
+    "start": 6.96,
+    "end": 7.12
+   },
+   {
+    "text": "fell",
+    "start": 7.2,
+    "end": 7.36
+   },
+   {
+    "text": "among",
+    "start": 7.48,
+    "end": 7.6
+   },
+   {
+    "text": "the",
+    "start": 7.68,
+    "end": 7.72
+   },
+   {
+    "text": "robbers?",
+    "start": 7.76,
+    "end": 8.64
+   }
+  ]
+ },
+ "L14-lawyer": {
+  "text": "He who showed mercy on him.",
+  "duration_secs": 2.0,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "who",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "showed",
+    "start": 0.56,
+    "end": 0.8
+   },
+   {
+    "text": "mercy",
+    "start": 0.88,
+    "end": 1.28
+   },
+   {
+    "text": "on",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "him.",
+    "start": 1.52,
+    "end": 2.08
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "And Jesus said to him, Go and do likewise.",
+  "duration_secs": 3.84,
+  "words": [
+   {
+    "text": "And",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "Jesus",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "said",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "text": "to",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "him,",
+    "start": 1.12,
+    "end": 1.64
+   },
+   {
+    "text": "Go",
+    "start": 1.92,
+    "end": 2.24
+   },
+   {
+    "text": "and",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "do",
+    "start": 2.72,
+    "end": 2.88
+   },
+   {
+    "text": "likewise.",
+    "start": 2.96,
+    "end": 3.92
+   }
+  ]
+ },
+ "L16-sean": {
+  "text": "The lawyer asked who counted as his neighbor. Jesus asked him who had been one.",
+  "duration_secs": 5.76,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "lawyer",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "asked",
+    "start": 0.64,
+    "end": 1.04
+   },
+   {
+    "text": "who",
+    "start": 1.12,
+    "end": 1.36
+   },
+   {
+    "text": "counted",
+    "start": 1.44,
+    "end": 1.84
+   },
+   {
+    "text": "as",
+    "start": 1.92,
+    "end": 2.08
+   },
+   {
+    "text": "his",
+    "start": 2.2,
+    "end": 2.32
+   },
+   {
+    "text": "neighbor.",
+    "start": 2.52,
+    "end": 3.36
+   },
+   {
+    "text": "Jesus",
+    "start": 3.44,
+    "end": 3.84
+   },
+   {
+    "text": "asked",
+    "start": 3.92,
+    "end": 4.24
+   },
+   {
+    "text": "him",
+    "start": 4.36,
+    "end": 4.48
+   },
+   {
+    "text": "who",
+    "start": 4.56,
+    "end": 4.72
+   },
+   {
+    "text": "had",
+    "start": 4.8,
+    "end": 4.96
+   },
+   {
+    "text": "been",
+    "start": 5.04,
+    "end": 5.28
+   },
+   {
+    "text": "one.",
+    "start": 5.44,
+    "end": 5.84
+   }
+  ]
+ },
+ "L17-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.24,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "are",
+    "start": 0.28,
+    "end": 0.32
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "text": "wondering?",
+    "start": 0.56,
+    "end": 1.12
+   },
+   {
+    "text": "Ask",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "text": "me.",
+    "start": 1.84,
+    "end": 2.32
+   }
+  ]
+ }
+}

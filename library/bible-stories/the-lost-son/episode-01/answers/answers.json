@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "note": "transcript is null until the answer text is added; the recordings are final.",
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-did-the-father-run",
+   "question": "Why did the father run?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-did-the-father-run.mp3",
+   "duration_ms": 16771,
+   "verse_refs": [
+    "Luke 15:20"
+   ],
+   "transcript": null
+  },
+  {
+   "id": "A02",
+   "slug": "was-it-wrong-to-ask-for-the-inheritance",
+   "question": "Was it wrong to ask for the inheritance?",
+   "storyteller": "sean",
+   "audio": "answers/A02-was-it-wrong-to-ask-for-the-inheritance.mp3",
+   "duration_ms": 15882,
+   "verse_refs": [
+    "Luke 15:12-14"
+   ],
+   "transcript": null
+  },
+  {
+   "id": "A03",
+   "slug": "what-does-he-came-to-himself-mean",
+   "question": "What does \"he came to himself\" mean?",
+   "storyteller": "sean",
+   "audio": "answers/A03-what-does-he-came-to-himself-mean.mp3",
+   "duration_ms": 19409,
+   "verse_refs": [
+    "Luke 15:17"
+   ],
+   "transcript": null
+  },
+  {
+   "id": "A04",
+   "slug": "did-the-son-finish-his-apology",
+   "question": "Did the son finish his apology?",
+   "storyteller": "sean",
+   "audio": "answers/A04-did-the-son-finish-his-apology.mp3",
+   "duration_ms": 21891,
+   "verse_refs": [
+    "Luke 15:19",
+    "Luke 15:21-22"
+   ],
+   "transcript": null
+  },
+  {
+   "id": "A05",
+   "slug": "what-if-i-feel-too-far-gone",
+   "question": "What if I feel too far gone?",
+   "storyteller": "sean",
+   "audio": "answers/A05-what-if-i-feel-too-far-gone.mp3",
+   "duration_ms": 22439,
+   "verse_refs": [
+    "Luke 15:20",
+    "Luke 15:24"
+   ],
+   "transcript": null
+  }
+ ]
+}

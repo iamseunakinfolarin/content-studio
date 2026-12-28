@@ -1,0 +1,15 @@
+{
+  "name": "content-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:bible": "npx tsx subjects/bible-stories/check/check.ts",
+    "episodes:download": "node scripts/episodes-download.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "fflate": "^0.8.4",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0.3"
+  }
+}

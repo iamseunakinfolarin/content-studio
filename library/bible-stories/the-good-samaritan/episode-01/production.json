@@ -1,0 +1,608 @@
+{
+ "series": "the-good-samaritan",
+ "series_title": "The Good Samaritan",
+ "slug": "who-is-my-neighbor",
+ "number": 1,
+ "title": "Who Is My Neighbor?",
+ "description": "A lawyer asks Jesus who counts as his neighbor. Jesus answers with a man left for dead on the Jericho road, two who pass by, and the one nobody expected to stop.",
+ "honest_line": "A dramatized retelling of Luke 10:29-37",
+ "bible_ref": "Luke 10:29-37",
+ "storyteller": "sean",
+ "is_free": true,
+ "poster_still": "14",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "lawyer": "9bd87D8XPvhzGcDSAcCv",
+  "samaritan": "32TIPOUydgftsnHwZZxA"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. A lawyer once stood up to test Jesus, and in the end he asked him one question."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Who is my neighbor?",
+     "ref": "Luke 10:29"
+    }
+   ],
+   "speaker": "lawyer",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus answered with a story."
+    },
+    {
+     "text": "A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead.",
+     "ref": "Luke 10:30"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The road was steep and empty. The sun climbed. He could not lift his head."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Then, footsteps."
+    },
+    {
+     "text": "By chance a certain priest was going down that way. When he saw him, he passed by on the other side.",
+     "ref": "Luke 10:31"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Later, another."
+    },
+    {
+     "text": "In the same way a Levite also, when he came to the place and saw him, passed by on the other side.",
+     "ref": "Luke 10:32"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Two men who served in the temple. Two sets of footsteps, fading down the road."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Now notice who comes next. A Samaritan. To the people listening, the last man they expected."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "But a certain Samaritan, as he traveled, came where he was. When he saw him, he was moved with compassion,",
+     "ref": "Luke 10:33"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "came to him, and bound up his wounds, pouring on oil and wine. He set him on his own animal, brought him to an inn, and took care of him.",
+     "ref": "Luke 10:34"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He stayed the night. And in the morning"
+    },
+    {
+     "text": "he took out two denarii, gave them to the host,",
+     "ref": "Luke 10:35"
+    },
+    {
+     "text": "and said:"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Take care of him. Whatever you spend beyond that, I will repay you when I return.",
+     "ref": "Luke 10:35"
+    }
+   ],
+   "speaker": "samaritan",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Then Jesus turned the question around."
+    },
+    {
+     "text": "Now which of these three do you think seemed to be a neighbor to him who fell among the robbers?",
+     "ref": "Luke 10:36"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "He who showed mercy on him.",
+     "ref": "Luke 10:37"
+    }
+   ],
+   "speaker": "lawyer",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "And Jesus said to him,"
+    },
+    {
+     "text": "Go and do likewise.",
+     "ref": "Luke 10:37"
+    }
+   ],
+   "gap": 1.2
+  },
+  {
+   "parts": [
+    {
+     "text": "The lawyer asked who counted as his neighbor. Jesus asked him who had been one."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "courtyard-lawyer-stands",
+   "end": [
+    "line",
+    2,
+    -0.35
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "who-is-my-neighbor",
+   "end": [
+    "line",
+    3,
+    -0.1
+   ]
+  },
+  {
+   "id": "03",
+   "slug": "traveler-on-the-road",
+   "end": [
+    "word",
+    3,
+    15
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "robbers-on-the-rocks",
+   "end": [
+    "word",
+    3,
+    20
+   ]
+  },
+  {
+   "id": "05",
+   "slug": "torn-cloak",
+   "end": [
+    "word",
+    3,
+    29
+   ]
+  },
+  {
+   "id": "06",
+   "slug": "left-half-dead",
+   "end": [
+    "line",
+    5,
+    -0.1
+   ]
+  },
+  {
+   "id": "07",
+   "slug": "priest-footsteps",
+   "end": [
+    "word",
+    5,
+    12
+   ]
+  },
+  {
+   "id": "08",
+   "slug": "priest-passes-by",
+   "end": [
+    "line",
+    6,
+    -0.1
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "levite-looks",
+   "end": [
+    "word",
+    6,
+    18
+   ]
+  },
+  {
+   "id": "10",
+   "slug": "levite-walks-on",
+   "end": [
+    "line",
+    7,
+    -0.1
+   ]
+  },
+  {
+   "id": "11",
+   "slug": "empty-road",
+   "end": [
+    "word",
+    8,
+    5
+   ]
+  },
+  {
+   "id": "12",
+   "slug": "samaritan-arrives",
+   "end": [
+    "word",
+    9,
+    4
+   ]
+  },
+  {
+   "id": "13",
+   "slug": "moved-with-compassion",
+   "end": [
+    "line",
+    10,
+    -0.1
+   ]
+  },
+  {
+   "id": "14",
+   "slug": "kneels-beside-him",
+   "end": [
+    "word",
+    10,
+    8
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "oil-and-wine",
+   "end": [
+    "word",
+    10,
+    13
+   ],
+   "scene_still": "15b"
+  },
+  {
+   "id": "16",
+   "slug": "on-his-own-animal",
+   "end": [
+    "word",
+    10,
+    20
+   ]
+  },
+  {
+   "id": "17",
+   "slug": "the-inn",
+   "end": [
+    "word",
+    11,
+    4
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "two-denarii",
+   "end": [
+    "line",
+    12,
+    -0.15
+   ],
+   "scene_still": "18b"
+  },
+  {
+   "id": "19",
+   "slug": "take-care-of-him",
+   "end": [
+    "line",
+    13,
+    -0.1
+   ]
+  },
+  {
+   "id": "20",
+   "slug": "question-turned",
+   "end": [
+    "line",
+    14,
+    -0.3
+   ]
+  },
+  {
+   "id": "21",
+   "slug": "he-who-showed-mercy",
+   "end": [
+    "word",
+    15,
+    5
+   ]
+  },
+  {
+   "id": "22",
+   "slug": "open-gate",
+   "end": [
+    "line",
+    16,
+    -0.1
+   ]
+  },
+  {
+   "id": "23",
+   "slug": "road-goes-on",
+   "end": [
+    "end"
+   ]
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    8,
+    1.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    8,
+    -0.8
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 3,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/courtyard.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "02"
+   ],
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "03"
+   ],
+   "to": [
+    "shotend",
+    "16"
+   ],
+   "fade": 1.5
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "07"
+   ],
+   "to": [
+    "shotend",
+    "07",
+    -0.6
+   ],
+   "level": -37,
+   "fade": 0.4
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "08"
+   ],
+   "to": [
+    "shotend",
+    "08"
+   ],
+   "level": -41,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "10"
+   ],
+   "to": [
+    "shot",
+    "11",
+    2.5
+   ],
+   "level": -41,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/donkey.mp3",
+   "from": [
+    "shot",
+    "12"
+   ],
+   "to": [
+    "shotend",
+    "12"
+   ],
+   "level": -39,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/donkey.mp3",
+   "from": [
+    "shot",
+    "16"
+   ],
+   "to": [
+    "shotend",
+    "16"
+   ],
+   "level": -40,
+   "fade": 0.5
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "17"
+   ],
+   "to": [
+    "shotend",
+    "17"
+   ],
+   "level": -41,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/coins.mp3",
+   "from": [
+    "word",
+    11,
+    9
+   ],
+   "once": true,
+   "max": 3.0,
+   "level": -36,
+   "fade": 0.3
+  },
+  {
+   "file": "audio/courtyard.mp3",
+   "from": [
+    "shot",
+    "20"
+   ],
+   "to": [
+    "shotend",
+    "21"
+   ],
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "22"
+   ],
+   "to": [
+    "end"
+   ],
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "who-were-the-samaritans",
+   "question": "Who were the Samaritans, and why was that a surprise?",
+   "verse_refs": [
+    "John 4:9",
+    "Luke 10:33"
+   ],
+   "text": "Samaritans and Jews were neighbors by land, and strangers by choice. They shared old roots, but they worshiped in different places, and had distrusted each other for centuries. John's Gospel says it plainly: Jews have no dealings with Samaritans. So when Jesus made a Samaritan the one who stopped, the whole crowd felt it."
+  },
+  {
+   "slug": "why-did-they-walk-past",
+   "question": "Why did the priest and the Levite walk past?",
+   "verse_refs": [
+    "Luke 10:31-32"
+   ],
+   "text": "Jesus does not tell us. Some think they feared the robbers were still near. Some think they feared touching a dead body, which would have made them unclean for their duties. But the story gives them no excuse, and maybe that is the point. Whatever the reason was, the man was still lying there."
+  },
+  {
+   "slug": "how-much-was-two-denarii",
+   "question": "How much was two denarii?",
+   "verse_refs": [
+    "Luke 10:35",
+    "Matthew 20:2"
+   ],
+   "text": "A denarius was about a day's wage for a working man. In another story Jesus told, workers in a vineyard agree to a denarius a day. So two denarii was two days' pay, handed over for a stranger. And then he promised to cover whatever more it cost."
+  },
+  {
+   "slug": "did-the-lawyer-change",
+   "question": "Did the lawyer change?",
+   "verse_refs": [
+    "Luke 10:29",
+    "Luke 10:37"
+   ],
+   "text": "We are not told. Luke says he first asked his question wanting to justify himself. At the end, he does not say the word Samaritan. He says, He who showed mercy on him. Then Jesus sends him off with four words: Go and do likewise. What he did next is left open. Perhaps so that we would finish it."
+  },
+  {
+   "slug": "who-is-my-neighbor-today",
+   "question": "Who is my neighbor today?",
+   "verse_refs": [
+    "Luke 10:29",
+    "Luke 10:36-37"
+   ],
+   "text": "Notice how Jesus turned it. The lawyer asked, who is my neighbor? Who do I have to love? Jesus asked, who was a neighbor? So the question is not where the line is. It is who is lying beside your road today, and whether you will cross over to them, or pass by."
+  }
+ ]
+}
