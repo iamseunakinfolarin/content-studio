@@ -14,4 +14,4 @@ One studio that makes short videos to order for several apps. Apps place orders 
 
 Subjects: Bible stories (first, working), African history (next, held until a reviewer is named).
 
-Status on 28 December 2026: the Bible pipeline is copied in from bible-shorts-app, which is unchanged. The order format and the library index are not yet approved, so nothing new has been produced here.
+Status on 28 December 2026: the Bible pipeline is copied in from bible-shorts-app, which is unchanged. The order format and the library index are approved (`docs/formats.md`). No order file has been placed yet and nothing new has been produced here.

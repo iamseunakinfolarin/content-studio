@@ -1,6 +1,6 @@
 # Production line: Bible stories
 
-Copied from `production/README.md` in bible-shorts-app on 28 December 2026, with paths changed for the studio. It still describes the Bible subject only. Two parts will change once Seun approves the order format and the library index: where a run takes its next episode from (step "Standing instructions"), and steps 12 to 14 (archive and index).
+Copied from `production/README.md` in bible-shorts-app on 28 December 2026, with paths changed for the studio. It still describes the Bible subject only. Orders and the library index follow `docs/formats.md`. Until the Bible Shorts thread writes its order file, `orders/bible-shorts/story-list.md` stands as the order.
 
 How an episode is made without Seun in the loop. A run (a scheduled session, or a person) follows this page from top to bottom for the next episode on the list.
 
@@ -26,13 +26,13 @@ How an episode is made without Seun in the loop. A run (a scheduled session, or 
 9. Music (two cues at most) and sound effects into `audio/`. Reuse files from `production/library/` when a fitting one exists.
 10. Assemble: `python3 pipeline/build_episode.py <episode folder> video audio final manifest`. The mix must land between -16 and -14 LUFS.
 11. Look at one captioned frame from every shot of the finished video.
-12. Archive. `python3 pipeline/archive_episode.py <episode folder> <number on the story list>` packs two zips named with the episode's label, for example `007_stories-jesus-told_e06_the-workers-in-the-vineyard`. Then, in the Higgsfield project named in `library/archive.json`:
+12. Archive. `python3 pipeline/archive_episode.py <episode folder> <app> <order> <item>` packs two zips named with the episode's label, for example `bible-stories_007_stories-jesus-told_e06_the-workers-in-the-vineyard`. Then, in the Higgsfield project named under `stores` in `library/index.json`:
     - create a folder with the label,
     - upload both zips (`media_upload` with `source_type` `file_input`, PUT with `Content-Type: application/zip` and `If-None-Match: *`, `media_confirm` with type `file`),
     - upload the captioned master as a video so it can be watched there,
     - attach all three to the folder.
-13. Add the printed entry to `library/archive.json` with the two permanent URLs and the folder id, and `"uploaded_to_app": false`.
-14. Commit the JSON and Markdown (never media), and add a line to `production/log.md`: date, episode, Higgsfield and ElevenLabs credits used, anything unusual. Push, so the Mac can see the new entry.
+13. Add the printed entry to `library/index.json` with the two permanent URLs and the folder id. Set the order line: `python3 pipeline/orders.py set <order file> <item> ready` (or `held` with the reason).
+14. Commit the JSON and Markdown (never media), and add a line to `production/log.md`: date, episode, Higgsfield and ElevenLabs credits used, anything unusual. Push, so the app's thread and Seun's computer can see the new entry.
 
 The media in the cloud container is temporary. An episode is not finished until step 12 has succeeded and step 14 is pushed.
 
@@ -80,6 +80,7 @@ The studio stops at the library. Each app pulls its own episodes and uploads the
 - Scripture: `npm run check:bible -- <episode folder>`. The app runs its own check again when it uploads.
 - Voices: step 8.
 - Picture: steps 4, 6 and 11.
+- Order: `python3 pipeline/orders.py check <order file>` before starting.
 - Archive: the download command verifies every zip against the checksum recorded in step 13.
 
 ## What a run needs

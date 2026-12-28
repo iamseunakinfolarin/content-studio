@@ -1,17 +1,17 @@
-// Bring finished episodes down to this computer.
+// Bring finished episodes from the library's store down to this computer.
 //
-//   npm run episodes:download                 everything not yet here
-//   npm run episodes:download -- --no-sources only what the app needs (skip stills, clips, voice lines, music)
-//   npm run episodes:download -- --only 007   only episodes whose label contains "007"
-//   npm run episodes:download -- --from <dir> read the zips from a folder instead of the internet
+//   npm run episodes:download                  everything not yet here
+//   npm run episodes:download -- --app <name>  only what that app may take (the rule every app's pull follows)
+//   npm run episodes:download -- --no-layers   only the finished episode, not the layers
+//   npm run episodes:download -- --only 007    only episodes whose label contains "007"
+//   npm run episodes:download -- --from <dir>  read the zips from a folder instead of the internet
 //
-// Reads library/archive.json, downloads each zip, checks it against its recorded
-// checksum, and unpacks it into library/<subject>/<series>/episode-NN/.
-// Zips made in bible-shorts-app hold paths that begin content/series/; those are
-// placed under library/bible-stories/. Safe to run again: it skips
-// what is already here. Needs no keys.
+// Reads library/index.json, downloads each package, checks it against its recorded
+// checksum, and unpacks it into library/<subject>/<series>/episode-NN/. Held episodes
+// are skipped. Safe to run again: it skips what is already here. Needs no keys.
+// This is also the model for an app's own pull command. Format: docs/formats.md.
 import { createHash } from 'node:crypto';
-import { createReadStream, createWriteStream, existsSync, mkdirSync, readFileSync, rmSync, symlinkSync, writeFileSync, copyFileSync, lstatSync } from 'node:fs';
+import { createReadStream, createWriteStream, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync, copyFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -24,11 +24,13 @@ const flag = (name) => args.includes(name);
 const value = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
 const only = value('--only');
 const from = value('--from');
+const app = value('--app');
 const library = join(root, 'library');
 const statePath = join(library, '.downloaded.json');
 mkdirSync(join(library, '.tmp'), { recursive: true });
 const state = existsSync(statePath) ? JSON.parse(readFileSync(statePath, 'utf8')) : {};
-const archive = JSON.parse(readFileSync(join(root, 'library', 'archive.json'), 'utf8'));
+const index = JSON.parse(readFileSync(join(library, 'index.json'), 'utf8'));
+if (index.version !== 1) throw new Error('this command reads version 1 of the index');
 const mb = (n) => `${(n / 1048576).toFixed(0)} MB`;
 
 async function sha256(path) {
@@ -37,46 +39,49 @@ async function sha256(path) {
   return hash.digest('hex');
 }
 
-async function fetchZip(zip) {
-  const tmp = join(library, '.tmp', zip.file);
+async function fetchPackage(ep, pkg) {
+  const tmp = join(library, '.tmp', pkg.file);
   if (from) {
-    copyFileSync(join(resolve(from), zip.file), tmp);
+    copyFileSync(join(resolve(from), pkg.file), tmp);
   } else {
-    const res = await fetch(zip.url);
+    if (!pkg.where.url) throw new Error(`store "${pkg.where.store}" gives no address this command can fetch`);
+    const res = await fetch(pkg.where.url);
     if (!res.ok || !res.body) throw new Error(`download failed with status ${res.status}`);
     await pipeline(Readable.fromWeb(res.body), createWriteStream(tmp));
   }
   const got = await sha256(tmp);
-  if (got !== zip.sha256) {
+  if (got !== pkg.sha256) {
     rmSync(tmp);
     throw new Error('the file does not match its checksum; nothing was unpacked');
   }
+  // Every path in a package begins with its "root". Whatever is under it goes into the episode's folder.
   const out = join(library, '.tmp', 'unpacked');
   rmSync(out, { recursive: true, force: true });
   execFileSync('unzip', ['-o', '-q', tmp, '-d', out]);
-  const old = join(out, 'content', 'series');
-  if (existsSync(old)) {
-    mkdirSync(join(library, 'bible-stories'), { recursive: true });
-    execFileSync('cp', ['-R', old + '/.', join(library, 'bible-stories')]);
-  } else {
-    execFileSync('cp', ['-R', out + '/.', root]);
+  const inside = join(out, pkg.root);
+  if (!existsSync(inside)) throw new Error(`the package has no folder "${pkg.root}"`);
+  const dest = join(library, ep.subject, ep.series, `episode-${String(ep.episode).padStart(2, '0')}`);
+  mkdirSync(dest, { recursive: true });
+  for (const name of ['series.json']) {
+    if (existsSync(join(inside, name))) { copyFileSync(join(inside, name), join(dest, '..', name)); rmSync(join(inside, name)); }
   }
+  execFileSync('cp', ['-R', inside + '/.', dest]);
   rmSync(out, { recursive: true, force: true });
   rmSync(tmp);
 }
 
-let done = 0, skipped = 0, failed = 0;
-for (const ep of archive.episodes) {
+let done = 0, skipped = 0, failed = 0, refused = 0;
+for (const ep of index.episodes) {
   if (only && !ep.label.includes(only)) continue;
-  const wanted = [['episode', ep.episode_zip]];
-  if (!flag('--no-sources')) wanted.push(['sources', ep.sources_zip]);
-  for (const [kind, zip] of wanted) {
-    if (!zip || !zip.url) continue;
-    if (state[zip.sha256]) { skipped++; continue; }
-    process.stdout.write(`${ep.label}  ${kind}  ${mb(zip.bytes)} ... `);
+  if (app && !ep.apps.includes(app)) { refused++; continue; }
+  if (ep.status !== 'ready') { console.log(`${ep.label}  ${ep.status}, not fetched`); continue; }
+  for (const pkg of ep.packages) {
+    if (flag('--no-layers') && pkg.kind !== 'episode') continue;
+    if (state[pkg.sha256]) { skipped++; continue; }
+    process.stdout.write(`${ep.label}  ${pkg.kind}  ${mb(pkg.bytes)} ... `);
     try {
-      await fetchZip(zip);
-      state[zip.sha256] = { label: ep.label, kind, at: new Date().toISOString() };
+      await fetchPackage(ep, pkg);
+      state[pkg.sha256] = { label: ep.label, kind: pkg.kind, at: new Date().toISOString() };
       writeFileSync(statePath, JSON.stringify(state, null, 1));
       console.log('ok');
       done++;
@@ -87,4 +92,5 @@ for (const ep of archive.episodes) {
   }
 }
 console.log(`\nDownloaded ${done}, already here ${skipped}, failed ${failed}. Episodes are in ${relative(process.cwd(), library) || 'library'}/`);
+if (app) console.log(`Entries "${app}" may not take: ${refused}`);
 if (failed) process.exit(1);

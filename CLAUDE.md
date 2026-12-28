@@ -26,11 +26,13 @@ The studio makes short videos to order for several apps. Full background: `docs/
 ## Where things are
 
 - `pipeline/build_episode.py`: assembles an episode from its `production.json`. Reads the subject's rulebook for the end credit, source tag, caption font and reference colour.
-- `pipeline/archive_episode.py`: packs a finished episode into two zips.
+- `pipeline/archive_episode.py`: packs a finished episode into two zips and prints its index entry.
+- `pipeline/orders.py`: checks an order and keeps its status file.
+- `docs/formats.md`: the order format and the library index format, approved 28 December 2026.
 - `subjects/bible-stories/`: rulebook, picture and sound rules, the World English Bible source, and the quotation check.
 - `library/<subject>/<series>/episode-NN/`: the master copy of each episode (text in git, media from the archive).
-- `library/archive.json`: index of archived episodes. Master storage is the Higgsfield archive until the studio has its own bucket; Seun's computer is the second copy.
-- `orders/<app>/`: orders, written by each app's thread.
+- `library/index.json`: the index apps pull from. Master storage is the Higgsfield archive until the studio has its own bucket; Seun's computer is the second copy.
+- `orders/<app>/`: orders, written by each app's thread. The studio writes only the `.status.json` files there.
 - `apps.json`: who gets what.
 - `production/log.md`, `production/held.md`: credits used; held episodes.
 - `docs/runbook.md`: the steps for one Bible episode.
@@ -39,6 +41,7 @@ The studio makes short videos to order for several apps. Full background: `docs/
 
 - `npm run check:bible -- <episode folder>`: every quotation must match the World English Bible. Costs nothing.
 - `python3 pipeline/build_episode.py <episode folder> video audio final manifest`: assemble. Costs nothing. Needs ffmpeg and the Liberation Serif font.
+- `python3 pipeline/orders.py check orders/<app>/<order>.json`: refuse a bad order, or start its status file.
 - `npm run episodes:download`: fetch archived episodes into `library/`, checked against their checksums. In a cloud session, prefix with `NODE_USE_ENV_PROXY=1`.
 
 ## Cloud sessions
