@@ -1,0 +1,304 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 109000,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 2900,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 2900,
+   "end_ms": 5740,
+   "line": 1,
+   "speaker": "sean",
+   "text": "“Now all the tax collectors and sinners were",
+   "verse_ref": "Luke 15:1"
+  },
+  {
+   "start_ms": 5740,
+   "end_ms": 7648,
+   "line": 1,
+   "speaker": "sean",
+   "text": "coming close to him to hear him.”",
+   "verse_ref": "Luke 15:1"
+  },
+  {
+   "start_ms": 8248,
+   "end_ms": 10968,
+   "line": 2,
+   "speaker": "sean",
+   "text": "Not everyone was glad to see it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 10968,
+   "end_ms": 14204,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“The Pharisees and the scribes murmured, saying,”",
+   "verse_ref": "Luke 15:2"
+  },
+  {
+   "start_ms": 14554,
+   "end_ms": 17793,
+   "line": 3,
+   "speaker": "pharisee",
+   "text": "“This man welcomes sinners, and eats with them.”",
+   "verse_ref": "Luke 15:2"
+  },
+  {
+   "start_ms": 18693,
+   "end_ms": 20373,
+   "line": 4,
+   "speaker": "sean",
+   "text": "Jesus heard them.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 20373,
+   "end_ms": 22246,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“He told them this parable:”",
+   "verse_ref": "Luke 15:3"
+  },
+  {
+   "start_ms": 22846,
+   "end_ms": 25726,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“Which of you men, if you had one hundred",
+   "verse_ref": "Luke 15:4"
+  },
+  {
+   "start_ms": 25726,
+   "end_ms": 28526,
+   "line": 5,
+   "speaker": "sean",
+   "text": "sheep and lost one of them, wouldn’t leave the",
+   "verse_ref": "Luke 15:4"
+  },
+  {
+   "start_ms": 28526,
+   "end_ms": 31246,
+   "line": 5,
+   "speaker": "sean",
+   "text": "ninety-nine in the wilderness and go after the",
+   "verse_ref": "Luke 15:4"
+  },
+  {
+   "start_ms": 31246,
+   "end_ms": 33530,
+   "line": 5,
+   "speaker": "sean",
+   "text": "one that was lost, until he found it?”",
+   "verse_ref": "Luke 15:4"
+  },
+  {
+   "start_ms": 34330,
+   "end_ms": 37930,
+   "line": 6,
+   "speaker": "sean",
+   "text": "One hundred sheep. He counts them at dusk,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 37930,
+   "end_ms": 39815,
+   "line": 6,
+   "speaker": "sean",
+   "text": "and comes up one short.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 40265,
+   "end_ms": 43185,
+   "line": 7,
+   "speaker": "sean",
+   "text": "So he leaves the ninety-nine, and walks back",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 43185,
+   "end_ms": 45516,
+   "line": 7,
+   "speaker": "sean",
+   "text": "into the dark hills, calling.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 45966,
+   "end_ms": 48726,
+   "line": 8,
+   "speaker": "sean",
+   "text": "Over the rocks, through the thorns,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 48726,
+   "end_ms": 50407,
+   "line": 8,
+   "speaker": "sean",
+   "text": "he does not turn back.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 51207,
+   "end_ms": 54807,
+   "line": 9,
+   "speaker": "sean",
+   "text": "And then, a small cry in the dark.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 54807,
+   "end_ms": 57287,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“When he has found it, he carries it on his",
+   "verse_ref": "Luke 15:5"
+  },
+  {
+   "start_ms": 57287,
+   "end_ms": 59174,
+   "line": 9,
+   "speaker": "sean",
+   "text": "shoulders, rejoicing.”",
+   "verse_ref": "Luke 15:5"
+  },
+  {
+   "start_ms": 59874,
+   "end_ms": 63954,
+   "line": 10,
+   "speaker": "sean",
+   "text": "No scolding. No rope. He simply lifts it up,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 63954,
+   "end_ms": 65281,
+   "line": 10,
+   "speaker": "sean",
+   "text": "and carries it home.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 66081,
+   "end_ms": 68721,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“When he comes home, he calls together his",
+   "verse_ref": "Luke 15:6"
+  },
+  {
+   "start_ms": 68721,
+   "end_ms": 71489,
+   "line": 11,
+   "speaker": "sean",
+   "text": "friends and his neighbors, saying to them,”",
+   "verse_ref": "Luke 15:6"
+  },
+  {
+   "start_ms": 71839,
+   "end_ms": 74799,
+   "line": 12,
+   "speaker": "shepherd",
+   "text": "“Rejoice with me, for I have found my sheep",
+   "verse_ref": "Luke 15:6"
+  },
+  {
+   "start_ms": 74799,
+   "end_ms": 75888,
+   "line": 12,
+   "speaker": "shepherd",
+   "text": "which was lost!”",
+   "verse_ref": "Luke 15:6"
+  },
+  {
+   "start_ms": 76688,
+   "end_ms": 80128,
+   "line": 13,
+   "speaker": "sean",
+   "text": "A whole village, awake and glad,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 80128,
+   "end_ms": 81677,
+   "line": 13,
+   "speaker": "sean",
+   "text": "over one sheep.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 82477,
+   "end_ms": 85837,
+   "line": 14,
+   "speaker": "sean",
+   "text": "Then Jesus told them what the story meant.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 85837,
+   "end_ms": 89117,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“I tell you that even so there will be more",
+   "verse_ref": "Luke 15:7"
+  },
+  {
+   "start_ms": 89117,
+   "end_ms": 92557,
+   "line": 14,
+   "speaker": "sean",
+   "text": "joy in heaven over one sinner who repents,",
+   "verse_ref": "Luke 15:7"
+  },
+  {
+   "start_ms": 92557,
+   "end_ms": 95037,
+   "line": 14,
+   "speaker": "sean",
+   "text": "than over ninety-nine righteous people who",
+   "verse_ref": "Luke 15:7"
+  },
+  {
+   "start_ms": 95037,
+   "end_ms": 96505,
+   "line": 14,
+   "speaker": "sean",
+   "text": "need no repentance.”",
+   "verse_ref": "Luke 15:7"
+  },
+  {
+   "start_ms": 97505,
+   "end_ms": 100705,
+   "line": 15,
+   "speaker": "sean",
+   "text": "The Pharisees counted who did not belong.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 100705,
+   "end_ms": 103226,
+   "line": 15,
+   "speaker": "sean",
+   "text": "The shepherd counted who was missing.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 104426,
+   "end_ms": 106620,
+   "line": 16,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

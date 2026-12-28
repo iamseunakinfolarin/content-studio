@@ -1,0 +1,288 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-lost-sheep",
+ "number": 1,
+ "title": "The Lost Sheep",
+ "series_title": "Stories Jesus Told",
+ "description": "The religious men complain that Jesus welcomes the wrong people. He answers with a shepherd who leaves ninety-nine sheep to go after the one that is lost.",
+ "honest_line": "A dramatized retelling of Luke 15:1-7",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 15:1-7",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": true,
+ "duration_ms": 109000,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 1 · The Lost Sheep"
+ },
+ "end_credit": {
+  "start_ms": 106870,
+  "end_ms": 109000
+ },
+ "verses": [
+  {
+   "ref": "Luke 15:1",
+   "translation": "WEB",
+   "quoted_text": "Now all the tax collectors and sinners were coming close to him to hear him.",
+   "line": 1
+  },
+  {
+   "ref": "Luke 15:2",
+   "translation": "WEB",
+   "quoted_text": "The Pharisees and the scribes murmured, saying,",
+   "line": 2
+  },
+  {
+   "ref": "Luke 15:2",
+   "translation": "WEB",
+   "quoted_text": "This man welcomes sinners, and eats with them.",
+   "line": 3
+  },
+  {
+   "ref": "Luke 15:3",
+   "translation": "WEB",
+   "quoted_text": "He told them this parable:",
+   "line": 4
+  },
+  {
+   "ref": "Luke 15:4",
+   "translation": "WEB",
+   "quoted_text": "Which of you men, if you had one hundred sheep and lost one of them, wouldn’t leave the ninety-nine in the wilderness and go after the one that was lost, until he found it?",
+   "line": 5
+  },
+  {
+   "ref": "Luke 15:5",
+   "translation": "WEB",
+   "quoted_text": "When he has found it, he carries it on his shoulders, rejoicing.",
+   "line": 9
+  },
+  {
+   "ref": "Luke 15:6",
+   "translation": "WEB",
+   "quoted_text": "When he comes home, he calls together his friends and his neighbors, saying to them,",
+   "line": 11
+  },
+  {
+   "ref": "Luke 15:6",
+   "translation": "WEB",
+   "quoted_text": "Rejoice with me, for I have found my sheep which was lost!",
+   "line": 12
+  },
+  {
+   "ref": "Luke 15:7",
+   "translation": "WEB",
+   "quoted_text": "I tell you that even so there will be more joy in heaven over one sinner who repents, than over ninety-nine righteous people who need no repentance.",
+   "line": 14
+  }
+ ],
+ "questions": [
+  "why-did-the-pharisees-mind",
+  "would-a-shepherd-leave-ninety-nine",
+  "why-carry-it-on-his-shoulders",
+  "what-does-it-mean-to-repent",
+  "who-are-the-ninety-nine"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "crowd-walks-up-the-hill",
+   "start_ms": 0,
+   "end_ms": 4750,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "listeners-on-the-grass",
+   "start_ms": 4750,
+   "end_ms": 8048,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "pharisees-stand-apart",
+   "start_ms": 8048,
+   "end_ms": 14454,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "two-heads-together",
+   "start_ms": 14454,
+   "end_ms": 18493,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "teacher-far-off-under-the-olive",
+   "start_ms": 18493,
+   "end_ms": 24056,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "shepherd-among-his-flock",
+   "start_ms": 24056,
+   "end_ms": 27576,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "a-hundred-sheep",
+   "start_ms": 27576,
+   "end_ms": 34130,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "counting-at-the-fold",
+   "start_ms": 34130,
+   "end_ms": 37780,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "one-short",
+   "start_ms": 37780,
+   "end_ms": 40165,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "into-the-dark-hills",
+   "start_ms": 40165,
+   "end_ms": 45866,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "over-the-rocks",
+   "start_ms": 45866,
+   "end_ms": 48576,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "wool-on-the-thorns",
+   "start_ms": 48576,
+   "end_ms": 51007,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "the-lost-sheep",
+   "start_ms": 51007,
+   "end_ms": 54657,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "on-his-shoulders",
+   "start_ms": 54657,
+   "end_ms": 59674,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "carries-it-home",
+   "start_ms": 59674,
+   "end_ms": 65881,
+   "clip": "clips/15.mp4",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "neighbors-come-out",
+   "start_ms": 65881,
+   "end_ms": 71739,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "rejoice-with-me",
+   "start_ms": 71739,
+   "end_ms": 76488,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "a-village-glad",
+   "start_ms": 76488,
+   "end_ms": 82277,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 19,
+   "slug": "pharisees-listen",
+   "start_ms": 82277,
+   "end_ms": 85687,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 20,
+   "slug": "joy-in-heaven",
+   "start_ms": 85687,
+   "end_ms": 90127,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 21,
+   "slug": "one-who-turns-back",
+   "start_ms": 90127,
+   "end_ms": 92407,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 22,
+   "slug": "the-ninety-nine",
+   "start_ms": 92407,
+   "end_ms": 97305,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 23,
+   "slug": "found-and-home",
+   "start_ms": 97305,
+   "end_ms": 104126,
+   "clip": "clips/22.mp4",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 24,
+   "slug": "the-fold-at-night",
+   "start_ms": 104126,
+   "end_ms": 109000,
+   "clip": "",
+   "still": "stills/23.png"
+  }
+ ]
+}

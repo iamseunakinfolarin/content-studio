@@ -1,0 +1,25 @@
+{
+ "method": "ElevenLabs creative_transcribe_audio, eleven_scribe_v1, 0 credits",
+ "checked": "2026-12-28",
+ "result": "all eight match the script word for word",
+ "lines": {
+  "L02": "Not everyone was glad to see it. The Pharisees and the scribes murmured, saying,",
+  "L03": "This man welcomes sinners, and eats with them.",
+  "L04": "Jesus heard them. He told them this parable:",
+  "L05": "Which of you men, if you had one hundred sheep and lost one of them, wouldn’t leave the ninety-nine in the wilderness and go after the one that was lost, until he found it?",
+  "L09": "And then, a small cry in the dark. When he has found it, he carries it on his shoulders, rejoicing.",
+  "L11": "When he comes home, he calls together his friends and his neighbors, saying to them,",
+  "L12": "Rejoice with me, for I have found my sheep which was lost!",
+  "L14": "Then Jesus told them what the story meant. I tell you that even so there will be more joy in heaven over one sinner who repents, than over ninety-nine righteous people who need no repentance."
+ },
+ "not_transcribed": [
+  "L01",
+  "L06",
+  "L07",
+  "L08",
+  "L10",
+  "L13",
+  "L15",
+  "L16"
+ ]
+}

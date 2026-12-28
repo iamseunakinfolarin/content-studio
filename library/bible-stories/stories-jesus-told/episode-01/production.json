@@ -1,0 +1,663 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-lost-sheep",
+ "number": 1,
+ "title": "The Lost Sheep",
+ "description": "The religious men complain that Jesus welcomes the wrong people. He answers with a shepherd who leaves ninety-nine sheep to go after the one that is lost.",
+ "honest_line": "A dramatized retelling of Luke 15:1-7",
+ "bible_ref": "Luke 15:1-7",
+ "storyteller": "sean",
+ "is_free": true,
+ "poster_still": "14",
+ "order": {
+  "app": "bible-shorts",
+  "order": "2026-12-launch-90",
+  "item": 1
+ },
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "pharisee": "9bd87D8XPvhzGcDSAcCv",
+  "shepherd": "32TIPOUydgftsnHwZZxA"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me."
+    },
+    {
+     "text": "Now all the tax collectors and sinners were coming close to him to hear him.",
+     "ref": "Luke 15:1"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Not everyone was glad to see it."
+    },
+    {
+     "text": "The Pharisees and the scribes murmured, saying,",
+     "ref": "Luke 15:2"
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "speaker": "pharisee",
+   "parts": [
+    {
+     "text": "This man welcomes sinners, and eats with them.",
+     "ref": "Luke 15:2"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus heard them."
+    },
+    {
+     "text": "He told them this parable:",
+     "ref": "Luke 15:3"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Which of you men, if you had one hundred sheep and lost one of them, wouldn’t leave the ninety-nine in the wilderness and go after the one that was lost, until he found it?",
+     "ref": "Luke 15:4"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "One hundred sheep. He counts them at dusk, and comes up one short."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "So he leaves the ninety-nine, and walks back into the dark hills, calling."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Over the rocks, through the thorns, he does not turn back."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "And then, a small cry in the dark."
+    },
+    {
+     "text": "When he has found it, he carries it on his shoulders, rejoicing.",
+     "ref": "Luke 15:5"
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "No scolding. No rope. He simply lifts it up, and carries it home."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "When he comes home, he calls together his friends and his neighbors, saying to them,",
+     "ref": "Luke 15:6"
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "speaker": "shepherd",
+   "parts": [
+    {
+     "text": "Rejoice with me, for I have found my sheep which was lost!",
+     "ref": "Luke 15:6"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "A whole village, awake and glad, over one sheep."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Then Jesus told them what the story meant."
+    },
+    {
+     "text": "I tell you that even so there will be more joy in heaven over one sinner who repents, than over ninety-nine righteous people who need no repentance.",
+     "ref": "Luke 15:7"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "The Pharisees counted who did not belong. The shepherd counted who was missing."
+    }
+   ],
+   "gap": 1.2
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "crowd-walks-up-the-hill",
+   "end": [
+    "word",
+    1,
+    9
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "listeners-on-the-grass",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ],
+   "still": "02",
+   "push": "in"
+  },
+  {
+   "id": "03",
+   "slug": "pharisees-stand-apart",
+   "end": [
+    "line",
+    3,
+    -0.1
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "two-heads-together",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "teacher-far-off-under-the-olive",
+   "end": [
+    "word",
+    5,
+    4
+   ],
+   "still": "05",
+   "push": "in"
+  },
+  {
+   "id": "06",
+   "slug": "shepherd-among-his-flock",
+   "end": [
+    "word",
+    5,
+    15
+   ]
+  },
+  {
+   "id": "07",
+   "slug": "a-hundred-sheep",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "07",
+   "push": "out"
+  },
+  {
+   "id": "08",
+   "slug": "counting-at-the-fold",
+   "end": [
+    "word",
+    6,
+    8
+   ],
+   "still": "08",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "09",
+   "slug": "one-short",
+   "end": [
+    "line",
+    7,
+    -0.1
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "10",
+   "slug": "into-the-dark-hills",
+   "end": [
+    "line",
+    8,
+    -0.1
+   ]
+  },
+  {
+   "id": "11",
+   "slug": "over-the-rocks",
+   "end": [
+    "word",
+    8,
+    6
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "wool-on-the-thorns",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "12",
+   "push": "in"
+  },
+  {
+   "id": "13",
+   "slug": "the-lost-sheep",
+   "end": [
+    "word",
+    9,
+    8
+   ],
+   "still": "13",
+   "push": "in"
+  },
+  {
+   "id": "14",
+   "slug": "on-his-shoulders",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "carries-it-home",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ]
+  },
+  {
+   "id": "16",
+   "slug": "neighbors-come-out",
+   "end": [
+    "line",
+    12,
+    -0.1
+   ]
+  },
+  {
+   "id": "17",
+   "slug": "rejoice-with-me",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "a-village-glad",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "19",
+   "slug": "pharisees-listen",
+   "end": [
+    "word",
+    14,
+    8
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "20",
+   "slug": "joy-in-heaven",
+   "end": [
+    "word",
+    14,
+    21
+   ],
+   "still": "20",
+   "push": "out"
+  },
+  {
+   "id": "21",
+   "slug": "one-who-turns-back",
+   "end": [
+    "word",
+    14,
+    26
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "21b",
+   "slug": "the-ninety-nine",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ],
+   "still": "04",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "found-and-home",
+   "end": [
+    "line",
+    16,
+    -0.3
+   ]
+  },
+  {
+   "id": "23",
+   "slug": "the-fold-at-night",
+   "end": [
+    "end"
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.05
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    1.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    9,
+    -0.8
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 3,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "05"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "06"
+   ],
+   "to": [
+    "shotend",
+    "07"
+   ],
+   "level": -44,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/sheep.mp3",
+   "from": [
+    "shot",
+    "06"
+   ],
+   "to": [
+    "shotend",
+    "08"
+   ],
+   "level": -40,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "09"
+   ],
+   "to": [
+    "shotend",
+    "13"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "10"
+   ],
+   "to": [
+    "shotend",
+    "10"
+   ],
+   "level": -40,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "11"
+   ],
+   "to": [
+    "shotend",
+    "12"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/lamb.mp3",
+   "from": [
+    "word",
+    9,
+    4,
+    0.25
+   ],
+   "once": true,
+   "max": 2.4,
+   "level": -33,
+   "fade": 0.3
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "14"
+   ],
+   "to": [
+    "shotend",
+    "15"
+   ],
+   "level": -42,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/rejoice.mp3",
+   "from": [
+    "shot",
+    "16",
+    2.0
+   ],
+   "to": [
+    "shotend",
+    "18"
+   ],
+   "level": -39,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "19"
+   ],
+   "to": [
+    "shotend",
+    "21b"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/sheep.mp3",
+   "from": [
+    "shot",
+    "22"
+   ],
+   "to": [
+    "shotend",
+    "22"
+   ],
+   "level": -41,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "23"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -42,
+   "fade": 1.0
+  }
+ ],
+ "answers": [
+  {
+   "slug": "why-did-the-pharisees-mind",
+   "question": "Why did the Pharisees mind who Jesus ate with?",
+   "verse_refs": [
+    "Luke 15:2"
+   ],
+   "text": "To eat with someone was to accept them. The Pharisees worked hard to keep God's law, and they kept their distance from people who did not. Tax collectors worked for Rome, and many of them cheated. So when Jesus welcomed such people to his table, the Pharisees saw a teacher who had lost his standards."
+  },
+  {
+   "slug": "would-a-shepherd-leave-ninety-nine",
+   "question": "Would a shepherd really leave ninety-nine sheep?",
+   "verse_refs": [
+    "Luke 15:4"
+   ],
+   "text": "It sounds risky, and Jesus knew it. He puts it as a question, as if any shepherd would do the same. A hundred sheep was a fair flock for a village man, and every animal was known and counted. A shepherd did not shrug at one missing. In the story he goes, and keeps going, until he finds it."
+  },
+  {
+   "slug": "why-carry-it-on-his-shoulders",
+   "question": "Why did he carry the sheep on his shoulders?",
+   "verse_refs": [
+    "Luke 15:5"
+   ],
+   "text": "A lost sheep is often too frightened, or too worn out, to walk. It may simply lie down and refuse to move. So a shepherd would lay it across his shoulders, hold its legs in front of him, and carry the whole weight home. In the story he does it rejoicing, not complaining."
+  },
+  {
+   "slug": "what-does-it-mean-to-repent",
+   "question": "What does it mean to repent?",
+   "verse_refs": [
+    "Luke 15:7"
+   ],
+   "text": "To repent is to turn around. It means seeing that you have gone the wrong way, and coming back to God. Notice that in this story the sheep does very little. It is the shepherd who searches, finds and carries. And Jesus says heaven is glad over even one person who turns back."
+  },
+  {
+   "slug": "who-are-the-ninety-nine",
+   "question": "Who are the ninety-nine?",
+   "verse_refs": [
+    "Luke 15:7",
+    "Luke 15:2"
+   ],
+   "text": "Jesus calls them righteous people who need no repentance. Many readers hear a gentle edge in that, because he was speaking to men who were sure they were not lost. The story does not explain it any further. What is plain is where the joy is: over the one who comes back."
+  }
+ ]
+}

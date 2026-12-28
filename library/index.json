@@ -51,6 +51,51 @@
      }
     }
    ]
+  },
+  {
+   "label": "bible-stories_001_stories-jesus-told_e01_the-lost-sheep",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 1,
+   "title": "The Lost Sheep",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 1
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-28",
+   "higgsfield_folder": "923bcf9f-a626-464a-9bcf-282ab8272ed1",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_001_stories-jesus-told_e01_the-lost-sheep.zip",
+     "bytes": 63551694,
+     "sha256": "6120cec7641c3cd3ae1857e79e483b97d4595ec8c3cade073493bbfda13dc3ef",
+     "files": 13,
+     "root": "bible-stories_001_stories-jesus-told_e01_the-lost-sheep",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/2a8beb2c-a6cb-45d7-80df-262fd4740e64.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_001_stories-jesus-told_e01_the-lost-sheep_layers.zip",
+     "bytes": 199213751,
+     "sha256": "a9e451f12fc43e1b009f08e1e31e9bdd163679b395e56463fecad5859c812298",
+     "files": 71,
+     "root": "bible-stories_001_stories-jesus-told_e01_the-lost-sheep",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/dac4c27b-e22c-4c4d-b196-95ec7412d1bf.zip"
+     }
+    }
+   ]
   }
  ]
 }
