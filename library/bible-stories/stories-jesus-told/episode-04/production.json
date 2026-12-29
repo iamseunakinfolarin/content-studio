@@ -1,0 +1,187 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-two-builders",
+ "number": 4,
+ "title": "The Two Builders",
+ "description": "Two men build two houses, one on rock and one on sand. Then the same storm comes to both. Jesus ends his teaching on the hillside with this story.",
+ "honest_line": "A dramatized retelling of Matthew 7:24-27",
+ "bible_ref": "Matthew 7:24-27",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Jesus had been teaching on a hillside, and the crowd had heard a great deal that day."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "He ended with a story about two men, and two houses. He had worked as a carpenter. He knew what holds a house up."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Everyone therefore who hears these words of mine and does them, I will liken him to a wise man who built his house on the rock.",
+     "ref": "Matthew 7:24"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He dug down until he struck stone. It was slow work, and it did not show."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The other man built too."
+    },
+    {
+     "text": "Everyone who hears these words of mine and doesn’t do them will be like a foolish man who built his house on the sand.",
+     "ref": "Matthew 7:26"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "It went up quickly. And on a dry day, the two houses looked the same."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Then the sky turned."
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "The rain came down, the floods came, and the winds blew and beat on that house;",
+     "ref": "Matthew 7:25"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "and it didn’t fall, for it was founded on the rock.",
+     "ref": "Matthew 7:25"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "The same storm reached the other house."
+    },
+    {
+     "text": "The rain came down, the floods came, and the winds blew and beat on that house;",
+     "ref": "Matthew 7:27"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "and it fell—and its fall was great.",
+     "ref": "Matthew 7:27"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "Both men heard the same words. Both men built. Both met the storm."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The difference was underneath, where no one could see."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus said the rock is hearing his words, and doing them."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [],
+ "music": [],
+ "sound": [],
+ "answers": [
+  {
+   "slug": "why-build-on-sand",
+   "question": "Why would anyone build on sand?",
+   "verse_refs": [
+    "Matthew 7:26"
+   ],
+   "text": "Because it is easy. In that land, dry riverbeds lie flat and smooth through the summer, and building there takes little digging. But when the winter rains come, water rushes down those same channels. The foolish builder was not lazy about building. He only chose the ground that asked nothing of him."
+  },
+  {
+   "slug": "what-is-the-rock",
+   "question": "What is the rock?",
+   "verse_refs": [
+    "Matthew 7:24"
+   ],
+   "text": "Jesus says it plainly. The wise man is the one who hears these words of mine and does them. The rock is not only knowing what Jesus taught, or agreeing with it. Both builders heard. The rock is putting his words into practice, so that a whole life rests on them."
+  },
+  {
+   "slug": "what-words-did-he-mean",
+   "question": "What words did he mean?",
+   "verse_refs": [
+    "Matthew 5:1-2",
+    "Matthew 7:12"
+   ],
+   "text": "He had just finished what we call the Sermon on the Mount, in Matthew chapters five to seven. It includes loving enemies, praying in secret, not worrying about tomorrow, and treating others as you want to be treated. These words of mine means all of that teaching, lived out."
+  },
+  {
+   "slug": "does-the-storm-come-to-everyone",
+   "question": "Does the storm come to everyone?",
+   "verse_refs": [
+    "Matthew 7:25",
+    "Matthew 7:27"
+   ],
+   "text": "In the story, yes. The same rain, floods, and wind beat on both houses. Jesus does not promise the wise builder clear skies. Following his words does not keep the storm away. What it changes is whether the house is still standing when the storm has passed."
+  },
+  {
+   "slug": "how-did-the-crowd-react",
+   "question": "How did the crowd react?",
+   "verse_refs": [
+    "Matthew 7:28-29"
+   ],
+   "text": "Matthew tells us. When Jesus had finished, the multitudes were astonished at his teaching, for he taught them with authority, and not like the scribes. Other teachers leaned on earlier teachers. Jesus said, these words of mine, and asked people to build their lives on them."
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-unforgiving-servant",
+ "number": 5,
+ "title": "The Unforgiving Servant",
+ "description": "Peter asks how many times he must forgive. Jesus answers with a king, a servant forgiven a debt beyond counting, and what that servant did next.",
+ "honest_line": "A dramatized retelling of Matthew 18:21-35",
+ "bible_ref": "Matthew 18:21-35",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "peter": "9bd87D8XPvhzGcDSAcCv",
+  "servant": "32TIPOUydgftsnHwZZxA",
+  "fellow": "oNpMVE2MqQskWrhQebUe",
+  "king": "ugIEyVF4FK9teC09rv0D"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Peter came to Jesus with a question he thought was generous."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Lord, how often shall my brother sin against me, and I forgive him? Until seven times?",
+     "ref": "Matthew 18:21"
+    }
+   ],
+   "speaker": "peter",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus said to him,"
+    },
+    {
+     "text": "I don’t tell you until seven times, but, until seventy times seven.",
+     "ref": "Matthew 18:22"
+    },
+    {
+     "text": "Then he told a story."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "the Kingdom of Heaven is like a certain king who wanted to settle accounts with his servants.",
+     "ref": "Matthew 18:23"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "When he had begun to settle, one was brought to him who owed him ten thousand talents.",
+     "ref": "Matthew 18:24"
+    },
+    {
+     "text": "More than he could earn in a thousand lifetimes."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "because he couldn’t pay, his lord commanded him to be sold, with his wife, his children, and all that he had, and payment to be made.",
+     "ref": "Matthew 18:25"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The servant fell down and knelt before him."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Lord, have patience with me, and I will repay you all!",
+     "ref": "Matthew 18:26"
+    }
+   ],
+   "speaker": "servant",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "The lord of that servant, being moved with compassion, released him and forgave him the debt.",
+     "ref": "Matthew 18:27"
+    },
+    {
+     "text": "All of it. He walked out a free man."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "But that servant went out and found one of his fellow servants who owed him one hundred denarii,",
+     "ref": "Matthew 18:28"
+    },
+    {
+     "text": "About a hundred days’ wages. He seized him."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Pay me what you owe!",
+     "ref": "Matthew 18:28"
+    }
+   ],
+   "speaker": "servant",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "The man fell at his feet, with almost the same words."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Have patience with me, and I will repay you!",
+     "ref": "Matthew 18:29"
+    }
+   ],
+   "speaker": "fellow",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "He would not, but went and cast him into prison until he should pay back that which was due.",
+     "ref": "Matthew 18:30"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The other servants saw it, and told the king. And the king called him in."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "You wicked servant! I forgave you all that debt because you begged me. Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?",
+     "ref": "Matthew 18:32-33"
+    }
+   ],
+   "speaker": "king",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "His lord was angry, and delivered him to the tormentors until he should pay all that was due to him.",
+     "ref": "Matthew 18:34"
+    },
+    {
+     "text": "And Jesus finished with this."
+    },
+    {
+     "text": "So my heavenly Father will also do to you, if you don’t each forgive your brother from your hearts for his misdeeds.",
+     "ref": "Matthew 18:35"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "Peter had asked how many times. Jesus showed him how much he had been forgiven."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [],
+ "music": [],
+ "sound": [],
+ "answers": [
+  {
+   "slug": "how-much-was-ten-thousand-talents",
+   "question": "How much was ten thousand talents?",
+   "verse_refs": [
+    "Matthew 18:24"
+   ],
+   "text": "An impossible sum. One talent was about six thousand denarii, and a denarius was a day’s wage. So a single talent was some twenty years of work, and he owed ten thousand of them. Jesus chose the largest number and the largest unit his hearers used. The debt could never be repaid."
+  },
+  {
+   "slug": "how-much-was-a-hundred-denarii",
+   "question": "And how much was a hundred denarii?",
+   "verse_refs": [
+    "Matthew 18:28"
+   ],
+   "text": "About a hundred days’ wages. That is real money, a third of a year’s work, and Jesus does not pretend the second debt was nothing. Being wronged costs something. But set beside ten thousand talents, it is about six hundred thousand times smaller. That is the comparison Jesus wants us to feel."
+  },
+  {
+   "slug": "why-seven-times",
+   "question": "Why did Peter say seven times?",
+   "verse_refs": [
+    "Matthew 18:21-22"
+   ],
+   "text": "Peter probably thought seven was generous. Some teachers of the time are said to have taught that forgiving three times was enough. So Peter doubled it and added one. The answer Jesus gave, seventy times seven, is not a new limit of four hundred and ninety. It means stop counting."
+  },
+  {
+   "slug": "does-forgiving-mean-pretending",
+   "question": "Does forgiving mean pretending it did not hurt?",
+   "verse_refs": [
+    "Matthew 18:27",
+    "Matthew 18:35"
+   ],
+   "text": "No. In the story both debts are real, and the king names the first one plainly before he cancels it. Forgiving is not saying it did not matter. It is releasing the person from what they owe you, as the king released his servant. Jesus says it must come from the heart."
+  },
+  {
+   "slug": "why-is-the-ending-so-severe",
+   "question": "Why is the ending so severe?",
+   "verse_refs": [
+    "Matthew 18:34-35"
+   ],
+   "text": "It is meant to be felt. The servant is handed over until he should pay all that was due, and Jesus says his heavenly Father will do the same to those who will not forgive. He is warning that someone who has received such mercy and refuses to give it has not understood it."
+  }
+ ]
+}
