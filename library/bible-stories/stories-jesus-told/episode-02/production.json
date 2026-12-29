@@ -1,0 +1,576 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-lost-coin",
+ "number": 2,
+ "title": "The Lost Coin",
+ "description": "A woman has ten silver coins and loses one. Jesus tells how she lights a lamp, sweeps the house, and will not stop until she finds it.",
+ "honest_line": "A dramatized retelling of Luke 15:8-10",
+ "bible_ref": "Luke 15:8-10",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "10",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "woman": "5PRck20KwgjnuRwGS7v0"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Jesus had just told the crowd about a lost sheep. He was not finished."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "The tax collectors were still listening. So were the men who had grumbled. And he began again."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "This time he took them indoors."
+    },
+    {
+     "text": "Or what woman, if she had ten drachma coins, if she lost one drachma coin,",
+     "ref": "Luke 15:8"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Ten silver coins. Each one about a day’s wage. Perhaps all she had put by."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "A small house, with one low door and almost no window. Dark, even at noon."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "So what does she do?"
+    },
+    {
+     "text": "wouldn’t light a lamp, sweep the house, and seek diligently until she found it?",
+     "ref": "Luke 15:8"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "She lights the lamp. She sweeps every corner. She will not sit down while one is missing."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "And then, in the dust, a glint of silver."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "When she has found it, she calls together her friends and neighbors, saying,",
+     "ref": "Luke 15:9"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Rejoice with me, for I have found the drachma which I had lost!",
+     "ref": "Luke 15:9"
+    }
+   ],
+   "speaker": "woman",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "One coin. And she fills the house with neighbors over it."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Then Jesus told them what the story was about."
+    },
+    {
+     "text": "Even so, I tell you, there is joy in the presence of the angels of God over one sinner repenting.",
+     "ref": "Luke 15:10"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Nine coins were safe in her hand. She searched for the tenth as if it were the only one."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus said that is what the joy of heaven is like, when one person turns back."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "crowd-on-the-hillside",
+   "end": [
+    "word",
+    1,
+    13
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "listeners-from-behind",
+   "end": [
+    "word",
+    2,
+    6
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "the-men-who-grumbled",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "04",
+   "slug": "a-small-village-house",
+   "end": [
+    "word",
+    3,
+    6
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "the-woman-and-her-coins",
+   "end": [
+    "word",
+    3,
+    15
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "06",
+   "slug": "one-coin-in-the-shadow",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "07",
+   "slug": "ten-silver-coins",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.08
+  },
+  {
+   "id": "08",
+   "slug": "dark-even-at-noon",
+   "end": [
+    "line",
+    6,
+    -0.1
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "she-lights-the-lamp",
+   "end": [
+    "word",
+    6,
+    9
+   ]
+  },
+  {
+   "id": "10",
+   "slug": "she-sweeps-the-house",
+   "end": [
+    "line",
+    7,
+    -0.15
+   ]
+  },
+  {
+   "id": "11",
+   "slug": "the-broom-in-the-dust",
+   "end": [
+    "word",
+    7,
+    8
+   ]
+  },
+  {
+   "id": "12",
+   "slug": "she-will-not-sit-down",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "a-glint-of-silver",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "13",
+   "push": "in",
+   "zoom": 0.08
+  },
+  {
+   "id": "14",
+   "slug": "she-calls-her-neighbors",
+   "end": [
+    "line",
+    10,
+    -0.1
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "rejoice-with-me",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "16",
+   "slug": "the-house-full-of-neighbors",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ]
+  },
+  {
+   "id": "17",
+   "slug": "the-teacher-far-off",
+   "end": [
+    "word",
+    12,
+    9
+   ],
+   "still": "17",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "18",
+   "slug": "joy-in-heaven",
+   "end": [
+    "word",
+    12,
+    25
+   ],
+   "still": "18",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "19",
+   "slug": "one-who-turns-back",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "20",
+   "slug": "nine-coins-safe",
+   "end": [
+    "word",
+    13,
+    7
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "21",
+   "slug": "the-tenth-coin",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "22",
+   "slug": "the-road-home",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ]
+  },
+  {
+   "id": "23",
+   "slug": "the-lamp-and-the-coins",
+   "end": [
+    "end"
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.05
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    1.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    9,
+    -0.8
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 3,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "03"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/broom.mp3",
+   "from": [
+    "shot",
+    "10"
+   ],
+   "to": [
+    "shotend",
+    "11"
+   ],
+   "level": -38,
+   "fade": 0.5
+  },
+  {
+   "file": "audio/coin.mp3",
+   "from": [
+    "word",
+    8,
+    6,
+    0.1
+   ],
+   "once": true,
+   "max": 2.0,
+   "level": -33,
+   "fade": 0.2
+  },
+  {
+   "file": "audio/rejoice.mp3",
+   "from": [
+    "shot",
+    "14",
+    1.5
+   ],
+   "to": [
+    "shotend",
+    "16"
+   ],
+   "level": -39,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "17"
+   ],
+   "to": [
+    "shotend",
+    "19"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "20"
+   ],
+   "to": [
+    "shotend",
+    "21"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "22"
+   ],
+   "to": [
+    "shotend",
+    "22"
+   ],
+   "level": -41,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "23"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -42,
+   "fade": 1.0
+  }
+ ],
+ "answers": [
+  {
+   "slug": "how-much-was-a-drachma",
+   "question": "How much was a drachma worth?",
+   "verse_refs": [
+    "Luke 15:8"
+   ],
+   "text": "A drachma was a Greek silver coin, worth about what a laborer earned for a day’s work. Ten of them was not a fortune, but for a village household it could be most of the savings. Losing one was like losing a tenth of everything she had put away. No wonder she searched."
+  },
+  {
+   "slug": "why-a-lamp-in-the-daytime",
+   "question": "Why did she need a lamp in the daytime?",
+   "verse_refs": [
+    "Luke 15:8"
+   ],
+   "text": "Village houses in that land were small, often one room, with thick walls, a low door, and little or no window. Even at midday the corners were dim, and the floor was packed earth or rough stone. A small coin could hide in any crack. So she lit a lamp and swept."
+  },
+  {
+   "slug": "why-a-party-over-one-coin",
+   "question": "Why throw a party over one coin?",
+   "verse_refs": [
+    "Luke 15:6",
+    "Luke 15:9",
+    "Luke 15:24"
+   ],
+   "text": "It does seem like a lot. But Jesus is showing how much the lost thing matters to the one who lost it. The joy is the point. He told three stories in a row, a sheep, a coin, and a son, and every one ends with a celebration when what was lost is found."
+  },
+  {
+   "slug": "who-is-the-woman",
+   "question": "Who is the woman in the story?",
+   "verse_refs": [
+    "Luke 15:10"
+   ],
+   "text": "Jesus does not say, so we should be careful. In each of these stories, the one who searches shows us God’s heart for people who are far from him. Here the searcher is an ordinary woman with a broom and a lamp, and Jesus was glad to use her to picture it."
+  },
+  {
+   "slug": "what-does-repenting-mean",
+   "question": "What does repenting mean?",
+   "verse_refs": [
+    "Luke 15:10"
+   ],
+   "text": "To repent is to turn around. It means to stop walking away from God, to be sorry for the wrong, and to come back to him. Jesus says heaven does not greet that turning with a cold look. There is joy in the presence of the angels of God over one sinner repenting."
+  }
+ ]
+}

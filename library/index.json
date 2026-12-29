@@ -96,6 +96,96 @@
      }
     }
    ]
+  },
+  {
+   "label": "bible-stories_002_stories-jesus-told_e02_the-lost-coin",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 2,
+   "title": "The Lost Coin",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 2
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-28",
+   "higgsfield_folder": "2f523e1a-1215-4b4e-9c9f-db8a8815dfde",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_002_stories-jesus-told_e02_the-lost-coin.zip",
+     "bytes": 55098817,
+     "sha256": "ca5cda95c2ec8662775e4d0317597dafed83054d9ecdf9c28303c8d94d01c8ff",
+     "files": 13,
+     "root": "bible-stories_002_stories-jesus-told_e02_the-lost-coin",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/70bd513f-3e81-451e-aaa7-037989bd8626.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_002_stories-jesus-told_e02_the-lost-coin_layers.zip",
+     "bytes": 177739609,
+     "sha256": "8f92c0279dc831d42d551ccec47839afff053b7d8a9145d2dcdd3f8143ad1dca",
+     "files": 69,
+     "root": "bible-stories_002_stories-jesus-told_e02_the-lost-coin",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/e2f618b3-c969-4797-baa0-158170a76c10.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_003_stories-jesus-told_e03_the-sower",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 3,
+   "title": "The Sower",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 3
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-28",
+   "higgsfield_folder": "8330c7fe-a761-48da-88a0-4b3d1a4aa96f",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_003_stories-jesus-told_e03_the-sower.zip",
+     "bytes": 82470090,
+     "sha256": "0ba8b6900e31c2d76f1376ca2945e080d5e16d8afdeb941ee4ac7ef08e01e9b3",
+     "files": 13,
+     "root": "bible-stories_003_stories-jesus-told_e03_the-sower",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/60d0a4e8-057e-4f69-809c-1c55168de757.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_003_stories-jesus-told_e03_the-sower_layers.zip",
+     "bytes": 221571368,
+     "sha256": "b02fe76649f2c15eea53ef809a44fe182f733d928680d4a1762a02e34b368d4e",
+     "files": 75,
+     "root": "bible-stories_003_stories-jesus-told_e03_the-sower",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/d2783da7-9b3d-4b56-b246-d9a05b38f3ee.zip"
+     }
+    }
+   ]
   }
  ]
 }

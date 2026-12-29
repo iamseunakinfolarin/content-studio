@@ -1,0 +1,785 @@
+{
+  "subject": "bible-stories",
+  "series": "stories-jesus-told",
+  "series_title": "Stories Jesus Told",
+  "slug": "the-sower",
+  "number": 3,
+  "title": "The Sower",
+  "description": "From a boat by the shore, Jesus tells of a farmer whose seed falls on the road, on rock, among thorns, and on good ground. Then he explains what it means.",
+  "honest_line": "A dramatized retelling of Mark 4:1-9 and 13-20",
+  "bible_ref": "Mark 4:1-20",
+  "storyteller": "sean",
+  "is_free": false,
+  "poster_still": "07",
+  "voices": {
+    "sean": "NOpBlnGInO9m6vDvFkFC"
+  },
+  "lines": [
+    {
+      "parts": [
+        {
+          "text": "Walk with me. One day so many people came to hear Jesus that there was no room left on the shore."
+        }
+      ],
+      "gap": 0.6
+    },
+    {
+      "parts": [
+        {
+          "text": "So"
+        },
+        {
+          "text": "he entered into a boat in the sea and sat down. All the multitude were on the land by the sea.",
+          "ref": "Mark 4:1"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "And from the boat he told them a story about a farmer."
+        },
+        {
+          "text": "Listen! Behold, the farmer went out to sow.",
+          "ref": "Mark 4:3"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "As he sowed, some seed fell by the road, and the birds came and devoured it.",
+          "ref": "Mark 4:4"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "Others fell on the rocky ground, where it had little soil, and immediately it sprang up, because it had no depth of soil.",
+          "ref": "Mark 4:5"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "When the sun had risen, it was scorched; and because it had no root, it withered away.",
+          "ref": "Mark 4:6"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "Others fell among the thorns, and the thorns grew up and choked it, and it yielded no fruit.",
+          "ref": "Mark 4:7"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "Others fell into the good ground and yielded fruit, growing up and increasing. Some produced thirty times, some sixty times, and some one hundred times as much.",
+          "ref": "Mark 4:8"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "Then he said one more thing."
+        },
+        {
+          "text": "Whoever has ears to hear, let him hear.",
+          "ref": "Mark 4:9"
+        }
+      ],
+      "gap": 0.9
+    },
+    {
+      "parts": [
+        {
+          "text": "Later, when the crowd had gone, those closest to him asked what it meant. And he told them."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "The farmer sows the word.",
+          "ref": "Mark 4:14"
+        },
+        {
+          "text": "The seed is the same everywhere. The ground is what differs."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "The road:"
+        },
+        {
+          "text": "when they have heard, immediately Satan comes and takes away the word which has been sown in them.",
+          "ref": "Mark 4:15"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "The rocky ground: those who"
+        },
+        {
+          "text": "immediately receive it with joy. They have no root in themselves, but are short-lived.",
+          "ref": "Mark 4:16-17"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "The thorns:"
+        },
+        {
+          "text": "the cares of this age, and the deceitfulness of riches, and the lusts of other things entering in choke the word, and it becomes unfruitful.",
+          "ref": "Mark 4:19"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "And the good ground:"
+        },
+        {
+          "text": "those who hear the word, accept it, and bear fruit, some thirty times, some sixty times, and some one hundred times.",
+          "ref": "Mark 4:20"
+        }
+      ],
+      "gap": 0.8
+    },
+    {
+      "parts": [
+        {
+          "text": "Four kinds of ground. One farmer, throwing seed on all of it."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "What are you wondering? Ask me."
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "slug": "crowd-comes-to-the-shore",
+      "end": [
+        "word",
+        1,
+        12
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "no-room-on-the-shore",
+      "end": [
+        "line",
+        2,
+        -0.2
+      ],
+      "still": "02",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "03",
+      "slug": "he-sat-in-the-boat",
+      "end": [
+        "word",
+        2,
+        12
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "multitude-on-the-land",
+      "end": [
+        "line",
+        3,
+        -0.2
+      ],
+      "still": "04",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "05",
+      "slug": "listening",
+      "end": [
+        "word",
+        3,
+        12
+      ],
+      "still": "05",
+      "push": "in",
+      "zoom": 0.05
+    },
+    {
+      "id": "06",
+      "slug": "farmer-goes-out",
+      "end": [
+        "line",
+        4,
+        -0.1
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "casting-seed",
+      "end": [
+        "word",
+        4,
+        9
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "birds-on-the-road",
+      "end": [
+        "line",
+        5,
+        -0.1
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "rocky-ground",
+      "end": [
+        "word",
+        5,
+        11
+      ],
+      "still": "09",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "10",
+      "slug": "it-sprang-up",
+      "end": [
+        "line",
+        6,
+        -0.1
+      ],
+      "still": "10",
+      "push": "in",
+      "zoom": 0.07
+    },
+    {
+      "id": "11",
+      "slug": "the-sun-had-risen",
+      "end": [
+        "word",
+        6,
+        8
+      ],
+      "still": "11",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "12",
+      "slug": "it-withered",
+      "end": [
+        "line",
+        7,
+        -0.1
+      ],
+      "still": "12",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "13",
+      "slug": "among-the-thorns",
+      "end": [
+        "line",
+        8,
+        -0.1
+      ]
+    },
+    {
+      "id": "15",
+      "slug": "good-ground",
+      "end": [
+        "word",
+        8,
+        9
+      ],
+      "still": "15",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "16",
+      "slug": "growing-and-increasing",
+      "end": [
+        "word",
+        8,
+        17
+      ]
+    },
+    {
+      "id": "17",
+      "slug": "a-hundred-times",
+      "end": [
+        "line",
+        9,
+        -0.2
+      ],
+      "still": "17",
+      "push": "in",
+      "zoom": 0.07
+    },
+    {
+      "id": "18",
+      "slug": "ears-to-hear",
+      "end": [
+        "line",
+        10,
+        -0.3
+      ]
+    },
+    {
+      "id": "19",
+      "slug": "those-closest-asked",
+      "end": [
+        "line",
+        11,
+        -0.2
+      ],
+      "still": "19",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "21",
+      "slug": "the-farmer-sows-the-word",
+      "end": [
+        "word",
+        11,
+        11
+      ]
+    },
+    {
+      "id": "22",
+      "slug": "four-kinds-of-ground",
+      "end": [
+        "line",
+        12,
+        -0.1
+      ],
+      "still": "22",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "23",
+      "slug": "the-road",
+      "end": [
+        "word",
+        12,
+        6
+      ],
+      "still": "23",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "24",
+      "slug": "takes-away",
+      "end": [
+        "line",
+        13,
+        -0.1
+      ]
+    },
+    {
+      "id": "25",
+      "slug": "rocky-ground-again",
+      "end": [
+        "word",
+        13,
+        10
+      ],
+      "still": "10",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "26",
+      "slug": "short-lived",
+      "end": [
+        "line",
+        14,
+        -0.1
+      ],
+      "still": "12",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "27",
+      "slug": "the-thorns-again",
+      "end": [
+        "word",
+        14,
+        7
+      ],
+      "still": "13",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "28",
+      "slug": "the-cares-choke",
+      "end": [
+        "word",
+        14,
+        20
+      ],
+      "still": "28",
+      "push": "in",
+      "zoom": 0.07
+    },
+    {
+      "id": "29",
+      "slug": "unfruitful",
+      "end": [
+        "line",
+        15,
+        -0.2
+      ],
+      "still": "29",
+      "push": "in",
+      "zoom": 0.05
+    },
+    {
+      "id": "30",
+      "slug": "good-ground-again",
+      "end": [
+        "word",
+        15,
+        9
+      ],
+      "still": "15",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "31",
+      "slug": "bear-fruit",
+      "end": [
+        "word",
+        15,
+        17
+      ],
+      "clip": "16"
+    },
+    {
+      "id": "32",
+      "slug": "a-hundred-times-again",
+      "end": [
+        "line",
+        16,
+        -0.2
+      ],
+      "still": "17",
+      "push": "out",
+      "zoom": 0.07
+    },
+    {
+      "id": "33",
+      "slug": "one-farmer-all-of-it",
+      "end": [
+        "line",
+        17,
+        -0.2
+      ]
+    },
+    {
+      "id": "34",
+      "slug": "ask-me",
+      "end": [
+        "end"
+      ],
+      "still": "34",
+      "push": "in",
+      "zoom": 0.06
+    }
+  ],
+  "music": [
+    {
+      "file": "audio/musA.mp3",
+      "from": [
+        "line",
+        2,
+        -2.5
+      ],
+      "to": [
+        "line",
+        9,
+        -0.3
+      ],
+      "level": -42,
+      "fade_in": 1.2,
+      "fade_out": 4
+    },
+    {
+      "file": "audio/musB.mp3",
+      "from": [
+        "line",
+        9,
+        2.2
+      ],
+      "to": [
+        "end"
+      ],
+      "level": -40,
+      "align": "tail",
+      "fade_in": 3,
+      "fade_out": 2.2
+    }
+  ],
+  "sound": [
+    {
+      "file": "audio/water.mp3",
+      "from": [
+        "start"
+      ],
+      "to": [
+        "shotend",
+        "05"
+      ],
+      "level": -40,
+      "fade": 1.2
+    },
+    {
+      "file": "audio/murmur.mp3",
+      "from": [
+        "start"
+      ],
+      "to": [
+        "shotend",
+        "04"
+      ],
+      "level": -44,
+      "fade": 1.0
+    },
+    {
+      "file": "audio/steps.mp3",
+      "from": [
+        "shot",
+        "06"
+      ],
+      "to": [
+        "shotend",
+        "07"
+      ],
+      "level": -41,
+      "fade": 0.8
+    },
+    {
+      "file": "audio/birds.mp3",
+      "from": [
+        "shot",
+        "08"
+      ],
+      "to": [
+        "shotend",
+        "08"
+      ],
+      "level": -38,
+      "fade": 0.5
+    },
+    {
+      "file": "audio/wind.mp3",
+      "from": [
+        "shot",
+        "09"
+      ],
+      "to": [
+        "shotend",
+        "13"
+      ],
+      "level": -44,
+      "fade": 1.5
+    },
+    {
+      "file": "audio/wheat.mp3",
+      "from": [
+        "shot",
+        "15"
+      ],
+      "to": [
+        "shotend",
+        "17"
+      ],
+      "level": -40,
+      "fade": 1.2
+    },
+    {
+      "file": "audio/water.mp3",
+      "from": [
+        "shot",
+        "18"
+      ],
+      "to": [
+        "shotend",
+        "19"
+      ],
+      "level": -41,
+      "fade": 1.2
+    },
+    {
+      "file": "audio/murmur.mp3",
+      "from": [
+        "shot",
+        "18"
+      ],
+      "to": [
+        "shotend",
+        "18"
+      ],
+      "level": -45,
+      "fade": 1.0
+    },
+    {
+      "file": "audio/steps.mp3",
+      "from": [
+        "shot",
+        "21"
+      ],
+      "to": [
+        "shotend",
+        "21"
+      ],
+      "level": -42,
+      "fade": 0.8
+    },
+    {
+      "file": "audio/birds.mp3",
+      "from": [
+        "shot",
+        "24"
+      ],
+      "to": [
+        "shotend",
+        "24"
+      ],
+      "level": -38,
+      "fade": 0.5
+    },
+    {
+      "file": "audio/wind.mp3",
+      "from": [
+        "shot",
+        "25"
+      ],
+      "to": [
+        "shotend",
+        "29"
+      ],
+      "level": -45,
+      "fade": 1.5
+    },
+    {
+      "file": "audio/wheat.mp3",
+      "from": [
+        "shot",
+        "30"
+      ],
+      "to": [
+        "shotend",
+        "32"
+      ],
+      "level": -41,
+      "fade": 1.2
+    },
+    {
+      "file": "audio/steps.mp3",
+      "from": [
+        "shot",
+        "33"
+      ],
+      "to": [
+        "shotend",
+        "33"
+      ],
+      "level": -42,
+      "fade": 0.8
+    },
+    {
+      "file": "audio/night.mp3",
+      "from": [
+        "shot",
+        "34"
+      ],
+      "to": [
+        "end"
+      ],
+      "level": -42,
+      "fade": 1.0
+    }
+  ],
+  "answers": [
+    {
+      "slug": "why-sow-on-the-road",
+      "question": "Why did the farmer waste seed on the road?",
+      "verse_refs": [
+        "Mark 4:3-4"
+      ],
+      "text": "He was not being careless. Farmers then sowed by hand, casting seed in wide sweeps as they walked, and paths ran along and through the fields. Some seed always landed on hard or thin ground. Everyone listening had seen it. The picture is of a sower who is generous with every kind of soil."
+    },
+    {
+      "slug": "what-is-the-seed",
+      "question": "What is the seed?",
+      "verse_refs": [
+        "Mark 4:14"
+      ],
+      "text": "Jesus tells us himself: the farmer sows the word. The seed is God’s message, the good news Jesus was teaching. Notice that the seed is good in every case. Nothing is wrong with it on the road or among the thorns. What changes the harvest is the ground that receives it."
+    },
+    {
+      "slug": "why-teach-in-stories",
+      "question": "Why did Jesus teach in stories?",
+      "verse_refs": [
+        "Mark 4:9",
+        "Mark 4:10"
+      ],
+      "text": "Stories stay with you. A farmer, a coin, a lost sheep: people carried them home and turned them over. But a parable also asks something of the listener. Jesus ended this one by saying, whoever has ears to hear, let him hear. The ones who wanted to understand came back and asked."
+    },
+    {
+      "slug": "is-a-hundred-times-real",
+      "question": "Is a hundred times a real harvest?",
+      "verse_refs": [
+        "Mark 4:8",
+        "Genesis 26:12"
+      ],
+      "text": "It would have been a wonderful one. Farmers of that time were glad of a harvest several times what they sowed. Isaac once reaped a hundred times, and Genesis counts it a great blessing. Jesus is saying that where the word takes root, the fruit is far more than anyone expects."
+    },
+    {
+      "slug": "which-ground-am-i",
+      "question": "Which kind of ground am I?",
+      "verse_refs": [
+        "Mark 4:20"
+      ],
+      "text": "That is the question the story leaves with each listener. And the story does not say ground must stay as it is. Jesus describes the good ground simply: those who hear the word, accept it, and bear fruit. Hearing, accepting, and letting it grow. That is where to begin."
+    }
+  ]
+}

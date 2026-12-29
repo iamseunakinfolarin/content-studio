@@ -1,0 +1,392 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 139046,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 5260,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. One day so many people came to",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 5260,
+   "end_ms": 8693,
+   "line": 1,
+   "speaker": "sean",
+   "text": "hear Jesus that there was no room left on the shore.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9293,
+   "end_ms": 9533,
+   "line": 2,
+   "speaker": "sean",
+   "text": "So",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9533,
+   "end_ms": 12413,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“he entered into a boat in the sea and sat",
+   "verse_ref": "Mark 4:1"
+  },
+  {
+   "start_ms": 12413,
+   "end_ms": 16215,
+   "line": 2,
+   "speaker": "sean",
+   "text": "down. All the multitude were on the land by the sea.”",
+   "verse_ref": "Mark 4:1"
+  },
+  {
+   "start_ms": 16665,
+   "end_ms": 20505,
+   "line": 3,
+   "speaker": "sean",
+   "text": "And from the boat he told them a story about a farmer.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 20505,
+   "end_ms": 24789,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“Listen! Behold, the farmer went out to sow.”",
+   "verse_ref": "Mark 4:3"
+  },
+  {
+   "start_ms": 25239,
+   "end_ms": 28759,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“As he sowed, some seed fell by the road,",
+   "verse_ref": "Mark 4:4"
+  },
+  {
+   "start_ms": 28759,
+   "end_ms": 30960,
+   "line": 4,
+   "speaker": "sean",
+   "text": "and the birds came and devoured it.”",
+   "verse_ref": "Mark 4:4"
+  },
+  {
+   "start_ms": 31410,
+   "end_ms": 33810,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“Others fell on the rocky ground,",
+   "verse_ref": "Mark 4:5"
+  },
+  {
+   "start_ms": 33810,
+   "end_ms": 36770,
+   "line": 5,
+   "speaker": "sean",
+   "text": "where it had little soil, and immediately it",
+   "verse_ref": "Mark 4:5"
+  },
+  {
+   "start_ms": 36770,
+   "end_ms": 40083,
+   "line": 5,
+   "speaker": "sean",
+   "text": "sprang up, because it had no depth of soil.”",
+   "verse_ref": "Mark 4:5"
+  },
+  {
+   "start_ms": 40533,
+   "end_ms": 43733,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“When the sun had risen, it was scorched; and",
+   "verse_ref": "Mark 4:6"
+  },
+  {
+   "start_ms": 43733,
+   "end_ms": 46724,
+   "line": 6,
+   "speaker": "sean",
+   "text": "because it had no root, it withered away.”",
+   "verse_ref": "Mark 4:6"
+  },
+  {
+   "start_ms": 47174,
+   "end_ms": 49414,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“Others fell among the thorns,",
+   "verse_ref": "Mark 4:7"
+  },
+  {
+   "start_ms": 49414,
+   "end_ms": 52054,
+   "line": 7,
+   "speaker": "sean",
+   "text": "and the thorns grew up and choked it,",
+   "verse_ref": "Mark 4:7"
+  },
+  {
+   "start_ms": 52054,
+   "end_ms": 53861,
+   "line": 7,
+   "speaker": "sean",
+   "text": "and it yielded no fruit.”",
+   "verse_ref": "Mark 4:7"
+  },
+  {
+   "start_ms": 54311,
+   "end_ms": 57191,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“Others fell into the good ground and yielded",
+   "verse_ref": "Mark 4:8"
+  },
+  {
+   "start_ms": 57191,
+   "end_ms": 60311,
+   "line": 8,
+   "speaker": "sean",
+   "text": "fruit, growing up and increasing.",
+   "verse_ref": "Mark 4:8"
+  },
+  {
+   "start_ms": 60311,
+   "end_ms": 63991,
+   "line": 8,
+   "speaker": "sean",
+   "text": "Some produced thirty times, some sixty times,",
+   "verse_ref": "Mark 4:8"
+  },
+  {
+   "start_ms": 63991,
+   "end_ms": 66667,
+   "line": 8,
+   "speaker": "sean",
+   "text": "and some one hundred times as much.”",
+   "verse_ref": "Mark 4:8"
+  },
+  {
+   "start_ms": 67117,
+   "end_ms": 69517,
+   "line": 9,
+   "speaker": "sean",
+   "text": "Then he said one more thing.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 69517,
+   "end_ms": 72838,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“Whoever has ears to hear, let him hear.”",
+   "verse_ref": "Mark 4:9"
+  },
+  {
+   "start_ms": 73738,
+   "end_ms": 76218,
+   "line": 10,
+   "speaker": "sean",
+   "text": "Later, when the crowd had gone,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 76218,
+   "end_ms": 79258,
+   "line": 10,
+   "speaker": "sean",
+   "text": "those closest to him asked what it meant.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 79258,
+   "end_ms": 80268,
+   "line": 10,
+   "speaker": "sean",
+   "text": "And he told them.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 80718,
+   "end_ms": 83118,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“The farmer sows the word.”",
+   "verse_ref": "Mark 4:14"
+  },
+  {
+   "start_ms": 83118,
+   "end_ms": 85678,
+   "line": 11,
+   "speaker": "sean",
+   "text": "The seed is the same everywhere.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 85678,
+   "end_ms": 87719,
+   "line": 11,
+   "speaker": "sean",
+   "text": "The ground is what differs.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 88169,
+   "end_ms": 89609,
+   "line": 12,
+   "speaker": "sean",
+   "text": "The road:",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 89609,
+   "end_ms": 93049,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“when they have heard, immediately Satan comes",
+   "verse_ref": "Mark 4:15"
+  },
+  {
+   "start_ms": 93049,
+   "end_ms": 96215,
+   "line": 12,
+   "speaker": "sean",
+   "text": "and takes away the word which has been sown in them.”",
+   "verse_ref": "Mark 4:15"
+  },
+  {
+   "start_ms": 96665,
+   "end_ms": 99185,
+   "line": 13,
+   "speaker": "sean",
+   "text": "The rocky ground: those who",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 99185,
+   "end_ms": 101625,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“immediately receive it with joy.",
+   "verse_ref": "Mark 4:16-17"
+  },
+  {
+   "start_ms": 101625,
+   "end_ms": 103785,
+   "line": 13,
+   "speaker": "sean",
+   "text": "They have no root in themselves,",
+   "verse_ref": "Mark 4:16-17"
+  },
+  {
+   "start_ms": 103785,
+   "end_ms": 105102,
+   "line": 13,
+   "speaker": "sean",
+   "text": "but are short-lived.”",
+   "verse_ref": "Mark 4:16-17"
+  },
+  {
+   "start_ms": 105552,
+   "end_ms": 107152,
+   "line": 14,
+   "speaker": "sean",
+   "text": "The thorns:",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 107152,
+   "end_ms": 110032,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“the cares of this age, and the deceitfulness",
+   "verse_ref": "Mark 4:19"
+  },
+  {
+   "start_ms": 110032,
+   "end_ms": 112832,
+   "line": 14,
+   "speaker": "sean",
+   "text": "of riches, and the lusts of other things",
+   "verse_ref": "Mark 4:19"
+  },
+  {
+   "start_ms": 112832,
+   "end_ms": 115952,
+   "line": 14,
+   "speaker": "sean",
+   "text": "entering in choke the word, and it becomes",
+   "verse_ref": "Mark 4:19"
+  },
+  {
+   "start_ms": 115952,
+   "end_ms": 116942,
+   "line": 14,
+   "speaker": "sean",
+   "text": "unfruitful.”",
+   "verse_ref": "Mark 4:19"
+  },
+  {
+   "start_ms": 117392,
+   "end_ms": 119072,
+   "line": 15,
+   "speaker": "sean",
+   "text": "And the good ground:",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 119072,
+   "end_ms": 121632,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“those who hear the word, accept it,",
+   "verse_ref": "Mark 4:20"
+  },
+  {
+   "start_ms": 121632,
+   "end_ms": 124272,
+   "line": 15,
+   "speaker": "sean",
+   "text": "and bear fruit, some thirty times,",
+   "verse_ref": "Mark 4:20"
+  },
+  {
+   "start_ms": 124272,
+   "end_ms": 127998,
+   "line": 15,
+   "speaker": "sean",
+   "text": "some sixty times, and some one hundred times.”",
+   "verse_ref": "Mark 4:20"
+  },
+  {
+   "start_ms": 128798,
+   "end_ms": 132118,
+   "line": 16,
+   "speaker": "sean",
+   "text": "Four kinds of ground. One farmer,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 132118,
+   "end_ms": 133944,
+   "line": 16,
+   "speaker": "sean",
+   "text": "throwing seed on all of it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 134394,
+   "end_ms": 136666,
+   "line": 17,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

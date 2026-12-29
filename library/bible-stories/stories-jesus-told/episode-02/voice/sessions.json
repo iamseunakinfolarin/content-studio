@@ -1,0 +1,73 @@
+{
+ "flow_id": "z47tL9ulnP5Vly095J6j",
+ "lines": {
+  "L01-sean": "nhyStmgh2RhKtXggVicN",
+  "L02-sean": "Lgw4D4viDVcYxavSCEOj",
+  "L03-sean": "LkwSzHoyCmxxHRNsxEMy",
+  "L04-sean": "rD9PpwAR1T8fqjFRBSEC",
+  "L05-sean": "jUF5NyWy8ivdiTGIHkv9",
+  "L06-sean": "8C7fIfcgPwK6KgzEIq9Q",
+  "L07-sean": "tDC0W8OeinkCpq4wTCTP",
+  "L08-sean": "ImiIo4KjePZ7OmVncRIY",
+  "L09-sean": "94PIGhEGZgMMk134jmKh",
+  "L10-woman": "Pau3bpoLCd3Vl79c4ZZ9",
+  "L11-sean": "LljGZ8dw6k6cMXiW0w1s",
+  "L12-sean": "nRaMRjrENk5RcdYe1RJy",
+  "L13-sean": "OpjJUeW3oFGXJX6w2Pq4",
+  "L14-sean": "OnyndIgfHtGNpARYq7y1",
+  "L15-sean": "t7c8EpgDfLaYCQptpnTe"
+ },
+ "nodes": {
+  "L01-sean": "ZeMeKR2ommtQsYfejp6E",
+  "L02-sean": "0AyAfuWYFLFEMIf5sB3K",
+  "L03-sean": "E404GYHFyHB6vg1uzAeA",
+  "L04-sean": "PP5aEnZHEBUFLebp4p6n",
+  "L05-sean": "auLsV4HjlnPpcUnTvSjS",
+  "L06-sean": "euuMKlpROHlW8leyOxcT",
+  "L07-sean": "EvGeTme2gV5vJ3TwgzCB",
+  "L08-sean": "9xTzULYMAbq0atf0Mgib",
+  "L09-sean": "dalNDsJ5P83lmZl8phPi",
+  "L10-woman": "vwVa75enQdfXntWSo1MY",
+  "L11-sean": "k6JLFAHhfYKkLpaIBIlL",
+  "L12-sean": "gLkiExwQxReYNHFyKCbx",
+  "L13-sean": "bHBz9iFj32y0yV3TsjtO",
+  "L14-sean": "q89d72QoaGefE585XUPv",
+  "L15-sean": "euJqOmP1lswUmC3J4BeH"
+ },
+ "answers": {
+  "A01-how-much-was-a-drachma": "qAEtcnrWecPzMI4CY6Mv",
+  "A02-why-a-lamp-in-the-daytime": "KhUK7GDurEDtlF44rauN",
+  "A03-why-a-party-over-one-coin": "AMZ5WcfXhJBianFtUjvU",
+  "A04-who-is-the-woman": "2ztC0b4QpqTbN6FNXWZo",
+  "A05-what-does-repenting-mean": "6tJSF2yJYWHJ6458RqdU"
+ },
+ "answer_nodes": {
+  "A01-how-much-was-a-drachma": "3fdITFRcbqQGAGTwqc0I",
+  "A02-why-a-lamp-in-the-daytime": "kCodXuigrILiJb46Nc7Y",
+  "A03-why-a-party-over-one-coin": "ppt10B2h44YlV3cn9vXg",
+  "A04-who-is-the-woman": "gjupfqc1uHyDvOdVPQNn",
+  "A05-what-does-repenting-mean": "1rGhJeSqqOk1aiaH0XF9"
+ },
+ "credits": {
+  "L01-sean": 42,
+  "L02-sean": 47,
+  "L03-sean": 53,
+  "L04-sean": 37,
+  "L05-sean": 37,
+  "L06-sean": 50,
+  "L07-sean": 45,
+  "L08-sean": 21,
+  "L09-sean": 38,
+  "L10-woman": 32,
+  "L11-sean": 29,
+  "L12-sean": 72,
+  "L13-sean": 44,
+  "L14-sean": 39,
+  "L15-sean": 16,
+  "A01-how-much-was-a-drachma": 135,
+  "A02-why-a-lamp-in-the-daytime": 131,
+  "A03-why-a-party-over-one-coin": 125,
+  "A04-who-is-the-woman": 127,
+  "A05-what-does-repenting-mean": 131
+ }
+}

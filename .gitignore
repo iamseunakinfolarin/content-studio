@@ -15,3 +15,5 @@ build/
 library/.tmp/
 library/.downloaded.json
 review/
+# Scratch files made while producing an episode
+library/**/work/

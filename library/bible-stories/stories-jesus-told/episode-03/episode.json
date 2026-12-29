@@ -1,0 +1,376 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-sower",
+ "number": 3,
+ "title": "The Sower",
+ "series_title": "Stories Jesus Told",
+ "description": "From a boat by the shore, Jesus tells of a farmer whose seed falls on the road, on rock, among thorns, and on good ground. Then he explains what it means.",
+ "honest_line": "A dramatized retelling of Mark 4:1-9 and 13-20",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Mark 4:1-20",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 139046,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 3 · The Sower"
+ },
+ "end_credit": {
+  "start_ms": 136916,
+  "end_ms": 139046
+ },
+ "verses": [
+  {
+   "ref": "Mark 4:1",
+   "translation": "WEB",
+   "quoted_text": "he entered into a boat in the sea and sat down. All the multitude were on the land by the sea.",
+   "line": 2
+  },
+  {
+   "ref": "Mark 4:3",
+   "translation": "WEB",
+   "quoted_text": "Listen! Behold, the farmer went out to sow.",
+   "line": 3
+  },
+  {
+   "ref": "Mark 4:4",
+   "translation": "WEB",
+   "quoted_text": "As he sowed, some seed fell by the road, and the birds came and devoured it.",
+   "line": 4
+  },
+  {
+   "ref": "Mark 4:5",
+   "translation": "WEB",
+   "quoted_text": "Others fell on the rocky ground, where it had little soil, and immediately it sprang up, because it had no depth of soil.",
+   "line": 5
+  },
+  {
+   "ref": "Mark 4:6",
+   "translation": "WEB",
+   "quoted_text": "When the sun had risen, it was scorched; and because it had no root, it withered away.",
+   "line": 6
+  },
+  {
+   "ref": "Mark 4:7",
+   "translation": "WEB",
+   "quoted_text": "Others fell among the thorns, and the thorns grew up and choked it, and it yielded no fruit.",
+   "line": 7
+  },
+  {
+   "ref": "Mark 4:8",
+   "translation": "WEB",
+   "quoted_text": "Others fell into the good ground and yielded fruit, growing up and increasing. Some produced thirty times, some sixty times, and some one hundred times as much.",
+   "line": 8
+  },
+  {
+   "ref": "Mark 4:9",
+   "translation": "WEB",
+   "quoted_text": "Whoever has ears to hear, let him hear.",
+   "line": 9
+  },
+  {
+   "ref": "Mark 4:14",
+   "translation": "WEB",
+   "quoted_text": "The farmer sows the word.",
+   "line": 11
+  },
+  {
+   "ref": "Mark 4:15",
+   "translation": "WEB",
+   "quoted_text": "when they have heard, immediately Satan comes and takes away the word which has been sown in them.",
+   "line": 12
+  },
+  {
+   "ref": "Mark 4:16-17",
+   "translation": "WEB",
+   "quoted_text": "immediately receive it with joy. They have no root in themselves, but are short-lived.",
+   "line": 13
+  },
+  {
+   "ref": "Mark 4:19",
+   "translation": "WEB",
+   "quoted_text": "the cares of this age, and the deceitfulness of riches, and the lusts of other things entering in choke the word, and it becomes unfruitful.",
+   "line": 14
+  },
+  {
+   "ref": "Mark 4:20",
+   "translation": "WEB",
+   "quoted_text": "those who hear the word, accept it, and bear fruit, some thirty times, some sixty times, and some one hundred times.",
+   "line": 15
+  }
+ ],
+ "questions": [
+  "why-sow-on-the-road",
+  "what-is-the-seed",
+  "why-teach-in-stories",
+  "is-a-hundred-times-real",
+  "which-ground-am-i"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "crowd-comes-to-the-shore",
+   "start_ms": 0,
+   "end_ms": 6030,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "no-room-on-the-shore",
+   "start_ms": 6030,
+   "end_ms": 9093,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "he-sat-in-the-boat",
+   "start_ms": 9093,
+   "end_ms": 13343,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "multitude-on-the-land",
+   "start_ms": 13343,
+   "end_ms": 16465,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "listening",
+   "start_ms": 16465,
+   "end_ms": 20355,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "farmer-goes-out",
+   "start_ms": 20355,
+   "end_ms": 25139,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "casting-seed",
+   "start_ms": 25139,
+   "end_ms": 28609,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "birds-on-the-road",
+   "start_ms": 28609,
+   "end_ms": 31310,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "rocky-ground",
+   "start_ms": 31310,
+   "end_ms": 35420,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "it-sprang-up",
+   "start_ms": 35420,
+   "end_ms": 40433,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "the-sun-had-risen",
+   "start_ms": 40433,
+   "end_ms": 43463,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "it-withered",
+   "start_ms": 43463,
+   "end_ms": 47074,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "among-the-thorns",
+   "start_ms": 47074,
+   "end_ms": 54211,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "good-ground",
+   "start_ms": 54211,
+   "end_ms": 57841,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 15,
+   "slug": "growing-and-increasing",
+   "start_ms": 57841,
+   "end_ms": 62241,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 16,
+   "slug": "a-hundred-times",
+   "start_ms": 62241,
+   "end_ms": 66917,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 17,
+   "slug": "ears-to-hear",
+   "start_ms": 66917,
+   "end_ms": 73438,
+   "clip": "clips/18.mp4",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 18,
+   "slug": "those-closest-asked",
+   "start_ms": 73438,
+   "end_ms": 80518,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 19,
+   "slug": "the-farmer-sows-the-word",
+   "start_ms": 80518,
+   "end_ms": 85528,
+   "clip": "clips/21.mp4",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 20,
+   "slug": "four-kinds-of-ground",
+   "start_ms": 85528,
+   "end_ms": 88069,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 21,
+   "slug": "the-road",
+   "start_ms": 88069,
+   "end_ms": 90819,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 22,
+   "slug": "takes-away",
+   "start_ms": 90819,
+   "end_ms": 96565,
+   "clip": "clips/24.mp4",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 23,
+   "slug": "rocky-ground-again",
+   "start_ms": 96565,
+   "end_ms": 101475,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 24,
+   "slug": "short-lived",
+   "start_ms": 101475,
+   "end_ms": 105452,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 25,
+   "slug": "the-thorns-again",
+   "start_ms": 105452,
+   "end_ms": 108762,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 26,
+   "slug": "the-cares-choke",
+   "start_ms": 108762,
+   "end_ms": 113642,
+   "clip": "",
+   "still": "stills/28.png"
+  },
+  {
+   "number": 27,
+   "slug": "unfruitful",
+   "start_ms": 113642,
+   "end_ms": 117192,
+   "clip": "",
+   "still": "stills/29.png"
+  },
+  {
+   "number": 28,
+   "slug": "good-ground-again",
+   "start_ms": 117192,
+   "end_ms": 120522,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 29,
+   "slug": "bear-fruit",
+   "start_ms": 120522,
+   "end_ms": 124122,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 30,
+   "slug": "a-hundred-times-again",
+   "start_ms": 124122,
+   "end_ms": 128598,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 31,
+   "slug": "one-farmer-all-of-it",
+   "start_ms": 128598,
+   "end_ms": 134194,
+   "clip": "clips/33.mp4",
+   "still": "stills/33.png"
+  },
+  {
+   "number": 32,
+   "slug": "ask-me",
+   "start_ms": 134194,
+   "end_ms": 139046,
+   "clip": "",
+   "still": "stills/34.png"
+  }
+ ]
+}

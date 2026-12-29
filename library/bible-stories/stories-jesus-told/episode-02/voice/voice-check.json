@@ -1,0 +1,39 @@
+{
+ "method": "ElevenLabs creative_transcribe_audio, eleven_scribe_v1, 0 credits, one transcription per speech node",
+ "checked": "2026-12-28",
+ "result": "all fifteen lines were transcribed back; each transcript was read and equals the script word for word",
+ "transcription_sessions": {
+  "L01": "vTNRxHWfZNejphhFmKkb",
+  "L02": "wW0EC3hpfSUZKOjDeCu1",
+  "L03": "yoy3QPuvJB1fIjBoc4Za",
+  "L04": "LzXCwM3uvfkV54SXRes2",
+  "L05": "37cyQFCIPIzA6TK4J80T",
+  "L06": "RIeROL1xn9pFUrSMh8r0",
+  "L07": "ZQv0yp26pP6ch3PvL2Vl",
+  "L08": "j6YS9MyEdpQ4Kt7wN3Ez",
+  "L09": "ZEq64rKHQZLNJw8CTn6p",
+  "L10": "getSNIZoTjbwC0yx8z9E",
+  "L11": "VdT0bro09ELEfoWmi7iJ",
+  "L12": "ufCr6qmGKTDbGg3amsRf",
+  "L13": "2n1wzqReElzboXiU9I3J",
+  "L14": "uDEMCUgYKmIJHeIYaN6l",
+  "L15": "oeOtbs88Of4HAxPI0xY3"
+ },
+ "lines": {
+  "L01": "Walk with me. Jesus had just told the crowd about a lost sheep. He was not finished.",
+  "L02": "The tax collectors were still listening. So were the men who had grumbled. And he began again.",
+  "L03": "This time he took them indoors. Or what woman, if she had ten drachma coins, if she lost one drachma coin,",
+  "L04": "Ten silver coins. Each one about a day’s wage. Perhaps all she had put by.",
+  "L05": "A small house, with one low door and almost no window. Dark, even at noon.",
+  "L06": "So what does she do? wouldn’t light a lamp, sweep the house, and seek diligently until she found it?",
+  "L07": "She lights the lamp. She sweeps every corner. She will not sit down while one is missing.",
+  "L08": "And then, in the dust, a glint of silver.",
+  "L09": "When she has found it, she calls together her friends and neighbors, saying,",
+  "L10": "Rejoice with me, for I have found the drachma which I had lost!",
+  "L11": "One coin. And she fills the house with neighbors over it.",
+  "L12": "Then Jesus told them what the story was about. Even so, I tell you, there is joy in the presence of the angels of God over one sinner repenting.",
+  "L13": "Nine coins were safe in her hand. She searched for the tenth as if it were the only one.",
+  "L14": "Jesus said that is what the joy of heaven is like, when one person turns back.",
+  "L15": "What are you wondering? Ask me."
+ }
+}

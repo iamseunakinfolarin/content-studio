@@ -1,0 +1,272 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 103680,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4940,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus had just told the crowd",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4940,
+   "end_ms": 7987,
+   "line": 1,
+   "speaker": "sean",
+   "text": "about a lost sheep. He was not finished.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 8587,
+   "end_ms": 11467,
+   "line": 2,
+   "speaker": "sean",
+   "text": "The tax collectors were still listening.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 11467,
+   "end_ms": 13547,
+   "line": 2,
+   "speaker": "sean",
+   "text": "So were the men who had grumbled.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 13547,
+   "end_ms": 14935,
+   "line": 2,
+   "speaker": "sean",
+   "text": "And he began again.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 15385,
+   "end_ms": 18105,
+   "line": 3,
+   "speaker": "sean",
+   "text": "This time he took them indoors.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 18105,
+   "end_ms": 21865,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“Or what woman, if she had ten drachma coins,",
+   "verse_ref": "Luke 15:8"
+  },
+  {
+   "start_ms": 21865,
+   "end_ms": 24058,
+   "line": 3,
+   "speaker": "sean",
+   "text": "if she lost one drachma coin,”",
+   "verse_ref": "Luke 15:8"
+  },
+  {
+   "start_ms": 24508,
+   "end_ms": 29068,
+   "line": 4,
+   "speaker": "sean",
+   "text": "Ten silver coins. Each one about a day’s wage.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 29068,
+   "end_ms": 31195,
+   "line": 4,
+   "speaker": "sean",
+   "text": "Perhaps all she had put by.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 31645,
+   "end_ms": 35805,
+   "line": 5,
+   "speaker": "sean",
+   "text": "A small house, with one low door and almost no",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 35805,
+   "end_ms": 38724,
+   "line": 5,
+   "speaker": "sean",
+   "text": "window. Dark, even at noon.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 39174,
+   "end_ms": 40934,
+   "line": 6,
+   "speaker": "sean",
+   "text": "So what does she do?",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 40934,
+   "end_ms": 43494,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“wouldn’t light a lamp, sweep the house,",
+   "verse_ref": "Luke 15:8"
+  },
+  {
+   "start_ms": 43494,
+   "end_ms": 45940,
+   "line": 6,
+   "speaker": "sean",
+   "text": "and seek diligently until she found it?”",
+   "verse_ref": "Luke 15:8"
+  },
+  {
+   "start_ms": 46390,
+   "end_ms": 50150,
+   "line": 7,
+   "speaker": "sean",
+   "text": "She lights the lamp. She sweeps every corner.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 50150,
+   "end_ms": 52999,
+   "line": 7,
+   "speaker": "sean",
+   "text": "She will not sit down while one is missing.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 53449,
+   "end_ms": 57237,
+   "line": 8,
+   "speaker": "sean",
+   "text": "And then, in the dust, a glint of silver.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 58037,
+   "end_ms": 60677,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“When she has found it, she calls together her",
+   "verse_ref": "Luke 15:9"
+  },
+  {
+   "start_ms": 60677,
+   "end_ms": 62634,
+   "line": 9,
+   "speaker": "sean",
+   "text": "friends and neighbors, saying,”",
+   "verse_ref": "Luke 15:9"
+  },
+  {
+   "start_ms": 63084,
+   "end_ms": 65964,
+   "line": 10,
+   "speaker": "woman",
+   "text": "“Rejoice with me, for I have found the drachma",
+   "verse_ref": "Luke 15:9"
+  },
+  {
+   "start_ms": 65964,
+   "end_ms": 67212,
+   "line": 10,
+   "speaker": "woman",
+   "text": "which I had lost!”",
+   "verse_ref": "Luke 15:9"
+  },
+  {
+   "start_ms": 68012,
+   "end_ms": 71372,
+   "line": 11,
+   "speaker": "sean",
+   "text": "One coin. And she fills the house with",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 71372,
+   "end_ms": 72531,
+   "line": 11,
+   "speaker": "sean",
+   "text": "neighbors over it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 72981,
+   "end_ms": 76341,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Then Jesus told them what the story was about.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 76341,
+   "end_ms": 79941,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“Even so, I tell you, there is joy in the",
+   "verse_ref": "Luke 15:10"
+  },
+  {
+   "start_ms": 79941,
+   "end_ms": 83541,
+   "line": 12,
+   "speaker": "sean",
+   "text": "presence of the angels of God over one sinner",
+   "verse_ref": "Luke 15:10"
+  },
+  {
+   "start_ms": 83541,
+   "end_ms": 84449,
+   "line": 12,
+   "speaker": "sean",
+   "text": "repenting.”",
+   "verse_ref": "Luke 15:10"
+  },
+  {
+   "start_ms": 85249,
+   "end_ms": 88209,
+   "line": 13,
+   "speaker": "sean",
+   "text": "Nine coins were safe in her hand.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 88209,
+   "end_ms": 91779,
+   "line": 13,
+   "speaker": "sean",
+   "text": "She searched for the tenth as if it were the only one.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 92229,
+   "end_ms": 95429,
+   "line": 14,
+   "speaker": "sean",
+   "text": "Jesus said that is what the joy of heaven is",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 95429,
+   "end_ms": 98577,
+   "line": 14,
+   "speaker": "sean",
+   "text": "like, when one person turns back.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 99027,
+   "end_ms": 101300,
+   "line": 15,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

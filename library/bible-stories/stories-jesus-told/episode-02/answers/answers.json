@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "how-much-was-a-drachma",
+   "question": "How much was a drachma worth?",
+   "storyteller": "sean",
+   "audio": "answers/A01-how-much-was-a-drachma.mp3",
+   "duration_ms": 19644,
+   "verse_refs": [
+    "Luke 15:8"
+   ],
+   "transcript": "A drachma was a Greek silver coin, worth about what a laborer earned for a day’s work. Ten of them was not a fortune, but for a village household it could be most of the savings. Losing one was like losing a tenth of everything she had put away. No wonder she searched."
+  },
+  {
+   "id": "A02",
+   "slug": "why-a-lamp-in-the-daytime",
+   "question": "Why did she need a lamp in the daytime?",
+   "storyteller": "sean",
+   "audio": "answers/A02-why-a-lamp-in-the-daytime.mp3",
+   "duration_ms": 20506,
+   "verse_refs": [
+    "Luke 15:8"
+   ],
+   "transcript": "Village houses in that land were small, often one room, with thick walls, a low door, and little or no window. Even at midday the corners were dim, and the floor was packed earth or rough stone. A small coin could hide in any crack. So she lit a lamp and swept."
+  },
+  {
+   "id": "A03",
+   "slug": "why-a-party-over-one-coin",
+   "question": "Why throw a party over one coin?",
+   "storyteller": "sean",
+   "audio": "answers/A03-why-a-party-over-one-coin.mp3",
+   "duration_ms": 20506,
+   "verse_refs": [
+    "Luke 15:6",
+    "Luke 15:9",
+    "Luke 15:24"
+   ],
+   "transcript": "It does seem like a lot. But Jesus is showing how much the lost thing matters to the one who lost it. The joy is the point. He told three stories in a row, a sheep, a coin, and a son, and every one ends with a celebration when what was lost is found."
+  },
+  {
+   "id": "A04",
+   "slug": "who-is-the-woman",
+   "question": "Who is the woman in the story?",
+   "storyteller": "sean",
+   "audio": "answers/A04-who-is-the-woman.mp3",
+   "duration_ms": 18521,
+   "verse_refs": [
+    "Luke 15:10"
+   ],
+   "transcript": "Jesus does not say, so we should be careful. In each of these stories, the one who searches shows us God’s heart for people who are far from him. Here the searcher is an ordinary woman with a broom and a lamp, and Jesus was glad to use her to picture it."
+  },
+  {
+   "id": "A05",
+   "slug": "what-does-repenting-mean",
+   "question": "What does repenting mean?",
+   "storyteller": "sean",
+   "audio": "answers/A05-what-does-repenting-mean.mp3",
+   "duration_ms": 19487,
+   "verse_refs": [
+    "Luke 15:10"
+   ],
+   "transcript": "To repent is to turn around. It means to stop walking away from God, to be sorry for the wrong, and to come back to him. Jesus says heaven does not greet that turning with a cold look. There is joy in the presence of the angels of God over one sinner repenting."
+  }
+ ]
+}

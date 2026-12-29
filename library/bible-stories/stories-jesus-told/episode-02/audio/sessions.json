@@ -1,0 +1,21 @@
+{
+ "flow_id": "z47tL9ulnP5Vly095J6j",
+ "files": {
+  "audio/broom.mp3": "et8FfYIxoiwf5p35BO0q",
+  "audio/coin.mp3": "zXuXr9YJFR4bcYNxz4sJ"
+ },
+ "credits": {
+  "audio/broom.mp3": 30,
+  "audio/coin.mp3": 10,
+  "music transcription musA": 500,
+  "music transcription musB": 583
+ },
+ "reused": {
+  "audio/musA.mp3": "production/library/stories-jesus-told/musA.mp3",
+  "audio/musB.mp3": "production/library/stories-jesus-told/musB.mp3",
+  "audio/murmur.mp3": "production/library/sfx/crowd-murmur.mp3",
+  "audio/rejoice.mp3": "production/library/sfx/village-rejoicing.mp3",
+  "audio/steps.mp3": "production/library/sfx/footsteps.mp3",
+  "audio/night.mp3": "production/library/sfx/night.mp3"
+ }
+}

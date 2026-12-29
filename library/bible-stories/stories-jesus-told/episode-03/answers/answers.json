@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-sow-on-the-road",
+   "question": "Why did the farmer waste seed on the road?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-sow-on-the-road.mp3",
+   "duration_ms": 22126,
+   "verse_refs": [
+    "Mark 4:3-4"
+   ],
+   "transcript": "He was not being careless. Farmers then sowed by hand, casting seed in wide sweeps as they walked, and paths ran along and through the fields. Some seed always landed on hard or thin ground. Everyone listening had seen it. The picture is of a sower who is generous with every kind of soil."
+  },
+  {
+   "id": "A02",
+   "slug": "what-is-the-seed",
+   "question": "What is the seed?",
+   "storyteller": "sean",
+   "audio": "answers/A02-what-is-the-seed.mp3",
+   "duration_ms": 20767,
+   "verse_refs": [
+    "Mark 4:14"
+   ],
+   "transcript": "Jesus tells us himself: the farmer sows the word. The seed is God’s message, the good news Jesus was teaching. Notice that the seed is good in every case. Nothing is wrong with it on the road or among the thorns. What changes the harvest is the ground that receives it."
+  },
+  {
+   "id": "A03",
+   "slug": "why-teach-in-stories",
+   "question": "Why did Jesus teach in stories?",
+   "storyteller": "sean",
+   "audio": "answers/A03-why-teach-in-stories.mp3",
+   "duration_ms": 21891,
+   "verse_refs": [
+    "Mark 4:9",
+    "Mark 4:10"
+   ],
+   "transcript": "Stories stay with you. A farmer, a coin, a lost sheep: people carried them home and turned them over. But a parable also asks something of the listener. Jesus ended this one by saying, whoever has ears to hear, let him hear. The ones who wanted to understand came back and asked."
+  },
+  {
+   "id": "A04",
+   "slug": "is-a-hundred-times-real",
+   "question": "Is a hundred times a real harvest?",
+   "storyteller": "sean",
+   "audio": "answers/A04-is-a-hundred-times-real.mp3",
+   "duration_ms": 20506,
+   "verse_refs": [
+    "Mark 4:8",
+    "Genesis 26:12"
+   ],
+   "transcript": "It would have been a wonderful one. Farmers of that time were glad of a harvest several times what they sowed. Isaac once reaped a hundred times, and Genesis counts it a great blessing. Jesus is saying that where the word takes root, the fruit is far more than anyone expects."
+  },
+  {
+   "id": "A05",
+   "slug": "which-ground-am-i",
+   "question": "Which kind of ground am I?",
+   "storyteller": "sean",
+   "audio": "answers/A05-which-ground-am-i.mp3",
+   "duration_ms": 19644,
+   "verse_refs": [
+    "Mark 4:20"
+   ],
+   "transcript": "That is the question the story leaves with each listener. And the story does not say ground must stay as it is. Jesus describes the good ground simply: those who hear the word, accept it, and bear fruit. Hearing, accepting, and letting it grow. That is where to begin."
+  }
+ ]
+}

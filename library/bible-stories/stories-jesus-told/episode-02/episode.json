@@ -1,0 +1,256 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-lost-coin",
+ "number": 2,
+ "title": "The Lost Coin",
+ "series_title": "Stories Jesus Told",
+ "description": "A woman has ten silver coins and loses one. Jesus tells how she lights a lamp, sweeps the house, and will not stop until she finds it.",
+ "honest_line": "A dramatized retelling of Luke 15:8-10",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 15:8-10",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 103680,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 2 · The Lost Coin"
+ },
+ "end_credit": {
+  "start_ms": 101550,
+  "end_ms": 103680
+ },
+ "verses": [
+  {
+   "ref": "Luke 15:8",
+   "translation": "WEB",
+   "quoted_text": "Or what woman, if she had ten drachma coins, if she lost one drachma coin,",
+   "line": 3
+  },
+  {
+   "ref": "Luke 15:8",
+   "translation": "WEB",
+   "quoted_text": "wouldn’t light a lamp, sweep the house, and seek diligently until she found it?",
+   "line": 6
+  },
+  {
+   "ref": "Luke 15:9",
+   "translation": "WEB",
+   "quoted_text": "When she has found it, she calls together her friends and neighbors, saying,",
+   "line": 9
+  },
+  {
+   "ref": "Luke 15:9",
+   "translation": "WEB",
+   "quoted_text": "Rejoice with me, for I have found the drachma which I had lost!",
+   "line": 10
+  },
+  {
+   "ref": "Luke 15:10",
+   "translation": "WEB",
+   "quoted_text": "Even so, I tell you, there is joy in the presence of the angels of God over one sinner repenting.",
+   "line": 12
+  }
+ ],
+ "questions": [
+  "how-much-was-a-drachma",
+  "why-a-lamp-in-the-daytime",
+  "why-a-party-over-one-coin",
+  "who-is-the-woman",
+  "what-does-repenting-mean"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "crowd-on-the-hillside",
+   "start_ms": 0,
+   "end_ms": 6510,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "listeners-from-behind",
+   "start_ms": 6510,
+   "end_ms": 11317,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "the-men-who-grumbled",
+   "start_ms": 11317,
+   "end_ms": 15185,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "a-small-village-house",
+   "start_ms": 15185,
+   "end_ms": 17955,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "the-woman-and-her-coins",
+   "start_ms": 17955,
+   "end_ms": 21715,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "one-coin-in-the-shadow",
+   "start_ms": 21715,
+   "end_ms": 24308,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "ten-silver-coins",
+   "start_ms": 24308,
+   "end_ms": 31445,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "dark-even-at-noon",
+   "start_ms": 31445,
+   "end_ms": 39074,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "she-lights-the-lamp",
+   "start_ms": 39074,
+   "end_ms": 42224,
+   "clip": "clips/09.mp4",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "she-sweeps-the-house",
+   "start_ms": 42224,
+   "end_ms": 46240,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "the-broom-in-the-dust",
+   "start_ms": 46240,
+   "end_ms": 50000,
+   "clip": "clips/11.mp4",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "she-will-not-sit-down",
+   "start_ms": 50000,
+   "end_ms": 53249,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "a-glint-of-silver",
+   "start_ms": 53249,
+   "end_ms": 57837,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "she-calls-her-neighbors",
+   "start_ms": 57837,
+   "end_ms": 62984,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "rejoice-with-me",
+   "start_ms": 62984,
+   "end_ms": 67812,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "the-house-full-of-neighbors",
+   "start_ms": 67812,
+   "end_ms": 72781,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "the-teacher-far-off",
+   "start_ms": 72781,
+   "end_ms": 76191,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "joy-in-heaven",
+   "start_ms": 76191,
+   "end_ms": 81951,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 19,
+   "slug": "one-who-turns-back",
+   "start_ms": 81951,
+   "end_ms": 85049,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 20,
+   "slug": "nine-coins-safe",
+   "start_ms": 85049,
+   "end_ms": 88059,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 21,
+   "slug": "the-tenth-coin",
+   "start_ms": 88059,
+   "end_ms": 92029,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 22,
+   "slug": "the-road-home",
+   "start_ms": 92029,
+   "end_ms": 98827,
+   "clip": "clips/22.mp4",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 23,
+   "slug": "the-lamp-and-the-coins",
+   "start_ms": 98827,
+   "end_ms": 103680,
+   "clip": "",
+   "still": "stills/23.png"
+  }
+ ]
+}
