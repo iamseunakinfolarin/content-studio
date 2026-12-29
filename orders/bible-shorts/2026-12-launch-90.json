@@ -22,7 +22,7 @@
   "spending_cap_per_episode": null,
   "optimise_credits": "Produce regardless of cost per episode, and optimise credits as far as possible.",
   "production_order": "The order of the episodes list: Stories Jesus Told, The Lost Son 2, the Old Testament series, then People Who Met Jesus and The Life of Jesus.",
-  "trial_first": "Produce the first 3 episodes of the list, stop, and let Seun see them before the pace of 10 a day begins.",
+  "trial_first": "Produce the first 5 episodes of the list, stop, and let Seun see them before the pace of 10 a day begins. (Raised from 3 to 5 by Seun on 29 December 2026: items 4 and 5 are two more trials.)",
   "narration_credits": "ElevenLabs has about 59,700 credits until about 26 January 2027, enough for about 15 episodes. Stop and tell Seun before it runs out; do not let an episode fail halfway.",
   "episode_1_free": "Episode 1 of every series is free in the app; app_fields.is_free carries this. The Lost Son 1 and The Good Samaritan 1 are already live and are not ordered here."
  },
