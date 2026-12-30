@@ -1,0 +1,408 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 144870,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4580,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Peter came to Jesus with a",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4580,
+   "end_ms": 6786,
+   "line": 1,
+   "speaker": "sean",
+   "text": "question he thought was generous.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 7386,
+   "end_ms": 10346,
+   "line": 2,
+   "speaker": "peter",
+   "text": "“Lord, how often shall my brother sin against",
+   "verse_ref": "Matthew 18:21"
+  },
+  {
+   "start_ms": 10346,
+   "end_ms": 13342,
+   "line": 2,
+   "speaker": "peter",
+   "text": "me, and I forgive him? Until seven times?”",
+   "verse_ref": "Matthew 18:21"
+  },
+  {
+   "start_ms": 14142,
+   "end_ms": 15902,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Jesus said to him,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 15902,
+   "end_ms": 18542,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“I don’t tell you until seven times,",
+   "verse_ref": "Matthew 18:22"
+  },
+  {
+   "start_ms": 18542,
+   "end_ms": 21742,
+   "line": 3,
+   "speaker": "sean",
+   "text": "but, until seventy times seven.”",
+   "verse_ref": "Matthew 18:22"
+  },
+  {
+   "start_ms": 21742,
+   "end_ms": 23546,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Then he told a story.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 23996,
+   "end_ms": 27276,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“the Kingdom of Heaven is like a certain king",
+   "verse_ref": "Matthew 18:23"
+  },
+  {
+   "start_ms": 27276,
+   "end_ms": 29396,
+   "line": 4,
+   "speaker": "sean",
+   "text": "who wanted to settle accounts with his",
+   "verse_ref": "Matthew 18:23"
+  },
+  {
+   "start_ms": 29396,
+   "end_ms": 30108,
+   "line": 4,
+   "speaker": "sean",
+   "text": "servants.”",
+   "verse_ref": "Matthew 18:23"
+  },
+  {
+   "start_ms": 30558,
+   "end_ms": 33358,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“When he had begun to settle, one was brought",
+   "verse_ref": "Matthew 18:24"
+  },
+  {
+   "start_ms": 33358,
+   "end_ms": 36878,
+   "line": 5,
+   "speaker": "sean",
+   "text": "to him who owed him ten thousand talents.”",
+   "verse_ref": "Matthew 18:24"
+  },
+  {
+   "start_ms": 36878,
+   "end_ms": 39038,
+   "line": 5,
+   "speaker": "sean",
+   "text": "More than he could earn in a thousand",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 39038,
+   "end_ms": 40041,
+   "line": 5,
+   "speaker": "sean",
+   "text": "lifetimes.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 40491,
+   "end_ms": 43571,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“because he couldn’t pay, his lord commanded",
+   "verse_ref": "Matthew 18:25"
+  },
+  {
+   "start_ms": 43571,
+   "end_ms": 45971,
+   "line": 6,
+   "speaker": "sean",
+   "text": "him to be sold, with his wife,",
+   "verse_ref": "Matthew 18:25"
+  },
+  {
+   "start_ms": 45971,
+   "end_ms": 48531,
+   "line": 6,
+   "speaker": "sean",
+   "text": "his children, and all that he had,",
+   "verse_ref": "Matthew 18:25"
+  },
+  {
+   "start_ms": 48531,
+   "end_ms": 49973,
+   "line": 6,
+   "speaker": "sean",
+   "text": "and payment to be made.”",
+   "verse_ref": "Matthew 18:25"
+  },
+  {
+   "start_ms": 50423,
+   "end_ms": 53662,
+   "line": 7,
+   "speaker": "sean",
+   "text": "The servant fell down and knelt before him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 54162,
+   "end_ms": 57682,
+   "line": 8,
+   "speaker": "servant",
+   "text": "“Lord, have patience with me, and I will repay",
+   "verse_ref": "Matthew 18:26"
+  },
+  {
+   "start_ms": 57682,
+   "end_ms": 58603,
+   "line": 8,
+   "speaker": "servant",
+   "text": "you all!”",
+   "verse_ref": "Matthew 18:26"
+  },
+  {
+   "start_ms": 59403,
+   "end_ms": 61963,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“The lord of that servant, being moved with",
+   "verse_ref": "Matthew 18:27"
+  },
+  {
+   "start_ms": 61963,
+   "end_ms": 66123,
+   "line": 9,
+   "speaker": "sean",
+   "text": "compassion, released him and forgave him the debt.”",
+   "verse_ref": "Matthew 18:27"
+  },
+  {
+   "start_ms": 66123,
+   "end_ms": 69356,
+   "line": 9,
+   "speaker": "sean",
+   "text": "All of it. He walked out a free man.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 70156,
+   "end_ms": 72836,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“But that servant went out and found one of",
+   "verse_ref": "Matthew 18:28"
+  },
+  {
+   "start_ms": 72836,
+   "end_ms": 76756,
+   "line": 10,
+   "speaker": "sean",
+   "text": "his fellow servants who owed him one hundred denarii,”",
+   "verse_ref": "Matthew 18:28"
+  },
+  {
+   "start_ms": 76756,
+   "end_ms": 78716,
+   "line": 10,
+   "speaker": "sean",
+   "text": "About a hundred days’ wages.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 78716,
+   "end_ms": 79873,
+   "line": 10,
+   "speaker": "sean",
+   "text": "He seized him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 80373,
+   "end_ms": 81941,
+   "line": 11,
+   "speaker": "servant",
+   "text": "“Pay me what you owe!”",
+   "verse_ref": "Matthew 18:28"
+  },
+  {
+   "start_ms": 82641,
+   "end_ms": 86611,
+   "line": 12,
+   "speaker": "sean",
+   "text": "The man fell at his feet, with almost the same words.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 87111,
+   "end_ms": 90429,
+   "line": 13,
+   "speaker": "fellow",
+   "text": "“Have patience with me, and I will repay you!”",
+   "verse_ref": "Matthew 18:29"
+  },
+  {
+   "start_ms": 91229,
+   "end_ms": 94109,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“He would not, but went and cast him into",
+   "verse_ref": "Matthew 18:30"
+  },
+  {
+   "start_ms": 94109,
+   "end_ms": 97498,
+   "line": 14,
+   "speaker": "sean",
+   "text": "prison until he should pay back that which was due.”",
+   "verse_ref": "Matthew 18:30"
+  },
+  {
+   "start_ms": 97948,
+   "end_ms": 101308,
+   "line": 15,
+   "speaker": "sean",
+   "text": "The other servants saw it, and told the king.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 101308,
+   "end_ms": 103016,
+   "line": 15,
+   "speaker": "sean",
+   "text": "And the king called him in.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 103616,
+   "end_ms": 107136,
+   "line": 16,
+   "speaker": "king",
+   "text": "“You wicked servant! I forgave you all that",
+   "verse_ref": "Matthew 18:32-33"
+  },
+  {
+   "start_ms": 107136,
+   "end_ms": 109056,
+   "line": 16,
+   "speaker": "king",
+   "text": "debt because you begged me.",
+   "verse_ref": "Matthew 18:32-33"
+  },
+  {
+   "start_ms": 109056,
+   "end_ms": 111336,
+   "line": 16,
+   "speaker": "king",
+   "text": "Shouldn’t you also have had mercy on your",
+   "verse_ref": "Matthew 18:32-33"
+  },
+  {
+   "start_ms": 111336,
+   "end_ms": 114379,
+   "line": 16,
+   "speaker": "king",
+   "text": "fellow servant, even as I had mercy on you?”",
+   "verse_ref": "Matthew 18:32-33"
+  },
+  {
+   "start_ms": 115279,
+   "end_ms": 118399,
+   "line": 17,
+   "speaker": "sean",
+   "text": "“His lord was angry, and delivered him to the",
+   "verse_ref": "Matthew 18:34"
+  },
+  {
+   "start_ms": 118399,
+   "end_ms": 121039,
+   "line": 17,
+   "speaker": "sean",
+   "text": "tormentors until he should pay all that was",
+   "verse_ref": "Matthew 18:34"
+  },
+  {
+   "start_ms": 121039,
+   "end_ms": 122319,
+   "line": 17,
+   "speaker": "sean",
+   "text": "due to him.”",
+   "verse_ref": "Matthew 18:34"
+  },
+  {
+   "start_ms": 122319,
+   "end_ms": 124799,
+   "line": 17,
+   "speaker": "sean",
+   "text": "And Jesus finished with this.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 124799,
+   "end_ms": 128319,
+   "line": 17,
+   "speaker": "sean",
+   "text": "“So my heavenly Father will also do to you,",
+   "verse_ref": "Matthew 18:35"
+  },
+  {
+   "start_ms": 128319,
+   "end_ms": 130679,
+   "line": 17,
+   "speaker": "sean",
+   "text": "if you don’t each forgive your brother from",
+   "verse_ref": "Matthew 18:35"
+  },
+  {
+   "start_ms": 130679,
+   "end_ms": 132833,
+   "line": 17,
+   "speaker": "sean",
+   "text": "your hearts for his misdeeds.”",
+   "verse_ref": "Matthew 18:35"
+  },
+  {
+   "start_ms": 133733,
+   "end_ms": 136613,
+   "line": 18,
+   "speaker": "sean",
+   "text": "Peter had asked how many times.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 136613,
+   "end_ms": 139767,
+   "line": 18,
+   "speaker": "sean",
+   "text": "Jesus showed him how much he had been forgiven.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 140217,
+   "end_ms": 142490,
+   "line": 19,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

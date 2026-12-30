@@ -186,6 +186,96 @@
      }
     }
    ]
+  },
+  {
+   "label": "bible-stories_004_stories-jesus-told_e04_the-two-builders",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 4,
+   "title": "The Two Builders",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 4
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-29",
+   "higgsfield_folder": "9c72b0e5-947f-4441-9708-88241d7fcc8d",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_004_stories-jesus-told_e04_the-two-builders.zip",
+     "bytes": 60616533,
+     "sha256": "e1b4f69ee94e58914581299f456819b565ebca8fe3724d047979d931079d39c4",
+     "files": 14,
+     "root": "bible-stories_004_stories-jesus-told_e04_the-two-builders",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/6a8b460d-4f19-4a2c-87d6-fbdeace10cad.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_004_stories-jesus-told_e04_the-two-builders_layers.zip",
+     "bytes": 191105663,
+     "sha256": "ba68b066afbe3a1ad14114c579528c80b915e7543b6987fb7772e01ee15306d0",
+     "files": 73,
+     "root": "bible-stories_004_stories-jesus-told_e04_the-two-builders",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/8afe97c6-6c43-4934-bb91-6e48386af427.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_005_stories-jesus-told_e05_the-unforgiving-servant",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 5,
+   "title": "The Unforgiving Servant",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 5
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-29",
+   "higgsfield_folder": "14215e1b-24ec-4ea4-9d40-9a794009c56c",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_005_stories-jesus-told_e05_the-unforgiving-servant.zip",
+     "bytes": 76264153,
+     "sha256": "ff6f02c7591434cadf0e10039def66e715ad19ad5ce8dbaf6130f7041e4f1681",
+     "files": 13,
+     "root": "bible-stories_005_stories-jesus-told_e05_the-unforgiving-servant",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/5e6b6c35-6d10-4149-8070-f62ba8b8669d.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_005_stories-jesus-told_e05_the-unforgiving-servant_layers.zip",
+     "bytes": 224912801,
+     "sha256": "08f531fb4a36e5965d4221fb802394dca9cdfc8c6f927a5bcfb45be27c453603",
+     "files": 83,
+     "root": "bible-stories_005_stories-jesus-told_e05_the-unforgiving-servant",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/9bb9d8f2-bb7e-4969-91fc-82c3f2d0dd26.zip"
+     }
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,264 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 98729,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4660,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus had been teaching on a",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4660,
+   "end_ms": 7820,
+   "line": 1,
+   "speaker": "sean",
+   "text": "hillside, and the crowd had heard a great deal",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 7820,
+   "end_ms": 8536,
+   "line": 1,
+   "speaker": "sean",
+   "text": "that day.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9136,
+   "end_ms": 11936,
+   "line": 2,
+   "speaker": "sean",
+   "text": "He ended with a story about two men,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 11936,
+   "end_ms": 15536,
+   "line": 2,
+   "speaker": "sean",
+   "text": "and two houses. He had worked as a carpenter.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 15536,
+   "end_ms": 17417,
+   "line": 2,
+   "speaker": "sean",
+   "text": "He knew what holds a house up.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 17867,
+   "end_ms": 20667,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“Everyone therefore who hears these words of",
+   "verse_ref": "Matthew 7:24"
+  },
+  {
+   "start_ms": 20667,
+   "end_ms": 24427,
+   "line": 3,
+   "speaker": "sean",
+   "text": "mine and does them, I will liken him to a wise",
+   "verse_ref": "Matthew 7:24"
+  },
+  {
+   "start_ms": 24427,
+   "end_ms": 27114,
+   "line": 3,
+   "speaker": "sean",
+   "text": "man who built his house on the rock.”",
+   "verse_ref": "Matthew 7:24"
+  },
+  {
+   "start_ms": 27564,
+   "end_ms": 30524,
+   "line": 4,
+   "speaker": "sean",
+   "text": "He dug down until he struck stone.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 30524,
+   "end_ms": 33442,
+   "line": 4,
+   "speaker": "sean",
+   "text": "It was slow work, and it did not show.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 33892,
+   "end_ms": 36292,
+   "line": 5,
+   "speaker": "sean",
+   "text": "The other man built too.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 36292,
+   "end_ms": 39052,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“Everyone who hears these words of mine and",
+   "verse_ref": "Matthew 7:26"
+  },
+  {
+   "start_ms": 39052,
+   "end_ms": 42132,
+   "line": 5,
+   "speaker": "sean",
+   "text": "doesn’t do them will be like a foolish man who",
+   "verse_ref": "Matthew 7:26"
+  },
+  {
+   "start_ms": 42132,
+   "end_ms": 44001,
+   "line": 5,
+   "speaker": "sean",
+   "text": "built his house on the sand.”",
+   "verse_ref": "Matthew 7:26"
+  },
+  {
+   "start_ms": 44451,
+   "end_ms": 47571,
+   "line": 6,
+   "speaker": "sean",
+   "text": "It went up quickly. And on a dry day,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 47571,
+   "end_ms": 49519,
+   "line": 6,
+   "speaker": "sean",
+   "text": "the two houses looked the same.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 49969,
+   "end_ms": 52163,
+   "line": 7,
+   "speaker": "sean",
+   "text": "Then the sky turned.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 53063,
+   "end_ms": 56103,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“The rain came down, the floods came,",
+   "verse_ref": "Matthew 7:25"
+  },
+  {
+   "start_ms": 56103,
+   "end_ms": 59176,
+   "line": 8,
+   "speaker": "sean",
+   "text": "and the winds blew and beat on that house;”",
+   "verse_ref": "Matthew 7:25"
+  },
+  {
+   "start_ms": 59626,
+   "end_ms": 63675,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“and it didn’t fall, for it was founded on the rock.”",
+   "verse_ref": "Matthew 7:25"
+  },
+  {
+   "start_ms": 64475,
+   "end_ms": 67275,
+   "line": 10,
+   "speaker": "sean",
+   "text": "The same storm reached the other house.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 67275,
+   "end_ms": 70075,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“The rain came down, the floods came,",
+   "verse_ref": "Matthew 7:27"
+  },
+  {
+   "start_ms": 70075,
+   "end_ms": 73226,
+   "line": 10,
+   "speaker": "sean",
+   "text": "and the winds blew and beat on that house;”",
+   "verse_ref": "Matthew 7:27"
+  },
+  {
+   "start_ms": 73676,
+   "end_ms": 77385,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“and it fell—and its fall was great.”",
+   "verse_ref": "Matthew 7:27"
+  },
+  {
+   "start_ms": 78385,
+   "end_ms": 81025,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Both men heard the same words.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 81025,
+   "end_ms": 84341,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Both men built. Both met the storm.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 84791,
+   "end_ms": 86991,
+   "line": 13,
+   "speaker": "sean",
+   "text": "The difference was underneath,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 86991,
+   "end_ms": 88500,
+   "line": 13,
+   "speaker": "sean",
+   "text": "where no one could see.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 88950,
+   "end_ms": 92390,
+   "line": 14,
+   "speaker": "sean",
+   "text": "Jesus said the rock is hearing his words,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 92390,
+   "end_ms": 93626,
+   "line": 14,
+   "speaker": "sean",
+   "text": "and doing them.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 94076,
+   "end_ms": 96349,
+   "line": 15,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

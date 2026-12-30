@@ -10,7 +10,7 @@
  "bible_ref": "Matthew 18:21-35",
  "storyteller": "sean",
  "is_free": false,
- "poster_still": "",
+ "poster_still": "13",
  "voices": {
   "sean": "NOpBlnGInO9m6vDvFkFC",
   "peter": "9bd87D8XPvhzGcDSAcCv",
@@ -205,9 +205,543 @@
    ]
   }
  ],
- "shots": [],
- "music": [],
- "sound": [],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "road-with-peter",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "peter-asks",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "seventy-times-seven",
+   "end": [
+    "word",
+    3,
+    16
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "04",
+   "slug": "the-kings-palace",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "king-settles-accounts",
+   "end": [
+    "word",
+    4,
+    9
+   ]
+  },
+  {
+   "id": "06",
+   "slug": "tablets-and-scales",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "07",
+   "slug": "one-was-brought",
+   "end": [
+    "word",
+    5,
+    17
+   ]
+  },
+  {
+   "id": "08",
+   "slug": "ten-thousand-talents",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "08",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "commanded-to-be-sold",
+   "end": [
+    "word",
+    6,
+    11
+   ],
+   "still": "10",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "09",
+   "slug": "wife-and-children",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "he-fell-down",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ]
+  },
+  {
+   "id": "12",
+   "slug": "have-patience",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "moved-with-compassion",
+   "end": [
+    "word",
+    9,
+    9
+   ],
+   "still": "13",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "14",
+   "slug": "debt-cancelled",
+   "end": [
+    "word",
+    9,
+    19
+   ],
+   "still": "14",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "15",
+   "slug": "walks-out-free",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ]
+  },
+  {
+   "id": "16",
+   "slug": "went-out",
+   "end": [
+    "word",
+    10,
+    12
+   ]
+  },
+  {
+   "id": "17",
+   "slug": "fellow-servant",
+   "end": [
+    "word",
+    10,
+    23
+   ],
+   "still": "17",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "18",
+   "slug": "he-seized-him",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "20",
+   "slug": "fell-at-his-feet",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "21",
+   "slug": "same-words",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "led-to-prison",
+   "end": [
+    "word",
+    14,
+    10
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "23",
+   "slug": "prison-door",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ]
+  },
+  {
+   "id": "24",
+   "slug": "servants-saw-it",
+   "end": [
+    "word",
+    15,
+    9
+   ],
+   "still": "24",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "25",
+   "slug": "told-the-king",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ],
+   "still": "25",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10b",
+   "slug": "called-him-in",
+   "end": [
+    "word",
+    16,
+    3
+   ],
+   "still": "10",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "14b",
+   "slug": "i-forgave-you",
+   "end": [
+    "word",
+    16,
+    13
+   ],
+   "still": "14",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "27",
+   "slug": "wicked-servant",
+   "end": [
+    "line",
+    17,
+    -0.2
+   ],
+   "still": "27",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "29",
+   "slug": "his-lord-was-angry",
+   "end": [
+    "word",
+    17,
+    4
+   ],
+   "still": "29",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "30",
+   "slug": "delivered",
+   "end": [
+    "word",
+    17,
+    20
+   ]
+  },
+  {
+   "id": "31",
+   "slug": "jesus-finished",
+   "end": [
+    "word",
+    17,
+    34
+   ],
+   "still": "31",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "32",
+   "slug": "from-your-hearts",
+   "end": [
+    "line",
+    18,
+    -0.2
+   ],
+   "still": "32",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "33",
+   "slug": "how-much-forgiven",
+   "end": [
+    "line",
+    19,
+    -0.2
+   ]
+  },
+  {
+   "id": "34",
+   "slug": "ask-me",
+   "end": [
+    "end"
+   ],
+   "still": "01",
+   "push": "out",
+   "zoom": 0.06
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    0.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    9,
+    -0.5
+   ],
+   "to": [
+    "line",
+    18,
+    0
+   ],
+   "level": -42,
+   "fade_in": 3,
+   "fade_out": 3
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    17,
+    12.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 2.5,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "04"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/hall-echo.mp3",
+   "from": [
+    "shot",
+    "05"
+   ],
+   "to": [
+    "shotend",
+    "14"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "07",
+    0.2
+   ],
+   "once": true,
+   "max": 5,
+   "level": -36
+  },
+  {
+   "file": "audio/coins.mp3",
+   "from": [
+    "shot",
+    "08",
+    0.4
+   ],
+   "once": true,
+   "max": 3,
+   "level": -34
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "15",
+    1.5
+   ],
+   "to": [
+    "shotend",
+    "21"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "16",
+    0.1
+   ],
+   "once": true,
+   "max": 3.5,
+   "level": -36
+  },
+  {
+   "file": "audio/door-shut.mp3",
+   "from": [
+    "shot",
+    "23",
+    1.5
+   ],
+   "once": true,
+   "max": 4,
+   "level": -31
+  },
+  {
+   "file": "audio/hall-echo.mp3",
+   "from": [
+    "shot",
+    "24"
+   ],
+   "to": [
+    "shotend",
+    "29"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "30",
+    0.2
+   ],
+   "once": true,
+   "max": 4.5,
+   "level": -37
+  },
+  {
+   "file": "audio/water.mp3",
+   "from": [
+    "shot",
+    "31"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -43,
+   "fade": 1.5
+  }
+ ],
  "answers": [
   {
    "slug": "how-much-was-ten-thousand-talents",

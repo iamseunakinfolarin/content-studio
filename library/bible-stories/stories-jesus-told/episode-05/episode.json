@@ -1,0 +1,390 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-unforgiving-servant",
+ "number": 5,
+ "title": "The Unforgiving Servant",
+ "series_title": "Stories Jesus Told",
+ "description": "Peter asks how many times he must forgive. Jesus answers with a king, a servant forgiven a debt beyond counting, and what that servant did next.",
+ "honest_line": "A dramatized retelling of Matthew 18:21-35",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Matthew 18:21-35",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 144870,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 5 · The Unforgiving Servant"
+ },
+ "end_credit": {
+  "start_ms": 142740,
+  "end_ms": 144870
+ },
+ "verses": [
+  {
+   "ref": "Matthew 18:21",
+   "translation": "WEB",
+   "quoted_text": "Lord, how often shall my brother sin against me, and I forgive him? Until seven times?",
+   "line": 2
+  },
+  {
+   "ref": "Matthew 18:22",
+   "translation": "WEB",
+   "quoted_text": "I don’t tell you until seven times, but, until seventy times seven.",
+   "line": 3
+  },
+  {
+   "ref": "Matthew 18:23",
+   "translation": "WEB",
+   "quoted_text": "the Kingdom of Heaven is like a certain king who wanted to settle accounts with his servants.",
+   "line": 4
+  },
+  {
+   "ref": "Matthew 18:24",
+   "translation": "WEB",
+   "quoted_text": "When he had begun to settle, one was brought to him who owed him ten thousand talents.",
+   "line": 5
+  },
+  {
+   "ref": "Matthew 18:25",
+   "translation": "WEB",
+   "quoted_text": "because he couldn’t pay, his lord commanded him to be sold, with his wife, his children, and all that he had, and payment to be made.",
+   "line": 6
+  },
+  {
+   "ref": "Matthew 18:26",
+   "translation": "WEB",
+   "quoted_text": "Lord, have patience with me, and I will repay you all!",
+   "line": 8
+  },
+  {
+   "ref": "Matthew 18:27",
+   "translation": "WEB",
+   "quoted_text": "The lord of that servant, being moved with compassion, released him and forgave him the debt.",
+   "line": 9
+  },
+  {
+   "ref": "Matthew 18:28",
+   "translation": "WEB",
+   "quoted_text": "But that servant went out and found one of his fellow servants who owed him one hundred denarii,",
+   "line": 10
+  },
+  {
+   "ref": "Matthew 18:28",
+   "translation": "WEB",
+   "quoted_text": "Pay me what you owe!",
+   "line": 11
+  },
+  {
+   "ref": "Matthew 18:29",
+   "translation": "WEB",
+   "quoted_text": "Have patience with me, and I will repay you!",
+   "line": 13
+  },
+  {
+   "ref": "Matthew 18:30",
+   "translation": "WEB",
+   "quoted_text": "He would not, but went and cast him into prison until he should pay back that which was due.",
+   "line": 14
+  },
+  {
+   "ref": "Matthew 18:32-33",
+   "translation": "WEB",
+   "quoted_text": "You wicked servant! I forgave you all that debt because you begged me. Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?",
+   "line": 16
+  },
+  {
+   "ref": "Matthew 18:34",
+   "translation": "WEB",
+   "quoted_text": "His lord was angry, and delivered him to the tormentors until he should pay all that was due to him.",
+   "line": 17
+  },
+  {
+   "ref": "Matthew 18:35",
+   "translation": "WEB",
+   "quoted_text": "So my heavenly Father will also do to you, if you don’t each forgive your brother from your hearts for his misdeeds.",
+   "line": 17
+  }
+ ],
+ "questions": [
+  "how-much-was-ten-thousand-talents",
+  "how-much-was-a-hundred-denarii",
+  "why-seven-times",
+  "does-forgiving-mean-pretending",
+  "why-is-the-ending-so-severe"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "road-with-peter",
+   "start_ms": 0,
+   "end_ms": 7186,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "peter-asks",
+   "start_ms": 7186,
+   "end_ms": 13942,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "seventy-times-seven",
+   "start_ms": 13942,
+   "end_ms": 21592,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "the-kings-palace",
+   "start_ms": 21592,
+   "end_ms": 23796,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "king-settles-accounts",
+   "start_ms": 23796,
+   "end_ms": 27126,
+   "clip": "clips/05.mp4",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "tablets-and-scales",
+   "start_ms": 27126,
+   "end_ms": 30358,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "one-was-brought",
+   "start_ms": 30358,
+   "end_ms": 36728,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "ten-thousand-talents",
+   "start_ms": 36728,
+   "end_ms": 40291,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "commanded-to-be-sold",
+   "start_ms": 40291,
+   "end_ms": 44741,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 10,
+   "slug": "wife-and-children",
+   "start_ms": 44741,
+   "end_ms": 50223,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 11,
+   "slug": "he-fell-down",
+   "start_ms": 50223,
+   "end_ms": 53962,
+   "clip": "clips/11.mp4",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "have-patience",
+   "start_ms": 53962,
+   "end_ms": 59203,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "moved-with-compassion",
+   "start_ms": 59203,
+   "end_ms": 63213,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "debt-cancelled",
+   "start_ms": 63213,
+   "end_ms": 67093,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "walks-out-free",
+   "start_ms": 67093,
+   "end_ms": 69956,
+   "clip": "clips/15.mp4",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "went-out",
+   "start_ms": 69956,
+   "end_ms": 73926,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "fellow-servant",
+   "start_ms": 73926,
+   "end_ms": 78566,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "he-seized-him",
+   "start_ms": 78566,
+   "end_ms": 82441,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 19,
+   "slug": "fell-at-his-feet",
+   "start_ms": 82441,
+   "end_ms": 86911,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 20,
+   "slug": "same-words",
+   "start_ms": 86911,
+   "end_ms": 91029,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 21,
+   "slug": "led-to-prison",
+   "start_ms": 91029,
+   "end_ms": 94679,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 22,
+   "slug": "prison-door",
+   "start_ms": 94679,
+   "end_ms": 97748,
+   "clip": "clips/23.mp4",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 23,
+   "slug": "servants-saw-it",
+   "start_ms": 97748,
+   "end_ms": 101158,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 24,
+   "slug": "told-the-king",
+   "start_ms": 101158,
+   "end_ms": 103416,
+   "clip": "",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 25,
+   "slug": "called-him-in",
+   "start_ms": 103416,
+   "end_ms": 105386,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 26,
+   "slug": "i-forgave-you",
+   "start_ms": 105386,
+   "end_ms": 108906,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 27,
+   "slug": "wicked-servant",
+   "start_ms": 108906,
+   "end_ms": 115079,
+   "clip": "",
+   "still": "stills/27.png"
+  },
+  {
+   "number": 28,
+   "slug": "his-lord-was-angry",
+   "start_ms": 115079,
+   "end_ms": 117049,
+   "clip": "",
+   "still": "stills/29.png"
+  },
+  {
+   "number": 29,
+   "slug": "delivered",
+   "start_ms": 117049,
+   "end_ms": 122169,
+   "clip": "clips/30.mp4",
+   "still": "stills/30.png"
+  },
+  {
+   "number": 30,
+   "slug": "jesus-finished",
+   "start_ms": 122169,
+   "end_ms": 128169,
+   "clip": "",
+   "still": "stills/31.png"
+  },
+  {
+   "number": 31,
+   "slug": "from-your-hearts",
+   "start_ms": 128169,
+   "end_ms": 133533,
+   "clip": "",
+   "still": "stills/32.png"
+  },
+  {
+   "number": 32,
+   "slug": "how-much-forgiven",
+   "start_ms": 133533,
+   "end_ms": 140017,
+   "clip": "clips/33.mp4",
+   "still": "stills/33.png"
+  },
+  {
+   "number": 33,
+   "slug": "ask-me",
+   "start_ms": 140017,
+   "end_ms": 144870,
+   "clip": "",
+   "still": "stills/01.png"
+  }
+ ]
+}

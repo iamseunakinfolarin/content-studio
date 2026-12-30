@@ -1,0 +1,1242 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. Jesus had been teaching on a hillside, and the crowd had heard a great deal that day.",
+  "duration_secs": 7.2,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "me.",
+    "start": 0.64,
+    "end": 1.72
+   },
+   {
+    "text": "Jesus",
+    "start": 1.76,
+    "end": 2.2
+   },
+   {
+    "text": "had",
+    "start": 2.24,
+    "end": 2.48
+   },
+   {
+    "text": "been",
+    "start": 2.52,
+    "end": 2.64
+   },
+   {
+    "text": "teaching",
+    "start": 2.68,
+    "end": 3.08
+   },
+   {
+    "text": "on",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "a",
+    "start": 3.24,
+    "end": 3.32
+   },
+   {
+    "text": "hillside,",
+    "start": 3.36,
+    "end": 4.36
+   },
+   {
+    "text": "and",
+    "start": 4.4,
+    "end": 4.52
+   },
+   {
+    "text": "the",
+    "start": 4.56,
+    "end": 4.72
+   },
+   {
+    "text": "crowd",
+    "start": 4.76,
+    "end": 5.08
+   },
+   {
+    "text": "had",
+    "start": 5.12,
+    "end": 5.24
+   },
+   {
+    "text": "heard",
+    "start": 5.28,
+    "end": 5.52
+   },
+   {
+    "text": "a",
+    "start": 5.56,
+    "end": 5.84
+   },
+   {
+    "text": "great",
+    "start": 5.88,
+    "end": 6.12
+   },
+   {
+    "text": "deal",
+    "start": 6.16,
+    "end": 6.4799999999999995
+   },
+   {
+    "text": "that",
+    "start": 6.52,
+    "end": 6.68
+   },
+   {
+    "text": "day.",
+    "start": 6.72,
+    "end": 7.2
+   }
+  ]
+ },
+ "L02-sean": {
+  "text": "He ended with a story about two men, and two houses. He had worked as a carpenter. He knew what holds a house up.",
+  "duration_secs": 8.24,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "ended",
+    "start": 0.24,
+    "end": 0.52
+   },
+   {
+    "text": "with",
+    "start": 0.56,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "a",
+    "start": 0.72,
+    "end": 0.84
+   },
+   {
+    "text": "story",
+    "start": 0.88,
+    "end": 1.32
+   },
+   {
+    "text": "about",
+    "start": 1.36,
+    "end": 1.72
+   },
+   {
+    "text": "two",
+    "start": 1.76,
+    "end": 2.04
+   },
+   {
+    "text": "men,",
+    "start": 2.08,
+    "end": 2.76
+   },
+   {
+    "text": "and",
+    "start": 2.8,
+    "end": 2.92
+   },
+   {
+    "text": "two",
+    "start": 2.96,
+    "end": 3.16
+   },
+   {
+    "text": "houses.",
+    "start": 3.2,
+    "end": 4.36
+   },
+   {
+    "text": "He",
+    "start": 4.4,
+    "end": 4.52
+   },
+   {
+    "text": "had",
+    "start": 4.56,
+    "end": 4.68
+   },
+   {
+    "text": "worked",
+    "start": 4.72,
+    "end": 4.96
+   },
+   {
+    "text": "as",
+    "start": 5.0,
+    "end": 5.08
+   },
+   {
+    "text": "a",
+    "start": 5.12,
+    "end": 5.24
+   },
+   {
+    "text": "carpenter.",
+    "start": 5.28,
+    "end": 6.36
+   },
+   {
+    "text": "He",
+    "start": 6.4,
+    "end": 6.6
+   },
+   {
+    "text": "knew",
+    "start": 6.64,
+    "end": 6.84
+   },
+   {
+    "text": "what",
+    "start": 6.88,
+    "end": 7.08
+   },
+   {
+    "text": "holds",
+    "start": 7.12,
+    "end": 7.36
+   },
+   {
+    "text": "a",
+    "start": 7.4,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "house",
+    "start": 7.52,
+    "end": 7.8
+   },
+   {
+    "text": "up.",
+    "start": 7.84,
+    "end": 8.24
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "Everyone therefore who hears these words of mine and does them, I will liken him to a wise man who built his house on the rock.",
+  "duration_secs": 9.2,
+  "words": [
+   {
+    "text": "Everyone",
+    "start": 0.0,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "therefore",
+    "start": 0.72,
+    "end": 1.32
+   },
+   {
+    "text": "who",
+    "start": 1.36,
+    "end": 1.56
+   },
+   {
+    "text": "hears",
+    "start": 1.6,
+    "end": 1.96
+   },
+   {
+    "text": "these",
+    "start": 2.0,
+    "end": 2.28
+   },
+   {
+    "text": "words",
+    "start": 2.32,
+    "end": 2.6
+   },
+   {
+    "text": "of",
+    "start": 2.64,
+    "end": 2.76
+   },
+   {
+    "text": "mine",
+    "start": 2.8,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "and",
+    "start": 3.28,
+    "end": 3.64
+   },
+   {
+    "text": "does",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "text": "them,",
+    "start": 3.92,
+    "end": 4.6
+   },
+   {
+    "text": "I",
+    "start": 4.64,
+    "end": 4.84
+   },
+   {
+    "text": "will",
+    "start": 4.88,
+    "end": 5.0
+   },
+   {
+    "text": "liken",
+    "start": 5.04,
+    "end": 5.4
+   },
+   {
+    "text": "him",
+    "start": 5.44,
+    "end": 5.72
+   },
+   {
+    "text": "to",
+    "start": 5.76,
+    "end": 5.88
+   },
+   {
+    "text": "a",
+    "start": 5.92,
+    "end": 6.24
+   },
+   {
+    "text": "wise",
+    "start": 6.28,
+    "end": 6.52
+   },
+   {
+    "text": "man",
+    "start": 6.56,
+    "end": 7.0
+   },
+   {
+    "text": "who",
+    "start": 7.04,
+    "end": 7.36
+   },
+   {
+    "text": "built",
+    "start": 7.4,
+    "end": 7.56
+   },
+   {
+    "text": "his",
+    "start": 7.6,
+    "end": 7.8
+   },
+   {
+    "text": "house",
+    "start": 7.84,
+    "end": 8.280000000000001
+   },
+   {
+    "text": "on",
+    "start": 8.32,
+    "end": 8.48
+   },
+   {
+    "text": "the",
+    "start": 8.52,
+    "end": 8.680000000000001
+   },
+   {
+    "text": "rock.",
+    "start": 8.72,
+    "end": 9.2
+   }
+  ]
+ },
+ "L04-sean": {
+  "text": "He dug down until he struck stone. It was slow work, and it did not show.",
+  "duration_secs": 5.84,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "dug",
+    "start": 0.2,
+    "end": 0.44
+   },
+   {
+    "text": "down",
+    "start": 0.48,
+    "end": 1.0
+   },
+   {
+    "text": "until",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "he",
+    "start": 1.32,
+    "end": 1.48
+   },
+   {
+    "text": "struck",
+    "start": 1.52,
+    "end": 1.8
+   },
+   {
+    "text": "stone.",
+    "start": 1.84,
+    "end": 2.92
+   },
+   {
+    "text": "It",
+    "start": 2.96,
+    "end": 3.08
+   },
+   {
+    "text": "was",
+    "start": 3.12,
+    "end": 3.32
+   },
+   {
+    "text": "slow",
+    "start": 3.36,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "work,",
+    "start": 3.76,
+    "end": 4.44
+   },
+   {
+    "text": "and",
+    "start": 4.48,
+    "end": 4.6
+   },
+   {
+    "text": "it",
+    "start": 4.64,
+    "end": 4.8
+   },
+   {
+    "text": "did",
+    "start": 4.84,
+    "end": 5.04
+   },
+   {
+    "text": "not",
+    "start": 5.08,
+    "end": 5.24
+   },
+   {
+    "text": "show.",
+    "start": 5.28,
+    "end": 5.84
+   }
+  ]
+ },
+ "L05-sean": {
+  "text": "The other man built too. Everyone who hears these words of mine and doesn’t do them will be like a foolish man who built his house on the sand.",
+  "duration_secs": 10.08,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "other",
+    "start": 0.16,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "man",
+    "start": 0.4,
+    "end": 0.76
+   },
+   {
+    "text": "built",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "text": "too.",
+    "start": 1.12,
+    "end": 2.36
+   },
+   {
+    "text": "Everyone",
+    "start": 2.4,
+    "end": 2.92
+   },
+   {
+    "text": "who",
+    "start": 2.96,
+    "end": 3.16
+   },
+   {
+    "text": "hears",
+    "start": 3.2,
+    "end": 3.56
+   },
+   {
+    "text": "these",
+    "start": 3.6,
+    "end": 3.8
+   },
+   {
+    "text": "words",
+    "start": 3.84,
+    "end": 4.12
+   },
+   {
+    "text": "of",
+    "start": 4.16,
+    "end": 4.28
+   },
+   {
+    "text": "mine",
+    "start": 4.32,
+    "end": 4.76
+   },
+   {
+    "text": "and",
+    "start": 4.8,
+    "end": 5.12
+   },
+   {
+    "text": "doesn’t",
+    "start": 5.16,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "do",
+    "start": 5.52,
+    "end": 5.64
+   },
+   {
+    "text": "them",
+    "start": 5.68,
+    "end": 6.2
+   },
+   {
+    "text": "will",
+    "start": 6.24,
+    "end": 6.44
+   },
+   {
+    "text": "be",
+    "start": 6.48,
+    "end": 6.6
+   },
+   {
+    "text": "like",
+    "start": 6.64,
+    "end": 6.76
+   },
+   {
+    "text": "a",
+    "start": 6.8,
+    "end": 7.0
+   },
+   {
+    "text": "foolish",
+    "start": 7.04,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "man",
+    "start": 7.52,
+    "end": 7.96
+   },
+   {
+    "text": "who",
+    "start": 8.0,
+    "end": 8.200000000000001
+   },
+   {
+    "text": "built",
+    "start": 8.24,
+    "end": 8.440000000000001
+   },
+   {
+    "text": "his",
+    "start": 8.48,
+    "end": 8.680000000000001
+   },
+   {
+    "text": "house",
+    "start": 8.72,
+    "end": 9.08
+   },
+   {
+    "text": "on",
+    "start": 9.12,
+    "end": 9.24
+   },
+   {
+    "text": "the",
+    "start": 9.28,
+    "end": 9.4
+   },
+   {
+    "text": "sand.",
+    "start": 9.44,
+    "end": 10.08
+   }
+  ]
+ },
+ "L06-sean": {
+  "text": "It went up quickly. And on a dry day, the two houses looked the same.",
+  "duration_secs": 5.04,
+  "words": [
+   {
+    "text": "It",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "went",
+    "start": 0.32,
+    "end": 0.44
+   },
+   {
+    "text": "up",
+    "start": 0.48,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "quickly.",
+    "start": 0.72,
+    "end": 1.72
+   },
+   {
+    "text": "And",
+    "start": 1.76,
+    "end": 1.8399999999999999
+   },
+   {
+    "text": "on",
+    "start": 1.88,
+    "end": 1.96
+   },
+   {
+    "text": "a",
+    "start": 2.0,
+    "end": 2.12
+   },
+   {
+    "text": "dry",
+    "start": 2.16,
+    "end": 2.44
+   },
+   {
+    "text": "day,",
+    "start": 2.48,
+    "end": 3.08
+   },
+   {
+    "text": "the",
+    "start": 3.12,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "two",
+    "start": 3.28,
+    "end": 3.4
+   },
+   {
+    "text": "houses",
+    "start": 3.44,
+    "end": 3.96
+   },
+   {
+    "text": "looked",
+    "start": 4.0,
+    "end": 4.2
+   },
+   {
+    "text": "the",
+    "start": 4.24,
+    "end": 4.36
+   },
+   {
+    "text": "same.",
+    "start": 4.4,
+    "end": 5.04
+   }
+  ]
+ },
+ "L07-sean": {
+  "text": "Then the sky turned.",
+  "duration_secs": 2.16,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.0,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "the",
+    "start": 0.72,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "sky",
+    "start": 0.96,
+    "end": 1.4
+   },
+   {
+    "text": "turned.",
+    "start": 1.44,
+    "end": 2.16
+   }
+  ]
+ },
+ "L08-sean": {
+  "text": "The rain came down, the floods came, and the winds blew and beat on that house;",
+  "duration_secs": 6.08,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "rain",
+    "start": 0.24,
+    "end": 0.6
+   },
+   {
+    "text": "came",
+    "start": 0.64,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "down,",
+    "start": 0.96,
+    "end": 1.5999999999999999
+   },
+   {
+    "text": "the",
+    "start": 1.64,
+    "end": 1.8
+   },
+   {
+    "text": "floods",
+    "start": 1.84,
+    "end": 2.48
+   },
+   {
+    "text": "came,",
+    "start": 2.52,
+    "end": 3.0
+   },
+   {
+    "text": "and",
+    "start": 3.04,
+    "end": 3.12
+   },
+   {
+    "text": "the",
+    "start": 3.16,
+    "end": 3.32
+   },
+   {
+    "text": "winds",
+    "start": 3.36,
+    "end": 3.8
+   },
+   {
+    "text": "blew",
+    "start": 3.84,
+    "end": 4.4
+   },
+   {
+    "text": "and",
+    "start": 4.44,
+    "end": 4.76
+   },
+   {
+    "text": "beat",
+    "start": 4.8,
+    "end": 5.08
+   },
+   {
+    "text": "on",
+    "start": 5.12,
+    "end": 5.24
+   },
+   {
+    "text": "that",
+    "start": 5.28,
+    "end": 5.4
+   },
+   {
+    "text": "house;",
+    "start": 5.44,
+    "end": 6.08
+   }
+  ]
+ },
+ "L09-sean": {
+  "text": "and it didn’t fall, for it was founded on the rock.",
+  "duration_secs": 4.0,
+  "words": [
+   {
+    "text": "and",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "it",
+    "start": 0.32,
+    "end": 0.44
+   },
+   {
+    "text": "didn’t",
+    "start": 0.48,
+    "end": 0.84
+   },
+   {
+    "text": "fall,",
+    "start": 0.88,
+    "end": 1.64
+   },
+   {
+    "text": "for",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "it",
+    "start": 1.92,
+    "end": 2.04
+   },
+   {
+    "text": "was",
+    "start": 2.08,
+    "end": 2.36
+   },
+   {
+    "text": "founded",
+    "start": 2.4,
+    "end": 2.92
+   },
+   {
+    "text": "on",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "the",
+    "start": 3.16,
+    "end": 3.32
+   },
+   {
+    "text": "rock.",
+    "start": 3.36,
+    "end": 4.0
+   }
+  ]
+ },
+ "L10-sean": {
+  "text": "The same storm reached the other house. The rain came down, the floods came, and the winds blew and beat on that house;",
+  "duration_secs": 8.72,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "same",
+    "start": 0.24,
+    "end": 0.52
+   },
+   {
+    "text": "storm",
+    "start": 0.56,
+    "end": 1.04
+   },
+   {
+    "text": "reached",
+    "start": 1.08,
+    "end": 1.4
+   },
+   {
+    "text": "the",
+    "start": 1.44,
+    "end": 1.56
+   },
+   {
+    "text": "other",
+    "start": 1.6,
+    "end": 1.88
+   },
+   {
+    "text": "house.",
+    "start": 1.92,
+    "end": 2.76
+   },
+   {
+    "text": "The",
+    "start": 2.8,
+    "end": 2.92
+   },
+   {
+    "text": "rain",
+    "start": 2.96,
+    "end": 3.32
+   },
+   {
+    "text": "came",
+    "start": 3.36,
+    "end": 3.64
+   },
+   {
+    "text": "down,",
+    "start": 3.68,
+    "end": 4.24
+   },
+   {
+    "text": "the",
+    "start": 4.28,
+    "end": 4.44
+   },
+   {
+    "text": "floods",
+    "start": 4.48,
+    "end": 5.08
+   },
+   {
+    "text": "came,",
+    "start": 5.12,
+    "end": 5.56
+   },
+   {
+    "text": "and",
+    "start": 5.6,
+    "end": 5.72
+   },
+   {
+    "text": "the",
+    "start": 5.76,
+    "end": 5.88
+   },
+   {
+    "text": "winds",
+    "start": 5.92,
+    "end": 6.36
+   },
+   {
+    "text": "blew",
+    "start": 6.4,
+    "end": 6.92
+   },
+   {
+    "text": "and",
+    "start": 6.96,
+    "end": 7.32
+   },
+   {
+    "text": "beat",
+    "start": 7.36,
+    "end": 7.64
+   },
+   {
+    "text": "on",
+    "start": 7.68,
+    "end": 7.88
+   },
+   {
+    "text": "that",
+    "start": 7.92,
+    "end": 8.040000000000001
+   },
+   {
+    "text": "house;",
+    "start": 8.08,
+    "end": 8.72
+   }
+  ]
+ },
+ "L11-sean": {
+  "text": "and it fell—and its fall was great.",
+  "duration_secs": 3.68,
+  "words": [
+   {
+    "text": "and",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "it",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "fell—and",
+    "start": 0.4,
+    "end": 1.68
+   },
+   {
+    "text": "its",
+    "start": 1.72,
+    "end": 1.96
+   },
+   {
+    "text": "fall",
+    "start": 2.0,
+    "end": 2.44
+   },
+   {
+    "text": "was",
+    "start": 2.48,
+    "end": 2.84
+   },
+   {
+    "text": "great.",
+    "start": 2.88,
+    "end": 3.68
+   }
+  ]
+ },
+ "L12-sean": {
+  "text": "Both men heard the same words. Both men built. Both met the storm.",
+  "duration_secs": 5.92,
+  "words": [
+   {
+    "text": "Both",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "men",
+    "start": 0.4,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "heard",
+    "start": 0.72,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "the",
+    "start": 0.96,
+    "end": 1.16
+   },
+   {
+    "text": "same",
+    "start": 1.2,
+    "end": 1.56
+   },
+   {
+    "text": "words.",
+    "start": 1.6,
+    "end": 2.6
+   },
+   {
+    "text": "Both",
+    "start": 2.64,
+    "end": 2.92
+   },
+   {
+    "text": "men",
+    "start": 2.96,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "built.",
+    "start": 3.28,
+    "end": 4.2
+   },
+   {
+    "text": "Both",
+    "start": 4.24,
+    "end": 4.76
+   },
+   {
+    "text": "met",
+    "start": 4.8,
+    "end": 5.04
+   },
+   {
+    "text": "the",
+    "start": 5.08,
+    "end": 5.16
+   },
+   {
+    "text": "storm.",
+    "start": 5.2,
+    "end": 5.92
+   }
+  ]
+ },
+ "L13-sean": {
+  "text": "The difference was underneath, where no one could see.",
+  "duration_secs": 3.68,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "difference",
+    "start": 0.24,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "was",
+    "start": 0.72,
+    "end": 1.0
+   },
+   {
+    "text": "underneath,",
+    "start": 1.04,
+    "end": 2.16
+   },
+   {
+    "text": "where",
+    "start": 2.2,
+    "end": 2.44
+   },
+   {
+    "text": "no",
+    "start": 2.48,
+    "end": 2.68
+   },
+   {
+    "text": "one",
+    "start": 2.72,
+    "end": 2.84
+   },
+   {
+    "text": "could",
+    "start": 2.88,
+    "end": 3.16
+   },
+   {
+    "text": "see.",
+    "start": 3.2,
+    "end": 3.68
+   }
+  ]
+ },
+ "L14-sean": {
+  "text": "Jesus said the rock is hearing his words, and doing them.",
+  "duration_secs": 4.64,
+  "words": [
+   {
+    "text": "Jesus",
+    "start": 0.0,
+    "end": 0.6
+   },
+   {
+    "text": "said",
+    "start": 0.64,
+    "end": 1.0
+   },
+   {
+    "text": "the",
+    "start": 1.04,
+    "end": 1.24
+   },
+   {
+    "text": "rock",
+    "start": 1.28,
+    "end": 1.64
+   },
+   {
+    "text": "is",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "hearing",
+    "start": 1.92,
+    "end": 2.36
+   },
+   {
+    "text": "his",
+    "start": 2.4,
+    "end": 2.6
+   },
+   {
+    "text": "words,",
+    "start": 2.64,
+    "end": 3.4
+   },
+   {
+    "text": "and",
+    "start": 3.44,
+    "end": 3.8
+   },
+   {
+    "text": "doing",
+    "start": 3.84,
+    "end": 4.2
+   },
+   {
+    "text": "them.",
+    "start": 4.24,
+    "end": 4.64
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.24,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "are",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "wondering?",
+    "start": 0.56,
+    "end": 1.64
+   },
+   {
+    "text": "Ask",
+    "start": 1.68,
+    "end": 1.92
+   },
+   {
+    "text": "me.",
+    "start": 1.96,
+    "end": 2.24
+   }
+  ]
+ }
+}

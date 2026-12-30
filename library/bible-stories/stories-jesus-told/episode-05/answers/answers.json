@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "how-much-was-ten-thousand-talents",
+   "question": "How much was ten thousand talents?",
+   "storyteller": "sean",
+   "audio": "answers/A01-how-much-was-ten-thousand-talents.mp3",
+   "duration_ms": 23249,
+   "verse_refs": [
+    "Matthew 18:24"
+   ],
+   "transcript": "An impossible sum. One talent was about six thousand denarii, and a denarius was a day’s wage. So a single talent was some twenty years of work, and he owed ten thousand of them. Jesus chose the largest number and the largest unit his hearers used. The debt could never be repaid."
+  },
+  {
+   "id": "A02",
+   "slug": "how-much-was-a-hundred-denarii",
+   "question": "And how much was a hundred denarii?",
+   "storyteller": "sean",
+   "audio": "answers/A02-how-much-was-a-hundred-denarii.mp3",
+   "duration_ms": 23641,
+   "verse_refs": [
+    "Matthew 18:28"
+   ],
+   "transcript": "About a hundred days’ wages. That is real money, a third of a year’s work, and Jesus does not pretend the second debt was nothing. Being wronged costs something. But set beside ten thousand talents, it is about six hundred thousand times smaller. That is the comparison Jesus wants us to feel."
+  },
+  {
+   "id": "A03",
+   "slug": "why-seven-times",
+   "question": "Why did Peter say seven times?",
+   "storyteller": "sean",
+   "audio": "answers/A03-why-seven-times.mp3",
+   "duration_ms": 21081,
+   "verse_refs": [
+    "Matthew 18:21-22"
+   ],
+   "transcript": "Peter probably thought seven was generous. Some teachers of the time are said to have taught that forgiving three times was enough. So Peter doubled it and added one. The answer Jesus gave, seventy times seven, is not a new limit of four hundred and ninety. It means stop counting."
+  },
+  {
+   "id": "A04",
+   "slug": "does-forgiving-mean-pretending",
+   "question": "Does forgiving mean pretending it did not hurt?",
+   "storyteller": "sean",
+   "audio": "answers/A04-does-forgiving-mean-pretending.mp3",
+   "duration_ms": 20114,
+   "verse_refs": [
+    "Matthew 18:27",
+    "Matthew 18:35"
+   ],
+   "transcript": "No. In the story both debts are real, and the king names the first one plainly before he cancels it. Forgiving is not saying it did not matter. It is releasing the person from what they owe you, as the king released his servant. Jesus says it must come from the heart."
+  },
+  {
+   "id": "A05",
+   "slug": "why-is-the-ending-so-severe",
+   "question": "Why is the ending so severe?",
+   "storyteller": "sean",
+   "audio": "answers/A05-why-is-the-ending-so-severe.mp3",
+   "duration_ms": 19879,
+   "verse_refs": [
+    "Matthew 18:34-35"
+   ],
+   "transcript": "It is meant to be felt. The servant is handed over until he should pay all that was due, and Jesus says his heavenly Father will do the same to those who will not forgive. He is warning that someone who has received such mercy and refuses to give it has not understood it."
+  }
+ ]
+}

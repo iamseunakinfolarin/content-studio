@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-build-on-sand",
+   "question": "Why would anyone build on sand?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-build-on-sand.mp3",
+   "duration_ms": 21473,
+   "verse_refs": [
+    "Matthew 7:26"
+   ],
+   "transcript": "Because it is easy. In that land, dry riverbeds lie flat and smooth through the summer, and building there takes little digging. But when the winter rains come, water rushes down those same channels. The foolish builder was not lazy about building. He only chose the ground that asked nothing of him."
+  },
+  {
+   "id": "A02",
+   "slug": "what-is-the-rock",
+   "question": "What is the rock?",
+   "storyteller": "sean",
+   "audio": "answers/A02-what-is-the-rock.mp3",
+   "duration_ms": 19801,
+   "verse_refs": [
+    "Matthew 7:24"
+   ],
+   "transcript": "Jesus says it plainly. The wise man is the one who hears these words of mine and does them. The rock is not only knowing what Jesus taught, or agreeing with it. Both builders heard. The rock is putting his words into practice, so that a whole life rests on them."
+  },
+  {
+   "id": "A03",
+   "slug": "what-words-did-he-mean",
+   "question": "What words did he mean?",
+   "storyteller": "sean",
+   "audio": "answers/A03-what-words-did-he-mean.mp3",
+   "duration_ms": 18991,
+   "verse_refs": [
+    "Matthew 5:1-2",
+    "Matthew 7:12"
+   ],
+   "transcript": "He had just finished what we call the Sermon on the Mount, in Matthew chapters five to seven. It includes loving enemies, praying in secret, not worrying about tomorrow, and treating others as you want to be treated. These words of mine means all of that teaching, lived out."
+  },
+  {
+   "id": "A04",
+   "slug": "does-the-storm-come-to-everyone",
+   "question": "Does the storm come to everyone?",
+   "storyteller": "sean",
+   "audio": "answers/A04-does-the-storm-come-to-everyone.mp3",
+   "duration_ms": 19566,
+   "verse_refs": [
+    "Matthew 7:25",
+    "Matthew 7:27"
+   ],
+   "transcript": "In the story, yes. The same rain, floods, and wind beat on both houses. Jesus does not promise the wise builder clear skies. Following his words does not keep the storm away. What it changes is whether the house is still standing when the storm has passed."
+  },
+  {
+   "id": "A05",
+   "slug": "how-did-the-crowd-react",
+   "question": "How did the crowd react?",
+   "storyteller": "sean",
+   "audio": "answers/A05-how-did-the-crowd-react.mp3",
+   "duration_ms": 19722,
+   "verse_refs": [
+    "Matthew 7:28-29"
+   ],
+   "transcript": "Matthew tells us. When Jesus had finished, the multitudes were astonished at his teaching, for he taught them with authority, and not like the scribes. Other teachers leaned on earlier teachers. Jesus said, these words of mine, and asked people to build their lives on them."
+  }
+ ]
+}

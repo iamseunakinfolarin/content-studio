@@ -17,10 +17,12 @@
    "since": "2026-12-28"
   },
   "4": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-29"
   },
   "5": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-29"
   },
   "6": {
    "status": "ordered"
@@ -278,5 +280,5 @@
    "status": "ordered"
   }
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }

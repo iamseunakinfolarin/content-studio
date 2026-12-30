@@ -1,0 +1,294 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-two-builders",
+ "number": 4,
+ "title": "The Two Builders",
+ "series_title": "Stories Jesus Told",
+ "description": "Two men build two houses, one on rock and one on sand. Then the same storm comes to both. Jesus ends his teaching on the hillside with this story.",
+ "honest_line": "A dramatized retelling of Matthew 7:24-27",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Matthew 7:24-27",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 98729,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 4 · The Two Builders"
+ },
+ "end_credit": {
+  "start_ms": 96599,
+  "end_ms": 98729
+ },
+ "verses": [
+  {
+   "ref": "Matthew 7:24",
+   "translation": "WEB",
+   "quoted_text": "Everyone therefore who hears these words of mine and does them, I will liken him to a wise man who built his house on the rock.",
+   "line": 3
+  },
+  {
+   "ref": "Matthew 7:26",
+   "translation": "WEB",
+   "quoted_text": "Everyone who hears these words of mine and doesn’t do them will be like a foolish man who built his house on the sand.",
+   "line": 5
+  },
+  {
+   "ref": "Matthew 7:25",
+   "translation": "WEB",
+   "quoted_text": "The rain came down, the floods came, and the winds blew and beat on that house;",
+   "line": 8
+  },
+  {
+   "ref": "Matthew 7:25",
+   "translation": "WEB",
+   "quoted_text": "and it didn’t fall, for it was founded on the rock.",
+   "line": 9
+  },
+  {
+   "ref": "Matthew 7:27",
+   "translation": "WEB",
+   "quoted_text": "The rain came down, the floods came, and the winds blew and beat on that house;",
+   "line": 10
+  },
+  {
+   "ref": "Matthew 7:27",
+   "translation": "WEB",
+   "quoted_text": "and it fell—and its fall was great.",
+   "line": 11
+  }
+ ],
+ "questions": [
+  "why-build-on-sand",
+  "what-is-the-rock",
+  "what-words-did-he-mean",
+  "does-the-storm-come-to-everyone",
+  "how-did-the-crowd-react"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "crowd-on-the-hillside",
+   "start_ms": 0,
+   "end_ms": 5550,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "listeners-from-behind",
+   "start_ms": 5550,
+   "end_ms": 8936,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "teacher-from-behind",
+   "start_ms": 8936,
+   "end_ms": 13386,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 4,
+   "slug": "carpenters-bench",
+   "start_ms": 13386,
+   "end_ms": 17667,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 5,
+   "slug": "foundation-on-bedrock",
+   "start_ms": 17667,
+   "end_ms": 22357,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 6,
+   "slug": "wise-builder-marks-the-rock",
+   "start_ms": 22357,
+   "end_ms": 27464,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 7,
+   "slug": "setting-a-stone",
+   "start_ms": 27464,
+   "end_ms": 30374,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 8,
+   "slug": "digging-to-stone",
+   "start_ms": 30374,
+   "end_ms": 33692,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 9,
+   "slug": "trench-to-bedrock",
+   "start_ms": 33692,
+   "end_ms": 36142,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 10,
+   "slug": "bricks-on-the-sand",
+   "start_ms": 36142,
+   "end_ms": 39982,
+   "clip": "clips/09.mp4",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 11,
+   "slug": "walls-in-the-dry-riverbed",
+   "start_ms": 39982,
+   "end_ms": 42862,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 12,
+   "slug": "wall-foot-on-sand",
+   "start_ms": 42862,
+   "end_ms": 44251,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 13,
+   "slug": "sand-house-finished",
+   "start_ms": 44251,
+   "end_ms": 47421,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 14,
+   "slug": "two-houses-dry-day",
+   "start_ms": 47421,
+   "end_ms": 49769,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 15,
+   "slug": "sky-turns",
+   "start_ms": 49769,
+   "end_ms": 52963,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 16,
+   "slug": "rain-on-the-rock-house",
+   "start_ms": 52963,
+   "end_ms": 55953,
+   "clip": "clips/15.mp4",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 17,
+   "slug": "flood-at-the-rock",
+   "start_ms": 55953,
+   "end_ms": 59526,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 18,
+   "slug": "it-did-not-fall",
+   "start_ms": 59526,
+   "end_ms": 64275,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 19,
+   "slug": "rain-on-the-sand-house",
+   "start_ms": 64275,
+   "end_ms": 68605,
+   "clip": "clips/18.mp4",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 20,
+   "slug": "flood-round-the-sand-house",
+   "start_ms": 68605,
+   "end_ms": 73576,
+   "clip": "clips/19.mp4",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 21,
+   "slug": "it-fell",
+   "start_ms": 73576,
+   "end_ms": 77685,
+   "clip": "clips/20.mp4",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 22,
+   "slug": "aftermath-at-dawn",
+   "start_ms": 77685,
+   "end_ms": 80875,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 23,
+   "slug": "both-men-built",
+   "start_ms": 80875,
+   "end_ms": 82475,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 24,
+   "slug": "both-met-the-storm",
+   "start_ms": 82475,
+   "end_ms": 84591,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 25,
+   "slug": "underneath",
+   "start_ms": 84591,
+   "end_ms": 88750,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 26,
+   "slug": "the-rock-is-doing",
+   "start_ms": 88750,
+   "end_ms": 93876,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 27,
+   "slug": "house-still-standing",
+   "start_ms": 93876,
+   "end_ms": 98729,
+   "clip": "",
+   "still": "stills/22.png"
+  }
+ ]
+}

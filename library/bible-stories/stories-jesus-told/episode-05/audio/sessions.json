@@ -1,0 +1,25 @@
+{
+ "flow_id": "BUUbTzGYcmN2juY4FJRn",
+ "music": "reused production/library/stories-jesus-told/musA.mp3 and musB.mp3, nothing generated",
+ "reused_sfx": {
+  "wind.mp3": "sfx/wind.mp3",
+  "steps.mp3": "sfx/footsteps.mp3",
+  "coins.mp3": "sfx/coin-clink.mp3",
+  "water.mp3": "sfx/lake-shore-lapping.mp3"
+ },
+ "generated": {
+  "hall-echo.mp3": {
+   "session": "SGMIWeI9TWOaFN9cDnvr",
+   "seconds": 10,
+   "credits": 50,
+   "saved_as": "production/library/sfx/stone-hall-echo.mp3"
+  },
+  "door-shut.mp3": {
+   "session": "rmSfSESZpVTiCDsShBno",
+   "seconds": 4,
+   "credits": 20,
+   "saved_as": "production/library/sfx/heavy-door-shut.mp3"
+  }
+ },
+ "credits_total": 70
+}
