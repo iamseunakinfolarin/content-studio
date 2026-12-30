@@ -10,7 +10,7 @@
  "extra_rules": [
   "Sean is the storyteller for every series.",
   "Jesus is seen only from behind, at a distance, or as hands. Sean reads his words exactly.",
-  "The name of God is said as the World English Bible prints it, \"Yahweh\" in the Old Testament.",
+  "The name of God is said exactly as the app's World English Bible text prints it: \"the LORD\" in the Old Testament (checked at Genesis 2:4, Exodus 3:15 and Psalm 23:1). Never \"Yahweh\": the app refuses a quotation that differs from its text. (Corrected by Seun on 30 December 2026.)",
   "Violence (Goliath, the lions, the furnace, the sea) is shown from a distance and by its aftermath.",
   "Long passages are condensed: the narration between quotations is ours, the quotations are exact.",
   "The crucifixion is not part of this order.",
@@ -23,7 +23,8 @@
   "optimise_credits": "Produce regardless of cost per episode, and optimise credits as far as possible.",
   "production_order": "The order of the episodes list: Stories Jesus Told, The Lost Son 2, the Old Testament series, then People Who Met Jesus and The Life of Jesus.",
   "trial_first": "Produce the first 5 episodes of the list, stop, and let Seun see them before the pace of 10 a day begins. (Raised from 3 to 5 by Seun on 29 December 2026: items 4 and 5 are two more trials.)",
-  "narration_credits": "ElevenLabs has about 59,700 credits until about 26 January 2027, enough for about 15 episodes. Stop and tell Seun before it runs out; do not let an episode fail halfway.",
+  "review_batch": "After the 5 trials, produce these 10 items for Seun's review, in this order, then stop: 21, 22, 37, 45, 54, 59, 69, 74, 79, 85. Five New Testament and five Old Testament, chosen to test the hard cases. Nothing else is released. The pace of 10 a day still waits for Seun. (Ordered by Seun on 30 December 2026.)",
+  "narration_credits": "ElevenLabs had about 48,500 credits on 30 December 2026, until about 26 January 2027. The review batch of 10 is expected to use about 33,000: about 15,500 for the episodes and about 17,500 for the themes of 9 new series. Stop and tell Seun before it runs out; do not let an episode fail halfway.",
   "episode_1_free": "Episode 1 of every series is free in the app; app_fields.is_free carries this. The Lost Son 1 and The Good Samaritan 1 are already live and are not ordered here."
  },
  "episodes": [
