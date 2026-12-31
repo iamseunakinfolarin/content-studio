@@ -276,6 +276,457 @@
      }
     }
    ]
+  },
+  {
+   "label": "bible-stories_021_the-lost-son_e02_the-older-brother",
+   "subject": "bible-stories",
+   "series": "the-lost-son",
+   "episode": 2,
+   "title": "The Older Brother",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 21
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-30",
+   "higgsfield_folder": "ef281bbe-a2a4-453a-8138-8f715e2dcf4c",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_021_the-lost-son_e02_the-older-brother.zip",
+     "bytes": 60688856,
+     "sha256": "c0e53ca59b4dd45675c4776dc50ab96591e2c8427242a7a0f30871c1086a5a91",
+     "files": 13,
+     "root": "bible-stories_021_the-lost-son_e02_the-older-brother",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/5fde8cdb-3327-4cde-ac21-5fc17c5867c0.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_021_the-lost-son_e02_the-older-brother_layers.zip",
+     "bytes": 183690789,
+     "sha256": "3ad234b7c916cf33b94cafcf752c776da474b562f4ac0e6354f7ddf796a78ffb",
+     "files": 71,
+     "root": "bible-stories_021_the-lost-son_e02_the-older-brother",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/b8b6ef94-21b4-41e8-a76a-aa2362fefc89.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_022_people-who-met-jesus_e01_zacchaeus",
+   "subject": "bible-stories",
+   "series": "people-who-met-jesus",
+   "episode": 1,
+   "title": "Zacchaeus",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 22
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-30",
+   "higgsfield_folder": "3f3d7c92-9302-4c40-8397-22d4cc3ea954",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_022_people-who-met-jesus_e01_zacchaeus.zip",
+     "bytes": 59080639,
+     "sha256": "c19937c8155713053806a08b156bbfbf9d3e1975a19e58db5bb69de0699c3056",
+     "files": 13,
+     "root": "bible-stories_022_people-who-met-jesus_e01_zacchaeus",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/15b02d51-7922-4ac8-82c9-a79e133177c1.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_022_people-who-met-jesus_e01_zacchaeus_layers.zip",
+     "bytes": 198100762,
+     "sha256": "433d69662855a2a09bb7054636aa0691b1172becd705f6696cf185c1558b4521",
+     "files": 69,
+     "root": "bible-stories_022_people-who-met-jesus_e01_zacchaeus",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/28d8182f-7f5a-47c6-96e3-078272a26fa4.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_037_the-life-of-jesus_e01_no-room",
+   "subject": "bible-stories",
+   "series": "the-life-of-jesus",
+   "episode": 1,
+   "title": "No Room",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 37
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-30",
+   "higgsfield_folder": "7dd1c985-b043-4968-90be-1d9921133e09",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_037_the-life-of-jesus_e01_no-room.zip",
+     "bytes": 63136371,
+     "sha256": "1df907519b118a604dd7c28c24af2ed6a57578e6191447e18922a4a224607754",
+     "files": 14,
+     "root": "bible-stories_037_the-life-of-jesus_e01_no-room",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/84e96d05-c82d-46de-a26c-1495ed6d8f86.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_037_the-life-of-jesus_e01_no-room_layers.zip",
+     "bytes": 197252790,
+     "sha256": "67706306748d9cea6b3ee149d50f948e36022dc2a13a8a96dfcc467e33a24b46",
+     "files": 69,
+     "root": "bible-stories_037_the-life-of-jesus_e01_no-room",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/66d4d088-73ce-42c6-8b13-4f681eab5e89.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_045_the-life-of-jesus_e09_the-storm",
+   "subject": "bible-stories",
+   "series": "the-life-of-jesus",
+   "episode": 9,
+   "title": "The Storm",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 45
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-30",
+   "higgsfield_folder": "34a1bc0d-ffe9-4a18-a98c-68600415ff19",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_045_the-life-of-jesus_e09_the-storm.zip",
+     "bytes": 58098793,
+     "sha256": "7a6b02f5cc05bea5f9fe841d5de8ac5d8756ac57e772010f0f5fa76124d117f1",
+     "files": 13,
+     "root": "bible-stories_045_the-life-of-jesus_e09_the-storm",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/701e353a-4f98-4a09-8ce4-07cdc4c16371.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_045_the-life-of-jesus_e09_the-storm_layers.zip",
+     "bytes": 197596205,
+     "sha256": "650735061ebb5abd93c7e6839183658f905ce4be96363b4939b37da9c512ff63",
+     "files": 76,
+     "root": "bible-stories_045_the-life-of-jesus_e09_the-storm",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/a2481b7a-30e3-4c29-8a48-6af4312acbb8.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_054_the-life-of-jesus_e18_the-empty-tomb",
+   "subject": "bible-stories",
+   "series": "the-life-of-jesus",
+   "episode": 18,
+   "title": "The Empty Tomb",
+   "language": "en",
+   "status": "held",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 54
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-30",
+   "higgsfield_folder": "65d804fa-4679-4102-b67d-98e3b7b286e9",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_054_the-life-of-jesus_e18_the-empty-tomb.zip",
+     "bytes": 82310711,
+     "sha256": "921cbf75343125d542c0866eb461775fd21e630659f2e305b59ef0884d325da1",
+     "files": 13,
+     "root": "bible-stories_054_the-life-of-jesus_e18_the-empty-tomb",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/5929e80f-3798-4f08-8614-efbc921b59ad.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_054_the-life-of-jesus_e18_the-empty-tomb_layers.zip",
+     "bytes": 228175181,
+     "sha256": "18e7b43130f53659ed2fd67e32b4bec1262b85951793a75107067e80c5880853",
+     "files": 74,
+     "root": "bible-stories_054_the-life-of-jesus_e18_the-empty-tomb",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/a64b72c8-0d65-4abe-b02c-8724338919f4.zip"
+     }
+    }
+   ],
+   "held_reason": "One recorded answer (why-mention-the-head-cloth) seems to say 'Remember, John only says the other disciples saw' where the script says 'John only says the other disciple saw'. Needs a listen, and a re-record of that one answer if confirmed. The video itself passed."
+  },
+  {
+   "label": "bible-stories_059_beginnings_e01_in-the-beginning",
+   "subject": "bible-stories",
+   "series": "beginnings",
+   "episode": 1,
+   "title": "In the Beginning",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 59
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-30",
+   "higgsfield_folder": "bdf201ec-d710-4387-92cb-d68620277fd1",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_059_beginnings_e01_in-the-beginning.zip",
+     "bytes": 87281549,
+     "sha256": "16b667fa59e2f6fa91193fe25d2653d0d7777f50aca18e59e043e5c15a24c3ae",
+     "files": 13,
+     "root": "bible-stories_059_beginnings_e01_in-the-beginning",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/5dba2ea1-a8ea-4545-be75-9feb790d8da4.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_059_beginnings_e01_in-the-beginning_layers.zip",
+     "bytes": 206372360,
+     "sha256": "404914baa098ba59dae1c78628efca65ba3d8142a043e84210c8f49b091766fe",
+     "files": 75,
+     "root": "bible-stories_059_beginnings_e01_in-the-beginning",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/4cf19387-e95b-450f-a461-a0bb854aaf7b.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_069_moses_e02_the-burning-bush",
+   "subject": "bible-stories",
+   "series": "moses",
+   "episode": 2,
+   "title": "The Burning Bush",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 69
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-30",
+   "higgsfield_folder": "cd857ea9-b376-4e08-8749-de9280526882",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_069_moses_e02_the-burning-bush.zip",
+     "bytes": 85770195,
+     "sha256": "b185453cf037a51b1b6dd18a140a71eed7a07a77d5e29a49ec834eb6e7834baf",
+     "files": 13,
+     "root": "bible-stories_069_moses_e02_the-burning-bush",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/1c19b99e-5345-4f26-a082-bd3cd18435cb.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_069_moses_e02_the-burning-bush_layers.zip",
+     "bytes": 218533227,
+     "sha256": "b884c771a9ac1c553991787a767605b5784647039211a808e790b03521110381",
+     "files": 69,
+     "root": "bible-stories_069_moses_e02_the-burning-bush",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/eb9eb468-8d93-4c43-a8c2-950b4bdaabdf.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_074_ruth_e01_where-you-go-i-will-go",
+   "subject": "bible-stories",
+   "series": "ruth",
+   "episode": 1,
+   "title": "Where You Go, I Will Go",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 74
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-30",
+   "higgsfield_folder": "e1ec3a7b-c1c2-49d0-8e6c-e71a552a529a",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_074_ruth_e01_where-you-go-i-will-go.zip",
+     "bytes": 74929912,
+     "sha256": "ab31bd6980f07180d254e704f704af28deb0fb8eca3cf9729d58e3c8fad0cef9",
+     "files": 13,
+     "root": "bible-stories_074_ruth_e01_where-you-go-i-will-go",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/9f786f3f-2559-4b4f-9870-2658af6290af.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_074_ruth_e01_where-you-go-i-will-go_layers.zip",
+     "bytes": 203780460,
+     "sha256": "0e10aec96da021d463344f6d325b61d2307f013b51885f3bff332c81390a9ca1",
+     "files": 72,
+     "root": "bible-stories_074_ruth_e01_where-you-go-i-will-go",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/aa27cca4-441c-44f6-852d-646cf789eb8d.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_079_david_e04_five-smooth-stones",
+   "subject": "bible-stories",
+   "series": "david",
+   "episode": 4,
+   "title": "Five Smooth Stones",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 79
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "95b9cf3e-3555-4110-99bd-e0865243551b",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_079_david_e04_five-smooth-stones.zip",
+     "bytes": 78961855,
+     "sha256": "5ddd76106e9490f462aabe9e628a35d47aef731dff9e7c3b50f6b91ae4edef44",
+     "files": 13,
+     "root": "bible-stories_079_david_e04_five-smooth-stones",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/218dca15-76a4-4ab7-bb3e-fe4ec6f1eb31.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_079_david_e04_five-smooth-stones_layers.zip",
+     "bytes": 234450996,
+     "sha256": "c7b3f0f51bb760089be3bb86b29cc1144e88925b6e36fe65b0c4bfb60a496511",
+     "files": 76,
+     "root": "bible-stories_079_david_e04_five-smooth-stones",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/f00f8534-7202-40e4-9cd5-2e90102d2520.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_085_daniel_e01_the-fiery-furnace",
+   "subject": "bible-stories",
+   "series": "daniel",
+   "episode": 1,
+   "title": "The Fiery Furnace",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 85
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-30",
+   "higgsfield_folder": "c48b9786-81d6-44d3-8b0f-2521dfbf5bf1",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_085_daniel_e01_the-fiery-furnace.zip",
+     "bytes": 83558349,
+     "sha256": "c23add6511839ff39996ef2d6790128c38ab2ab804f0f9bf3344526f7e694925",
+     "files": 13,
+     "root": "bible-stories_085_daniel_e01_the-fiery-furnace",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/f08a3402-3e16-4f7e-98af-a672f6231ece.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_085_daniel_e01_the-fiery-furnace_layers.zip",
+     "bytes": 229544156,
+     "sha256": "4fc1f58eabd67a36fa569f9044361c310b70b80cb5a6b8e3504a8f59782efb4c",
+     "files": 78,
+     "root": "bible-stories_085_daniel_e01_the-fiery-furnace",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/e14ad652-4cf4-49ad-a59e-dde4cb0967db.zip"
+     }
+    }
+   ]
   }
  ]
 }

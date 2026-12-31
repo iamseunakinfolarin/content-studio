@@ -1,0 +1,22 @@
+{
+ "flow_id": "OvPIRE2AXY5SRN1PISCh",
+ "music": {
+  "musA.mp3": {
+   "session": "IUZWkKSGO0ZQ406HRKO2",
+   "seconds": 75,
+   "credits": 1125,
+   "model": "eleven_music_v2_5",
+   "saved_as": "production/library/ruth/musA.mp3",
+   "note": "the Ruth series theme, one instrumental cue; not transcribed, not listened to"
+  }
+ },
+ "reused_sfx": {
+  "wind.mp3": "sfx/wind.mp3",
+  "steps.mp3": "sfx/footsteps.mp3",
+  "barley-breeze.mp3": "sfx/wheat-field-breeze.mp3",
+  "town-murmur.mp3": "sfx/crowd-murmur.mp3",
+  "birdsong.mp3": "sfx/dawn-birdsong.mp3"
+ },
+ "generated": {},
+ "credits_total": 1125
+}

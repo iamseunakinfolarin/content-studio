@@ -1,0 +1,416 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 142989,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 5140,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Moses, raised in Pharaoh’s house",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 5140,
+   "end_ms": 9006,
+   "line": 1,
+   "speaker": "sean",
+   "text": "in Egypt, is now a shepherd far away in Midian.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9606,
+   "end_ms": 12166,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“Moses was keeping the flock of Jethro,",
+   "verse_ref": "Exodus 3:1"
+  },
+  {
+   "start_ms": 12166,
+   "end_ms": 14886,
+   "line": 2,
+   "speaker": "sean",
+   "text": "his father-in-law, the priest of Midian,",
+   "verse_ref": "Exodus 3:1"
+  },
+  {
+   "start_ms": 14886,
+   "end_ms": 16806,
+   "line": 2,
+   "speaker": "sean",
+   "text": "and he led the flock to the back of the",
+   "verse_ref": "Exodus 3:1"
+  },
+  {
+   "start_ms": 16806,
+   "end_ms": 19646,
+   "line": 2,
+   "speaker": "sean",
+   "text": "wilderness, and came to God’s mountain,",
+   "verse_ref": "Exodus 3:1"
+  },
+  {
+   "start_ms": 19646,
+   "end_ms": 20525,
+   "line": 2,
+   "speaker": "sean",
+   "text": "to Horeb.”",
+   "verse_ref": "Exodus 3:1"
+  },
+  {
+   "start_ms": 20975,
+   "end_ms": 23615,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“The LORD’s angel appeared to him in a flame",
+   "verse_ref": "Exodus 3:2"
+  },
+  {
+   "start_ms": 23615,
+   "end_ms": 26455,
+   "line": 3,
+   "speaker": "sean",
+   "text": "of fire out of the middle of a bush.",
+   "verse_ref": "Exodus 3:2"
+  },
+  {
+   "start_ms": 26455,
+   "end_ms": 30055,
+   "line": 3,
+   "speaker": "sean",
+   "text": "He looked, and behold, the bush burned with",
+   "verse_ref": "Exodus 3:2"
+  },
+  {
+   "start_ms": 30055,
+   "end_ms": 32626,
+   "line": 3,
+   "speaker": "sean",
+   "text": "fire, and the bush was not consumed.”",
+   "verse_ref": "Exodus 3:2"
+  },
+  {
+   "start_ms": 33226,
+   "end_ms": 36346,
+   "line": 4,
+   "speaker": "moses",
+   "text": "“I will go now, and see this great sight,",
+   "verse_ref": "Exodus 3:3"
+  },
+  {
+   "start_ms": 36346,
+   "end_ms": 38059,
+   "line": 4,
+   "speaker": "moses",
+   "text": "why the bush is not burned.”",
+   "verse_ref": "Exodus 3:3"
+  },
+  {
+   "start_ms": 38759,
+   "end_ms": 41079,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“God called to him out of the middle of the",
+   "verse_ref": "Exodus 3:4"
+  },
+  {
+   "start_ms": 41079,
+   "end_ms": 42599,
+   "line": 5,
+   "speaker": "sean",
+   "text": "bush, and said,”",
+   "verse_ref": "Exodus 3:4"
+  },
+  {
+   "start_ms": 42599,
+   "end_ms": 44950,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“Moses! Moses!”",
+   "verse_ref": "Exodus 3:4"
+  },
+  {
+   "start_ms": 45450,
+   "end_ms": 46521,
+   "line": 6,
+   "speaker": "moses",
+   "text": "“Here I am.”",
+   "verse_ref": "Exodus 3:4"
+  },
+  {
+   "start_ms": 47221,
+   "end_ms": 48101,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“He said,”",
+   "verse_ref": "Exodus 3:5"
+  },
+  {
+   "start_ms": 48101,
+   "end_ms": 51141,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“Don’t come close. Take off your sandals,",
+   "verse_ref": "Exodus 3:5"
+  },
+  {
+   "start_ms": 51141,
+   "end_ms": 54457,
+   "line": 7,
+   "speaker": "sean",
+   "text": "for the place you are standing on is holy ground.”",
+   "verse_ref": "Exodus 3:5"
+  },
+  {
+   "start_ms": 55157,
+   "end_ms": 58197,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“I am the God of your father, the God of",
+   "verse_ref": "Exodus 3:6"
+  },
+  {
+   "start_ms": 58197,
+   "end_ms": 63077,
+   "line": 8,
+   "speaker": "sean",
+   "text": "Abraham, the God of Isaac, and the God of Jacob.”",
+   "verse_ref": "Exodus 3:6"
+  },
+  {
+   "start_ms": 63077,
+   "end_ms": 66197,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“Moses hid his face because he was afraid to",
+   "verse_ref": "Exodus 3:6"
+  },
+  {
+   "start_ms": 66197,
+   "end_ms": 67121,
+   "line": 8,
+   "speaker": "sean",
+   "text": "look at God.”",
+   "verse_ref": "Exodus 3:6"
+  },
+  {
+   "start_ms": 67921,
+   "end_ms": 69361,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“The LORD said,”",
+   "verse_ref": "Exodus 3:7"
+  },
+  {
+   "start_ms": 69361,
+   "end_ms": 72201,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“I have surely seen the affliction of my",
+   "verse_ref": "Exodus 3:7"
+  },
+  {
+   "start_ms": 72201,
+   "end_ms": 75810,
+   "line": 9,
+   "speaker": "sean",
+   "text": "people who are in Egypt, and have heard their cry”",
+   "verse_ref": "Exodus 3:7"
+  },
+  {
+   "start_ms": 76410,
+   "end_ms": 79050,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“Come now therefore, and I will send you to",
+   "verse_ref": "Exodus 3:10"
+  },
+  {
+   "start_ms": 79050,
+   "end_ms": 81850,
+   "line": 10,
+   "speaker": "sean",
+   "text": "Pharaoh, that you may bring my people,",
+   "verse_ref": "Exodus 3:10"
+  },
+  {
+   "start_ms": 81850,
+   "end_ms": 84534,
+   "line": 10,
+   "speaker": "sean",
+   "text": "the children of Israel, out of Egypt.”",
+   "verse_ref": "Exodus 3:10"
+  },
+  {
+   "start_ms": 85334,
+   "end_ms": 88254,
+   "line": 11,
+   "speaker": "moses",
+   "text": "“Who am I, that I should go to Pharaoh,",
+   "verse_ref": "Exodus 3:11"
+  },
+  {
+   "start_ms": 88254,
+   "end_ms": 90374,
+   "line": 11,
+   "speaker": "moses",
+   "text": "and that I should bring the children of Israel",
+   "verse_ref": "Exodus 3:11"
+  },
+  {
+   "start_ms": 90374,
+   "end_ms": 91290,
+   "line": 11,
+   "speaker": "moses",
+   "text": "out of Egypt?”",
+   "verse_ref": "Exodus 3:11"
+  },
+  {
+   "start_ms": 91990,
+   "end_ms": 92870,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“He said,”",
+   "verse_ref": "Exodus 3:12"
+  },
+  {
+   "start_ms": 92870,
+   "end_ms": 94950,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“Certainly I will be with you.”",
+   "verse_ref": "Exodus 3:12"
+  },
+  {
+   "start_ms": 94950,
+   "end_ms": 97867,
+   "line": 12,
+   "speaker": "sean",
+   "text": "The answer was not about Moses at all.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 98567,
+   "end_ms": 101447,
+   "line": 13,
+   "speaker": "sean",
+   "text": "Then Moses asked one more thing.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 101447,
+   "end_ms": 103557,
+   "line": 13,
+   "speaker": "sean",
+   "text": "When the people ask who sent him,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 103857,
+   "end_ms": 106626,
+   "line": 14,
+   "speaker": "moses",
+   "text": "“‘What is his name?’ what should I tell them?”",
+   "verse_ref": "Exodus 3:13"
+  },
+  {
+   "start_ms": 107426,
+   "end_ms": 109186,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“God said to Moses,”",
+   "verse_ref": "Exodus 3:14"
+  },
+  {
+   "start_ms": 109186,
+   "end_ms": 111666,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“I AM WHO I AM,”",
+   "verse_ref": "Exodus 3:14"
+  },
+  {
+   "start_ms": 111666,
+   "end_ms": 112866,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“and he said,”",
+   "verse_ref": "Exodus 3:14"
+  },
+  {
+   "start_ms": 112866,
+   "end_ms": 115906,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“You shall tell the children of Israel this:",
+   "verse_ref": "Exodus 3:14"
+  },
+  {
+   "start_ms": 115906,
+   "end_ms": 118266,
+   "line": 15,
+   "speaker": "sean",
+   "text": "‘I AM has sent me to you.’”",
+   "verse_ref": "Exodus 3:14"
+  },
+  {
+   "start_ms": 119066,
+   "end_ms": 121906,
+   "line": 16,
+   "speaker": "sean",
+   "text": "“‘The LORD, the God of your fathers,",
+   "verse_ref": "Exodus 3:15"
+  },
+  {
+   "start_ms": 121906,
+   "end_ms": 124866,
+   "line": 16,
+   "speaker": "sean",
+   "text": "the God of Abraham, the God of Isaac,",
+   "verse_ref": "Exodus 3:15"
+  },
+  {
+   "start_ms": 124866,
+   "end_ms": 128186,
+   "line": 16,
+   "speaker": "sean",
+   "text": "and the God of Jacob, has sent me to you.’",
+   "verse_ref": "Exodus 3:15"
+  },
+  {
+   "start_ms": 128186,
+   "end_ms": 130377,
+   "line": 16,
+   "speaker": "sean",
+   "text": "This is my name forever”",
+   "verse_ref": "Exodus 3:15"
+  },
+  {
+   "start_ms": 131277,
+   "end_ms": 134797,
+   "line": 17,
+   "speaker": "sean",
+   "text": "A shepherd, a bush that would not burn up,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 134797,
+   "end_ms": 137886,
+   "line": 17,
+   "speaker": "sean",
+   "text": "and a God who had heard his people cry.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 138336,
+   "end_ms": 140609,
+   "line": 18,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

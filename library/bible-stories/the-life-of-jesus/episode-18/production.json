@@ -1,0 +1,751 @@
+{
+ "subject": "bible-stories",
+ "series": "the-life-of-jesus",
+ "series_title": "The Life of Jesus",
+ "slug": "the-empty-tomb",
+ "number": 18,
+ "title": "The Empty Tomb",
+ "description": "Before sunrise, Mary Magdalene finds the stone moved and the tomb empty. Two disciples run to see. Then, in the garden, someone says her name.",
+ "honest_line": "A dramatized retelling of John 20:1-18",
+ "bible_ref": "John 20:1-18",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "28",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "mary": "5PRck20KwgjnuRwGS7v0"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Jesus had died, and been laid in a tomb cut into rock. Now it is the third day."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Now on the first day of the week, Mary Magdalene went early, while it was still dark, to the tomb, and saw that the stone had been taken away from the tomb.",
+     "ref": "John 20:1"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "She ran to Simon Peter and the other disciple, the one Jesus loved."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "They have taken away the Lord out of the tomb, and we don’t know where they have laid him!",
+     "ref": "John 20:2"
+    }
+   ],
+   "speaker": "mary",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "They both ran together. The other disciple outran Peter and came to the tomb first.",
+     "ref": "John 20:4"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Peter went straight in."
+    },
+    {
+     "text": "He saw the linen cloths lying, and the cloth that had been on his head, not lying with the linen cloths, but rolled up in a place by itself.",
+     "ref": "John 20:6-7"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "So then the other disciple who came first to the tomb also entered in, and he saw and believed.",
+     "ref": "John 20:8"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Mary stayed outside, weeping. As she wept,"
+    },
+    {
+     "text": "she stooped and looked into the tomb, and she saw two angels in white sitting, one at the head and one at the feet, where the body of Jesus had lain.",
+     "ref": "John 20:11-12"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "They asked her,"
+    },
+    {
+     "text": "Woman, why are you weeping?",
+     "ref": "John 20:13"
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Because they have taken away my Lord, and I don’t know where they have laid him.",
+     "ref": "John 20:13"
+    }
+   ],
+   "speaker": "mary",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "When she had said this, she turned around and saw Jesus standing, and didn’t know that it was Jesus.",
+     "ref": "John 20:14"
+    },
+    {
+     "text": "He said to her,"
+    },
+    {
+     "text": "Woman, why are you weeping? Who are you looking for?",
+     "ref": "John 20:15"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "She thought he was the gardener."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "Sir, if you have carried him away, tell me where you have laid him, and I will take him away.",
+     "ref": "John 20:15"
+    }
+   ],
+   "speaker": "mary",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus said to her,"
+    },
+    {
+     "text": "Mary.",
+     "ref": "John 20:16"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "Rabboni!",
+     "ref": "John 20:16"
+    }
+   ],
+   "speaker": "mary",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "It means Teacher. She knew him."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus said to her,"
+    },
+    {
+     "text": "Don’t hold me, for I haven’t yet ascended to my Father; but go to my brothers and tell them, ‘I am ascending to my Father and your Father, to my God and your God.’",
+     "ref": "John 20:17"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Mary Magdalene came and told the disciples that she had seen the Lord, and that he had said these things to her.",
+     "ref": "John 20:18"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "01",
+   "end": [
+    "word",
+    1,
+    6,
+    -0.1
+   ],
+   "still": "01",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "02",
+   "slug": "02",
+   "end": [
+    "line",
+    1,
+    8.5
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "03",
+   "end": [
+    "word",
+    2,
+    20,
+    -0.1
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "04",
+   "end": [
+    "line",
+    3,
+    -0.25
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "05",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ]
+  },
+  {
+   "id": "06",
+   "slug": "06",
+   "end": [
+    "line",
+    5,
+    -0.3
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "07",
+   "slug": "07",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "09",
+   "end": [
+    "word",
+    6,
+    4,
+    -0.1
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "10",
+   "end": [
+    "word",
+    6,
+    19,
+    -0.1
+   ],
+   "still": "10",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "11",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "08",
+   "slug": "08",
+   "end": [
+    "word",
+    7,
+    14,
+    -0.1
+   ],
+   "still": "08",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "12",
+   "end": [
+    "line",
+    8,
+    -0.35
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "13",
+   "end": [
+    "word",
+    8,
+    4,
+    -0.2
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "15",
+   "end": [
+    "word",
+    8,
+    14,
+    -0.1
+   ]
+  },
+  {
+   "id": "16",
+   "slug": "16",
+   "end": [
+    "word",
+    8,
+    31,
+    -0.3
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "17",
+   "slug": "17",
+   "end": [
+    "line",
+    10,
+    -0.25
+   ],
+   "still": "17",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "14",
+   "slug": "14",
+   "end": [
+    "line",
+    11,
+    -0.3
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "18",
+   "end": [
+    "word",
+    11,
+    19,
+    -0.3
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.08
+  },
+  {
+   "id": "19",
+   "slug": "19",
+   "end": [
+    "line",
+    12,
+    -0.25
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "20",
+   "slug": "20",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "21",
+   "slug": "21",
+   "end": [
+    "line",
+    14,
+    -0.45
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "22",
+   "end": [
+    "line",
+    15,
+    -0.3
+   ]
+  },
+  {
+   "id": "23",
+   "slug": "23",
+   "end": [
+    "line",
+    17,
+    -0.3
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "24",
+   "slug": "24",
+   "end": [
+    "word",
+    17,
+    15,
+    -0.15
+   ],
+   "still": "24",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "25",
+   "slug": "25",
+   "end": [
+    "word",
+    17,
+    32,
+    -0.1
+   ],
+   "still": "25",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "26",
+   "slug": "26",
+   "end": [
+    "word",
+    18,
+    5,
+    0.1
+   ]
+  },
+  {
+   "id": "27",
+   "slug": "27",
+   "end": [
+    "line",
+    19,
+    -0.35
+   ],
+   "still": "27",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "28",
+   "slug": "28",
+   "end": [
+    "end"
+   ],
+   "still": "28",
+   "push": "out",
+   "zoom": 0.06
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    0
+   ],
+   "level": -41,
+   "fade_in": 1.2,
+   "fade_out": 5
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    9,
+    -2.5
+   ],
+   "to": [
+    "end"
+   ],
+   "align": "tail",
+   "level": -40,
+   "fade_in": 2.5,
+   "fade_out": 2.5
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "01"
+   ],
+   "to": [
+    "shotend",
+    "03"
+   ],
+   "level": -44,
+   "fade": 2.0
+  },
+  {
+   "file": "audio/birdsong.mp3",
+   "from": [
+    "shot",
+    "04"
+   ],
+   "to": [
+    "shotend",
+    "07"
+   ],
+   "level": -45,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "05"
+   ],
+   "to": [
+    "shotend",
+    "05"
+   ],
+   "level": -41,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "07"
+   ],
+   "to": [
+    "shotend",
+    "07"
+   ],
+   "level": -41,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/stone-hall.mp3",
+   "from": [
+    "shot",
+    "09"
+   ],
+   "to": [
+    "shotend",
+    "12"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/birdsong.mp3",
+   "from": [
+    "shot",
+    "13"
+   ],
+   "to": [
+    "shotend",
+    "15"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/stone-hall.mp3",
+   "from": [
+    "shot",
+    "16"
+   ],
+   "to": [
+    "shotend",
+    "17"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/birdsong.mp3",
+   "from": [
+    "shot",
+    "14"
+   ],
+   "to": [
+    "shotend",
+    "26"
+   ],
+   "level": -45,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/leaves.mp3",
+   "from": [
+    "shot",
+    "22"
+   ],
+   "to": [
+    "shotend",
+    "22"
+   ],
+   "level": -42,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "26"
+   ],
+   "to": [
+    "shotend",
+    "26"
+   ],
+   "level": -41,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/birdsong.mp3",
+   "from": [
+    "shot",
+    "28"
+   ],
+   "to": [
+    "shotend",
+    "28"
+   ],
+   "level": -44,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "who-was-mary-magdalene",
+   "question": "Who was Mary Magdalene?",
+   "verse_refs": [
+    "Luke 8:2-3",
+    "John 19:25"
+   ],
+   "text": "She was a follower of Jesus, called Magdalene, most likely after Magdala, a town by the Sea of Galilee. Luke says seven demons had gone out of her, and that she and other women supported Jesus from their own means. John places her near the cross. Nothing in the Bible calls her a prostitute; that idea came later."
+  },
+  {
+   "slug": "who-was-the-other-disciple",
+   "question": "Who was the other disciple?",
+   "verse_refs": [
+    "John 20:2",
+    "John 21:24"
+   ],
+   "text": "John’s Gospel never gives his name. It calls him the disciple whom Jesus loved. From early times, most readers have taken him to be John, the son of Zebedee. The book itself says that this is the disciple who testifies about these things, and wrote these things. So he is telling us what he saw."
+  },
+  {
+   "slug": "why-mention-the-head-cloth",
+   "question": "Why does it mention the cloth rolled up by itself?",
+   "verse_refs": [
+    "John 20:6-8"
+   ],
+   "text": "John does not explain it, so we should be careful. He records that the linen cloths were lying there, and the head cloth was rolled up in a place by itself. Many readers notice that someone stealing a body would hardly unwrap it and leave the cloths in order. John only says the other disciple saw and believed."
+  },
+  {
+   "slug": "why-did-mary-not-know-him",
+   "question": "Why didn’t Mary know it was Jesus?",
+   "verse_refs": [
+    "John 20:14-16",
+    "Luke 24:15-16"
+   ],
+   "text": "John does not say why. It was early, she had been weeping, and she was not expecting to see him alive. She supposed he was the gardener. Luke tells of two others, on the road to Emmaus, who did not know the risen Jesus at first either. Mary knew him when he said her name."
+  },
+  {
+   "slug": "why-dont-hold-me",
+   "question": "Why did Jesus say, don’t hold me?",
+   "verse_refs": [
+    "John 20:17-18"
+   ],
+   "text": "He gives his reason: he had not yet ascended to his Father. Many understand him to mean that Mary should not cling to him as though he were staying as before. Instead he gives her something to do. Go to my brothers and tell them. And she went, and told the disciples she had seen the Lord."
+  }
+ ]
+}

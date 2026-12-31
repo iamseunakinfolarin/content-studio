@@ -1,0 +1,16 @@
+{
+ "method": "one free transcribe-back with eleven_scribe_v1 on the same flow, all 22 speech nodes connected in a single call, as the brief allows once",
+ "flow_id": "8xsHb07siE1jMVvhrzjA",
+ "transcription_session": "N93Pz46VLOWM8N3zfqdC",
+ "credits": 0,
+ "independent": false,
+ "all_match": null,
+ "result": "The call returned one transcript only, for the last connected node (A05-how-was-david-so-sure). Its text was identical to the recording prompt, character for character, including the curly apostrophe, and its word timings were identical to the timings the speech generation itself reported.",
+ "finding": "This is NOT an independent check. The transcript looks like the stored prompt text and timings handed back, not the result of listening to the audio. The other 21 recordings got no transcript at all. No paid transcription was bought. Nothing has been listened to. The parent will check the recordings another way.",
+ "what_was_checked_instead": "Each of the 22 generations reported status completed; each downloaded file is a valid mp3 whose length matches the reported duration; the number of word timings equals the number of script words for every line.",
+ "known_differences_between_script_and_recording_prompt": [
+  "The script prints LORD in capitals (lines 9, 10, 16) as the World English Bible does; the text sent to the voice said Lord so that it is read as a word and not spelled out.",
+  "Line 10: the second sentence was sent starting with a capital The.",
+  "Line 16 was sent with a closing full stop."
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "slug": "the-life-of-jesus",
+ "title": "The Life of Jesus",
+ "description": "From a feeding trough in Bethlehem to an empty tomb: the life of Jesus, told from the four Gospels.",
+ "bible_ref": "Luke 2:1-7",
+ "storyteller": "sean",
+ "episodes_planned": [
+  "no-room",
+  "the-storm",
+  "the-empty-tomb"
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 139856,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4580,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Two armies faced each other",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4580,
+   "end_ms": 8420,
+   "line": 1,
+   "speaker": "sean",
+   "text": "across a valley. For forty days a giant named",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 8420,
+   "end_ms": 11671,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Goliath had called for one man to fight him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 12271,
+   "end_ms": 16111,
+   "line": 2,
+   "speaker": "sean",
+   "text": "No one went. Then David, a shepherd boy who",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 16111,
+   "end_ms": 18311,
+   "line": 2,
+   "speaker": "sean",
+   "text": "had come with food for his brothers,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 18311,
+   "end_ms": 19585,
+   "line": 2,
+   "speaker": "sean",
+   "text": "said that he would go.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 20035,
+   "end_ms": 22835,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“Saul dressed David with his clothing.",
+   "verse_ref": "1 Samuel 17:38"
+  },
+  {
+   "start_ms": 22835,
+   "end_ms": 25515,
+   "line": 3,
+   "speaker": "sean",
+   "text": "He put a helmet of bronze on his head,",
+   "verse_ref": "1 Samuel 17:38"
+  },
+  {
+   "start_ms": 25515,
+   "end_ms": 28275,
+   "line": 3,
+   "speaker": "sean",
+   "text": "and he clad him with a coat of mail.”",
+   "verse_ref": "1 Samuel 17:38"
+  },
+  {
+   "start_ms": 28275,
+   "end_ms": 30066,
+   "line": 3,
+   "speaker": "sean",
+   "text": "David tried to walk in it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 30566,
+   "end_ms": 33727,
+   "line": 4,
+   "speaker": "david",
+   "text": "“I can’t go with these, for I have not tested them.”",
+   "verse_ref": "1 Samuel 17:39"
+  },
+  {
+   "start_ms": 34327,
+   "end_ms": 36487,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“Then David took them off.”",
+   "verse_ref": "1 Samuel 17:39"
+  },
+  {
+   "start_ms": 36487,
+   "end_ms": 38527,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“He took his staff in his hand,",
+   "verse_ref": "1 Samuel 17:40"
+  },
+  {
+   "start_ms": 38527,
+   "end_ms": 41847,
+   "line": 5,
+   "speaker": "sean",
+   "text": "and chose for himself five smooth stones out",
+   "verse_ref": "1 Samuel 17:40"
+  },
+  {
+   "start_ms": 41847,
+   "end_ms": 44407,
+   "line": 5,
+   "speaker": "sean",
+   "text": "of the brook, and put them in the pouch of his",
+   "verse_ref": "1 Samuel 17:40"
+  },
+  {
+   "start_ms": 44407,
+   "end_ms": 46487,
+   "line": 5,
+   "speaker": "sean",
+   "text": "shepherd’s bag which he had.",
+   "verse_ref": "1 Samuel 17:40"
+  },
+  {
+   "start_ms": 46487,
+   "end_ms": 49500,
+   "line": 5,
+   "speaker": "sean",
+   "text": "His sling was in his hand; and he came near to",
+   "verse_ref": "1 Samuel 17:40"
+  },
+  {
+   "start_ms": 49500,
+   "end_ms": 50444,
+   "line": 5,
+   "speaker": "sean",
+   "text": "the Philistine.”",
+   "verse_ref": "1 Samuel 17:40"
+  },
+  {
+   "start_ms": 50894,
+   "end_ms": 54054,
+   "line": 6,
+   "speaker": "sean",
+   "text": "The giant came on, with a man carrying his",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 54054,
+   "end_ms": 55614,
+   "line": 6,
+   "speaker": "sean",
+   "text": "shield before him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 55614,
+   "end_ms": 57694,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“When the Philistine looked around and saw",
+   "verse_ref": "1 Samuel 17:42"
+  },
+  {
+   "start_ms": 57694,
+   "end_ms": 61657,
+   "line": 6,
+   "speaker": "sean",
+   "text": "David, he disdained him; for he was but a youth,”",
+   "verse_ref": "1 Samuel 17:42"
+  },
+  {
+   "start_ms": 62157,
+   "end_ms": 65553,
+   "line": 7,
+   "speaker": "goliath",
+   "text": "“Am I a dog, that you come to me with sticks?”",
+   "verse_ref": "1 Samuel 17:43"
+  },
+  {
+   "start_ms": 66253,
+   "end_ms": 67820,
+   "line": 8,
+   "speaker": "sean",
+   "text": "David answered him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 68220,
+   "end_ms": 71140,
+   "line": 9,
+   "speaker": "david",
+   "text": "“You come to me with a sword, with a spear,",
+   "verse_ref": "1 Samuel 17:45"
+  },
+  {
+   "start_ms": 71140,
+   "end_ms": 74300,
+   "line": 9,
+   "speaker": "david",
+   "text": "and with a javelin; but I come to you in the",
+   "verse_ref": "1 Samuel 17:45"
+  },
+  {
+   "start_ms": 74300,
+   "end_ms": 77180,
+   "line": 9,
+   "speaker": "david",
+   "text": "name of the LORD of Armies, the God of the",
+   "verse_ref": "1 Samuel 17:45"
+  },
+  {
+   "start_ms": 77180,
+   "end_ms": 80027,
+   "line": 9,
+   "speaker": "david",
+   "text": "armies of Israel, whom you have defied.”",
+   "verse_ref": "1 Samuel 17:45"
+  },
+  {
+   "start_ms": 80527,
+   "end_ms": 84447,
+   "line": 10,
+   "speaker": "david",
+   "text": "“Today, the LORD will deliver you into my hand.”",
+   "verse_ref": "1 Samuel 17:46"
+  },
+  {
+   "start_ms": 84447,
+   "end_ms": 87327,
+   "line": 10,
+   "speaker": "david",
+   "text": "“the LORD doesn’t save with sword and spear;",
+   "verse_ref": "1 Samuel 17:47"
+  },
+  {
+   "start_ms": 87327,
+   "end_ms": 90287,
+   "line": 10,
+   "speaker": "david",
+   "text": "for the battle is the LORD’s, and he will give",
+   "verse_ref": "1 Samuel 17:47"
+  },
+  {
+   "start_ms": 90287,
+   "end_ms": 91603,
+   "line": 10,
+   "speaker": "david",
+   "text": "you into our hand.”",
+   "verse_ref": "1 Samuel 17:47"
+  },
+  {
+   "start_ms": 92403,
+   "end_ms": 94643,
+   "line": 11,
+   "speaker": "sean",
+   "text": "The giant came closer. And",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 94643,
+   "end_ms": 97563,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“David hurried and ran toward the army to meet",
+   "verse_ref": "1 Samuel 17:48"
+  },
+  {
+   "start_ms": 97563,
+   "end_ms": 98594,
+   "line": 11,
+   "speaker": "sean",
+   "text": "the Philistine.”",
+   "verse_ref": "1 Samuel 17:48"
+  },
+  {
+   "start_ms": 99044,
+   "end_ms": 101204,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“David put his hand in his bag,",
+   "verse_ref": "1 Samuel 17:49"
+  },
+  {
+   "start_ms": 101204,
+   "end_ms": 104084,
+   "line": 12,
+   "speaker": "sean",
+   "text": "took a stone and slung it, and struck the",
+   "verse_ref": "1 Samuel 17:49"
+  },
+  {
+   "start_ms": 104084,
+   "end_ms": 105888,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Philistine in his forehead.”",
+   "verse_ref": "1 Samuel 17:49"
+  },
+  {
+   "start_ms": 106788,
+   "end_ms": 108708,
+   "line": 13,
+   "speaker": "sean",
+   "text": "One stone. And",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 108708,
+   "end_ms": 110916,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“he fell on his face to the earth.”",
+   "verse_ref": "1 Samuel 17:49"
+  },
+  {
+   "start_ms": 111916,
+   "end_ms": 114676,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“So David prevailed over the Philistine with a",
+   "verse_ref": "1 Samuel 17:50"
+  },
+  {
+   "start_ms": 114676,
+   "end_ms": 117516,
+   "line": 14,
+   "speaker": "sean",
+   "text": "sling and with a stone, and struck the",
+   "verse_ref": "1 Samuel 17:50"
+  },
+  {
+   "start_ms": 117516,
+   "end_ms": 120596,
+   "line": 14,
+   "speaker": "sean",
+   "text": "Philistine and killed him; but there was no",
+   "verse_ref": "1 Samuel 17:50"
+  },
+  {
+   "start_ms": 120596,
+   "end_ms": 122025,
+   "line": 14,
+   "speaker": "sean",
+   "text": "sword in David’s hand.”",
+   "verse_ref": "1 Samuel 17:50"
+  },
+  {
+   "start_ms": 122825,
+   "end_ms": 125105,
+   "line": 15,
+   "speaker": "sean",
+   "text": "He had put down the king’s armour,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 125105,
+   "end_ms": 126796,
+   "line": 15,
+   "speaker": "sean",
+   "text": "and gone with what he knew.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 127246,
+   "end_ms": 130046,
+   "line": 16,
+   "speaker": "sean",
+   "text": "And he had said whose fight it was before he",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 130046,
+   "end_ms": 132166,
+   "line": 16,
+   "speaker": "sean",
+   "text": "ever reached for a stone:",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 132166,
+   "end_ms": 134325,
+   "line": 16,
+   "speaker": "sean",
+   "text": "“the battle is the LORD’s”",
+   "verse_ref": "1 Samuel 17:47"
+  },
+  {
+   "start_ms": 135125,
+   "end_ms": 137476,
+   "line": 17,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

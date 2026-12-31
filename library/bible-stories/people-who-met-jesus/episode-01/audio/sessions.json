@@ -1,0 +1,28 @@
+{
+ "flow_id": "tIXkxrqH2RtLr91GI7A1",
+ "music": {
+  "musA.mp3": {
+   "session": "lH2ELPxOpIek06QRqgGp",
+   "model": "eleven_music_v2_5",
+   "seconds": 75,
+   "credits": 1125,
+   "saved_as": "production/library/people-who-met-jesus/musA.mp3",
+   "note": "new series theme for people-who-met-jesus, one 75 second cue"
+  }
+ },
+ "reused_sfx": {
+  "murmur.mp3": "sfx/crowd-murmur.mp3",
+  "steps.mp3": "sfx/footsteps.mp3",
+  "breeze.mp3": "sfx/wheat-field-breeze.mp3",
+  "night.mp3": "sfx/night.mp3",
+  "room.mp3": "sfx/stone-hall-echo.mp3"
+ },
+ "generated": {
+  "leaves.mp3": {
+   "session": "jsx1AKYTJwLh9gFc6acd",
+   "seconds": 6,
+   "credits": 30,
+   "saved_as": "production/library/sfx/tree-leaves-rustle.mp3"
+  }
+ }
+}

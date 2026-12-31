@@ -1,0 +1,372 @@
+{
+ "version": 1,
+ "series": "daniel",
+ "slug": "the-fiery-furnace",
+ "number": 1,
+ "title": "The Fiery Furnace",
+ "series_title": "Daniel",
+ "description": "A king sets up a golden image and commands everyone to bow. Three young men from Judah refuse, and are thrown into the fire. Then the king sees a fourth.",
+ "honest_line": "A dramatized retelling of Daniel 3:1-30",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Daniel 3:1-30",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": true,
+ "duration_ms": 157369,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Daniel",
+  "subtitle": "Episode 1 · The Fiery Furnace"
+ },
+ "end_credit": {
+  "start_ms": 155239,
+  "end_ms": 157369
+ },
+ "verses": [
+  {
+   "ref": "Daniel 3:1",
+   "translation": "WEB",
+   "quoted_text": "Nebuchadnezzar the king made an image of gold, whose height was sixty cubits and its width six cubits.",
+   "line": 2
+  },
+  {
+   "ref": "Daniel 3:6",
+   "translation": "WEB",
+   "quoted_text": "Whoever doesn’t fall down and worship shall be cast into the middle of a burning fiery furnace the same hour.",
+   "line": 3
+  },
+  {
+   "ref": "Daniel 3:15",
+   "translation": "WEB",
+   "quoted_text": "Who is that god who will deliver you out of my hands?",
+   "line": 6
+  },
+  {
+   "ref": "Daniel 3:16-18",
+   "translation": "WEB",
+   "quoted_text": "Nebuchadnezzar, we have no need to answer you in this matter. If it happens, our God whom we serve is able to deliver us from the burning fiery furnace; and he will deliver us out of your hand, O king. But if not, let it be known to you, O king, that we will not serve your gods or worship the golden image which you have set up.",
+   "line": 7
+  },
+  {
+   "ref": "Daniel 3:21",
+   "translation": "WEB",
+   "quoted_text": "Then these men were bound in their pants, their tunics, and their mantles, and their other clothes, and were cast into the middle of the burning fiery furnace.",
+   "line": 9
+  },
+  {
+   "ref": "Daniel 3:24",
+   "translation": "WEB",
+   "quoted_text": "Then Nebuchadnezzar the king was astonished and rose up in haste.",
+   "line": 10
+  },
+  {
+   "ref": "Daniel 3:24",
+   "translation": "WEB",
+   "quoted_text": "Didn’t we cast three men bound into the middle of the fire?",
+   "line": 11
+  },
+  {
+   "ref": "Daniel 3:25",
+   "translation": "WEB",
+   "quoted_text": "Look, I see four men loose, walking in the middle of the fire, and they are unharmed. The appearance of the fourth is like a son of the gods.",
+   "line": 11
+  },
+  {
+   "ref": "Daniel 3:26",
+   "translation": "WEB",
+   "quoted_text": "Then Shadrach, Meshach, and Abednego came out of the middle of the fire.",
+   "line": 12
+  },
+  {
+   "ref": "Daniel 3:27",
+   "translation": "WEB",
+   "quoted_text": "The hair of their head wasn’t singed. Their pants weren’t changed. The smell of fire wasn’t even on them.",
+   "line": 13
+  },
+  {
+   "ref": "Daniel 3:28",
+   "translation": "WEB",
+   "quoted_text": "Blessed be the God of Shadrach, Meshach, and Abednego, who has sent his angel and delivered his servants who trusted in him",
+   "line": 14
+  }
+ ],
+ "questions": [
+  "who-were-the-three",
+  "where-was-daniel",
+  "who-was-the-fourth",
+  "what-does-but-if-not-mean",
+  "did-the-king-believe"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "babylon-at-dawn",
+   "start_ms": 0,
+   "end_ms": 5230,
+   "clip": "",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "three-from-judah",
+   "start_ms": 5230,
+   "end_ms": 8622,
+   "clip": "clips/02.mp4",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "the-image-of-gold",
+   "start_ms": 8622,
+   "end_ms": 16512,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "ninety-feet-of-gold",
+   "start_ms": 16512,
+   "end_ms": 19103,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "the-music-sounds",
+   "start_ms": 19103,
+   "end_ms": 24033,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "the-furnace-far-off",
+   "start_ms": 24033,
+   "end_ms": 31753,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "the-crowd-falls-down",
+   "start_ms": 31753,
+   "end_ms": 36203,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "three-did-not",
+   "start_ms": 36203,
+   "end_ms": 41104,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "they-were-reported",
+   "start_ms": 41104,
+   "end_ms": 45334,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "brought-to-the-king",
+   "start_ms": 45334,
+   "end_ms": 47974,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "bow-or-burn",
+   "start_ms": 47974,
+   "end_ms": 51108,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 12,
+   "slug": "who-is-that-god",
+   "start_ms": 51108,
+   "end_ms": 55596,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 13,
+   "slug": "no-need-to-answer",
+   "start_ms": 55596,
+   "end_ms": 59826,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 14,
+   "slug": "our-god-is-able",
+   "start_ms": 59826,
+   "end_ms": 69146,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "but-if-not",
+   "start_ms": 69146,
+   "end_ms": 72226,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 16,
+   "slug": "the-golden-image",
+   "start_ms": 72226,
+   "end_ms": 77576,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "the-king-orders",
+   "start_ms": 77576,
+   "end_ms": 82886,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "seven-times-hotter",
+   "start_ms": 82886,
+   "end_ms": 86015,
+   "clip": "clips/18.mp4",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 19,
+   "slug": "bound-in-their-clothes",
+   "start_ms": 86015,
+   "end_ms": 92225,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 20,
+   "slug": "cast-into-the-furnace",
+   "start_ms": 92225,
+   "end_ms": 97103,
+   "clip": "clips/20.mp4",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 21,
+   "slug": "the-king-watches",
+   "start_ms": 97103,
+   "end_ms": 100493,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 22,
+   "slug": "rose-up-in-haste",
+   "start_ms": 100493,
+   "end_ms": 106566,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 23,
+   "slug": "four-men-loose",
+   "start_ms": 106566,
+   "end_ms": 112286,
+   "clip": "clips/23.mp4",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 24,
+   "slug": "the-fourth",
+   "start_ms": 112286,
+   "end_ms": 116737,
+   "clip": "clips/24.mp4",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 25,
+   "slug": "the-king-came-near",
+   "start_ms": 116737,
+   "end_ms": 119747,
+   "clip": "clips/25.mp4",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 26,
+   "slug": "they-came-out",
+   "start_ms": 119747,
+   "end_ms": 125702,
+   "clip": "clips/26.mp4",
+   "still": "stills/26.png"
+  },
+  {
+   "number": 27,
+   "slug": "hair-not-singed",
+   "start_ms": 125702,
+   "end_ms": 128472,
+   "clip": "",
+   "still": "stills/28.png"
+  },
+  {
+   "number": 28,
+   "slug": "clothes-not-changed",
+   "start_ms": 128472,
+   "end_ms": 133560,
+   "clip": "",
+   "still": "stills/29.png"
+  },
+  {
+   "number": 29,
+   "slug": "blessed-be-the-god",
+   "start_ms": 133560,
+   "end_ms": 137930,
+   "clip": "",
+   "still": "stills/30.png"
+  },
+  {
+   "number": 30,
+   "slug": "the-furnace-cold",
+   "start_ms": 137930,
+   "end_ms": 142976,
+   "clip": "",
+   "still": "stills/32.png"
+  },
+  {
+   "number": 31,
+   "slug": "they-would-not-bow",
+   "start_ms": 142976,
+   "end_ms": 150226,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 32,
+   "slug": "not-alone-in-the-fire",
+   "start_ms": 150226,
+   "end_ms": 152495,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 33,
+   "slug": "walking-free",
+   "start_ms": 152495,
+   "end_ms": 157369,
+   "clip": "clips/33.mp4",
+   "still": "stills/33.png"
+  }
+ ]
+}

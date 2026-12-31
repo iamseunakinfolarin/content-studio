@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-did-they-go-to-moab",
+   "question": "Why did the family go to Moab?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-did-they-go-to-moab.mp3",
+   "duration_ms": 18286,
+   "verse_refs": [
+    "Ruth 1:1-2"
+   ],
+   "transcript": "Because of hunger. There was a famine in the land, and it reached Bethlehem, a town whose name means house of bread. Moab lay to the east, across the Dead Sea, and there was food there. The family went to live for a while, and stayed about ten years."
+  },
+  {
+   "id": "A02",
+   "slug": "who-were-the-moabites",
+   "question": "Who were the Moabites?",
+   "storyteller": "sean",
+   "audio": "answers/A02-who-were-the-moabites.mp3",
+   "duration_ms": 20767,
+   "verse_refs": [
+    "Genesis 19:37",
+    "Ruth 1:15"
+   ],
+   "transcript": "Neighbours of Israel, living east of the Dead Sea. Genesis traces them back to Lot, the nephew of Abraham, so they were distant relatives. But they worshipped other gods, and the two peoples were often enemies. That is why it matters that Ruth is called the Moabitess. She was an outsider."
+  },
+  {
+   "id": "A03",
+   "slug": "was-orpah-wrong",
+   "question": "Was Orpah wrong to go back?",
+   "storyteller": "sean",
+   "audio": "answers/A03-was-orpah-wrong.mp3",
+   "duration_ms": 20036,
+   "verse_refs": [
+    "Ruth 1:8-14"
+   ],
+   "transcript": "The story does not say so. Naomi told both women to go home, twice, and prayed that the LORD would deal kindly with them. Orpah wept, kissed her mother-in-law, and did what she was asked. She is not blamed. Her choice shows how unexpected Ruth’s choice was."
+  },
+  {
+   "id": "A04",
+   "slug": "why-call-me-mara",
+   "question": "Why did Naomi ask to be called Mara?",
+   "storyteller": "sean",
+   "audio": "answers/A04-why-call-me-mara.mp3",
+   "duration_ms": 20611,
+   "verse_refs": [
+    "Ruth 1:20-21"
+   ],
+   "transcript": "Her name, Naomi, means pleasant, and it no longer fit. Mara means bitter. She had left Bethlehem with a husband and two sons and come back without them. She says plainly that the Almighty has dealt bitterly with her. The story lets her say it, and does not correct her."
+  },
+  {
+   "id": "A05",
+   "slug": "what-did-ruth-give-up",
+   "question": "What did Ruth give up?",
+   "storyteller": "sean",
+   "audio": "answers/A05-what-did-ruth-give-up.mp3",
+   "duration_ms": 20924,
+   "verse_refs": [
+    "Ruth 1:16-17"
+   ],
+   "transcript": "Nearly everything she knew. Her own people, her country, and the gods she grew up with. In Bethlehem she would be a foreigner and a widow, with an older widow to care for and no promise of a husband or a home. She bound herself to Naomi for life, and to Naomi’s God."
+  }
+ ]
+}

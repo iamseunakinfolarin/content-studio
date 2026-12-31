@@ -1,0 +1,1860 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. Moses, raised in Pharaoh’s house in Egypt, is now a shepherd far away in Midian.",
+  "duration_secs": 7.68,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "me.",
+    "start": 0.56,
+    "end": 1.4
+   },
+   {
+    "text": "Moses,",
+    "start": 1.44,
+    "end": 2.28
+   },
+   {
+    "text": "raised",
+    "start": 2.32,
+    "end": 2.76
+   },
+   {
+    "text": "in",
+    "start": 2.8,
+    "end": 3.0
+   },
+   {
+    "text": "Pharaoh’s",
+    "start": 3.04,
+    "end": 3.48
+   },
+   {
+    "text": "house",
+    "start": 3.52,
+    "end": 3.8
+   },
+   {
+    "text": "in",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "text": "Egypt,",
+    "start": 4.08,
+    "end": 4.84
+   },
+   {
+    "text": "is",
+    "start": 4.88,
+    "end": 5.0
+   },
+   {
+    "text": "now",
+    "start": 5.04,
+    "end": 5.24
+   },
+   {
+    "text": "a",
+    "start": 5.28,
+    "end": 5.4
+   },
+   {
+    "text": "shepherd",
+    "start": 5.44,
+    "end": 6.04
+   },
+   {
+    "text": "far",
+    "start": 6.08,
+    "end": 6.36
+   },
+   {
+    "text": "away",
+    "start": 6.4,
+    "end": 6.76
+   },
+   {
+    "text": "in",
+    "start": 6.8,
+    "end": 7.0
+   },
+   {
+    "text": "Midian.",
+    "start": 7.04,
+    "end": 7.68
+   }
+  ]
+ },
+ "L02-sean": {
+  "text": "Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb.",
+  "duration_secs": 10.88,
+  "words": [
+   {
+    "text": "Moses",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "was",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "text": "keeping",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "text": "the",
+    "start": 1.12,
+    "end": 1.24
+   },
+   {
+    "text": "flock",
+    "start": 1.28,
+    "end": 1.56
+   },
+   {
+    "text": "of",
+    "start": 1.6,
+    "end": 1.72
+   },
+   {
+    "text": "Jethro,",
+    "start": 1.76,
+    "end": 2.52
+   },
+   {
+    "text": "his",
+    "start": 2.56,
+    "end": 2.68
+   },
+   {
+    "text": "father-in-law,",
+    "start": 2.72,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "the",
+    "start": 3.76,
+    "end": 3.88
+   },
+   {
+    "text": "priest",
+    "start": 3.92,
+    "end": 4.2
+   },
+   {
+    "text": "of",
+    "start": 4.24,
+    "end": 4.28
+   },
+   {
+    "text": "Midian,",
+    "start": 4.32,
+    "end": 5.24
+   },
+   {
+    "text": "and",
+    "start": 5.28,
+    "end": 5.4
+   },
+   {
+    "text": "he",
+    "start": 5.44,
+    "end": 5.56
+   },
+   {
+    "text": "led",
+    "start": 5.6,
+    "end": 5.8
+   },
+   {
+    "text": "the",
+    "start": 5.84,
+    "end": 5.88
+   },
+   {
+    "text": "flock",
+    "start": 5.92,
+    "end": 6.32
+   },
+   {
+    "text": "to",
+    "start": 6.36,
+    "end": 6.44
+   },
+   {
+    "text": "the",
+    "start": 6.48,
+    "end": 6.72
+   },
+   {
+    "text": "back",
+    "start": 6.76,
+    "end": 6.88
+   },
+   {
+    "text": "of",
+    "start": 6.92,
+    "end": 7.0
+   },
+   {
+    "text": "the",
+    "start": 7.04,
+    "end": 7.16
+   },
+   {
+    "text": "wilderness,",
+    "start": 7.2,
+    "end": 8.08
+   },
+   {
+    "text": "and",
+    "start": 8.12,
+    "end": 8.360000000000001
+   },
+   {
+    "text": "came",
+    "start": 8.4,
+    "end": 8.600000000000001
+   },
+   {
+    "text": "to",
+    "start": 8.64,
+    "end": 8.840000000000002
+   },
+   {
+    "text": "God’s",
+    "start": 8.88,
+    "end": 9.360000000000001
+   },
+   {
+    "text": "mountain,",
+    "start": 9.4,
+    "end": 10.0
+   },
+   {
+    "text": "to",
+    "start": 10.04,
+    "end": 10.200000000000001
+   },
+   {
+    "text": "Horeb.",
+    "start": 10.24,
+    "end": 10.88
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "The LORD’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.",
+  "duration_secs": 11.6,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "LORD’s",
+    "start": 0.2,
+    "end": 0.6
+   },
+   {
+    "text": "angel",
+    "start": 0.64,
+    "end": 1.08
+   },
+   {
+    "text": "appeared",
+    "start": 1.12,
+    "end": 1.52
+   },
+   {
+    "text": "to",
+    "start": 1.56,
+    "end": 1.64
+   },
+   {
+    "text": "him",
+    "start": 1.68,
+    "end": 1.92
+   },
+   {
+    "text": "in",
+    "start": 1.96,
+    "end": 2.04
+   },
+   {
+    "text": "a",
+    "start": 2.08,
+    "end": 2.2399999999999998
+   },
+   {
+    "text": "flame",
+    "start": 2.28,
+    "end": 2.6
+   },
+   {
+    "text": "of",
+    "start": 2.64,
+    "end": 2.84
+   },
+   {
+    "text": "fire",
+    "start": 2.88,
+    "end": 3.4
+   },
+   {
+    "text": "out",
+    "start": 3.44,
+    "end": 3.56
+   },
+   {
+    "text": "of",
+    "start": 3.6,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "the",
+    "start": 3.76,
+    "end": 3.88
+   },
+   {
+    "text": "middle",
+    "start": 3.92,
+    "end": 4.16
+   },
+   {
+    "text": "of",
+    "start": 4.2,
+    "end": 4.28
+   },
+   {
+    "text": "a",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "bush.",
+    "start": 4.44,
+    "end": 5.44
+   },
+   {
+    "text": "He",
+    "start": 5.48,
+    "end": 5.68
+   },
+   {
+    "text": "looked,",
+    "start": 5.72,
+    "end": 6.307
+   },
+   {
+    "text": "and",
+    "start": 6.347,
+    "end": 6.44
+   },
+   {
+    "text": "behold,",
+    "start": 6.48,
+    "end": 7.44
+   },
+   {
+    "text": "the",
+    "start": 7.48,
+    "end": 7.693
+   },
+   {
+    "text": "bush",
+    "start": 7.733,
+    "end": 8.040000000000001
+   },
+   {
+    "text": "burned",
+    "start": 8.08,
+    "end": 8.56
+   },
+   {
+    "text": "with",
+    "start": 8.6,
+    "end": 9.040000000000001
+   },
+   {
+    "text": "fire,",
+    "start": 9.08,
+    "end": 9.507000000000001
+   },
+   {
+    "text": "and",
+    "start": 9.547,
+    "end": 9.64
+   },
+   {
+    "text": "the",
+    "start": 9.68,
+    "end": 9.760000000000002
+   },
+   {
+    "text": "bush",
+    "start": 9.8,
+    "end": 10.120000000000001
+   },
+   {
+    "text": "was",
+    "start": 10.16,
+    "end": 10.440000000000001
+   },
+   {
+    "text": "not",
+    "start": 10.48,
+    "end": 10.920000000000002
+   },
+   {
+    "text": "consumed.",
+    "start": 10.96,
+    "end": 11.6
+   }
+  ]
+ },
+ "L04-moses": {
+  "text": "I will go now, and see this great sight, why the bush is not burned.",
+  "duration_secs": 4.8,
+  "words": [
+   {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "will",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "go",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "now,",
+    "start": 0.64,
+    "end": 1.16
+   },
+   {
+    "text": "and",
+    "start": 1.2,
+    "end": 1.32
+   },
+   {
+    "text": "see",
+    "start": 1.36,
+    "end": 1.68
+   },
+   {
+    "text": "this",
+    "start": 1.72,
+    "end": 1.88
+   },
+   {
+    "text": "great",
+    "start": 1.92,
+    "end": 2.28
+   },
+   {
+    "text": "sight,",
+    "start": 2.32,
+    "end": 3.08
+   },
+   {
+    "text": "why",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "the",
+    "start": 3.32,
+    "end": 3.48
+   },
+   {
+    "text": "bush",
+    "start": 3.52,
+    "end": 3.8
+   },
+   {
+    "text": "is",
+    "start": 3.84,
+    "end": 3.96
+   },
+   {
+    "text": "not",
+    "start": 4.0,
+    "end": 4.12
+   },
+   {
+    "text": "burned.",
+    "start": 4.16,
+    "end": 4.8
+   }
+  ]
+ },
+ "L05-sean": {
+  "text": "God called to him out of the middle of the bush, and said, “Moses! Moses!”",
+  "duration_secs": 6.16,
+  "words": [
+   {
+    "text": "God",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "called",
+    "start": 0.4,
+    "end": 0.72
+   },
+   {
+    "text": "to",
+    "start": 0.76,
+    "end": 0.84
+   },
+   {
+    "text": "him",
+    "start": 0.88,
+    "end": 1.16
+   },
+   {
+    "text": "out",
+    "start": 1.2,
+    "end": 1.3599999999999999
+   },
+   {
+    "text": "of",
+    "start": 1.4,
+    "end": 1.48
+   },
+   {
+    "text": "the",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "text": "middle",
+    "start": 1.76,
+    "end": 2.0
+   },
+   {
+    "text": "of",
+    "start": 2.04,
+    "end": 2.12
+   },
+   {
+    "text": "the",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "text": "bush,",
+    "start": 2.32,
+    "end": 2.84
+   },
+   {
+    "text": "and",
+    "start": 2.88,
+    "end": 3.0
+   },
+   {
+    "text": "said,",
+    "start": 3.04,
+    "end": 3.8
+   },
+   {
+    "text": "“Moses!",
+    "start": 3.84,
+    "end": 5.16
+   },
+   {
+    "text": "Moses!”",
+    "start": 5.2,
+    "end": 6.16
+   }
+  ]
+ },
+ "L06-moses": {
+  "text": "Here I am.",
+  "duration_secs": 1.04,
+  "words": [
+   {
+    "text": "Here",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "I",
+    "start": 0.32,
+    "end": 0.44
+   },
+   {
+    "text": "am.",
+    "start": 0.48,
+    "end": 1.04
+   }
+  ]
+ },
+ "L07-sean": {
+  "text": "He said, “Don’t come close. Take off your sandals, for the place you are standing on is holy ground.”",
+  "duration_secs": 7.2,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "said,",
+    "start": 0.28,
+    "end": 0.84
+   },
+   {
+    "text": "“Don’t",
+    "start": 0.88,
+    "end": 1.24
+   },
+   {
+    "text": "come",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "text": "close.",
+    "start": 1.52,
+    "end": 2.36
+   },
+   {
+    "text": "Take",
+    "start": 2.4,
+    "end": 2.6
+   },
+   {
+    "text": "off",
+    "start": 2.64,
+    "end": 2.84
+   },
+   {
+    "text": "your",
+    "start": 2.88,
+    "end": 3.0
+   },
+   {
+    "text": "sandals,",
+    "start": 3.04,
+    "end": 3.88
+   },
+   {
+    "text": "for",
+    "start": 3.92,
+    "end": 4.04
+   },
+   {
+    "text": "the",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "place",
+    "start": 4.24,
+    "end": 4.52
+   },
+   {
+    "text": "you",
+    "start": 4.56,
+    "end": 4.68
+   },
+   {
+    "text": "are",
+    "start": 4.72,
+    "end": 4.84
+   },
+   {
+    "text": "standing",
+    "start": 4.88,
+    "end": 5.32
+   },
+   {
+    "text": "on",
+    "start": 5.36,
+    "end": 5.8
+   },
+   {
+    "text": "is",
+    "start": 5.84,
+    "end": 6.08
+   },
+   {
+    "text": "holy",
+    "start": 6.12,
+    "end": 6.68
+   },
+   {
+    "text": "ground.”",
+    "start": 6.72,
+    "end": 7.2
+   }
+  ]
+ },
+ "L08-sean": {
+  "text": "I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.” Moses hid his face because he was afraid to look at God.",
+  "duration_secs": 11.92,
+  "words": [
+   {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "am",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "the",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "God",
+    "start": 0.64,
+    "end": 1.0
+   },
+   {
+    "text": "of",
+    "start": 1.04,
+    "end": 1.24
+   },
+   {
+    "text": "your",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "text": "father,",
+    "start": 1.52,
+    "end": 2.44
+   },
+   {
+    "text": "the",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "God",
+    "start": 2.64,
+    "end": 2.84
+   },
+   {
+    "text": "of",
+    "start": 2.88,
+    "end": 3.0
+   },
+   {
+    "text": "Abraham,",
+    "start": 3.04,
+    "end": 4.04
+   },
+   {
+    "text": "the",
+    "start": 4.08,
+    "end": 4.24
+   },
+   {
+    "text": "God",
+    "start": 4.28,
+    "end": 4.4
+   },
+   {
+    "text": "of",
+    "start": 4.44,
+    "end": 4.6
+   },
+   {
+    "text": "Isaac,",
+    "start": 4.64,
+    "end": 5.56
+   },
+   {
+    "text": "and",
+    "start": 5.6,
+    "end": 5.96
+   },
+   {
+    "text": "the",
+    "start": 6.0,
+    "end": 6.2
+   },
+   {
+    "text": "God",
+    "start": 6.24,
+    "end": 6.52
+   },
+   {
+    "text": "of",
+    "start": 6.56,
+    "end": 6.76
+   },
+   {
+    "text": "Jacob.”",
+    "start": 6.8,
+    "end": 7.88
+   },
+   {
+    "text": "Moses",
+    "start": 7.92,
+    "end": 8.440000000000001
+   },
+   {
+    "text": "hid",
+    "start": 8.48,
+    "end": 8.8
+   },
+   {
+    "text": "his",
+    "start": 8.84,
+    "end": 9.08
+   },
+   {
+    "text": "face",
+    "start": 9.12,
+    "end": 9.48
+   },
+   {
+    "text": "because",
+    "start": 9.52,
+    "end": 9.88
+   },
+   {
+    "text": "he",
+    "start": 9.92,
+    "end": 10.040000000000001
+   },
+   {
+    "text": "was",
+    "start": 10.08,
+    "end": 10.280000000000001
+   },
+   {
+    "text": "afraid",
+    "start": 10.32,
+    "end": 10.840000000000002
+   },
+   {
+    "text": "to",
+    "start": 10.88,
+    "end": 11.0
+   },
+   {
+    "text": "look",
+    "start": 11.04,
+    "end": 11.16
+   },
+   {
+    "text": "at",
+    "start": 11.2,
+    "end": 11.32
+   },
+   {
+    "text": "God.",
+    "start": 11.36,
+    "end": 11.92
+   }
+  ]
+ },
+ "L09-sean": {
+  "text": "The LORD said, “I have surely seen the affliction of my people who are in Egypt, and have heard their cry",
+  "duration_secs": 7.84,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "LORD",
+    "start": 0.24,
+    "end": 0.52
+   },
+   {
+    "text": "said,",
+    "start": 0.56,
+    "end": 1.4
+   },
+   {
+    "text": "“I",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "text": "have",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "surely",
+    "start": 1.92,
+    "end": 2.44
+   },
+   {
+    "text": "seen",
+    "start": 2.48,
+    "end": 2.84
+   },
+   {
+    "text": "the",
+    "start": 2.88,
+    "end": 2.92
+   },
+   {
+    "text": "affliction",
+    "start": 2.96,
+    "end": 3.64
+   },
+   {
+    "text": "of",
+    "start": 3.68,
+    "end": 3.8
+   },
+   {
+    "text": "my",
+    "start": 3.84,
+    "end": 4.24
+   },
+   {
+    "text": "people",
+    "start": 4.28,
+    "end": 4.52
+   },
+   {
+    "text": "who",
+    "start": 4.56,
+    "end": 4.76
+   },
+   {
+    "text": "are",
+    "start": 4.8,
+    "end": 4.92
+   },
+   {
+    "text": "in",
+    "start": 4.96,
+    "end": 5.08
+   },
+   {
+    "text": "Egypt,",
+    "start": 5.12,
+    "end": 6.04
+   },
+   {
+    "text": "and",
+    "start": 6.08,
+    "end": 6.24
+   },
+   {
+    "text": "have",
+    "start": 6.28,
+    "end": 6.44
+   },
+   {
+    "text": "heard",
+    "start": 6.48,
+    "end": 6.88
+   },
+   {
+    "text": "their",
+    "start": 6.92,
+    "end": 7.08
+   },
+   {
+    "text": "cry",
+    "start": 7.12,
+    "end": 7.84
+   }
+  ]
+ },
+ "L10-sean": {
+  "text": "Come now therefore, and I will send you to Pharaoh, that you may bring my people, the children of Israel, out of Egypt.",
+  "duration_secs": 8.08,
+  "words": [
+   {
+    "text": "Come",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "now",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "therefore,",
+    "start": 0.56,
+    "end": 1.4
+   },
+   {
+    "text": "and",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "text": "I",
+    "start": 1.68,
+    "end": 1.8
+   },
+   {
+    "text": "will",
+    "start": 1.84,
+    "end": 1.96
+   },
+   {
+    "text": "send",
+    "start": 2.0,
+    "end": 2.28
+   },
+   {
+    "text": "you",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "to",
+    "start": 2.44,
+    "end": 2.6
+   },
+   {
+    "text": "Pharaoh,",
+    "start": 2.64,
+    "end": 3.48
+   },
+   {
+    "text": "that",
+    "start": 3.52,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "you",
+    "start": 3.76,
+    "end": 3.88
+   },
+   {
+    "text": "may",
+    "start": 3.92,
+    "end": 4.12
+   },
+   {
+    "text": "bring",
+    "start": 4.16,
+    "end": 4.44
+   },
+   {
+    "text": "my",
+    "start": 4.48,
+    "end": 4.76
+   },
+   {
+    "text": "people,",
+    "start": 4.8,
+    "end": 5.4
+   },
+   {
+    "text": "the",
+    "start": 5.44,
+    "end": 5.64
+   },
+   {
+    "text": "children",
+    "start": 5.68,
+    "end": 6.04
+   },
+   {
+    "text": "of",
+    "start": 6.08,
+    "end": 6.2
+   },
+   {
+    "text": "Israel,",
+    "start": 6.24,
+    "end": 7.0
+   },
+   {
+    "text": "out",
+    "start": 7.04,
+    "end": 7.24
+   },
+   {
+    "text": "of",
+    "start": 7.28,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "Egypt.",
+    "start": 7.52,
+    "end": 8.08
+   }
+  ]
+ },
+ "L11-moses": {
+  "text": "Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?",
+  "duration_secs": 5.92,
+  "words": [
+   {
+    "text": "Who",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "am",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "I,",
+    "start": 0.56,
+    "end": 1.08
+   },
+   {
+    "text": "that",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "text": "I",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "text": "should",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "text": "go",
+    "start": 1.76,
+    "end": 1.88
+   },
+   {
+    "text": "to",
+    "start": 1.92,
+    "end": 2.04
+   },
+   {
+    "text": "Pharaoh,",
+    "start": 2.08,
+    "end": 2.88
+   },
+   {
+    "text": "and",
+    "start": 2.92,
+    "end": 3.0
+   },
+   {
+    "text": "that",
+    "start": 3.04,
+    "end": 3.32
+   },
+   {
+    "text": "I",
+    "start": 3.36,
+    "end": 3.48
+   },
+   {
+    "text": "should",
+    "start": 3.52,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "bring",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "text": "the",
+    "start": 3.88,
+    "end": 3.96
+   },
+   {
+    "text": "children",
+    "start": 4.0,
+    "end": 4.36
+   },
+   {
+    "text": "of",
+    "start": 4.4,
+    "end": 4.52
+   },
+   {
+    "text": "Israel",
+    "start": 4.56,
+    "end": 5.0
+   },
+   {
+    "text": "out",
+    "start": 5.04,
+    "end": 5.16
+   },
+   {
+    "text": "of",
+    "start": 5.2,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "Egypt?",
+    "start": 5.52,
+    "end": 5.92
+   }
+  ]
+ },
+ "L12-sean": {
+  "text": "He said, “Certainly I will be with you. The answer was not about Moses at all.",
+  "duration_secs": 5.84,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "said,",
+    "start": 0.32,
+    "end": 0.84
+   },
+   {
+    "text": "“Certainly",
+    "start": 0.88,
+    "end": 1.48
+   },
+   {
+    "text": "I",
+    "start": 1.52,
+    "end": 1.64
+   },
+   {
+    "text": "will",
+    "start": 1.68,
+    "end": 1.8
+   },
+   {
+    "text": "be",
+    "start": 1.84,
+    "end": 1.96
+   },
+   {
+    "text": "with",
+    "start": 2.0,
+    "end": 2.2
+   },
+   {
+    "text": "you.",
+    "start": 2.24,
+    "end": 2.92
+   },
+   {
+    "text": "The",
+    "start": 2.96,
+    "end": 3.16
+   },
+   {
+    "text": "answer",
+    "start": 3.2,
+    "end": 3.6
+   },
+   {
+    "text": "was",
+    "start": 3.64,
+    "end": 3.8
+   },
+   {
+    "text": "not",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "text": "about",
+    "start": 4.08,
+    "end": 4.44
+   },
+   {
+    "text": "Moses",
+    "start": 4.48,
+    "end": 5.0
+   },
+   {
+    "text": "at",
+    "start": 5.04,
+    "end": 5.16
+   },
+   {
+    "text": "all.",
+    "start": 5.2,
+    "end": 5.84
+   }
+  ]
+ },
+ "L13-sean": {
+  "text": "Then Moses asked one more thing. When the people ask who sent him,",
+  "duration_secs": 4.96,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "Moses",
+    "start": 0.32,
+    "end": 0.76
+   },
+   {
+    "text": "asked",
+    "start": 0.8,
+    "end": 1.32
+   },
+   {
+    "text": "one",
+    "start": 1.36,
+    "end": 1.56
+   },
+   {
+    "text": "more",
+    "start": 1.6,
+    "end": 1.8
+   },
+   {
+    "text": "thing.",
+    "start": 1.84,
+    "end": 2.84
+   },
+   {
+    "text": "When",
+    "start": 2.88,
+    "end": 3.0
+   },
+   {
+    "text": "the",
+    "start": 3.04,
+    "end": 3.16
+   },
+   {
+    "text": "people",
+    "start": 3.2,
+    "end": 3.64
+   },
+   {
+    "text": "ask",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "text": "who",
+    "start": 3.92,
+    "end": 4.2
+   },
+   {
+    "text": "sent",
+    "start": 4.24,
+    "end": 4.56
+   },
+   {
+    "text": "him,",
+    "start": 4.6,
+    "end": 4.96
+   }
+  ]
+ },
+ "L14-moses": {
+  "text": "‘What is his name?’ what should I tell them?",
+  "duration_secs": 2.72,
+  "words": [
+   {
+    "text": "‘What",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "is",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "his",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "name?’",
+    "start": 0.56,
+    "end": 1.56
+   },
+   {
+    "text": "what",
+    "start": 1.6,
+    "end": 1.72
+   },
+   {
+    "text": "should",
+    "start": 1.76,
+    "end": 1.88
+   },
+   {
+    "text": "I",
+    "start": 1.92,
+    "end": 2.04
+   },
+   {
+    "text": "tell",
+    "start": 2.08,
+    "end": 2.32
+   },
+   {
+    "text": "them?",
+    "start": 2.36,
+    "end": 2.72
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "God said to Moses, “I AM WHO I AM,” and he said, “You shall tell the children of Israel this: ‘I AM has sent me to you.’”",
+  "duration_secs": 10.8,
+  "words": [
+   {
+    "text": "God",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "said",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "to",
+    "start": 0.56,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "Moses,",
+    "start": 0.72,
+    "end": 1.72
+   },
+   {
+    "text": "“I",
+    "start": 1.76,
+    "end": 2.12
+   },
+   {
+    "text": "AM",
+    "start": 2.16,
+    "end": 2.68
+   },
+   {
+    "text": "WHO",
+    "start": 2.72,
+    "end": 3.0
+   },
+   {
+    "text": "I",
+    "start": 3.04,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "AM,”",
+    "start": 3.28,
+    "end": 4.2
+   },
+   {
+    "text": "and",
+    "start": 4.24,
+    "end": 4.36
+   },
+   {
+    "text": "he",
+    "start": 4.4,
+    "end": 4.6
+   },
+   {
+    "text": "said,",
+    "start": 4.64,
+    "end": 5.4
+   },
+   {
+    "text": "“You",
+    "start": 5.44,
+    "end": 5.64
+   },
+   {
+    "text": "shall",
+    "start": 5.68,
+    "end": 5.88
+   },
+   {
+    "text": "tell",
+    "start": 5.92,
+    "end": 6.16
+   },
+   {
+    "text": "the",
+    "start": 6.2,
+    "end": 6.36
+   },
+   {
+    "text": "children",
+    "start": 6.4,
+    "end": 6.76
+   },
+   {
+    "text": "of",
+    "start": 6.8,
+    "end": 6.92
+   },
+   {
+    "text": "Israel",
+    "start": 6.96,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "this:",
+    "start": 7.52,
+    "end": 8.440000000000001
+   },
+   {
+    "text": "‘I",
+    "start": 8.48,
+    "end": 8.840000000000002
+   },
+   {
+    "text": "AM",
+    "start": 8.88,
+    "end": 9.32
+   },
+   {
+    "text": "has",
+    "start": 9.36,
+    "end": 9.64
+   },
+   {
+    "text": "sent",
+    "start": 9.68,
+    "end": 9.96
+   },
+   {
+    "text": "me",
+    "start": 10.0,
+    "end": 10.120000000000001
+   },
+   {
+    "text": "to",
+    "start": 10.16,
+    "end": 10.280000000000001
+   },
+   {
+    "text": "you.’”",
+    "start": 10.32,
+    "end": 10.8
+   }
+  ]
+ },
+ "L16-sean": {
+  "text": "‘The LORD, the God of your fathers, the God of Abraham, the God of Isaac, and the God of Jacob, has sent me to you.’ This is my name forever",
+  "duration_secs": 11.28,
+  "words": [
+   {
+    "text": "‘The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "LORD,",
+    "start": 0.24,
+    "end": 1.04
+   },
+   {
+    "text": "the",
+    "start": 1.08,
+    "end": 1.24
+   },
+   {
+    "text": "God",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "text": "of",
+    "start": 1.56,
+    "end": 1.64
+   },
+   {
+    "text": "your",
+    "start": 1.68,
+    "end": 1.96
+   },
+   {
+    "text": "fathers,",
+    "start": 2.0,
+    "end": 2.8
+   },
+   {
+    "text": "the",
+    "start": 2.84,
+    "end": 2.92
+   },
+   {
+    "text": "God",
+    "start": 2.96,
+    "end": 3.16
+   },
+   {
+    "text": "of",
+    "start": 3.2,
+    "end": 3.4
+   },
+   {
+    "text": "Abraham,",
+    "start": 3.44,
+    "end": 4.36
+   },
+   {
+    "text": "the",
+    "start": 4.4,
+    "end": 4.52
+   },
+   {
+    "text": "God",
+    "start": 4.56,
+    "end": 4.72
+   },
+   {
+    "text": "of",
+    "start": 4.76,
+    "end": 5.0
+   },
+   {
+    "text": "Isaac,",
+    "start": 5.04,
+    "end": 5.76
+   },
+   {
+    "text": "and",
+    "start": 5.8,
+    "end": 5.96
+   },
+   {
+    "text": "the",
+    "start": 6.0,
+    "end": 6.12
+   },
+   {
+    "text": "God",
+    "start": 6.16,
+    "end": 6.36
+   },
+   {
+    "text": "of",
+    "start": 6.4,
+    "end": 6.6
+   },
+   {
+    "text": "Jacob,",
+    "start": 6.64,
+    "end": 7.36
+   },
+   {
+    "text": "has",
+    "start": 7.4,
+    "end": 7.56
+   },
+   {
+    "text": "sent",
+    "start": 7.6,
+    "end": 7.8
+   },
+   {
+    "text": "me",
+    "start": 7.84,
+    "end": 7.999999999999999
+   },
+   {
+    "text": "to",
+    "start": 8.04,
+    "end": 8.120000000000001
+   },
+   {
+    "text": "you.’",
+    "start": 8.16,
+    "end": 9.08
+   },
+   {
+    "text": "This",
+    "start": 9.12,
+    "end": 9.56
+   },
+   {
+    "text": "is",
+    "start": 9.6,
+    "end": 9.840000000000002
+   },
+   {
+    "text": "my",
+    "start": 9.88,
+    "end": 10.040000000000001
+   },
+   {
+    "text": "name",
+    "start": 10.08,
+    "end": 10.520000000000001
+   },
+   {
+    "text": "forever",
+    "start": 10.56,
+    "end": 11.28
+   }
+  ]
+ },
+ "L17-sean": {
+  "text": "A shepherd, a bush that would not burn up, and a God who had heard his people cry.",
+  "duration_secs": 6.56,
+  "words": [
+   {
+    "text": "A",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "shepherd,",
+    "start": 0.24,
+    "end": 1.1199999999999999
+   },
+   {
+    "text": "a",
+    "start": 1.16,
+    "end": 1.32
+   },
+   {
+    "text": "bush",
+    "start": 1.36,
+    "end": 1.76
+   },
+   {
+    "text": "that",
+    "start": 1.8,
+    "end": 1.96
+   },
+   {
+    "text": "would",
+    "start": 2.0,
+    "end": 2.2
+   },
+   {
+    "text": "not",
+    "start": 2.24,
+    "end": 2.44
+   },
+   {
+    "text": "burn",
+    "start": 2.48,
+    "end": 2.76
+   },
+   {
+    "text": "up,",
+    "start": 2.8,
+    "end": 3.48
+   },
+   {
+    "text": "and",
+    "start": 3.52,
+    "end": 3.64
+   },
+   {
+    "text": "a",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "text": "God",
+    "start": 3.92,
+    "end": 4.44
+   },
+   {
+    "text": "who",
+    "start": 4.48,
+    "end": 4.6
+   },
+   {
+    "text": "had",
+    "start": 4.64,
+    "end": 4.84
+   },
+   {
+    "text": "heard",
+    "start": 4.88,
+    "end": 5.16
+   },
+   {
+    "text": "his",
+    "start": 5.2,
+    "end": 5.4
+   },
+   {
+    "text": "people",
+    "start": 5.44,
+    "end": 5.8
+   },
+   {
+    "text": "cry.",
+    "start": 5.84,
+    "end": 6.56
+   }
+  ]
+ },
+ "L18-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.24,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "are",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.48000000000000004
+   },
+   {
+    "text": "wondering?",
+    "start": 0.52,
+    "end": 1.48
+   },
+   {
+    "text": "Ask",
+    "start": 1.52,
+    "end": 1.8
+   },
+   {
+    "text": "me.",
+    "start": 1.84,
+    "end": 2.24
+   }
+  ]
+ }
+}

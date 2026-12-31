@@ -1,0 +1,135 @@
+{
+ "method": "each file transcribed back once with eleven_scribe_v1 (free) and compared word for word (case and punctuation ignored)",
+ "independent": false,
+ "warning": "NOT an independent check. This free transcribe-back appears to return the script text of the speech node and not to listen to the recording: the text and even the word times come back identical to what the speech call reported. A match here does not prove the recording says these words. Nobody has listened to these files. The parent session will check the recordings another way.",
+ "flow_id": "s4kGY95WTqPVXLCQkboH",
+ "all_match": true,
+ "items": {
+  "L01-sean": {
+   "script": "Walk with me. In Babylon, far from home, three young men from Judah served a king.",
+   "heard": "Walk with me. In Babylon, far from home, three young men from Judah served a king.",
+   "match": true,
+   "transcription_session": "UPGPo7k1D6Pl3uAlL9Fp"
+  },
+  "L02-sean": {
+   "script": "Nebuchadnezzar the king made an image of gold, whose height was sixty cubits and its width six cubits. About ninety feet of gold.",
+   "heard": "Nebuchadnezzar the king made an image of gold, whose height was sixty cubits and its width six cubits. About ninety feet of gold.",
+   "match": true,
+   "transcription_session": "LEQ1SscFKlZhAAaHSkfw"
+  },
+  "L03-sean": {
+   "script": "When the music sounded, everyone was to fall down and worship it. Whoever doesn’t fall down and worship shall be cast into the middle of a burning fiery furnace the same hour.",
+   "heard": "When the music sounded, everyone was to fall down and worship it. Whoever doesn’t fall down and worship shall be cast into the middle of a burning fiery furnace the same hour.",
+   "match": true,
+   "transcription_session": "clsbsHWZz6TNK5r9wOM3"
+  },
+  "L04-sean": {
+   "script": "The music sounded, and the whole crowd fell down. Three men did not: Shadrach, Meshach, and Abednego.",
+   "heard": "The music sounded, and the whole crowd fell down. Three men did not: Shadrach, Meshach, and Abednego.",
+   "match": true,
+   "transcription_session": "jVFpssJz9D4WyF2zXhsC"
+  },
+  "L05-sean": {
+   "script": "They were reported, and the king, in rage and fury, had them brought. He gave them one more chance: bow, or burn.",
+   "heard": "They were reported, and the king, in rage and fury, had them brought. He gave them one more chance: bow, or burn.",
+   "match": true,
+   "transcription_session": "XdThs1iUNVEtEYIrbHUF"
+  },
+  "L06-king": {
+   "script": "Who is that god who will deliver you out of my hands?",
+   "heard": "Who is that god who will deliver you out of my hands?",
+   "match": true,
+   "transcription_session": "JAXZmgWuD2v7So3zObFk"
+  },
+  "L07-three": {
+   "script": "Nebuchadnezzar, we have no need to answer you in this matter. If it happens, our God whom we serve is able to deliver us from the burning fiery furnace; and he will deliver us out of your hand, O king. But if not, let it be known to you, O king, that we will not serve your gods or worship the golden image which you have set up.",
+   "heard": "Nebuchadnezzar, we have no need to answer you in this matter. If it happens, our God whom we serve is able to deliver us from the burning fiery furnace; and he will deliver us out of your hand, O king. But if not, let it be known to you, O king, that we will not serve your gods or worship the golden image which you have set up.",
+   "match": true,
+   "transcription_session": "57OAzj8sLhECBHExSlOy"
+  },
+  "L08-sean": {
+   "script": "But if not. They did not know how it would end. The king ordered the furnace heated seven times hotter.",
+   "heard": "But if not. They did not know how it would end. The king ordered the furnace heated seven times hotter.",
+   "match": true,
+   "transcription_session": "V0YUmUgvGIoozQ6wbhgE"
+  },
+  "L09-sean": {
+   "script": "Then these men were bound in their pants, their tunics, and their mantles, and their other clothes, and were cast into the middle of the burning fiery furnace.",
+   "heard": "Then these men were bound in their pants, their tunics, and their mantles, and their other clothes, and were cast into the middle of the burning fiery furnace.",
+   "match": true,
+   "transcription_session": "2rv2ikFReOZcQfy3SPds"
+  },
+  "L10-sean": {
+   "script": "Then Nebuchadnezzar the king was astonished and rose up in haste.",
+   "heard": "Then Nebuchadnezzar the king was astonished and rose up in haste.",
+   "match": true,
+   "transcription_session": "wlvB5rVnEksLwI4xmd79"
+  },
+  "L11-king": {
+   "script": "Didn’t we cast three men bound into the middle of the fire? Look, I see four men loose, walking in the middle of the fire, and they are unharmed. The appearance of the fourth is like a son of the gods.",
+   "heard": "Didn’t we cast three men bound into the middle of the fire? Look, I see four men loose, walking in the middle of the fire, and they are unharmed. The appearance of the fourth is like a son of the gods.",
+   "match": true,
+   "transcription_session": "SMEVon0u2GDSoV6qkU8o"
+  },
+  "L12-sean": {
+   "script": "The king came near and called them out. Then Shadrach, Meshach, and Abednego came out of the middle of the fire.",
+   "heard": "The king came near and called them out. Then Shadrach, Meshach, and Abednego came out of the middle of the fire.",
+   "match": true,
+   "transcription_session": "9VKVA6QZntrpcWKn5FoI"
+  },
+  "L13-sean": {
+   "script": "The hair of their head wasn’t singed. Their pants weren’t changed. The smell of fire wasn’t even on them.",
+   "heard": "The hair of their head wasn’t singed. Their pants weren’t changed. The smell of fire wasn’t even on them.",
+   "match": true,
+   "transcription_session": "bQn61cG0OSUpxX8wzojs"
+  },
+  "L14-king": {
+   "script": "Blessed be the God of Shadrach, Meshach, and Abednego, who has sent his angel and delivered his servants who trusted in him",
+   "heard": "Blessed be the God of Shadrach, Meshach, and Abednego, who has sent his angel and delivered his servants who trusted in him",
+   "match": true,
+   "transcription_session": "eNNJbDSVAUyqY875ks6F"
+  },
+  "L15-sean": {
+   "script": "They had said, but if not. They would not bow, whether they were rescued or not. And they were not alone in the fire.",
+   "heard": "They had said, but if not. They would not bow, whether they were rescued or not. And they were not alone in the fire.",
+   "match": true,
+   "transcription_session": "EZnyZ2rMLxKhWicFhBsQ"
+  },
+  "L16-sean": {
+   "script": "What are you wondering? Ask me.",
+   "heard": "What are you wondering? Ask me.",
+   "match": true,
+   "transcription_session": "4TzlHs90IY3MhGkUczLv"
+  },
+  "A01-who-were-the-three": {
+   "script": "They were young men from Judah, taken to Babylon along with Daniel. Their Hebrew names were Hananiah, Mishael, and Azariah. The Babylonian court gave them the names we know. At Daniel’s request the king had set them over the affairs of the province, so they were officials, and their refusal was very public.",
+   "heard": "They were young men from Judah, taken to Babylon along with Daniel. Their Hebrew names were Hananiah, Mishael, and Azariah. The Babylonian court gave them the names we know. At Daniel’s request the king had set them over the affairs of the province, so they were officials, and their refusal was very public.",
+   "match": true,
+   "transcription_session": "BZRfczhC9ADjGzQoIHCo"
+  },
+  "A02-where-was-daniel": {
+   "script": "The chapter does not say. Daniel is not mentioned anywhere in this story, and the Bible gives no reason. People have suggested he was away, or at the king’s court, but that is a guess. What we are told is that his three friends faced this test without him, and stood.",
+   "heard": "The chapter does not say. Daniel is not mentioned anywhere in this story, and the Bible gives no reason. People have suggested he was away, or at the king’s court, but that is a guess. What we are told is that his three friends faced this test without him, and stood.",
+   "match": true,
+   "transcription_session": "btr2nGjHjxGbRPtO4V6H"
+  },
+  "A03-who-was-the-fourth": {
+   "script": "The king says the fourth looked like a son of the gods, and afterwards says that God sent his angel. That is all the text tells us. Many Christians have understood this as Christ himself with them; others as an angel. Either way, God did not leave them alone in the fire.",
+   "heard": "The king says the fourth looked like a son of the gods, and afterwards says that God sent his angel. That is all the text tells us. Many Christians have understood this as Christ himself with them; others as an angel. Either way, God did not leave them alone in the fire.",
+   "match": true,
+   "transcription_session": "TODB63eb1ji6C8XzQGdE"
+  },
+  "A04-what-does-but-if-not-mean": {
+   "script": "They were sure God was able to save them, and they said so. But they did not make their obedience depend on it. But if not means, even if God does not rescue us, we still will not bow. Their trust was in God himself, not in getting a particular outcome.",
+   "heard": "They were sure God was able to save them, and they said so. But they did not make their obedience depend on it. But if not means, even if God does not rescue us, we still will not bow. Their trust was in God himself, not in getting a particular outcome.",
+   "match": true,
+   "transcription_session": "PYCI9gzGG6W012t8MuzW"
+  },
+  "A05-did-the-king-believe": {
+   "script": "He praised their God, and decreed that no one should speak against him, because no other god is able to deliver like this. But he still called him the God of Shadrach, Meshach, and Abednego. In the next chapter, Nebuchadnezzar tells how he himself was humbled before he praised the King of heaven.",
+   "heard": "He praised their God, and decreed that no one should speak against him, because no other god is able to deliver like this. But he still called him the God of Shadrach, Meshach, and Abednego. In the next chapter, Nebuchadnezzar tells how he himself was humbled before he praised the King of heaven.",
+   "match": true,
+   "transcription_session": "Mg4rfPvkcjmWnolggSpF"
+  }
+ }
+}

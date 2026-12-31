@@ -1,0 +1,448 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 157369,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 5380,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. In Babylon, far from home,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 5380,
+   "end_ms": 8222,
+   "line": 1,
+   "speaker": "sean",
+   "text": "three young men from Judah served a king.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 8822,
+   "end_ms": 11542,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“Nebuchadnezzar the king made an image of",
+   "verse_ref": "Daniel 3:1"
+  },
+  {
+   "start_ms": 11542,
+   "end_ms": 14742,
+   "line": 2,
+   "speaker": "sean",
+   "text": "gold, whose height was sixty cubits and its",
+   "verse_ref": "Daniel 3:1"
+  },
+  {
+   "start_ms": 14742,
+   "end_ms": 16662,
+   "line": 2,
+   "speaker": "sean",
+   "text": "width six cubits.”",
+   "verse_ref": "Daniel 3:1"
+  },
+  {
+   "start_ms": 16662,
+   "end_ms": 18853,
+   "line": 2,
+   "speaker": "sean",
+   "text": "About ninety feet of gold.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 19303,
+   "end_ms": 22463,
+   "line": 3,
+   "speaker": "sean",
+   "text": "When the music sounded, everyone was to fall",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 22463,
+   "end_ms": 24183,
+   "line": 3,
+   "speaker": "sean",
+   "text": "down and worship it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 24183,
+   "end_ms": 26783,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“Whoever doesn’t fall down and worship shall",
+   "verse_ref": "Daniel 3:6"
+  },
+  {
+   "start_ms": 26783,
+   "end_ms": 29783,
+   "line": 3,
+   "speaker": "sean",
+   "text": "be cast into the middle of a burning fiery",
+   "verse_ref": "Daniel 3:6"
+  },
+  {
+   "start_ms": 29783,
+   "end_ms": 31503,
+   "line": 3,
+   "speaker": "sean",
+   "text": "furnace the same hour.”",
+   "verse_ref": "Daniel 3:6"
+  },
+  {
+   "start_ms": 31953,
+   "end_ms": 35233,
+   "line": 4,
+   "speaker": "sean",
+   "text": "The music sounded, and the whole crowd fell",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 35233,
+   "end_ms": 38993,
+   "line": 4,
+   "speaker": "sean",
+   "text": "down. Three men did not: Shadrach,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 38993,
+   "end_ms": 40704,
+   "line": 4,
+   "speaker": "sean",
+   "text": "Meshach, and Abednego.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 41404,
+   "end_ms": 43724,
+   "line": 5,
+   "speaker": "sean",
+   "text": "They were reported, and the king,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 43724,
+   "end_ms": 46844,
+   "line": 5,
+   "speaker": "sean",
+   "text": "in rage and fury, had them brought.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 46844,
+   "end_ms": 50808,
+   "line": 5,
+   "speaker": "sean",
+   "text": "He gave them one more chance: bow, or burn.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 51308,
+   "end_ms": 54148,
+   "line": 6,
+   "speaker": "king",
+   "text": "“Who is that god who will deliver you out of",
+   "verse_ref": "Daniel 3:15"
+  },
+  {
+   "start_ms": 54148,
+   "end_ms": 55096,
+   "line": 6,
+   "speaker": "king",
+   "text": "my hands?”",
+   "verse_ref": "Daniel 3:15"
+  },
+  {
+   "start_ms": 55896,
+   "end_ms": 58776,
+   "line": 7,
+   "speaker": "three",
+   "text": "“Nebuchadnezzar, we have no need to answer you",
+   "verse_ref": "Daniel 3:16-18"
+  },
+  {
+   "start_ms": 58776,
+   "end_ms": 61176,
+   "line": 7,
+   "speaker": "three",
+   "text": "in this matter. If it happens,",
+   "verse_ref": "Daniel 3:16-18"
+  },
+  {
+   "start_ms": 61176,
+   "end_ms": 64136,
+   "line": 7,
+   "speaker": "three",
+   "text": "our God whom we serve is able to deliver us",
+   "verse_ref": "Daniel 3:16-18"
+  },
+  {
+   "start_ms": 64136,
+   "end_ms": 66856,
+   "line": 7,
+   "speaker": "three",
+   "text": "from the burning fiery furnace; and he will",
+   "verse_ref": "Daniel 3:16-18"
+  },
+  {
+   "start_ms": 66856,
+   "end_ms": 69296,
+   "line": 7,
+   "speaker": "three",
+   "text": "deliver us out of your hand, O king.",
+   "verse_ref": "Daniel 3:16-18"
+  },
+  {
+   "start_ms": 69296,
+   "end_ms": 71496,
+   "line": 7,
+   "speaker": "three",
+   "text": "But if not, let it be known to you,",
+   "verse_ref": "Daniel 3:16-18"
+  },
+  {
+   "start_ms": 71496,
+   "end_ms": 74656,
+   "line": 7,
+   "speaker": "three",
+   "text": "O king, that we will not serve your gods or",
+   "verse_ref": "Daniel 3:16-18"
+  },
+  {
+   "start_ms": 74656,
+   "end_ms": 76976,
+   "line": 7,
+   "speaker": "three",
+   "text": "worship the golden image which you have set up.”",
+   "verse_ref": "Daniel 3:16-18"
+  },
+  {
+   "start_ms": 77876,
+   "end_ms": 81236,
+   "line": 8,
+   "speaker": "sean",
+   "text": "But if not. They did not know how it would",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 81236,
+   "end_ms": 84596,
+   "line": 8,
+   "speaker": "sean",
+   "text": "end. The king ordered the furnace heated seven",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 84596,
+   "end_ms": 85765,
+   "line": 8,
+   "speaker": "sean",
+   "text": "times hotter.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 86215,
+   "end_ms": 88935,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“Then these men were bound in their pants,",
+   "verse_ref": "Daniel 3:21"
+  },
+  {
+   "start_ms": 88935,
+   "end_ms": 90935,
+   "line": 9,
+   "speaker": "sean",
+   "text": "their tunics, and their mantles,",
+   "verse_ref": "Daniel 3:21"
+  },
+  {
+   "start_ms": 90935,
+   "end_ms": 93535,
+   "line": 9,
+   "speaker": "sean",
+   "text": "and their other clothes, and were cast into",
+   "verse_ref": "Daniel 3:21"
+  },
+  {
+   "start_ms": 93535,
+   "end_ms": 96403,
+   "line": 9,
+   "speaker": "sean",
+   "text": "the middle of the burning fiery furnace.”",
+   "verse_ref": "Daniel 3:21"
+  },
+  {
+   "start_ms": 97403,
+   "end_ms": 100643,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“Then Nebuchadnezzar the king was astonished",
+   "verse_ref": "Daniel 3:24"
+  },
+  {
+   "start_ms": 100643,
+   "end_ms": 102236,
+   "line": 10,
+   "speaker": "sean",
+   "text": "and rose up in haste.”",
+   "verse_ref": "Daniel 3:24"
+  },
+  {
+   "start_ms": 102636,
+   "end_ms": 105196,
+   "line": 11,
+   "speaker": "king",
+   "text": "“Didn’t we cast three men bound into the",
+   "verse_ref": "Daniel 3:24"
+  },
+  {
+   "start_ms": 105196,
+   "end_ms": 106716,
+   "line": 11,
+   "speaker": "king",
+   "text": "middle of the fire?”",
+   "verse_ref": "Daniel 3:24"
+  },
+  {
+   "start_ms": 106716,
+   "end_ms": 109796,
+   "line": 11,
+   "speaker": "king",
+   "text": "“Look, I see four men loose, walking in the",
+   "verse_ref": "Daniel 3:25"
+  },
+  {
+   "start_ms": 109796,
+   "end_ms": 112436,
+   "line": 11,
+   "speaker": "king",
+   "text": "middle of the fire, and they are unharmed.",
+   "verse_ref": "Daniel 3:25"
+  },
+  {
+   "start_ms": 112436,
+   "end_ms": 114956,
+   "line": 11,
+   "speaker": "king",
+   "text": "The appearance of the fourth is like a son of",
+   "verse_ref": "Daniel 3:25"
+  },
+  {
+   "start_ms": 114956,
+   "end_ms": 116037,
+   "line": 11,
+   "speaker": "king",
+   "text": "the gods.”",
+   "verse_ref": "Daniel 3:25"
+  },
+  {
+   "start_ms": 116937,
+   "end_ms": 119897,
+   "line": 12,
+   "speaker": "sean",
+   "text": "The king came near and called them out.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 119897,
+   "end_ms": 123897,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“Then Shadrach, Meshach, and Abednego came out",
+   "verse_ref": "Daniel 3:26"
+  },
+  {
+   "start_ms": 123897,
+   "end_ms": 125452,
+   "line": 12,
+   "speaker": "sean",
+   "text": "of the middle of the fire.”",
+   "verse_ref": "Daniel 3:26"
+  },
+  {
+   "start_ms": 125902,
+   "end_ms": 128622,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“The hair of their head wasn’t singed.",
+   "verse_ref": "Daniel 3:27"
+  },
+  {
+   "start_ms": 128622,
+   "end_ms": 130542,
+   "line": 13,
+   "speaker": "sean",
+   "text": "Their pants weren’t changed.",
+   "verse_ref": "Daniel 3:27"
+  },
+  {
+   "start_ms": 130542,
+   "end_ms": 133060,
+   "line": 13,
+   "speaker": "sean",
+   "text": "The smell of fire wasn’t even on them.”",
+   "verse_ref": "Daniel 3:27"
+  },
+  {
+   "start_ms": 133760,
+   "end_ms": 136160,
+   "line": 14,
+   "speaker": "king",
+   "text": "“Blessed be the God of Shadrach,",
+   "verse_ref": "Daniel 3:28"
+  },
+  {
+   "start_ms": 136160,
+   "end_ms": 139520,
+   "line": 14,
+   "speaker": "king",
+   "text": "Meshach, and Abednego, who has sent his angel",
+   "verse_ref": "Daniel 3:28"
+  },
+  {
+   "start_ms": 139520,
+   "end_ms": 142276,
+   "line": 14,
+   "speaker": "king",
+   "text": "and delivered his servants who trusted in him”",
+   "verse_ref": "Daniel 3:28"
+  },
+  {
+   "start_ms": 143176,
+   "end_ms": 146216,
+   "line": 15,
+   "speaker": "sean",
+   "text": "They had said, but if not.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 146216,
+   "end_ms": 149176,
+   "line": 15,
+   "speaker": "sean",
+   "text": "They would not bow, whether they were rescued",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 149176,
+   "end_ms": 152345,
+   "line": 15,
+   "speaker": "sean",
+   "text": "or not. And they were not alone in the fire.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 152795,
+   "end_ms": 154989,
+   "line": 16,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

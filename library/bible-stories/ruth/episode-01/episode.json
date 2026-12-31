@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "series": "ruth",
+ "slug": "where-you-go-i-will-go",
+ "number": 1,
+ "title": "Where You Go, I Will Go",
+ "series_title": "Ruth",
+ "description": "A famine, three funerals, and a road home. Naomi tells her daughters-in-law to leave her. One of them will not.",
+ "honest_line": "A dramatized retelling of Ruth 1",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Ruth 1",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": true,
+ "duration_ms": 143803,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Ruth",
+  "subtitle": "Episode 1 · Where You Go, I Will Go"
+ },
+ "end_credit": {
+  "start_ms": 141673,
+  "end_ms": 143803
+ },
+ "verses": [
+  {
+   "ref": "Ruth 1:1",
+   "translation": "WEB",
+   "quoted_text": "In the days when the judges judged, there was a famine in the land.",
+   "line": 2
+  },
+  {
+   "ref": "Ruth 1:5",
+   "translation": "WEB",
+   "quoted_text": "and the woman was bereaved of her two children and of her husband.",
+   "line": 3
+  },
+  {
+   "ref": "Ruth 1:6",
+   "translation": "WEB",
+   "quoted_text": "the LORD had visited his people in giving them bread.",
+   "line": 4
+  },
+  {
+   "ref": "Ruth 1:8",
+   "translation": "WEB",
+   "quoted_text": "Go, return each of you to her mother’s house. May the LORD deal kindly with you, as you have dealt with the dead and with me.",
+   "line": 6
+  },
+  {
+   "ref": "Ruth 1:9",
+   "translation": "WEB",
+   "quoted_text": "Then she kissed them, and they lifted up their voices, and wept.",
+   "line": 7
+  },
+  {
+   "ref": "Ruth 1:14",
+   "translation": "WEB",
+   "quoted_text": "Orpah kissed her mother-in-law, but Ruth stayed with her.",
+   "line": 8
+  },
+  {
+   "ref": "Ruth 1:15",
+   "translation": "WEB",
+   "quoted_text": "Behold, your sister-in-law has gone back to her people and to her god. Follow your sister-in-law.",
+   "line": 9
+  },
+  {
+   "ref": "Ruth 1:16",
+   "translation": "WEB",
+   "quoted_text": "Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
+   "line": 10
+  },
+  {
+   "ref": "Ruth 1:17",
+   "translation": "WEB",
+   "quoted_text": "Where you die, I will die, and there I will be buried. May the LORD do so to me, and more also, if anything but death parts you and me.",
+   "line": 11
+  },
+  {
+   "ref": "Ruth 1:19",
+   "translation": "WEB",
+   "quoted_text": "So they both went until they came to Bethlehem.",
+   "line": 12
+  },
+  {
+   "ref": "Ruth 1:19",
+   "translation": "WEB",
+   "quoted_text": "Is this Naomi?",
+   "line": 13
+  },
+  {
+   "ref": "Ruth 1:20-21",
+   "translation": "WEB",
+   "quoted_text": "Don’t call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me. I went out full, and the LORD has brought me home again empty.",
+   "line": 14
+  },
+  {
+   "ref": "Ruth 1:22",
+   "translation": "WEB",
+   "quoted_text": "They came to Bethlehem in the beginning of barley harvest.",
+   "line": 16
+  }
+ ],
+ "questions": [
+  "why-did-they-go-to-moab",
+  "who-were-the-moabites",
+  "was-orpah-wrong",
+  "why-call-me-mara",
+  "what-did-ruth-give-up"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "three-women-on-the-road",
+   "start_ms": 0,
+   "end_ms": 8231,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "famine-in-the-land",
+   "start_ms": 8231,
+   "end_ms": 12851,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "family-leaves-for-moab",
+   "start_ms": 12851,
+   "end_ms": 20088,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "husband-died",
+   "start_ms": 20088,
+   "end_ms": 22108,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "sons-married",
+   "start_ms": 22108,
+   "end_ms": 26328,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "three-graves",
+   "start_ms": 26328,
+   "end_ms": 32939,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "bread-in-bethlehem",
+   "start_ms": 32939,
+   "end_ms": 38189,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "setting-out",
+   "start_ms": 38189,
+   "end_ms": 42843,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "naomi-stops",
+   "start_ms": 42843,
+   "end_ms": 45722,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "go-return",
+   "start_ms": 45722,
+   "end_ms": 54468,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "they-wept",
+   "start_ms": 54468,
+   "end_ms": 59768,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "the-road-back",
+   "start_ms": 59768,
+   "end_ms": 64322,
+   "clip": "clips/12.mp4",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "orpah-goes",
+   "start_ms": 64322,
+   "end_ms": 68921,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "follow-her",
+   "start_ms": 68921,
+   "end_ms": 76301,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "dont-urge-me",
+   "start_ms": 76301,
+   "end_ms": 80531,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "where-you-go",
+   "start_ms": 80531,
+   "end_ms": 85371,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "your-people-my-people",
+   "start_ms": 85371,
+   "end_ms": 89889,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 18,
+   "slug": "where-you-die",
+   "start_ms": 89889,
+   "end_ms": 94519,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 19,
+   "slug": "nothing-but-death",
+   "start_ms": 94519,
+   "end_ms": 101316,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 20,
+   "slug": "they-both-went",
+   "start_ms": 101316,
+   "end_ms": 107195,
+   "clip": "clips/19.mp4",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 21,
+   "slug": "bethlehem",
+   "start_ms": 107195,
+   "end_ms": 109625,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 22,
+   "slug": "is-this-naomi",
+   "start_ms": 109625,
+   "end_ms": 112863,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 23,
+   "slug": "call-me-mara",
+   "start_ms": 112863,
+   "end_ms": 119243,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 24,
+   "slug": "empty",
+   "start_ms": 119243,
+   "end_ms": 124212,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 25,
+   "slug": "not-alone",
+   "start_ms": 124212,
+   "end_ms": 131428,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 26,
+   "slug": "barley-harvest",
+   "start_ms": 131428,
+   "end_ms": 135288,
+   "clip": "clips/25.mp4",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 27,
+   "slug": "the-field",
+   "start_ms": 135288,
+   "end_ms": 138900,
+   "clip": "clips/26.mp4",
+   "still": "stills/26.png"
+  },
+  {
+   "number": 28,
+   "slug": "ask-me",
+   "start_ms": 138900,
+   "end_ms": 143803,
+   "clip": "",
+   "still": "stills/20.png"
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "version": 1,
+ "series": "beginnings",
+ "slug": "in-the-beginning",
+ "number": 1,
+ "title": "In the Beginning",
+ "series_title": "Beginnings",
+ "description": "Sean reads the Bible's first page: six days of making, and a seventh of rest.",
+ "honest_line": "A dramatized retelling of Genesis 1:1-2:3",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Genesis 1:1-2:3",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": true,
+ "duration_ms": 165999,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Beginnings",
+  "subtitle": "Episode 1 · In the Beginning"
+ },
+ "end_credit": {
+  "start_ms": 163869,
+  "end_ms": 165999
+ },
+ "verses": [
+  {
+   "ref": "Genesis 1:1",
+   "translation": "WEB",
+   "quoted_text": "In the beginning, God created the heavens and the earth.",
+   "line": 2
+  },
+  {
+   "ref": "Genesis 1:2",
+   "translation": "WEB",
+   "quoted_text": "The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters.",
+   "line": 3
+  },
+  {
+   "ref": "Genesis 1:3",
+   "translation": "WEB",
+   "quoted_text": "God said, “Let there be light,” and there was light.",
+   "line": 4
+  },
+  {
+   "ref": "Genesis 1:5",
+   "translation": "WEB",
+   "quoted_text": "There was evening and there was morning, the first day.",
+   "line": 4
+  },
+  {
+   "ref": "Genesis 1:6",
+   "translation": "WEB",
+   "quoted_text": "God said, “Let there be an expanse in the middle of the waters, and let it divide the waters from the waters.”",
+   "line": 5
+  },
+  {
+   "ref": "Genesis 1:8",
+   "translation": "WEB",
+   "quoted_text": "God called the expanse “sky”.",
+   "line": 5
+  },
+  {
+   "ref": "Genesis 1:9",
+   "translation": "WEB",
+   "quoted_text": "God said, “Let the waters under the sky be gathered together to one place, and let the dry land appear;” and it was so.",
+   "line": 6
+  },
+  {
+   "ref": "Genesis 1:12",
+   "translation": "WEB",
+   "quoted_text": "The earth yielded grass, herbs yielding seed after their kind, and trees bearing fruit,",
+   "line": 7
+  },
+  {
+   "ref": "Genesis 1:12",
+   "translation": "WEB",
+   "quoted_text": "and God saw that it was good.",
+   "line": 7
+  },
+  {
+   "ref": "Genesis 1:16",
+   "translation": "WEB",
+   "quoted_text": "God made the two great lights: the greater light to rule the day, and the lesser light to rule the night. He also made the stars.",
+   "line": 8
+  },
+  {
+   "ref": "Genesis 1:20",
+   "translation": "WEB",
+   "quoted_text": "God said, “Let the waters abound with living creatures, and let birds fly above the earth in the open expanse of the sky.”",
+   "line": 9
+  },
+  {
+   "ref": "Genesis 1:25",
+   "translation": "WEB",
+   "quoted_text": "God made the animals of the earth after their kind, and the livestock after their kind, and everything that creeps on the ground after its kind. God saw that it was good.",
+   "line": 10
+  },
+  {
+   "ref": "Genesis 1:26",
+   "translation": "WEB",
+   "quoted_text": "God said, “Let’s make man in our image, after our likeness.”",
+   "line": 12
+  },
+  {
+   "ref": "Genesis 1:27",
+   "translation": "WEB",
+   "quoted_text": "God created man in his own image. In God’s image he created him; male and female he created them.",
+   "line": 13
+  },
+  {
+   "ref": "Genesis 1:28",
+   "translation": "WEB",
+   "quoted_text": "God blessed them.",
+   "line": 13
+  },
+  {
+   "ref": "Genesis 1:31",
+   "translation": "WEB",
+   "quoted_text": "God saw everything that he had made, and, behold, it was very good.",
+   "line": 14
+  },
+  {
+   "ref": "Genesis 2:2",
+   "translation": "WEB",
+   "quoted_text": "On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done.",
+   "line": 15
+  },
+  {
+   "ref": "Genesis 2:3",
+   "translation": "WEB",
+   "quoted_text": "God blessed the seventh day, and made it holy,",
+   "line": 16
+  }
+ ],
+ "questions": [
+  "were-the-days-twenty-four-hours",
+  "what-is-the-image-of-god",
+  "why-did-god-rest",
+  "who-is-us",
+  "why-it-was-good"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "the-deep-of-space",
+   "start_ms": 0,
+   "end_ms": 6968,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 2,
+   "slug": "dark-sea",
+   "start_ms": 6968,
+   "end_ms": 11895,
+   "clip": "",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 3,
+   "slug": "formless-and-empty",
+   "start_ms": 11895,
+   "end_ms": 17465,
+   "clip": "clips/04.mp4",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 4,
+   "slug": "the-surface-of-the-waters",
+   "start_ms": 17465,
+   "end_ms": 22021,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 5,
+   "slug": "let-there-be-light",
+   "start_ms": 22021,
+   "end_ms": 26551,
+   "clip": "clips/05.mp4",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "first-day",
+   "start_ms": 26551,
+   "end_ms": 30867,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 7,
+   "slug": "expanse",
+   "start_ms": 30867,
+   "end_ms": 36837,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "sky",
+   "start_ms": 36837,
+   "end_ms": 43124,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 9,
+   "slug": "waters-gathered",
+   "start_ms": 43124,
+   "end_ms": 50854,
+   "clip": "clips/09.mp4",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "dry-land",
+   "start_ms": 50854,
+   "end_ms": 54728,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 11,
+   "slug": "grass-and-herbs",
+   "start_ms": 54728,
+   "end_ms": 59698,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 12,
+   "slug": "fruit-trees",
+   "start_ms": 59698,
+   "end_ms": 64426,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 13,
+   "slug": "greater-light",
+   "start_ms": 64426,
+   "end_ms": 71116,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "lesser-light-and-stars",
+   "start_ms": 71116,
+   "end_ms": 76030,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 15,
+   "slug": "living-creatures",
+   "start_ms": 76030,
+   "end_ms": 82560,
+   "clip": "clips/15.mp4",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "birds",
+   "start_ms": 82560,
+   "end_ms": 87477,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "animals",
+   "start_ms": 87477,
+   "end_ms": 92967,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 18,
+   "slug": "livestock",
+   "start_ms": 92967,
+   "end_ms": 95327,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 19,
+   "slug": "creeping-things",
+   "start_ms": 95327,
+   "end_ms": 99407,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 20,
+   "slug": "it-was-good",
+   "start_ms": 99407,
+   "end_ms": 106803,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 21,
+   "slug": "one-thing-more",
+   "start_ms": 106803,
+   "end_ms": 115580,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 22,
+   "slug": "male-and-female",
+   "start_ms": 115580,
+   "end_ms": 121470,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 23,
+   "slug": "blessed-them",
+   "start_ms": 121470,
+   "end_ms": 126490,
+   "clip": "clips/23.mp4",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 24,
+   "slug": "very-good",
+   "start_ms": 126490,
+   "end_ms": 133100,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 25,
+   "slug": "not-only-good",
+   "start_ms": 133100,
+   "end_ms": 136616,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 26,
+   "slug": "seventh-day",
+   "start_ms": 136616,
+   "end_ms": 145581,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 27,
+   "slug": "made-it-holy",
+   "start_ms": 145581,
+   "end_ms": 151449,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 28,
+   "slug": "recap-light",
+   "start_ms": 151449,
+   "end_ms": 152059,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 29,
+   "slug": "recap-sky",
+   "start_ms": 152059,
+   "end_ms": 153659,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 30,
+   "slug": "recap-land-and-sea",
+   "start_ms": 153659,
+   "end_ms": 155339,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 31,
+   "slug": "recap-stars",
+   "start_ms": 155339,
+   "end_ms": 156459,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 32,
+   "slug": "recap-living-things",
+   "start_ms": 156459,
+   "end_ms": 157899,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 33,
+   "slug": "recap-us",
+   "start_ms": 157899,
+   "end_ms": 159099,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 34,
+   "slug": "recap-rest",
+   "start_ms": 159099,
+   "end_ms": 161068,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 35,
+   "slug": "ask-me",
+   "start_ms": 161068,
+   "end_ms": 165999,
+   "clip": "",
+   "still": "stills/22.png"
+  }
+ ]
+}

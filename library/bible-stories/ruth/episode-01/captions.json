@@ -1,0 +1,440 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 143803,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 5460,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. This is the story of two women,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 5460,
+   "end_ms": 7831,
+   "line": 1,
+   "speaker": "sean",
+   "text": "and a promise made on a road.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 8431,
+   "end_ms": 10911,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“In the days when the judges judged,",
+   "verse_ref": "Ruth 1:1"
+  },
+  {
+   "start_ms": 10911,
+   "end_ms": 13151,
+   "line": 2,
+   "speaker": "sean",
+   "text": "there was a famine in the land.”",
+   "verse_ref": "Ruth 1:1"
+  },
+  {
+   "start_ms": 13151,
+   "end_ms": 16431,
+   "line": 2,
+   "speaker": "sean",
+   "text": "A man of Bethlehem took his wife and two sons",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 16431,
+   "end_ms": 17678,
+   "line": 2,
+   "speaker": "sean",
+   "text": "to live in Moab.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 18128,
+   "end_ms": 22168,
+   "line": 3,
+   "speaker": "sean",
+   "text": "His wife was Naomi. Her husband died there.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 22168,
+   "end_ms": 24448,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Her sons married women of Moab,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 24448,
+   "end_ms": 28235,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Orpah and Ruth. Then both sons died,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 28235,
+   "end_ms": 30288,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“and the woman was bereaved of her two",
+   "verse_ref": "Ruth 1:5"
+  },
+  {
+   "start_ms": 30288,
+   "end_ms": 32339,
+   "line": 3,
+   "speaker": "sean",
+   "text": "children and of her husband.”",
+   "verse_ref": "Ruth 1:5"
+  },
+  {
+   "start_ms": 33139,
+   "end_ms": 34659,
+   "line": 4,
+   "speaker": "sean",
+   "text": "Then Naomi heard that",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 34659,
+   "end_ms": 37139,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“the LORD had visited his people in giving",
+   "verse_ref": "Ruth 1:6"
+  },
+  {
+   "start_ms": 37139,
+   "end_ms": 38339,
+   "line": 4,
+   "speaker": "sean",
+   "text": "them bread.”",
+   "verse_ref": "Ruth 1:6"
+  },
+  {
+   "start_ms": 38339,
+   "end_ms": 41219,
+   "line": 4,
+   "speaker": "sean",
+   "text": "So she set out for home, and the two young",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 41219,
+   "end_ms": 42543,
+   "line": 4,
+   "speaker": "sean",
+   "text": "women walked with her.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 42993,
+   "end_ms": 45422,
+   "line": 5,
+   "speaker": "sean",
+   "text": "On the road, Naomi stopped.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 45922,
+   "end_ms": 49442,
+   "line": 6,
+   "speaker": "naomi",
+   "text": "“Go, return each of you to her mother’s house.",
+   "verse_ref": "Ruth 1:8"
+  },
+  {
+   "start_ms": 49442,
+   "end_ms": 51522,
+   "line": 6,
+   "speaker": "naomi",
+   "text": "May the LORD deal kindly with you,",
+   "verse_ref": "Ruth 1:8"
+  },
+  {
+   "start_ms": 51522,
+   "end_ms": 53968,
+   "line": 6,
+   "speaker": "naomi",
+   "text": "as you have dealt with the dead and with me.”",
+   "verse_ref": "Ruth 1:8"
+  },
+  {
+   "start_ms": 54668,
+   "end_ms": 57428,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“Then she kissed them, and they lifted up",
+   "verse_ref": "Ruth 1:9"
+  },
+  {
+   "start_ms": 57428,
+   "end_ms": 59828,
+   "line": 7,
+   "speaker": "sean",
+   "text": "their voices, and wept.”",
+   "verse_ref": "Ruth 1:9"
+  },
+  {
+   "start_ms": 59828,
+   "end_ms": 62068,
+   "line": 7,
+   "speaker": "sean",
+   "text": "They said they would go with her.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 62068,
+   "end_ms": 64072,
+   "line": 7,
+   "speaker": "sean",
+   "text": "Again she told them to go back.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 64522,
+   "end_ms": 66842,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“Orpah kissed her mother-in-law,",
+   "verse_ref": "Ruth 1:14"
+  },
+  {
+   "start_ms": 66842,
+   "end_ms": 68571,
+   "line": 8,
+   "speaker": "sean",
+   "text": "but Ruth stayed with her.”",
+   "verse_ref": "Ruth 1:14"
+  },
+  {
+   "start_ms": 69171,
+   "end_ms": 72051,
+   "line": 9,
+   "speaker": "naomi",
+   "text": "“Behold, your sister-in-law has gone back to",
+   "verse_ref": "Ruth 1:15"
+  },
+  {
+   "start_ms": 72051,
+   "end_ms": 74211,
+   "line": 9,
+   "speaker": "naomi",
+   "text": "her people and to her god.",
+   "verse_ref": "Ruth 1:15"
+  },
+  {
+   "start_ms": 74211,
+   "end_ms": 75701,
+   "line": 9,
+   "speaker": "naomi",
+   "text": "Follow your sister-in-law.”",
+   "verse_ref": "Ruth 1:15"
+  },
+  {
+   "start_ms": 76501,
+   "end_ms": 79141,
+   "line": 10,
+   "speaker": "ruth",
+   "text": "“Don’t urge me to leave you, and to return",
+   "verse_ref": "Ruth 1:16"
+  },
+  {
+   "start_ms": 79141,
+   "end_ms": 81941,
+   "line": 10,
+   "speaker": "ruth",
+   "text": "from following you, for where you go,",
+   "verse_ref": "Ruth 1:16"
+  },
+  {
+   "start_ms": 81941,
+   "end_ms": 84341,
+   "line": 10,
+   "speaker": "ruth",
+   "text": "I will go; and where you stay,",
+   "verse_ref": "Ruth 1:16"
+  },
+  {
+   "start_ms": 84341,
+   "end_ms": 87781,
+   "line": 10,
+   "speaker": "ruth",
+   "text": "I will stay. Your people will be my people,",
+   "verse_ref": "Ruth 1:16"
+  },
+  {
+   "start_ms": 87781,
+   "end_ms": 89589,
+   "line": 10,
+   "speaker": "ruth",
+   "text": "and your God my God.”",
+   "verse_ref": "Ruth 1:16"
+  },
+  {
+   "start_ms": 90089,
+   "end_ms": 93449,
+   "line": 11,
+   "speaker": "ruth",
+   "text": "“Where you die, I will die, and there I will",
+   "verse_ref": "Ruth 1:17"
+  },
+  {
+   "start_ms": 93449,
+   "end_ms": 96489,
+   "line": 11,
+   "speaker": "ruth",
+   "text": "be buried. May the LORD do so to me,",
+   "verse_ref": "Ruth 1:17"
+  },
+  {
+   "start_ms": 96489,
+   "end_ms": 99929,
+   "line": 11,
+   "speaker": "ruth",
+   "text": "and more also, if anything but death parts you",
+   "verse_ref": "Ruth 1:17"
+  },
+  {
+   "start_ms": 99929,
+   "end_ms": 100616,
+   "line": 11,
+   "speaker": "ruth",
+   "text": "and me.”",
+   "verse_ref": "Ruth 1:17"
+  },
+  {
+   "start_ms": 101616,
+   "end_ms": 103776,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Naomi said no more.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 103776,
+   "end_ms": 106096,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“So they both went until they came to",
+   "verse_ref": "Ruth 1:19"
+  },
+  {
+   "start_ms": 106096,
+   "end_ms": 106945,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Bethlehem.”",
+   "verse_ref": "Ruth 1:19"
+  },
+  {
+   "start_ms": 107395,
+   "end_ms": 109875,
+   "line": 13,
+   "speaker": "sean",
+   "text": "The whole town stirred.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 109875,
+   "end_ms": 111155,
+   "line": 13,
+   "speaker": "sean",
+   "text": "The women asked,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 111155,
+   "end_ms": 112463,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“Is this Naomi?”",
+   "verse_ref": "Ruth 1:19"
+  },
+  {
+   "start_ms": 113063,
+   "end_ms": 116263,
+   "line": 14,
+   "speaker": "naomi",
+   "text": "“Don’t call me Naomi. Call me Mara,",
+   "verse_ref": "Ruth 1:20-21"
+  },
+  {
+   "start_ms": 116263,
+   "end_ms": 118663,
+   "line": 14,
+   "speaker": "naomi",
+   "text": "for the Almighty has dealt very bitterly with",
+   "verse_ref": "Ruth 1:20-21"
+  },
+  {
+   "start_ms": 118663,
+   "end_ms": 122023,
+   "line": 14,
+   "speaker": "naomi",
+   "text": "me. I went out full, and the LORD has brought",
+   "verse_ref": "Ruth 1:20-21"
+  },
+  {
+   "start_ms": 122023,
+   "end_ms": 123512,
+   "line": 14,
+   "speaker": "naomi",
+   "text": "me home again empty.”",
+   "verse_ref": "Ruth 1:20-21"
+  },
+  {
+   "start_ms": 124412,
+   "end_ms": 128892,
+   "line": 15,
+   "speaker": "sean",
+   "text": "Naomi means pleasant. Mara means bitter.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 128892,
+   "end_ms": 131178,
+   "line": 15,
+   "speaker": "sean",
+   "text": "But she had not come home alone.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 131628,
+   "end_ms": 133948,
+   "line": 16,
+   "speaker": "sean",
+   "text": "“They came to Bethlehem in the beginning of",
+   "verse_ref": "Ruth 1:22"
+  },
+  {
+   "start_ms": 133948,
+   "end_ms": 135388,
+   "line": 16,
+   "speaker": "sean",
+   "text": "barley harvest.”",
+   "verse_ref": "Ruth 1:22"
+  },
+  {
+   "start_ms": 135388,
+   "end_ms": 138550,
+   "line": 16,
+   "speaker": "sean",
+   "text": "And that harvest is where the story goes next.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 139150,
+   "end_ms": 141423,
+   "line": 17,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

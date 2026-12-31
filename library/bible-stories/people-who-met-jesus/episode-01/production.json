@@ -1,0 +1,580 @@
+{
+ "subject": "bible-stories",
+ "series": "people-who-met-jesus",
+ "series_title": "People Who Met Jesus",
+ "slug": "zacchaeus",
+ "number": 1,
+ "title": "Zacchaeus",
+ "description": "A rich tax collector, too short to see over the crowd, climbs a tree to catch sight of Jesus. Then Jesus stops, looks up, and calls him by name.",
+ "honest_line": "A dramatized retelling of Luke 19:1-10",
+ "bible_ref": "Luke 19:1-10",
+ "storyteller": "sean",
+ "is_free": true,
+ "poster_still": "09",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "zacchaeus": "32TIPOUydgftsnHwZZxA",
+  "crowd": "9bd87D8XPvhzGcDSAcCv"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Jesus was passing through Jericho, and the road was full of people who wanted to see him."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "There was a man named Zacchaeus. He was a chief tax collector, and he was rich.",
+     "ref": "Luke 19:2"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He collected taxes for Rome, and his neighbours did not love him for it."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He was trying to see who Jesus was, and couldn’t because of the crowd, because he was short.",
+     "ref": "Luke 19:3"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "So this rich man did something rich men do not do."
+    },
+    {
+     "text": "He ran on ahead and climbed up into a sycamore tree to see him, for he was going to pass that way.",
+     "ref": "Luke 19:4"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He only wanted to look. Then Jesus stopped under the tree."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "He looked up, and called him by name."
+    },
+    {
+     "text": "Zacchaeus, hurry and come down, for today I must stay at your house.",
+     "ref": "Luke 19:5"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "He hurried, came down, and received him joyfully.",
+     "ref": "Luke 19:6"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The crowd did not share his joy. They all murmured."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "He has gone in to lodge with a man who is a sinner.",
+     "ref": "Luke 19:7"
+    }
+   ],
+   "speaker": "crowd",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Inside the house, Zacchaeus stood up."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Behold, Lord, half of my goods I give to the poor. If I have wrongfully exacted anything of anyone, I restore four times as much.",
+     "ref": "Luke 19:8"
+    }
+   ],
+   "speaker": "zacchaeus",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus said to him,"
+    },
+    {
+     "text": "Today, salvation has come to this house, because he also is a son of Abraham.",
+     "ref": "Luke 19:9"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "For the Son of Man came to seek and to save that which was lost.",
+     "ref": "Luke 19:10"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "Zacchaeus climbed a tree to look for Jesus. He found that Jesus had come looking for him."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "jericho-road",
+   "end": [
+    "word",
+    1,
+    8
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "crowd-waiting",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ]
+  },
+  {
+   "id": "03",
+   "slug": "zacchaeus-at-toll-table",
+   "end": [
+    "word",
+    2,
+    12
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "04",
+   "slug": "coins-and-scales",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ],
+   "still": "04",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "neighbours-walk-away",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ]
+  },
+  {
+   "id": "06",
+   "slug": "too-short-to-see",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "07",
+   "slug": "running-ahead",
+   "end": [
+    "word",
+    5,
+    15
+   ]
+  },
+  {
+   "id": "08",
+   "slug": "climbing-the-sycamore",
+   "end": [
+    "word",
+    5,
+    25
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "watching-from-the-tree",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "crowd-passes-below",
+   "end": [
+    "word",
+    6,
+    5
+   ]
+  },
+  {
+   "id": "11",
+   "slug": "jesus-stops-under-the-tree",
+   "end": [
+    "word",
+    7,
+    8
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "zacchaeus-called-by-name",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ]
+  },
+  {
+   "id": "14",
+   "slug": "hurrying-down",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "crowd-murmurs",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "16",
+   "slug": "going-in-to-lodge",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ]
+  },
+  {
+   "id": "21",
+   "slug": "the-house-at-dusk",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "18",
+   "slug": "zacchaeus-stands",
+   "end": [
+    "word",
+    12,
+    11
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "19",
+   "slug": "his-goods",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "19",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "20",
+   "slug": "salvation-to-this-house",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "seek-and-save",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ]
+  },
+  {
+   "id": "23",
+   "slug": "the-tree-at-dusk",
+   "end": [
+    "word",
+    15,
+    8
+   ]
+  },
+  {
+   "id": "24",
+   "slug": "giving-at-the-door",
+   "end": [
+    "end"
+   ],
+   "still": "24",
+   "push": "in",
+   "zoom": 0.06
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    1.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    11,
+    0
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 3,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/breeze.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "06"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "01",
+    0.5
+   ],
+   "to": [
+    "shotend",
+    "02"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "07",
+    0.2
+   ],
+   "once": true,
+   "max": 5,
+   "level": -36
+  },
+  {
+   "file": "audio/leaves.mp3",
+   "from": [
+    "shot",
+    "08",
+    0.1
+   ],
+   "once": true,
+   "max": 3,
+   "level": -34
+  },
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "10"
+   ],
+   "to": [
+    "shotend",
+    "11"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/leaves.mp3",
+   "from": [
+    "shot",
+    "14",
+    0.2
+   ],
+   "once": true,
+   "max": 3.5,
+   "level": -34
+  },
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "15"
+   ],
+   "to": [
+    "shotend",
+    "16"
+   ],
+   "level": -39,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/room.mp3",
+   "from": [
+    "shot",
+    "18"
+   ],
+   "to": [
+    "shotend",
+    "20"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/breeze.mp3",
+   "from": [
+    "shot",
+    "22"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -44,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "why-were-tax-collectors-disliked",
+   "question": "Why were tax collectors disliked?",
+   "verse_refs": [
+    "Luke 19:2",
+    "Luke 3:12-13"
+   ],
+   "text": "They gathered taxes and tolls for the Roman rulers, so many saw them as working for the occupier. Some also took more than was owed. When tax collectors came to John the Baptist, he told them to collect no more than what was appointed to them. Zacchaeus was a chief among them, and rich."
+  },
+  {
+   "slug": "why-did-he-climb-a-tree",
+   "question": "Why did he climb a tree?",
+   "verse_refs": [
+    "Luke 19:3-4"
+   ],
+   "text": "Luke gives two plain reasons. He was short, and the crowd was in the way. So he ran ahead and climbed a sycamore tree on the road Jesus would take. For an important, wealthy man, running and climbing was hardly dignified. He wanted to see Jesus more than he wanted to look respectable."
+  },
+  {
+   "slug": "how-did-jesus-know-his-name",
+   "question": "How did Jesus know his name?",
+   "verse_refs": [
+    "Luke 19:5"
+   ],
+   "text": "Luke does not explain it. He simply says that Jesus came to the place, looked up, saw him, and called him Zacchaeus. Then Jesus invited himself in, saying he must stay at his house that day. Whatever else it shows, the man hiding in the branches was already known."
+  },
+  {
+   "slug": "why-four-times-as-much",
+   "question": "Why four times as much?",
+   "verse_refs": [
+    "Luke 19:8",
+    "Exodus 22:1"
+   ],
+   "text": "It was a costly promise. In the law of Moses, a man who stole a sheep and sold or killed it had to pay back four sheep. Zacchaeus takes that heavy standard on himself for anything he had wrongly taken, and gives half of his goods to the poor besides. Nobody had demanded it."
+  },
+  {
+   "slug": "what-does-son-of-abraham-mean",
+   "question": "What does son of Abraham mean?",
+   "verse_refs": [
+    "Luke 19:7",
+    "Luke 19:9-10"
+   ],
+   "text": "Abraham was the father of the people of Israel. The crowd called Zacchaeus a sinner, as if he no longer belonged among them. Jesus says the opposite, in front of everyone. This man also is a son of Abraham. Then he gives the reason he came, to seek and to save that which was lost."
+  }
+ ]
+}

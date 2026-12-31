@@ -1,0 +1,754 @@
+{
+ "subject": "bible-stories",
+ "series": "david",
+ "series_title": "David",
+ "slug": "five-smooth-stones",
+ "number": 4,
+ "title": "Five Smooth Stones",
+ "description": "A giant has called for one man to fight him, and for forty days no one has gone. A shepherd boy puts down the king’s armour, picks five stones from a brook, and walks out in the name of the LORD.",
+ "honest_line": "A dramatized retelling of 1 Samuel 17:38-50",
+ "bible_ref": "1 Samuel 17:38-50",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "18",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "david": "oNpMVE2MqQskWrhQebUe",
+  "goliath": "ugIEyVF4FK9teC09rv0D"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Two armies faced each other across a valley. For forty days a giant named Goliath had called for one man to fight him."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "No one went. Then David, a shepherd boy who had come with food for his brothers, said that he would go."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Saul dressed David with his clothing. He put a helmet of bronze on his head, and he clad him with a coat of mail.",
+     "ref": "1 Samuel 17:38"
+    },
+    {
+     "text": "David tried to walk in it."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "I can’t go with these, for I have not tested them.",
+     "ref": "1 Samuel 17:39"
+    }
+   ],
+   "speaker": "david",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Then David took them off.",
+     "ref": "1 Samuel 17:39"
+    },
+    {
+     "text": "He took his staff in his hand, and chose for himself five smooth stones out of the brook, and put them in the pouch of his shepherd’s bag which he had. His sling was in his hand; and he came near to the Philistine.",
+     "ref": "1 Samuel 17:40"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The giant came on, with a man carrying his shield before him."
+    },
+    {
+     "text": "When the Philistine looked around and saw David, he disdained him; for he was but a youth,",
+     "ref": "1 Samuel 17:42"
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Am I a dog, that you come to me with sticks?",
+     "ref": "1 Samuel 17:43"
+    }
+   ],
+   "speaker": "goliath",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "David answered him."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of the LORD of Armies, the God of the armies of Israel, whom you have defied.",
+     "ref": "1 Samuel 17:45"
+    }
+   ],
+   "speaker": "david",
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Today, the LORD will deliver you into my hand.",
+     "ref": "1 Samuel 17:46"
+    },
+    {
+     "text": "the LORD doesn’t save with sword and spear; for the battle is the LORD’s, and he will give you into our hand.",
+     "ref": "1 Samuel 17:47"
+    }
+   ],
+   "speaker": "david",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "The giant came closer. And"
+    },
+    {
+     "text": "David hurried and ran toward the army to meet the Philistine.",
+     "ref": "1 Samuel 17:48"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "David put his hand in his bag, took a stone and slung it, and struck the Philistine in his forehead.",
+     "ref": "1 Samuel 17:49"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "One stone. And"
+    },
+    {
+     "text": "he fell on his face to the earth.",
+     "ref": "1 Samuel 17:49"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine and killed him; but there was no sword in David’s hand.",
+     "ref": "1 Samuel 17:50"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "He had put down the king’s armour, and gone with what he knew."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "And he had said whose fight it was before he ever reached for a stone:"
+    },
+    {
+     "text": "the battle is the LORD’s",
+     "ref": "1 Samuel 17:47"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "two-armies",
+   "end": [
+    "word",
+    1,
+    11
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "the-giant-calls",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ],
+   "still": "02",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "no-one-went",
+   "end": [
+    "word",
+    2,
+    3
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "04",
+   "slug": "david-with-food",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ]
+  },
+  {
+   "id": "05",
+   "slug": "sauls-armour",
+   "end": [
+    "word",
+    3,
+    6
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "06",
+   "slug": "dressed-in-mail",
+   "end": [
+    "word",
+    3,
+    24,
+    -0.2
+   ],
+   "still": "06",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "08",
+   "slug": "tries-to-walk",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "08",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "09",
+   "slug": "armour-laid-down",
+   "end": [
+    "word",
+    5,
+    5
+   ],
+   "still": "09",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "staff-in-hand",
+   "end": [
+    "word",
+    5,
+    12
+   ],
+   "still": "10",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "the-brook",
+   "end": [
+    "word",
+    5,
+    16,
+    -0.1
+   ],
+   "still": "11",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "five-smooth-stones",
+   "end": [
+    "word",
+    5,
+    36
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "came-near",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "giant-and-shield-bearer",
+   "end": [
+    "word",
+    6,
+    12
+   ]
+  },
+  {
+   "id": "16",
+   "slug": "he-saw-david",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ],
+   "still": "16",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "17",
+   "slug": "am-i-a-dog",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ],
+   "still": "17",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "18",
+   "slug": "david-answers",
+   "end": [
+    "word",
+    9,
+    4,
+    -0.1
+   ],
+   "still": "18",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "23",
+   "slug": "sword-spear-javelin",
+   "end": [
+    "word",
+    9,
+    14
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "in-the-name",
+   "end": [
+    "word",
+    9,
+    27
+   ],
+   "still": "22",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "20",
+   "slug": "god-of-the-armies",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ]
+  },
+  {
+   "id": "21",
+   "slug": "armies-listen",
+   "end": [
+    "word",
+    10,
+    9
+   ],
+   "still": "21",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "24",
+   "slug": "not-with-sword",
+   "end": [
+    "word",
+    10,
+    17
+   ],
+   "still": "24",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "25",
+   "slug": "the-battle-is-the-lords",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.1
+  },
+  {
+   "id": "29",
+   "slug": "giant-came-closer",
+   "end": [
+    "word",
+    11,
+    4
+   ],
+   "still": "29",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "26",
+   "slug": "david-ran",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ]
+  },
+  {
+   "id": "27",
+   "slug": "hand-in-bag",
+   "end": [
+    "word",
+    12,
+    10,
+    -0.1
+   ],
+   "still": "27",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "28",
+   "slug": "slung-it",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ]
+  },
+  {
+   "id": "30",
+   "slug": "he-fell",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ]
+  },
+  {
+   "id": "31",
+   "slug": "david-prevailed",
+   "end": [
+    "word",
+    14,
+    13,
+    -0.1
+   ]
+  },
+  {
+   "id": "32",
+   "slug": "armies-see",
+   "end": [
+    "word",
+    14,
+    20
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.1
+  },
+  {
+   "id": "33",
+   "slug": "no-sword",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ],
+   "still": "31",
+   "push": "in",
+   "zoom": 0.1
+  },
+  {
+   "id": "34",
+   "slug": "kings-armour-left",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.1
+  },
+  {
+   "id": "35",
+   "slug": "whose-fight",
+   "end": [
+    "word",
+    16,
+    15
+   ],
+   "still": "35",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "36",
+   "slug": "the-lords",
+   "end": [
+    "line",
+    17,
+    -0.2
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.1
+  },
+  {
+   "id": "37",
+   "slug": "ask-me",
+   "end": [
+    "end"
+   ]
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    8,
+    0.3
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    9,
+    0.0
+   ],
+   "to": [
+    "line",
+    11,
+    0.5
+   ],
+   "level": -44,
+   "fade_in": 2.0,
+   "fade_out": 3
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    14,
+    -0.8
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 2.5,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "02"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "03"
+   ],
+   "to": [
+    "shotend",
+    "04"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/brook.mp3",
+   "from": [
+    "shot",
+    "11"
+   ],
+   "to": [
+    "shotend",
+    "12"
+   ],
+   "level": -38,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "13"
+   ],
+   "to": [
+    "shotend",
+    "33"
+   ],
+   "level": -43,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "26",
+    0.1
+   ],
+   "once": true,
+   "max": 4,
+   "level": -35
+  },
+  {
+   "file": "audio/sling.mp3",
+   "from": [
+    "shot",
+    "28",
+    0.2
+   ],
+   "once": true,
+   "max": 4,
+   "level": -32
+  },
+  {
+   "file": "audio/brook.mp3",
+   "from": [
+    "shot",
+    "35"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "how-big-was-goliath",
+   "question": "How big was Goliath?",
+   "verse_refs": [
+    "1 Samuel 17:4",
+    "1 Samuel 17:5-7"
+   ],
+   "text": "The text gives his height as six cubits and a span, which is usually worked out at over nine feet. Some ancient copies read four cubits and a span, nearer seven feet. Either way he towered over the men around him, and his bronze coat of mail alone weighed five thousand shekels."
+  },
+  {
+   "slug": "why-five-stones",
+   "question": "Why five stones, if he only needed one?",
+   "verse_refs": [
+    "1 Samuel 17:40",
+    "1 Samuel 17:49"
+   ],
+   "text": "The text does not say. It tells us only that David chose five smooth stones out of the brook and put them in his shepherd’s bag. People have offered many guesses. The plainest is that a shepherd going to a fight took what a careful slinger would carry. In the end, he used one."
+  },
+  {
+   "slug": "why-refuse-the-armour",
+   "question": "Why did David refuse the king’s armour?",
+   "verse_refs": [
+    "1 Samuel 17:38-39"
+   ],
+   "text": "He says why himself: I can’t go with these, for I have not tested them. Saul meant it kindly, but the helmet, mail and sword belonged to a different kind of fighter. David had never trained in them. He took them off and went with a staff, a sling and stones, the tools he had used for years."
+  },
+  {
+   "slug": "was-a-sling-a-real-weapon",
+   "question": "Was a sling a real weapon?",
+   "verse_refs": [
+    "Judges 20:16",
+    "1 Samuel 17:40"
+   ],
+   "text": "Yes. This was not a child’s toy. A sling is a pouch on two cords, whirled and released, and armies of that time used slingers alongside archers. The book of Judges speaks of seven hundred men who could sling a stone at a hair and not miss. Shepherds used slings to guard their flocks."
+  },
+  {
+   "slug": "how-was-david-so-sure",
+   "question": "How could David be so sure?",
+   "verse_refs": [
+    "1 Samuel 17:37",
+    "1 Samuel 17:47"
+   ],
+   "text": "He looked back. He told Saul that the LORD, who delivered him out of the paw of the lion and the paw of the bear, would deliver him from this Philistine too. His confidence was not in the sling. In front of both armies he said the battle is the LORD’s."
+  }
+ ]
+}

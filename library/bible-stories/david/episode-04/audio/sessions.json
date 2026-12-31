@@ -1,0 +1,32 @@
+{
+ "flow_id": "8xsHb07siE1jMVvhrzjA",
+ "music": {
+  "musA.mp3": {
+   "session": "OEFTrryI4y2VqnEOomXV",
+   "model": "eleven_music_v2_5",
+   "seconds": 75,
+   "credits": 1125,
+   "saved_as": "production/library/david/musA.mp3",
+   "note": "new series theme for david, one 75 second cue: lyre or small harp, oud, low frame drum, soft low strings"
+  }
+ },
+ "reused_sfx": {
+  "wind.mp3": "sfx/wind.mp3",
+  "steps.mp3": "sfx/footsteps.mp3",
+  "murmur.mp3": "sfx/crowd-murmur.mp3"
+ },
+ "generated": {
+  "brook.mp3": {
+   "session": "OAEhxrUHozwaF8wUitcu",
+   "seconds": 8,
+   "credits": 40,
+   "saved_as": "production/library/sfx/brook-over-stones.mp3"
+  },
+  "sling.mp3": {
+   "session": "zSUdyRlUkEqPsyd6C25Y",
+   "seconds": 4,
+   "credits": 20,
+   "saved_as": "production/library/sfx/sling-whirl-release.mp3"
+  }
+ }
+}

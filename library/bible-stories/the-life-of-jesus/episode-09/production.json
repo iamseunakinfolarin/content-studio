@@ -1,0 +1,674 @@
+{
+ "subject": "bible-stories",
+ "series": "the-life-of-jesus",
+ "series_title": "The Life of Jesus",
+ "slug": "the-storm",
+ "number": 9,
+ "title": "The Storm",
+ "description": "After a long day of teaching, Jesus and his disciples set out across the lake. A storm fills the boat while he sleeps. Then he speaks to the wind and the sea.",
+ "honest_line": "A dramatized retelling of Mark 4:35-41",
+ "bible_ref": "Mark 4:35-41",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "15",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "disciples": "9bd87D8XPvhzGcDSAcCv"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. All day Jesus had been teaching a great crowd by the sea, sitting in a boat just off the shore."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "On that day, when evening had come, he said to them,",
+     "ref": "Mark 4:35"
+    },
+    {
+     "text": "Let’s go over to the other side.",
+     "ref": "Mark 4:35"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Leaving the multitude, they took him with them, even as he was, in the boat. Other small boats were also with him.",
+     "ref": "Mark 4:36"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Several of these men were fishermen. They knew this water, and they knew its moods."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "A big wind storm arose, and the waves beat into the boat, so much that the boat was already filled.",
+     "ref": "Mark 4:37"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "And where was Jesus?"
+    },
+    {
+     "text": "He himself was in the stern, asleep on the cushion;",
+     "ref": "Mark 4:38"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "and they woke him up and asked him,",
+     "ref": "Mark 4:38"
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "parts": [
+    {
+     "text": "Teacher, don’t you care that we are dying?",
+     "ref": "Mark 4:38"
+    }
+   ],
+   "speaker": "disciples",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "He awoke and rebuked the wind, and said to the sea,",
+     "ref": "Mark 4:39"
+    },
+    {
+     "text": "Peace! Be still!",
+     "ref": "Mark 4:39"
+    }
+   ],
+   "gap": 1.2
+  },
+  {
+   "parts": [
+    {
+     "text": "The wind ceased and there was a great calm.",
+     "ref": "Mark 4:39"
+    }
+   ],
+   "gap": 1.2
+  },
+  {
+   "parts": [
+    {
+     "text": "Mark does not say the storm eased. He says it ceased."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He said to them,",
+     "ref": "Mark 4:40"
+    },
+    {
+     "text": "Why are you so afraid? How is it that you have no faith?",
+     "ref": "Mark 4:40"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "You would expect relief. Mark tells us something else."
+    },
+    {
+     "text": "They were greatly afraid and said to one another,",
+     "ref": "Mark 4:41"
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "parts": [
+    {
+     "text": "Who then is this, that even the wind and the sea obey him?",
+     "ref": "Mark 4:41"
+    }
+   ],
+   "speaker": "disciples",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "They had been afraid of the storm. Now they were afraid in a different way, of the one in the boat with them."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Mark leaves their question standing. He does not answer it here."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "01",
+   "end": [
+    "word",
+    1,
+    15,
+    0
+   ],
+   "still": "01",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "02",
+   "slug": "02",
+   "end": [
+    "line",
+    2,
+    0
+   ],
+   "still": "02",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "03",
+   "end": [
+    "word",
+    2,
+    7,
+    0
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "04",
+   "slug": "04",
+   "end": [
+    "line",
+    3,
+    0
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "05",
+   "slug": "05",
+   "end": [
+    "word",
+    3,
+    15,
+    0
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "06",
+   "slug": "06",
+   "end": [
+    "line",
+    4,
+    0
+   ],
+   "still": "06",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "07",
+   "slug": "07",
+   "end": [
+    "word",
+    4,
+    10,
+    0
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "08",
+   "slug": "08",
+   "end": [
+    "line",
+    5,
+    0
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "09",
+   "end": [
+    "word",
+    5,
+    12,
+    0
+   ]
+  },
+  {
+   "id": "10",
+   "slug": "10",
+   "end": [
+    "line",
+    6,
+    0
+   ]
+  },
+  {
+   "id": "11",
+   "slug": "11",
+   "end": [
+    "word",
+    6,
+    4,
+    0
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "12",
+   "end": [
+    "line",
+    7,
+    0
+   ]
+  },
+  {
+   "id": "13",
+   "slug": "13",
+   "end": [
+    "line",
+    8,
+    0
+   ],
+   "still": "13",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "14",
+   "slug": "14",
+   "end": [
+    "line",
+    9,
+    0
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "15",
+   "end": [
+    "word",
+    9,
+    6,
+    0
+   ]
+  },
+  {
+   "id": "16b",
+   "slug": "16b",
+   "end": [
+    "line",
+    10,
+    -1.0
+   ]
+  },
+  {
+   "id": "17",
+   "slug": "17",
+   "end": [
+    "line",
+    11,
+    0
+   ]
+  },
+  {
+   "id": "19",
+   "slug": "19",
+   "end": [
+    "word",
+    11,
+    7,
+    -0.1
+   ]
+  },
+  {
+   "id": "22",
+   "slug": "22",
+   "end": [
+    "line",
+    12,
+    0
+   ],
+   "still": "22",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "20",
+   "slug": "20",
+   "end": [
+    "word",
+    12,
+    9,
+    0
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "21",
+   "slug": "21",
+   "end": [
+    "line",
+    13,
+    0
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "24",
+   "slug": "24",
+   "end": [
+    "word",
+    13,
+    9,
+    0
+   ]
+  },
+  {
+   "id": "23",
+   "slug": "23",
+   "end": [
+    "word",
+    14,
+    4,
+    0
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "18",
+   "slug": "18",
+   "end": [
+    "line",
+    15,
+    0
+   ],
+   "still": "18",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "28",
+   "slug": "28",
+   "end": [
+    "word",
+    15,
+    7,
+    0
+   ],
+   "still": "28",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "25",
+   "slug": "25",
+   "end": [
+    "line",
+    16,
+    0
+   ],
+   "still": "25",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "27",
+   "slug": "27",
+   "end": [
+    "line",
+    17,
+    0
+   ]
+  },
+  {
+   "id": "29",
+   "slug": "29",
+   "end": [
+    "end"
+   ],
+   "still": "29",
+   "push": "in",
+   "zoom": 0.05
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    5,
+    1.2
+   ],
+   "level": -41,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    12,
+    -0.5
+   ],
+   "to": [
+    "end"
+   ],
+   "align": "tail",
+   "level": -40,
+   "fade_in": 2.5,
+   "fade_out": 2.5
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "01"
+   ],
+   "to": [
+    "shotend",
+    "02"
+   ],
+   "level": -45,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/lapping.mp3",
+   "from": [
+    "shot",
+    "01"
+   ],
+   "to": [
+    "shotend",
+    "07"
+   ],
+   "level": -44,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/storm-wind.mp3",
+   "from": [
+    "shot",
+    "08"
+   ],
+   "to": [
+    "shotend",
+    "16b"
+   ],
+   "level": -38,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/rain.mp3",
+   "from": [
+    "shot",
+    "09"
+   ],
+   "to": [
+    "shotend",
+    "16b"
+   ],
+   "level": -41,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/water-rush.mp3",
+   "from": [
+    "shot",
+    "10"
+   ],
+   "to": [
+    "shotend",
+    "10"
+   ],
+   "level": -39,
+   "fade": 0.6
+  },
+  {
+   "file": "audio/water-rush.mp3",
+   "from": [
+    "shot",
+    "14"
+   ],
+   "once": true,
+   "max": 3.4,
+   "level": -35
+  },
+  {
+   "file": "audio/lapping.mp3",
+   "from": [
+    "shot",
+    "17",
+    0.8
+   ],
+   "to": [
+    "shotend",
+    "25"
+   ],
+   "level": -46,
+   "fade": 2.0
+  },
+  {
+   "file": "audio/birdsong.mp3",
+   "from": [
+    "shot",
+    "27"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -46,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "why-was-jesus-asleep",
+   "question": "Why was Jesus asleep?",
+   "verse_refs": [
+    "Mark 4:1",
+    "Mark 4:38"
+   ],
+   "text": "Mark does not give a reason, but he does tell us about the day. Jesus had been teaching a great multitude by the sea, from a boat, until evening. Then he lay down in the stern, on the cushion, and slept. The same Jesus who commands the sea was tired enough to sleep through a storm."
+  },
+  {
+   "slug": "were-storms-common",
+   "question": "Were storms common on that sea?",
+   "verse_refs": [
+    "Mark 4:37"
+   ],
+   "text": "It seems so. The Sea of Galilee is a lake that lies far below sea level, with hills around it, and winds can come down onto the water quickly. Several of the disciples had fished there for a living. That they believed they were dying tells us how bad this storm was."
+  },
+  {
+   "slug": "why-more-afraid-after",
+   "question": "Why were they more afraid afterward?",
+   "verse_refs": [
+    "Mark 4:41",
+    "Psalms 107:29"
+   ],
+   "text": "Because of what it meant. In their Scriptures, the one who rules the sea is God. A psalm says, He makes the storm a calm, so that its waves are still. They had just watched a man do that with a few words. So their question was no longer about the weather. It was about him."
+  },
+  {
+   "slug": "was-jesus-angry",
+   "question": "Was Jesus angry with them?",
+   "verse_refs": [
+    "Mark 4:39-40"
+   ],
+   "text": "Mark does not say he was. Notice the order. Jesus stills the storm first, and only then turns to them. And what he gives them is two questions. Why are you so afraid? How is it that you have no faith? He rebuked the wind. To his disciples he put a question to think about."
+  },
+  {
+   "slug": "where-were-they-going",
+   "question": "Where were they going?",
+   "verse_refs": [
+    "Mark 4:35",
+    "Mark 5:1"
+   ],
+   "text": "To the other side of the lake. Mark says they came to the other side of the sea, into the country of the Gadarenes. That was largely Gentile land, away from the crowds of Galilee. The crossing was the idea of Jesus. He had said, Let’s go over to the other side."
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 106222,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4420,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus was passing through",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4420,
+   "end_ms": 7460,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Jericho, and the road was full of people who",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 7460,
+   "end_ms": 8614,
+   "line": 1,
+   "speaker": "sean",
+   "text": "wanted to see him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9214,
+   "end_ms": 11694,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“There was a man named Zacchaeus.",
+   "verse_ref": "Luke 19:2"
+  },
+  {
+   "start_ms": 11694,
+   "end_ms": 15249,
+   "line": 2,
+   "speaker": "sean",
+   "text": "He was a chief tax collector, and he was rich.”",
+   "verse_ref": "Luke 19:2"
+  },
+  {
+   "start_ms": 15699,
+   "end_ms": 18419,
+   "line": 3,
+   "speaker": "sean",
+   "text": "He collected taxes for Rome, and his",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 18419,
+   "end_ms": 20688,
+   "line": 3,
+   "speaker": "sean",
+   "text": "neighbours did not love him for it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 21138,
+   "end_ms": 23738,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“He was trying to see who Jesus was,",
+   "verse_ref": "Luke 19:3"
+  },
+  {
+   "start_ms": 23738,
+   "end_ms": 25938,
+   "line": 4,
+   "speaker": "sean",
+   "text": "and couldn’t because of the crowd,",
+   "verse_ref": "Luke 19:3"
+  },
+  {
+   "start_ms": 25938,
+   "end_ms": 27094,
+   "line": 4,
+   "speaker": "sean",
+   "text": "because he was short.”",
+   "verse_ref": "Luke 19:3"
+  },
+  {
+   "start_ms": 27544,
+   "end_ms": 31784,
+   "line": 5,
+   "speaker": "sean",
+   "text": "So this rich man did something rich men do not do.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 31784,
+   "end_ms": 34264,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“He ran on ahead and climbed up into a",
+   "verse_ref": "Luke 19:4"
+  },
+  {
+   "start_ms": 34264,
+   "end_ms": 37144,
+   "line": 5,
+   "speaker": "sean",
+   "text": "sycamore tree to see him, for he was going to",
+   "verse_ref": "Luke 19:4"
+  },
+  {
+   "start_ms": 37144,
+   "end_ms": 38071,
+   "line": 5,
+   "speaker": "sean",
+   "text": "pass that way.”",
+   "verse_ref": "Luke 19:4"
+  },
+  {
+   "start_ms": 38521,
+   "end_ms": 40921,
+   "line": 6,
+   "speaker": "sean",
+   "text": "He only wanted to look.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 40921,
+   "end_ms": 43589,
+   "line": 6,
+   "speaker": "sean",
+   "text": "Then Jesus stopped under the tree.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 44389,
+   "end_ms": 47349,
+   "line": 7,
+   "speaker": "sean",
+   "text": "He looked up, and called him by name.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 47349,
+   "end_ms": 49909,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“Zacchaeus, hurry and come down,",
+   "verse_ref": "Luke 19:5"
+  },
+  {
+   "start_ms": 49909,
+   "end_ms": 52513,
+   "line": 7,
+   "speaker": "sean",
+   "text": "for today I must stay at your house.”",
+   "verse_ref": "Luke 19:5"
+  },
+  {
+   "start_ms": 53313,
+   "end_ms": 56433,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“He hurried, came down, and received him",
+   "verse_ref": "Luke 19:6"
+  },
+  {
+   "start_ms": 56433,
+   "end_ms": 57284,
+   "line": 8,
+   "speaker": "sean",
+   "text": "joyfully.”",
+   "verse_ref": "Luke 19:6"
+  },
+  {
+   "start_ms": 57734,
+   "end_ms": 60694,
+   "line": 9,
+   "speaker": "sean",
+   "text": "The crowd did not share his joy.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 60694,
+   "end_ms": 62096,
+   "line": 9,
+   "speaker": "sean",
+   "text": "They all murmured.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 62596,
+   "end_ms": 65757,
+   "line": 10,
+   "speaker": "crowd",
+   "text": "“He has gone in to lodge with a man who is a sinner.”",
+   "verse_ref": "Luke 19:7"
+  },
+  {
+   "start_ms": 66557,
+   "end_ms": 69561,
+   "line": 11,
+   "speaker": "sean",
+   "text": "Inside the house, Zacchaeus stood up.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 70061,
+   "end_ms": 73181,
+   "line": 12,
+   "speaker": "zacchaeus",
+   "text": "“Behold, Lord, half of my goods I give to the",
+   "verse_ref": "Luke 19:8"
+  },
+  {
+   "start_ms": 73181,
+   "end_ms": 76461,
+   "line": 12,
+   "speaker": "zacchaeus",
+   "text": "poor. If I have wrongfully exacted anything of",
+   "verse_ref": "Luke 19:8"
+  },
+  {
+   "start_ms": 76461,
+   "end_ms": 79387,
+   "line": 12,
+   "speaker": "zacchaeus",
+   "text": "anyone, I restore four times as much.”",
+   "verse_ref": "Luke 19:8"
+  },
+  {
+   "start_ms": 80287,
+   "end_ms": 82047,
+   "line": 13,
+   "speaker": "sean",
+   "text": "Jesus said to him,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 82047,
+   "end_ms": 85847,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“Today, salvation has come to this house,",
+   "verse_ref": "Luke 19:9"
+  },
+  {
+   "start_ms": 85847,
+   "end_ms": 88568,
+   "line": 13,
+   "speaker": "sean",
+   "text": "because he also is a son of Abraham.”",
+   "verse_ref": "Luke 19:9"
+  },
+  {
+   "start_ms": 89018,
+   "end_ms": 92378,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“For the Son of Man came to seek and to save",
+   "verse_ref": "Luke 19:10"
+  },
+  {
+   "start_ms": 92378,
+   "end_ms": 93850,
+   "line": 14,
+   "speaker": "sean",
+   "text": "that which was lost.”",
+   "verse_ref": "Luke 19:10"
+  },
+  {
+   "start_ms": 94850,
+   "end_ms": 98210,
+   "line": 15,
+   "speaker": "sean",
+   "text": "Zacchaeus climbed a tree to look for Jesus.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 98210,
+   "end_ms": 101120,
+   "line": 15,
+   "speaker": "sean",
+   "text": "He found that Jesus had come looking for him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 101570,
+   "end_ms": 103842,
+   "line": 16,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

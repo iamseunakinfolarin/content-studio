@@ -1,0 +1,312 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 105940,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4980,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. All day Jesus had been teaching",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4980,
+   "end_ms": 8140,
+   "line": 1,
+   "speaker": "sean",
+   "text": "a great crowd by the sea, sitting in a boat",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 8140,
+   "end_ms": 9346,
+   "line": 1,
+   "speaker": "sean",
+   "text": "just off the shore.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9946,
+   "end_ms": 12746,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“On that day, when evening had come,",
+   "verse_ref": "Mark 4:35"
+  },
+  {
+   "start_ms": 12746,
+   "end_ms": 14026,
+   "line": 2,
+   "speaker": "sean",
+   "text": "he said to them,”",
+   "verse_ref": "Mark 4:35"
+  },
+  {
+   "start_ms": 14026,
+   "end_ms": 16137,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“Let’s go over to the other side.”",
+   "verse_ref": "Mark 4:35"
+  },
+  {
+   "start_ms": 16587,
+   "end_ms": 18987,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“Leaving the multitude, they took him with",
+   "verse_ref": "Mark 4:36"
+  },
+  {
+   "start_ms": 18987,
+   "end_ms": 21947,
+   "line": 3,
+   "speaker": "sean",
+   "text": "them, even as he was, in the boat.",
+   "verse_ref": "Mark 4:36"
+  },
+  {
+   "start_ms": 21947,
+   "end_ms": 24214,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Other small boats were also with him.”",
+   "verse_ref": "Mark 4:36"
+  },
+  {
+   "start_ms": 24664,
+   "end_ms": 27144,
+   "line": 4,
+   "speaker": "sean",
+   "text": "Several of these men were fishermen.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 27144,
+   "end_ms": 30464,
+   "line": 4,
+   "speaker": "sean",
+   "text": "They knew this water, and they knew its moods.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 31164,
+   "end_ms": 34484,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“A big wind storm arose, and the waves beat",
+   "verse_ref": "Mark 4:37"
+  },
+  {
+   "start_ms": 34484,
+   "end_ms": 37164,
+   "line": 5,
+   "speaker": "sean",
+   "text": "into the boat, so much that the boat was",
+   "verse_ref": "Mark 4:37"
+  },
+  {
+   "start_ms": 37164,
+   "end_ms": 38321,
+   "line": 5,
+   "speaker": "sean",
+   "text": "already filled.”",
+   "verse_ref": "Mark 4:37"
+  },
+  {
+   "start_ms": 38771,
+   "end_ms": 40931,
+   "line": 6,
+   "speaker": "sean",
+   "text": "And where was Jesus?",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 40931,
+   "end_ms": 44649,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“He himself was in the stern, asleep on the cushion;”",
+   "verse_ref": "Mark 4:38"
+  },
+  {
+   "start_ms": 45249,
+   "end_ms": 47521,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“and they woke him up and asked him,”",
+   "verse_ref": "Mark 4:38"
+  },
+  {
+   "start_ms": 47821,
+   "end_ms": 50669,
+   "line": 8,
+   "speaker": "disciples",
+   "text": "“Teacher, don’t you care that we are dying?”",
+   "verse_ref": "Mark 4:38"
+  },
+  {
+   "start_ms": 51469,
+   "end_ms": 53949,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“He awoke and rebuked the wind,",
+   "verse_ref": "Mark 4:39"
+  },
+  {
+   "start_ms": 53949,
+   "end_ms": 55469,
+   "line": 9,
+   "speaker": "sean",
+   "text": "and said to the sea,”",
+   "verse_ref": "Mark 4:39"
+  },
+  {
+   "start_ms": 55469,
+   "end_ms": 57425,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“Peace! Be still!”",
+   "verse_ref": "Mark 4:39"
+  },
+  {
+   "start_ms": 58625,
+   "end_ms": 62177,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“The wind ceased and there was a great calm.”",
+   "verse_ref": "Mark 4:39"
+  },
+  {
+   "start_ms": 63377,
+   "end_ms": 66377,
+   "line": 11,
+   "speaker": "sean",
+   "text": "Mark does not say the storm eased.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 66377,
+   "end_ms": 68132,
+   "line": 11,
+   "speaker": "sean",
+   "text": "He says it ceased.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 68582,
+   "end_ms": 69942,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“He said to them,”",
+   "verse_ref": "Mark 4:40"
+  },
+  {
+   "start_ms": 69942,
+   "end_ms": 72022,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“Why are you so afraid?",
+   "verse_ref": "Mark 4:40"
+  },
+  {
+   "start_ms": 72022,
+   "end_ms": 74459,
+   "line": 12,
+   "speaker": "sean",
+   "text": "How is it that you have no faith?”",
+   "verse_ref": "Mark 4:40"
+  },
+  {
+   "start_ms": 75259,
+   "end_ms": 77659,
+   "line": 13,
+   "speaker": "sean",
+   "text": "You would expect relief.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 77659,
+   "end_ms": 79899,
+   "line": 13,
+   "speaker": "sean",
+   "text": "Mark tells us something else.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 79899,
+   "end_ms": 83148,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“They were greatly afraid and said to one another,”",
+   "verse_ref": "Mark 4:41"
+  },
+  {
+   "start_ms": 83448,
+   "end_ms": 86488,
+   "line": 14,
+   "speaker": "disciples",
+   "text": "“Who then is this, that even the wind and the",
+   "verse_ref": "Mark 4:41"
+  },
+  {
+   "start_ms": 86488,
+   "end_ms": 87732,
+   "line": 14,
+   "speaker": "disciples",
+   "text": "sea obey him?”",
+   "verse_ref": "Mark 4:41"
+  },
+  {
+   "start_ms": 88632,
+   "end_ms": 91112,
+   "line": 15,
+   "speaker": "sean",
+   "text": "They had been afraid of the storm.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 91112,
+   "end_ms": 94152,
+   "line": 15,
+   "speaker": "sean",
+   "text": "Now they were afraid in a different way,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 94152,
+   "end_ms": 96103,
+   "line": 15,
+   "speaker": "sean",
+   "text": "of the one in the boat with them.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 96553,
+   "end_ms": 99193,
+   "line": 16,
+   "speaker": "sean",
+   "text": "Mark leaves their question standing.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 99193,
+   "end_ms": 100837,
+   "line": 16,
+   "speaker": "sean",
+   "text": "He does not answer it here.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 101287,
+   "end_ms": 103560,
+   "line": 17,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "flow_id": "s4kGY95WTqPVXLCQkboH",
+ "music": {
+  "musA.mp3": {
+   "session": "HrEz2N0UW4Cqw2uBxnzz",
+   "node": "SKtGvLrWnkUhvvD23KFH",
+   "model": "eleven_music_v2_5",
+   "seconds": 75,
+   "credits": 1125,
+   "saved_as": "production/library/daniel/musA.mp3",
+   "note": "the series theme for daniel, made once"
+  },
+  "musB.mp3": {
+   "made_from": "musA.mp3, seconds 18 to 56, cut locally with ffmpeg, nothing generated",
+   "saved_as": "production/library/daniel/musB.mp3"
+  }
+ },
+ "reused_sfx": {
+  "wind.mp3": "sfx/wind.mp3",
+  "steps.mp3": "sfx/footsteps.mp3",
+  "hall.mp3": "sfx/stone-hall-echo.mp3",
+  "dawn.mp3": "sfx/dawn-birdsong.mp3"
+ },
+ "generated": {
+  "furnace.mp3": {
+   "session": "mBtutTfoBO57GPOqRLlY",
+   "node": "KDmdtRvHpRuOLKPR6cpb",
+   "seconds": 10,
+   "credits": 50,
+   "saved_as": "production/library/sfx/furnace-roar.mp3"
+  },
+  "horns.mp3": {
+   "session": "P7Bz8dkluMoNgm6FB2MM",
+   "node": "mMjPFfV6zwRQM8bSSB8h",
+   "seconds": 6,
+   "credits": 30,
+   "saved_as": "production/library/sfx/horns-fanfare-distant.mp3"
+  }
+ },
+ "credits_total": 1205
+}

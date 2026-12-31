@@ -1,0 +1,352 @@
+{
+ "version": 1,
+ "series": "the-life-of-jesus",
+ "slug": "no-room",
+ "number": 1,
+ "title": "No Room",
+ "series_title": "The Life of Jesus",
+ "description": "An emperor orders the whole world to be counted. A man from Nazareth travels south with Mary. And in Bethlehem, her firstborn son is laid in a feeding trough.",
+ "honest_line": "A dramatized retelling of Luke 2:1-7",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 2:1-7",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": true,
+ "duration_ms": 110737,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "The Life of Jesus",
+  "subtitle": "Episode 1 · No Room"
+ },
+ "end_credit": {
+  "start_ms": 108607,
+  "end_ms": 110737
+ },
+ "verses": [
+  {
+   "ref": "Luke 2:1",
+   "translation": "WEB",
+   "quoted_text": "Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled.",
+   "line": 2
+  },
+  {
+   "ref": "Luke 2:2",
+   "translation": "WEB",
+   "quoted_text": "This was the first enrollment made when Quirinius was governor of Syria.",
+   "line": 3
+  },
+  {
+   "ref": "Luke 2:3",
+   "translation": "WEB",
+   "quoted_text": "All went to enroll themselves, everyone to his own city.",
+   "line": 4
+  },
+  {
+   "ref": "Luke 2:4",
+   "translation": "WEB",
+   "quoted_text": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David,",
+   "line": 5
+  },
+  {
+   "ref": "Luke 2:5",
+   "translation": "WEB",
+   "quoted_text": "to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant.",
+   "line": 7
+  },
+  {
+   "ref": "Luke 2:6",
+   "translation": "WEB",
+   "quoted_text": "While they were there, the day had come for her to give birth.",
+   "line": 9
+  },
+  {
+   "ref": "Luke 2:7",
+   "translation": "WEB",
+   "quoted_text": "She gave birth to her firstborn son.",
+   "line": 10
+  },
+  {
+   "ref": "Luke 2:7",
+   "translation": "WEB",
+   "quoted_text": "She wrapped him in bands of cloth and laid him in a feeding trough,",
+   "line": 11
+  },
+  {
+   "ref": "Luke 2:7",
+   "translation": "WEB",
+   "quoted_text": "because there was no room for them in the inn.",
+   "line": 12
+  }
+ ],
+ "questions": [
+  "why-bethlehem",
+  "what-was-the-enrollment",
+  "was-it-a-stable",
+  "what-are-bands-of-cloth",
+  "who-else-was-there"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "01",
+   "start_ms": 0,
+   "end_ms": 6100,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "02",
+   "start_ms": 6100,
+   "end_ms": 10929,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "03",
+   "start_ms": 10929,
+   "end_ms": 13689,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "04",
+   "start_ms": 13689,
+   "end_ms": 16665,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "05",
+   "start_ms": 16665,
+   "end_ms": 22665,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "06",
+   "start_ms": 22665,
+   "end_ms": 27721,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "07",
+   "start_ms": 27721,
+   "end_ms": 32370,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "08",
+   "start_ms": 32370,
+   "end_ms": 36770,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "10",
+   "start_ms": 36770,
+   "end_ms": 41070,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 10,
+   "slug": "09",
+   "start_ms": 41070,
+   "end_ms": 47070,
+   "clip": "clips/09.mp4",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 11,
+   "slug": "11",
+   "start_ms": 47070,
+   "end_ms": 53868,
+   "clip": "clips/11.mp4",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "12",
+   "start_ms": 53868,
+   "end_ms": 58149,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "14",
+   "start_ms": 58149,
+   "end_ms": 60799,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 14,
+   "slug": "13",
+   "start_ms": 60799,
+   "end_ms": 63499,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 15,
+   "slug": "15",
+   "start_ms": 63499,
+   "end_ms": 66618,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "16",
+   "start_ms": 66618,
+   "end_ms": 69684,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "17",
+   "start_ms": 69684,
+   "end_ms": 73603,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "18",
+   "start_ms": 73603,
+   "end_ms": 75953,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 19,
+   "slug": "19",
+   "start_ms": 75953,
+   "end_ms": 78337,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 20,
+   "slug": "20",
+   "start_ms": 78337,
+   "end_ms": 81923,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 21,
+   "slug": "21",
+   "start_ms": 81923,
+   "end_ms": 85023,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 22,
+   "slug": "19b",
+   "start_ms": 85023,
+   "end_ms": 87128,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 23,
+   "slug": "02b",
+   "start_ms": 87128,
+   "end_ms": 89328,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 24,
+   "slug": "07b",
+   "start_ms": 89328,
+   "end_ms": 91728,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 25,
+   "slug": "22",
+   "start_ms": 91728,
+   "end_ms": 95937,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 26,
+   "slug": "23",
+   "start_ms": 95937,
+   "end_ms": 99087,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 27,
+   "slug": "06b",
+   "start_ms": 99087,
+   "end_ms": 100337,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 28,
+   "slug": "20b",
+   "start_ms": 100337,
+   "end_ms": 101397,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 29,
+   "slug": "22b",
+   "start_ms": 101397,
+   "end_ms": 102437,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 30,
+   "slug": "19c",
+   "start_ms": 102437,
+   "end_ms": 103937,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 31,
+   "slug": "18b",
+   "start_ms": 103937,
+   "end_ms": 105884,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 32,
+   "slug": "24",
+   "start_ms": 105884,
+   "end_ms": 110737,
+   "clip": "",
+   "still": "stills/24.png"
+  }
+ ]
+}

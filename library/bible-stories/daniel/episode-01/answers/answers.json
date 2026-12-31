@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "who-were-the-three",
+   "question": "Who were Shadrach, Meshach, and Abednego?",
+   "storyteller": "sean",
+   "audio": "answers/A01-who-were-the-three.mp3",
+   "duration_ms": 22361,
+   "verse_refs": [
+    "Daniel 1:6-7",
+    "Daniel 2:49"
+   ],
+   "transcript": "They were young men from Judah, taken to Babylon along with Daniel. Their Hebrew names were Hananiah, Mishael, and Azariah. The Babylonian court gave them the names we know. At Daniel’s request the king had set them over the affairs of the province, so they were officials, and their refusal was very public."
+  },
+  {
+   "id": "A02",
+   "slug": "where-was-daniel",
+   "question": "Where was Daniel?",
+   "storyteller": "sean",
+   "audio": "answers/A02-where-was-daniel.mp3",
+   "duration_ms": 19722,
+   "verse_refs": [
+    "Daniel 3:12"
+   ],
+   "transcript": "The chapter does not say. Daniel is not mentioned anywhere in this story, and the Bible gives no reason. People have suggested he was away, or at the king’s court, but that is a guess. What we are told is that his three friends faced this test without him, and stood."
+  },
+  {
+   "id": "A03",
+   "slug": "who-was-the-fourth",
+   "question": "Who was the fourth man in the fire?",
+   "storyteller": "sean",
+   "audio": "answers/A03-who-was-the-fourth.mp3",
+   "duration_ms": 20271,
+   "verse_refs": [
+    "Daniel 3:25",
+    "Daniel 3:28"
+   ],
+   "transcript": "The king says the fourth looked like a son of the gods, and afterwards says that God sent his angel. That is all the text tells us. Many Christians have understood this as Christ himself with them; others as an angel. Either way, God did not leave them alone in the fire."
+  },
+  {
+   "id": "A04",
+   "slug": "what-does-but-if-not-mean",
+   "question": "What does “but if not” mean?",
+   "storyteller": "sean",
+   "audio": "answers/A04-what-does-but-if-not-mean.mp3",
+   "duration_ms": 19801,
+   "verse_refs": [
+    "Daniel 3:17-18"
+   ],
+   "transcript": "They were sure God was able to save them, and they said so. But they did not make their obedience depend on it. But if not means, even if God does not rescue us, we still will not bow. Their trust was in God himself, not in getting a particular outcome."
+  },
+  {
+   "id": "A05",
+   "slug": "did-the-king-believe",
+   "question": "Did the king come to believe in God?",
+   "storyteller": "sean",
+   "audio": "answers/A05-did-the-king-believe.mp3",
+   "duration_ms": 20689,
+   "verse_refs": [
+    "Daniel 3:28-29",
+    "Daniel 4:37"
+   ],
+   "transcript": "He praised their God, and decreed that no one should speak against him, because no other god is able to deliver like this. But he still called him the God of Shadrach, Meshach, and Abednego. In the next chapter, Nebuchadnezzar tells how he himself was humbled before he praised the King of heaven."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "flow_id": "TvVSIOI7SmAlrDxkjVTJ",
+ "generated": {
+  "musA.mp3": {
+   "model": "eleven_music_v2_5",
+   "session": "uLMKZhBbYVyDY1ZN0UpE",
+   "node": "dNHtCznHvt3h4JoYEYAQ",
+   "credits": 1125,
+   "seconds": 75,
+   "library": "the-life-of-jesus/musA.mp3",
+   "note": "series theme, made for this episode; reuse it for the rest of the series"
+  },
+  "fire.mp3": {
+   "model": "eleven_text_to_sound_v3",
+   "session": "OKrUF4krXnPfXmE5j78j",
+   "node": "R2M69nUTddG4zdQTcUza",
+   "credits": 25,
+   "library": "sfx/small-fire-crackle.mp3"
+  },
+  "hooves.mp3": {
+   "model": "eleven_text_to_sound_v3",
+   "session": "I9RckhEwSZd03Qs5MfUh",
+   "node": "D1IncRakUDJWBSYSpjAa",
+   "credits": 25,
+   "library": "sfx/horse-trot-dirt.mp3"
+  }
+ },
+ "reused": {
+  "wind.mp3": "sfx/wind.mp3",
+  "steps.mp3": "sfx/footsteps.mp3",
+  "murmur.mp3": "sfx/crowd-murmur.mp3",
+  "night.mp3": "sfx/night.mp3"
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "version": 1,
+ "series": "david",
+ "slug": "five-smooth-stones",
+ "number": 4,
+ "title": "Five Smooth Stones",
+ "series_title": "David",
+ "description": "A giant has called for one man to fight him, and for forty days no one has gone. A shepherd boy puts down the king’s armour, picks five stones from a brook, and walks out in the name of the LORD.",
+ "honest_line": "A dramatized retelling of 1 Samuel 17:38-50",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "1 Samuel 17:38-50",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 139856,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "David",
+  "subtitle": "Episode 4 · Five Smooth Stones"
+ },
+ "end_credit": {
+  "start_ms": 137726,
+  "end_ms": 139856
+ },
+ "verses": [
+  {
+   "ref": "1 Samuel 17:38",
+   "translation": "WEB",
+   "quoted_text": "Saul dressed David with his clothing. He put a helmet of bronze on his head, and he clad him with a coat of mail.",
+   "line": 3
+  },
+  {
+   "ref": "1 Samuel 17:39",
+   "translation": "WEB",
+   "quoted_text": "I can’t go with these, for I have not tested them.",
+   "line": 4
+  },
+  {
+   "ref": "1 Samuel 17:39",
+   "translation": "WEB",
+   "quoted_text": "Then David took them off.",
+   "line": 5
+  },
+  {
+   "ref": "1 Samuel 17:40",
+   "translation": "WEB",
+   "quoted_text": "He took his staff in his hand, and chose for himself five smooth stones out of the brook, and put them in the pouch of his shepherd’s bag which he had. His sling was in his hand; and he came near to the Philistine.",
+   "line": 5
+  },
+  {
+   "ref": "1 Samuel 17:42",
+   "translation": "WEB",
+   "quoted_text": "When the Philistine looked around and saw David, he disdained him; for he was but a youth,",
+   "line": 6
+  },
+  {
+   "ref": "1 Samuel 17:43",
+   "translation": "WEB",
+   "quoted_text": "Am I a dog, that you come to me with sticks?",
+   "line": 7
+  },
+  {
+   "ref": "1 Samuel 17:45",
+   "translation": "WEB",
+   "quoted_text": "You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of the LORD of Armies, the God of the armies of Israel, whom you have defied.",
+   "line": 9
+  },
+  {
+   "ref": "1 Samuel 17:46",
+   "translation": "WEB",
+   "quoted_text": "Today, the LORD will deliver you into my hand.",
+   "line": 10
+  },
+  {
+   "ref": "1 Samuel 17:47",
+   "translation": "WEB",
+   "quoted_text": "the LORD doesn’t save with sword and spear; for the battle is the LORD’s, and he will give you into our hand.",
+   "line": 10
+  },
+  {
+   "ref": "1 Samuel 17:48",
+   "translation": "WEB",
+   "quoted_text": "David hurried and ran toward the army to meet the Philistine.",
+   "line": 11
+  },
+  {
+   "ref": "1 Samuel 17:49",
+   "translation": "WEB",
+   "quoted_text": "David put his hand in his bag, took a stone and slung it, and struck the Philistine in his forehead.",
+   "line": 12
+  },
+  {
+   "ref": "1 Samuel 17:49",
+   "translation": "WEB",
+   "quoted_text": "he fell on his face to the earth.",
+   "line": 13
+  },
+  {
+   "ref": "1 Samuel 17:50",
+   "translation": "WEB",
+   "quoted_text": "So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine and killed him; but there was no sword in David’s hand.",
+   "line": 14
+  },
+  {
+   "ref": "1 Samuel 17:47",
+   "translation": "WEB",
+   "quoted_text": "the battle is the LORD’s",
+   "line": 16
+  }
+ ],
+ "questions": [
+  "how-big-was-goliath",
+  "why-five-stones",
+  "why-refuse-the-armour",
+  "was-a-sling-a-real-weapon",
+  "how-was-david-so-sure"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "two-armies",
+   "start_ms": 0,
+   "end_ms": 5950,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "the-giant-calls",
+   "start_ms": 5950,
+   "end_ms": 12071,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "no-one-went",
+   "start_ms": 12071,
+   "end_ms": 13801,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "david-with-food",
+   "start_ms": 13801,
+   "end_ms": 19835,
+   "clip": "clips/04.mp4",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "sauls-armour",
+   "start_ms": 19835,
+   "end_ms": 22685,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "dressed-in-mail",
+   "start_ms": 22685,
+   "end_ms": 28075,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "tries-to-walk",
+   "start_ms": 28075,
+   "end_ms": 34127,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 8,
+   "slug": "armour-laid-down",
+   "start_ms": 34127,
+   "end_ms": 36337,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 9,
+   "slug": "staff-in-hand",
+   "start_ms": 36337,
+   "end_ms": 38377,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 10,
+   "slug": "the-brook",
+   "start_ms": 38377,
+   "end_ms": 39907,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 11,
+   "slug": "five-smooth-stones",
+   "start_ms": 39907,
+   "end_ms": 46337,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 12,
+   "slug": "came-near",
+   "start_ms": 46337,
+   "end_ms": 50694,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 13,
+   "slug": "giant-and-shield-bearer",
+   "start_ms": 50694,
+   "end_ms": 55464,
+   "clip": "clips/15.mp4",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 14,
+   "slug": "he-saw-david",
+   "start_ms": 55464,
+   "end_ms": 61957,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 15,
+   "slug": "am-i-a-dog",
+   "start_ms": 61957,
+   "end_ms": 66053,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 16,
+   "slug": "david-answers",
+   "start_ms": 66053,
+   "end_ms": 69000,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 17,
+   "slug": "sword-spear-javelin",
+   "start_ms": 69000,
+   "end_ms": 72550,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 18,
+   "slug": "in-the-name",
+   "start_ms": 72550,
+   "end_ms": 76110,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 19,
+   "slug": "god-of-the-armies",
+   "start_ms": 76110,
+   "end_ms": 80327,
+   "clip": "clips/20.mp4",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 20,
+   "slug": "armies-listen",
+   "start_ms": 80327,
+   "end_ms": 84297,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 21,
+   "slug": "not-with-sword",
+   "start_ms": 84297,
+   "end_ms": 87177,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 22,
+   "slug": "the-battle-is-the-lords",
+   "start_ms": 87177,
+   "end_ms": 92203,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 23,
+   "slug": "giant-came-closer",
+   "start_ms": 92203,
+   "end_ms": 94333,
+   "clip": "",
+   "still": "stills/29.png"
+  },
+  {
+   "number": 24,
+   "slug": "david-ran",
+   "start_ms": 94333,
+   "end_ms": 98844,
+   "clip": "clips/26.mp4",
+   "still": "stills/26.png"
+  },
+  {
+   "number": 25,
+   "slug": "hand-in-bag",
+   "start_ms": 98844,
+   "end_ms": 102024,
+   "clip": "",
+   "still": "stills/27.png"
+  },
+  {
+   "number": 26,
+   "slug": "slung-it",
+   "start_ms": 102024,
+   "end_ms": 106588,
+   "clip": "clips/28.mp4",
+   "still": "stills/28.png"
+  },
+  {
+   "number": 27,
+   "slug": "he-fell",
+   "start_ms": 106588,
+   "end_ms": 111716,
+   "clip": "clips/30.mp4",
+   "still": "stills/30.png"
+  },
+  {
+   "number": 28,
+   "slug": "david-prevailed",
+   "start_ms": 111716,
+   "end_ms": 116536,
+   "clip": "clips/31.mp4",
+   "still": "stills/31.png"
+  },
+  {
+   "number": 29,
+   "slug": "armies-see",
+   "start_ms": 116536,
+   "end_ms": 119446,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 30,
+   "slug": "no-sword",
+   "start_ms": 119446,
+   "end_ms": 122625,
+   "clip": "",
+   "still": "stills/31.png"
+  },
+  {
+   "number": 31,
+   "slug": "kings-armour-left",
+   "start_ms": 122625,
+   "end_ms": 127046,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 32,
+   "slug": "whose-fight",
+   "start_ms": 127046,
+   "end_ms": 132016,
+   "clip": "",
+   "still": "stills/35.png"
+  },
+  {
+   "number": 33,
+   "slug": "the-lords",
+   "start_ms": 132016,
+   "end_ms": 134925,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 34,
+   "slug": "ask-me",
+   "start_ms": 134925,
+   "end_ms": 139856,
+   "clip": "clips/37.mp4",
+   "still": "stills/37.png"
+  }
+ ]
+}

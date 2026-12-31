@@ -1,0 +1,1919 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. Two armies faced each other across a valley. For forty days a giant named Goliath had called for one man to fight him.",
+  "duration_secs": 10.32,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "me.",
+    "start": 0.56,
+    "end": 1.48
+   },
+   {
+    "text": "Two",
+    "start": 1.52,
+    "end": 1.8
+   },
+   {
+    "text": "armies",
+    "start": 1.84,
+    "end": 2.44
+   },
+   {
+    "text": "faced",
+    "start": 2.48,
+    "end": 2.76
+   },
+   {
+    "text": "each",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "text": "other",
+    "start": 3.08,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "across",
+    "start": 3.28,
+    "end": 3.68
+   },
+   {
+    "text": "a",
+    "start": 3.72,
+    "end": 3.8
+   },
+   {
+    "text": "valley.",
+    "start": 3.84,
+    "end": 4.76
+   },
+   {
+    "text": "For",
+    "start": 4.8,
+    "end": 5.08
+   },
+   {
+    "text": "forty",
+    "start": 5.12,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "days",
+    "start": 5.52,
+    "end": 6.04
+   },
+   {
+    "text": "a",
+    "start": 6.08,
+    "end": 6.28
+   },
+   {
+    "text": "giant",
+    "start": 6.32,
+    "end": 6.76
+   },
+   {
+    "text": "named",
+    "start": 6.8,
+    "end": 7.08
+   },
+   {
+    "text": "Goliath",
+    "start": 7.12,
+    "end": 7.92
+   },
+   {
+    "text": "had",
+    "start": 7.96,
+    "end": 8.200000000000001
+   },
+   {
+    "text": "called",
+    "start": 8.24,
+    "end": 8.520000000000001
+   },
+   {
+    "text": "for",
+    "start": 8.56,
+    "end": 8.760000000000002
+   },
+   {
+    "text": "one",
+    "start": 8.8,
+    "end": 9.0
+   },
+   {
+    "text": "man",
+    "start": 9.04,
+    "end": 9.440000000000001
+   },
+   {
+    "text": "to",
+    "start": 9.48,
+    "end": 9.680000000000001
+   },
+   {
+    "text": "fight",
+    "start": 9.72,
+    "end": 9.920000000000002
+   },
+   {
+    "text": "him.",
+    "start": 9.96,
+    "end": 10.32
+   }
+  ]
+ },
+ "L02-sean": {
+  "text": "No one went. Then David, a shepherd boy who had come with food for his brothers, said that he would go.",
+  "duration_secs": 7.28,
+  "words": [
+   {
+    "text": "No",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "one",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "went.",
+    "start": 0.56,
+    "end": 1.64
+   },
+   {
+    "text": "Then",
+    "start": 1.68,
+    "end": 1.96
+   },
+   {
+    "text": "David,",
+    "start": 2.0,
+    "end": 2.76
+   },
+   {
+    "text": "a",
+    "start": 2.8,
+    "end": 2.92
+   },
+   {
+    "text": "shepherd",
+    "start": 2.96,
+    "end": 3.4
+   },
+   {
+    "text": "boy",
+    "start": 3.44,
+    "end": 3.64
+   },
+   {
+    "text": "who",
+    "start": 3.68,
+    "end": 3.8
+   },
+   {
+    "text": "had",
+    "start": 3.84,
+    "end": 3.96
+   },
+   {
+    "text": "come",
+    "start": 4.0,
+    "end": 4.2
+   },
+   {
+    "text": "with",
+    "start": 4.24,
+    "end": 4.36
+   },
+   {
+    "text": "food",
+    "start": 4.4,
+    "end": 4.76
+   },
+   {
+    "text": "for",
+    "start": 4.8,
+    "end": 4.92
+   },
+   {
+    "text": "his",
+    "start": 4.96,
+    "end": 5.08
+   },
+   {
+    "text": "brothers,",
+    "start": 5.12,
+    "end": 6.0
+   },
+   {
+    "text": "said",
+    "start": 6.04,
+    "end": 6.2
+   },
+   {
+    "text": "that",
+    "start": 6.24,
+    "end": 6.36
+   },
+   {
+    "text": "he",
+    "start": 6.4,
+    "end": 6.6
+   },
+   {
+    "text": "would",
+    "start": 6.64,
+    "end": 6.76
+   },
+   {
+    "text": "go.",
+    "start": 6.8,
+    "end": 7.28
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "Saul dressed David with his clothing. He put a helmet of bronze on his head, and he clad him with a coat of mail. David tried to walk in it.",
+  "duration_secs": 10.0,
+  "words": [
+   {
+    "text": "Saul",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "dressed",
+    "start": 0.48,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "David",
+    "start": 0.96,
+    "end": 1.32
+   },
+   {
+    "text": "with",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "text": "his",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "text": "clothing.",
+    "start": 1.76,
+    "end": 2.76
+   },
+   {
+    "text": "He",
+    "start": 2.8,
+    "end": 3.0
+   },
+   {
+    "text": "put",
+    "start": 3.04,
+    "end": 3.16
+   },
+   {
+    "text": "a",
+    "start": 3.2,
+    "end": 3.36
+   },
+   {
+    "text": "helmet",
+    "start": 3.4,
+    "end": 3.68
+   },
+   {
+    "text": "of",
+    "start": 3.72,
+    "end": 3.88
+   },
+   {
+    "text": "bronze",
+    "start": 3.92,
+    "end": 4.4
+   },
+   {
+    "text": "on",
+    "start": 4.44,
+    "end": 4.52
+   },
+   {
+    "text": "his",
+    "start": 4.56,
+    "end": 4.76
+   },
+   {
+    "text": "head,",
+    "start": 4.8,
+    "end": 5.44
+   },
+   {
+    "text": "and",
+    "start": 5.48,
+    "end": 5.56
+   },
+   {
+    "text": "he",
+    "start": 5.6,
+    "end": 5.8
+   },
+   {
+    "text": "clad",
+    "start": 5.84,
+    "end": 6.16
+   },
+   {
+    "text": "him",
+    "start": 6.2,
+    "end": 6.36
+   },
+   {
+    "text": "with",
+    "start": 6.4,
+    "end": 6.52
+   },
+   {
+    "text": "a",
+    "start": 6.56,
+    "end": 6.68
+   },
+   {
+    "text": "coat",
+    "start": 6.72,
+    "end": 6.92
+   },
+   {
+    "text": "of",
+    "start": 6.96,
+    "end": 7.08
+   },
+   {
+    "text": "mail.",
+    "start": 7.12,
+    "end": 8.200000000000001
+   },
+   {
+    "text": "David",
+    "start": 8.24,
+    "end": 8.600000000000001
+   },
+   {
+    "text": "tried",
+    "start": 8.64,
+    "end": 9.0
+   },
+   {
+    "text": "to",
+    "start": 9.04,
+    "end": 9.16
+   },
+   {
+    "text": "walk",
+    "start": 9.2,
+    "end": 9.48
+   },
+   {
+    "text": "in",
+    "start": 9.52,
+    "end": 9.64
+   },
+   {
+    "text": "it.",
+    "start": 9.68,
+    "end": 10.0
+   }
+  ]
+ },
+ "L04-david": {
+  "text": "I can’t go with these, for I have not tested them.",
+  "duration_secs": 3.12,
+  "words": [
+   {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "can’t",
+    "start": 0.16,
+    "end": 0.44
+   },
+   {
+    "text": "go",
+    "start": 0.48,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "with",
+    "start": 0.72,
+    "end": 0.84
+   },
+   {
+    "text": "these,",
+    "start": 0.88,
+    "end": 1.56
+   },
+   {
+    "text": "for",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "I",
+    "start": 1.72,
+    "end": 1.8
+   },
+   {
+    "text": "have",
+    "start": 1.84,
+    "end": 1.96
+   },
+   {
+    "text": "not",
+    "start": 2.0,
+    "end": 2.2
+   },
+   {
+    "text": "tested",
+    "start": 2.24,
+    "end": 2.7199999999999998
+   },
+   {
+    "text": "them.",
+    "start": 2.76,
+    "end": 3.12
+   }
+  ]
+ },
+ "L05-sean": {
+  "text": "Then David took them off. He took his staff in his hand, and chose for himself five smooth stones out of the brook, and put them in the pouch of his shepherd’s bag which he had. His sling was in his hand; and he came near to the Philistine.",
+  "duration_secs": 16.08,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "David",
+    "start": 0.48,
+    "end": 0.84
+   },
+   {
+    "text": "took",
+    "start": 0.88,
+    "end": 1.08
+   },
+   {
+    "text": "them",
+    "start": 1.12,
+    "end": 1.24
+   },
+   {
+    "text": "off.",
+    "start": 1.28,
+    "end": 2.12
+   },
+   {
+    "text": "He",
+    "start": 2.16,
+    "end": 2.36
+   },
+   {
+    "text": "took",
+    "start": 2.4,
+    "end": 2.56
+   },
+   {
+    "text": "his",
+    "start": 2.6,
+    "end": 2.88
+   },
+   {
+    "text": "staff",
+    "start": 2.92,
+    "end": 3.12
+   },
+   {
+    "text": "in",
+    "start": 3.16,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "his",
+    "start": 3.28,
+    "end": 3.4
+   },
+   {
+    "text": "hand,",
+    "start": 3.44,
+    "end": 4.16
+   },
+   {
+    "text": "and",
+    "start": 4.2,
+    "end": 4.36
+   },
+   {
+    "text": "chose",
+    "start": 4.4,
+    "end": 4.68
+   },
+   {
+    "text": "for",
+    "start": 4.72,
+    "end": 4.84
+   },
+   {
+    "text": "himself",
+    "start": 4.88,
+    "end": 5.64
+   },
+   {
+    "text": "five",
+    "start": 5.68,
+    "end": 6.2
+   },
+   {
+    "text": "smooth",
+    "start": 6.24,
+    "end": 6.68
+   },
+   {
+    "text": "stones",
+    "start": 6.72,
+    "end": 7.32
+   },
+   {
+    "text": "out",
+    "start": 7.36,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "of",
+    "start": 7.52,
+    "end": 7.6
+   },
+   {
+    "text": "the",
+    "start": 7.64,
+    "end": 7.72
+   },
+   {
+    "text": "brook,",
+    "start": 7.76,
+    "end": 8.56
+   },
+   {
+    "text": "and",
+    "start": 8.6,
+    "end": 8.760000000000002
+   },
+   {
+    "text": "put",
+    "start": 8.8,
+    "end": 8.920000000000002
+   },
+   {
+    "text": "them",
+    "start": 8.96,
+    "end": 9.120000000000001
+   },
+   {
+    "text": "in",
+    "start": 9.16,
+    "end": 9.24
+   },
+   {
+    "text": "the",
+    "start": 9.28,
+    "end": 9.4
+   },
+   {
+    "text": "pouch",
+    "start": 9.44,
+    "end": 9.72
+   },
+   {
+    "text": "of",
+    "start": 9.76,
+    "end": 9.88
+   },
+   {
+    "text": "his",
+    "start": 9.92,
+    "end": 10.040000000000001
+   },
+   {
+    "text": "shepherd’s",
+    "start": 10.08,
+    "end": 10.520000000000001
+   },
+   {
+    "text": "bag",
+    "start": 10.56,
+    "end": 10.840000000000002
+   },
+   {
+    "text": "which",
+    "start": 10.88,
+    "end": 11.0
+   },
+   {
+    "text": "he",
+    "start": 11.04,
+    "end": 11.24
+   },
+   {
+    "text": "had.",
+    "start": 11.28,
+    "end": 12.120000000000001
+   },
+   {
+    "text": "His",
+    "start": 12.16,
+    "end": 12.360000000000001
+   },
+   {
+    "text": "sling",
+    "start": 12.4,
+    "end": 12.760000000000002
+   },
+   {
+    "text": "was",
+    "start": 12.8,
+    "end": 12.96
+   },
+   {
+    "text": "in",
+    "start": 13.0,
+    "end": 13.08
+   },
+   {
+    "text": "his",
+    "start": 13.12,
+    "end": 13.600000000000001
+   },
+   {
+    "text": "hand;",
+    "start": 13.64,
+    "end": 14.013000000000002
+   },
+   {
+    "text": "and",
+    "start": 14.053,
+    "end": 14.120000000000001
+   },
+   {
+    "text": "he",
+    "start": 14.16,
+    "end": 14.440000000000001
+   },
+   {
+    "text": "came",
+    "start": 14.48,
+    "end": 14.680000000000001
+   },
+   {
+    "text": "near",
+    "start": 14.72,
+    "end": 15.0
+   },
+   {
+    "text": "to",
+    "start": 15.04,
+    "end": 15.133000000000001
+   },
+   {
+    "text": "the",
+    "start": 15.173,
+    "end": 15.24
+   },
+   {
+    "text": "Philistine.",
+    "start": 15.28,
+    "end": 16.08
+   }
+  ]
+ },
+ "L06-sean": {
+  "text": "The giant came on, with a man carrying his shield before him. When the Philistine looked around and saw David, he disdained him; for he was but a youth,",
+  "duration_secs": 10.72,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "giant",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "came",
+    "start": 0.76,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "on,",
+    "start": 0.96,
+    "end": 1.56
+   },
+   {
+    "text": "with",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "a",
+    "start": 1.72,
+    "end": 1.8
+   },
+   {
+    "text": "man",
+    "start": 1.84,
+    "end": 2.2
+   },
+   {
+    "text": "carrying",
+    "start": 2.24,
+    "end": 2.68
+   },
+   {
+    "text": "his",
+    "start": 2.72,
+    "end": 3.12
+   },
+   {
+    "text": "shield",
+    "start": 3.16,
+    "end": 3.52
+   },
+   {
+    "text": "before",
+    "start": 3.56,
+    "end": 3.84
+   },
+   {
+    "text": "him.",
+    "start": 3.88,
+    "end": 4.68
+   },
+   {
+    "text": "When",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "the",
+    "start": 4.84,
+    "end": 4.92
+   },
+   {
+    "text": "Philistine",
+    "start": 4.96,
+    "end": 5.56
+   },
+   {
+    "text": "looked",
+    "start": 5.6,
+    "end": 5.92
+   },
+   {
+    "text": "around",
+    "start": 5.96,
+    "end": 6.24
+   },
+   {
+    "text": "and",
+    "start": 6.28,
+    "end": 6.4
+   },
+   {
+    "text": "saw",
+    "start": 6.44,
+    "end": 6.76
+   },
+   {
+    "text": "David,",
+    "start": 6.8,
+    "end": 7.56
+   },
+   {
+    "text": "he",
+    "start": 7.6,
+    "end": 7.88
+   },
+   {
+    "text": "disdained",
+    "start": 7.92,
+    "end": 8.440000000000001
+   },
+   {
+    "text": "him;",
+    "start": 8.48,
+    "end": 9.16
+   },
+   {
+    "text": "for",
+    "start": 9.2,
+    "end": 9.32
+   },
+   {
+    "text": "he",
+    "start": 9.36,
+    "end": 9.600000000000001
+   },
+   {
+    "text": "was",
+    "start": 9.64,
+    "end": 9.8
+   },
+   {
+    "text": "but",
+    "start": 9.84,
+    "end": 9.96
+   },
+   {
+    "text": "a",
+    "start": 10.0,
+    "end": 10.120000000000001
+   },
+   {
+    "text": "youth,",
+    "start": 10.16,
+    "end": 10.72
+   }
+  ]
+ },
+ "L07-goliath": {
+  "text": "Am I a dog, that you come to me with sticks?",
+  "duration_secs": 3.36,
+  "words": [
+   {
+    "text": "Am",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "I",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "a",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "dog,",
+    "start": 0.64,
+    "end": 1.4
+   },
+   {
+    "text": "that",
+    "start": 1.44,
+    "end": 1.56
+   },
+   {
+    "text": "you",
+    "start": 1.6,
+    "end": 1.72
+   },
+   {
+    "text": "come",
+    "start": 1.76,
+    "end": 1.96
+   },
+   {
+    "text": "to",
+    "start": 2.0,
+    "end": 2.12
+   },
+   {
+    "text": "me",
+    "start": 2.16,
+    "end": 2.32
+   },
+   {
+    "text": "with",
+    "start": 2.36,
+    "end": 2.52
+   },
+   {
+    "text": "sticks?",
+    "start": 2.56,
+    "end": 3.36
+   }
+  ]
+ },
+ "L08-sean": {
+  "text": "David answered him.",
+  "duration_secs": 1.52,
+  "words": [
+   {
+    "text": "David",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "answered",
+    "start": 0.56,
+    "end": 1.08
+   },
+   {
+    "text": "him.",
+    "start": 1.12,
+    "end": 1.52
+   }
+  ]
+ },
+ "L09-david": {
+  "text": "You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of the LORD of Armies, the God of the armies of Israel, whom you have defied.",
+  "duration_secs": 11.76,
+  "words": [
+   {
+    "text": "You",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "come",
+    "start": 0.24,
+    "end": 0.44
+   },
+   {
+    "text": "to",
+    "start": 0.48,
+    "end": 0.6
+   },
+   {
+    "text": "me",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "text": "with",
+    "start": 0.88,
+    "end": 1.0
+   },
+   {
+    "text": "a",
+    "start": 1.04,
+    "end": 1.16
+   },
+   {
+    "text": "sword,",
+    "start": 1.2,
+    "end": 1.88
+   },
+   {
+    "text": "with",
+    "start": 1.92,
+    "end": 2.0
+   },
+   {
+    "text": "a",
+    "start": 2.04,
+    "end": 2.12
+   },
+   {
+    "text": "spear,",
+    "start": 2.16,
+    "end": 2.88
+   },
+   {
+    "text": "and",
+    "start": 2.92,
+    "end": 3.08
+   },
+   {
+    "text": "with",
+    "start": 3.12,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "a",
+    "start": 3.28,
+    "end": 3.4
+   },
+   {
+    "text": "javelin;",
+    "start": 3.44,
+    "end": 4.44
+   },
+   {
+    "text": "but",
+    "start": 4.48,
+    "end": 4.68
+   },
+   {
+    "text": "I",
+    "start": 4.72,
+    "end": 4.96
+   },
+   {
+    "text": "come",
+    "start": 5.0,
+    "end": 5.16
+   },
+   {
+    "text": "to",
+    "start": 5.2,
+    "end": 5.4
+   },
+   {
+    "text": "you",
+    "start": 5.44,
+    "end": 5.72
+   },
+   {
+    "text": "in",
+    "start": 5.76,
+    "end": 5.84
+   },
+   {
+    "text": "the",
+    "start": 5.88,
+    "end": 6.04
+   },
+   {
+    "text": "name",
+    "start": 6.08,
+    "end": 6.36
+   },
+   {
+    "text": "of",
+    "start": 6.4,
+    "end": 6.52
+   },
+   {
+    "text": "the",
+    "start": 6.56,
+    "end": 6.68
+   },
+   {
+    "text": "LORD",
+    "start": 6.72,
+    "end": 6.96
+   },
+   {
+    "text": "of",
+    "start": 7.0,
+    "end": 7.16
+   },
+   {
+    "text": "Armies,",
+    "start": 7.2,
+    "end": 7.999999999999999
+   },
+   {
+    "text": "the",
+    "start": 8.04,
+    "end": 8.200000000000001
+   },
+   {
+    "text": "God",
+    "start": 8.24,
+    "end": 8.600000000000001
+   },
+   {
+    "text": "of",
+    "start": 8.64,
+    "end": 8.760000000000002
+   },
+   {
+    "text": "the",
+    "start": 8.8,
+    "end": 8.920000000000002
+   },
+   {
+    "text": "armies",
+    "start": 8.96,
+    "end": 9.280000000000001
+   },
+   {
+    "text": "of",
+    "start": 9.32,
+    "end": 9.48
+   },
+   {
+    "text": "Israel,",
+    "start": 9.52,
+    "end": 10.16
+   },
+   {
+    "text": "whom",
+    "start": 10.2,
+    "end": 10.440000000000001
+   },
+   {
+    "text": "you",
+    "start": 10.48,
+    "end": 10.760000000000002
+   },
+   {
+    "text": "have",
+    "start": 10.8,
+    "end": 11.040000000000001
+   },
+   {
+    "text": "defied.",
+    "start": 11.08,
+    "end": 11.76
+   }
+  ]
+ },
+ "L10-david": {
+  "text": "Today, the LORD will deliver you into my hand. the LORD doesn’t save with sword and spear; for the battle is the LORD’s, and he will give you into our hand.",
+  "duration_secs": 11.04,
+  "words": [
+   {
+    "text": "Today,",
+    "start": 0.0,
+    "end": 0.76
+   },
+   {
+    "text": "the",
+    "start": 0.8,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "LORD",
+    "start": 0.96,
+    "end": 1.32
+   },
+   {
+    "text": "will",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "text": "deliver",
+    "start": 1.52,
+    "end": 2.04
+   },
+   {
+    "text": "you",
+    "start": 2.08,
+    "end": 2.28
+   },
+   {
+    "text": "into",
+    "start": 2.32,
+    "end": 2.68
+   },
+   {
+    "text": "my",
+    "start": 2.72,
+    "end": 2.92
+   },
+   {
+    "text": "hand.",
+    "start": 2.96,
+    "end": 3.88
+   },
+   {
+    "text": "the",
+    "start": 3.92,
+    "end": 4.04
+   },
+   {
+    "text": "LORD",
+    "start": 4.08,
+    "end": 4.4
+   },
+   {
+    "text": "doesn’t",
+    "start": 4.44,
+    "end": 4.76
+   },
+   {
+    "text": "save",
+    "start": 4.8,
+    "end": 5.12
+   },
+   {
+    "text": "with",
+    "start": 5.16,
+    "end": 5.32
+   },
+   {
+    "text": "sword",
+    "start": 5.36,
+    "end": 5.68
+   },
+   {
+    "text": "and",
+    "start": 5.72,
+    "end": 5.88
+   },
+   {
+    "text": "spear;",
+    "start": 5.92,
+    "end": 6.76
+   },
+   {
+    "text": "for",
+    "start": 6.8,
+    "end": 6.92
+   },
+   {
+    "text": "the",
+    "start": 6.96,
+    "end": 7.08
+   },
+   {
+    "text": "battle",
+    "start": 7.12,
+    "end": 7.56
+   },
+   {
+    "text": "is",
+    "start": 7.6,
+    "end": 7.76
+   },
+   {
+    "text": "the",
+    "start": 7.8,
+    "end": 7.96
+   },
+   {
+    "text": "LORD’s,",
+    "start": 8.0,
+    "end": 8.760000000000002
+   },
+   {
+    "text": "and",
+    "start": 8.8,
+    "end": 9.0
+   },
+   {
+    "text": "he",
+    "start": 9.04,
+    "end": 9.24
+   },
+   {
+    "text": "will",
+    "start": 9.28,
+    "end": 9.48
+   },
+   {
+    "text": "give",
+    "start": 9.52,
+    "end": 9.72
+   },
+   {
+    "text": "you",
+    "start": 9.76,
+    "end": 10.040000000000001
+   },
+   {
+    "text": "into",
+    "start": 10.08,
+    "end": 10.32
+   },
+   {
+    "text": "our",
+    "start": 10.36,
+    "end": 10.64
+   },
+   {
+    "text": "hand.",
+    "start": 10.68,
+    "end": 11.04
+   }
+  ]
+ },
+ "L11-sean": {
+  "text": "The giant came closer. And David hurried and ran toward the army to meet the Philistine.",
+  "duration_secs": 6.16,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "giant",
+    "start": 0.24,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "came",
+    "start": 0.72,
+    "end": 1.0
+   },
+   {
+    "text": "closer.",
+    "start": 1.04,
+    "end": 2.04
+   },
+   {
+    "text": "And",
+    "start": 2.08,
+    "end": 2.2
+   },
+   {
+    "text": "David",
+    "start": 2.24,
+    "end": 2.68
+   },
+   {
+    "text": "hurried",
+    "start": 2.72,
+    "end": 3.16
+   },
+   {
+    "text": "and",
+    "start": 3.2,
+    "end": 3.48
+   },
+   {
+    "text": "ran",
+    "start": 3.52,
+    "end": 3.88
+   },
+   {
+    "text": "toward",
+    "start": 3.92,
+    "end": 4.16
+   },
+   {
+    "text": "the",
+    "start": 4.2,
+    "end": 4.28
+   },
+   {
+    "text": "army",
+    "start": 4.32,
+    "end": 4.72
+   },
+   {
+    "text": "to",
+    "start": 4.76,
+    "end": 4.96
+   },
+   {
+    "text": "meet",
+    "start": 5.0,
+    "end": 5.12
+   },
+   {
+    "text": "the",
+    "start": 5.16,
+    "end": 5.24
+   },
+   {
+    "text": "Philistine.",
+    "start": 5.28,
+    "end": 6.16
+   }
+  ]
+ },
+ "L12-sean": {
+  "text": "David put his hand in his bag, took a stone and slung it, and struck the Philistine in his forehead.",
+  "duration_secs": 6.8,
+  "words": [
+   {
+    "text": "David",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "put",
+    "start": 0.48,
+    "end": 0.6
+   },
+   {
+    "text": "his",
+    "start": 0.64,
+    "end": 0.76
+   },
+   {
+    "text": "hand",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "in",
+    "start": 1.08,
+    "end": 1.16
+   },
+   {
+    "text": "his",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "text": "bag,",
+    "start": 1.56,
+    "end": 2.12
+   },
+   {
+    "text": "took",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "text": "a",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "stone",
+    "start": 2.48,
+    "end": 3.04
+   },
+   {
+    "text": "and",
+    "start": 3.08,
+    "end": 3.32
+   },
+   {
+    "text": "slung",
+    "start": 3.36,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "it,",
+    "start": 3.76,
+    "end": 4.24
+   },
+   {
+    "text": "and",
+    "start": 4.28,
+    "end": 4.4799999999999995
+   },
+   {
+    "text": "struck",
+    "start": 4.52,
+    "end": 4.84
+   },
+   {
+    "text": "the",
+    "start": 4.88,
+    "end": 5.0
+   },
+   {
+    "text": "Philistine",
+    "start": 5.04,
+    "end": 5.64
+   },
+   {
+    "text": "in",
+    "start": 5.68,
+    "end": 5.8
+   },
+   {
+    "text": "his",
+    "start": 5.84,
+    "end": 6.04
+   },
+   {
+    "text": "forehead.",
+    "start": 6.08,
+    "end": 6.8
+   }
+  ]
+ },
+ "L13-sean": {
+  "text": "One stone. And he fell on his face to the earth.",
+  "duration_secs": 4.08,
+  "words": [
+   {
+    "text": "One",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "stone.",
+    "start": 0.56,
+    "end": 1.72
+   },
+   {
+    "text": "And",
+    "start": 1.76,
+    "end": 1.88
+   },
+   {
+    "text": "he",
+    "start": 1.92,
+    "end": 2.2399999999999998
+   },
+   {
+    "text": "fell",
+    "start": 2.28,
+    "end": 2.4
+   },
+   {
+    "text": "on",
+    "start": 2.44,
+    "end": 2.52
+   },
+   {
+    "text": "his",
+    "start": 2.56,
+    "end": 2.84
+   },
+   {
+    "text": "face",
+    "start": 2.88,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "to",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "the",
+    "start": 3.4,
+    "end": 3.48
+   },
+   {
+    "text": "earth.",
+    "start": 3.52,
+    "end": 4.08
+   }
+  ]
+ },
+ "L14-sean": {
+  "text": "So David prevailed over the Philistine with a sling and with a stone, and struck the Philistine and killed him; but there was no sword in David’s hand.",
+  "duration_secs": 10.08,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "David",
+    "start": 0.32,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "prevailed",
+    "start": 0.72,
+    "end": 1.32
+   },
+   {
+    "text": "over",
+    "start": 1.36,
+    "end": 1.56
+   },
+   {
+    "text": "the",
+    "start": 1.6,
+    "end": 1.72
+   },
+   {
+    "text": "Philistine",
+    "start": 1.76,
+    "end": 2.36
+   },
+   {
+    "text": "with",
+    "start": 2.4,
+    "end": 2.52
+   },
+   {
+    "text": "a",
+    "start": 2.56,
+    "end": 2.7199999999999998
+   },
+   {
+    "text": "sling",
+    "start": 2.76,
+    "end": 3.32
+   },
+   {
+    "text": "and",
+    "start": 3.36,
+    "end": 3.48
+   },
+   {
+    "text": "with",
+    "start": 3.52,
+    "end": 3.64
+   },
+   {
+    "text": "a",
+    "start": 3.68,
+    "end": 4.16
+   },
+   {
+    "text": "stone,",
+    "start": 4.2,
+    "end": 4.68
+   },
+   {
+    "text": "and",
+    "start": 4.72,
+    "end": 5.04
+   },
+   {
+    "text": "struck",
+    "start": 5.08,
+    "end": 5.4
+   },
+   {
+    "text": "the",
+    "start": 5.44,
+    "end": 5.56
+   },
+   {
+    "text": "Philistine",
+    "start": 5.6,
+    "end": 6.24
+   },
+   {
+    "text": "and",
+    "start": 6.28,
+    "end": 6.44
+   },
+   {
+    "text": "killed",
+    "start": 6.48,
+    "end": 6.76
+   },
+   {
+    "text": "him;",
+    "start": 6.8,
+    "end": 7.64
+   },
+   {
+    "text": "but",
+    "start": 7.68,
+    "end": 7.8
+   },
+   {
+    "text": "there",
+    "start": 7.84,
+    "end": 7.96
+   },
+   {
+    "text": "was",
+    "start": 8.0,
+    "end": 8.120000000000001
+   },
+   {
+    "text": "no",
+    "start": 8.16,
+    "end": 8.64
+   },
+   {
+    "text": "sword",
+    "start": 8.68,
+    "end": 8.920000000000002
+   },
+   {
+    "text": "in",
+    "start": 8.96,
+    "end": 9.08
+   },
+   {
+    "text": "David’s",
+    "start": 9.12,
+    "end": 9.600000000000001
+   },
+   {
+    "text": "hand.",
+    "start": 9.64,
+    "end": 10.08
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "He had put down the king’s armour, and gone with what he knew.",
+  "duration_secs": 3.92,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "had",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "put",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "down",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "text": "the",
+    "start": 0.88,
+    "end": 1.0
+   },
+   {
+    "text": "king’s",
+    "start": 1.04,
+    "end": 1.52
+   },
+   {
+    "text": "armour,",
+    "start": 1.56,
+    "end": 2.2399999999999998
+   },
+   {
+    "text": "and",
+    "start": 2.28,
+    "end": 2.44
+   },
+   {
+    "text": "gone",
+    "start": 2.48,
+    "end": 2.76
+   },
+   {
+    "text": "with",
+    "start": 2.8,
+    "end": 3.0
+   },
+   {
+    "text": "what",
+    "start": 3.04,
+    "end": 3.16
+   },
+   {
+    "text": "he",
+    "start": 3.2,
+    "end": 3.427
+   },
+   {
+    "text": "knew.",
+    "start": 3.467,
+    "end": 3.92
+   }
+  ]
+ },
+ "L16-sean": {
+  "text": "And he had said whose fight it was before he ever reached for a stone: the battle is the LORD’s",
+  "duration_secs": 7.04,
+  "words": [
+   {
+    "text": "And",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "he",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "had",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "said",
+    "start": 0.64,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "whose",
+    "start": 0.96,
+    "end": 1.32
+   },
+   {
+    "text": "fight",
+    "start": 1.36,
+    "end": 1.64
+   },
+   {
+    "text": "it",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "was",
+    "start": 1.92,
+    "end": 2.12
+   },
+   {
+    "text": "before",
+    "start": 2.16,
+    "end": 2.56
+   },
+   {
+    "text": "he",
+    "start": 2.6,
+    "end": 2.76
+   },
+   {
+    "text": "ever",
+    "start": 2.8,
+    "end": 3.08
+   },
+   {
+    "text": "reached",
+    "start": 3.12,
+    "end": 3.48
+   },
+   {
+    "text": "for",
+    "start": 3.52,
+    "end": 3.64
+   },
+   {
+    "text": "a",
+    "start": 3.68,
+    "end": 3.96
+   },
+   {
+    "text": "stone:",
+    "start": 4.0,
+    "end": 4.88
+   },
+   {
+    "text": "the",
+    "start": 4.92,
+    "end": 5.08
+   },
+   {
+    "text": "battle",
+    "start": 5.12,
+    "end": 5.72
+   },
+   {
+    "text": "is",
+    "start": 5.76,
+    "end": 5.96
+   },
+   {
+    "text": "the",
+    "start": 6.0,
+    "end": 6.2
+   },
+   {
+    "text": "LORD’s",
+    "start": 6.24,
+    "end": 7.04
+   }
+  ]
+ },
+ "L17-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.32,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "are",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "wondering?",
+    "start": 0.56,
+    "end": 1.64
+   },
+   {
+    "text": "Ask",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "me.",
+    "start": 1.92,
+    "end": 2.32
+   }
+  ]
+ }
+}

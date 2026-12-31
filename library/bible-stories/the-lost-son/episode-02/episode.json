@@ -1,33 +1,312 @@
 {
  "version": 1,
  "series": "the-lost-son",
- "slug": "placeholder-episode",
+ "slug": "the-older-brother",
  "number": 2,
- "title": "Placeholder episode",
+ "title": "The Older Brother",
  "series_title": "The Lost Son",
- "description": "A placeholder for testing subscriptions. It reuses the video of Episode 1 and is not a real episode. Unpublish it before launch.",
- "honest_line": "Placeholder. Not a real episode.",
+ "description": "The lost son is home and the house is full of music. Out in the field, his older brother hears it, and will not go in. So the father comes out to him too.",
+ "honest_line": "A dramatized retelling of Luke 15:25-32",
  "translation_credit": "Scripture: World English Bible",
  "bible_ref": "Luke 15:25-32",
  "storyteller": "sean",
  "locale": "en",
  "is_free": false,
- "duration_ms": 140750,
- "video": "video/placeholder.mp4",
+ "duration_ms": 126736,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
  "poster": "video/poster.jpg",
  "captions": "captions.json",
  "title_card": {
   "start_ms": 300,
   "end_ms": 4000,
   "title": "The Lost Son",
-  "subtitle": "Episode 2 · Placeholder episode"
+  "subtitle": "Episode 2 · The Older Brother"
  },
  "end_credit": {
-  "start_ms": 138605,
-  "end_ms": 140750
+  "start_ms": 124606,
+  "end_ms": 126736
  },
- "verses": [],
- "questions": [],
+ "verses": [
+  {
+   "ref": "Luke 15:25",
+   "translation": "WEB",
+   "quoted_text": "Now his elder son was in the field. As he came near to the house, he heard music and dancing.",
+   "line": 2
+  },
+  {
+   "ref": "Luke 15:26",
+   "translation": "WEB",
+   "quoted_text": "He called one of the servants to him and asked what was going on.",
+   "line": 3
+  },
+  {
+   "ref": "Luke 15:27",
+   "translation": "WEB",
+   "quoted_text": "Your brother has come, and your father has killed the fattened calf, because he has received him back safe and healthy.",
+   "line": 4
+  },
+  {
+   "ref": "Luke 15:28",
+   "translation": "WEB",
+   "quoted_text": "But he was angry and would not go in.",
+   "line": 5
+  },
+  {
+   "ref": "Luke 15:28",
+   "translation": "WEB",
+   "quoted_text": "Therefore his father came out and begged him.",
+   "line": 6
+  },
+  {
+   "ref": "Luke 15:29",
+   "translation": "WEB",
+   "quoted_text": "Behold, these many years I have served you, and I never disobeyed a commandment of yours, but you never gave me a goat, that I might celebrate with my friends.",
+   "line": 7
+  },
+  {
+   "ref": "Luke 15:30",
+   "translation": "WEB",
+   "quoted_text": "But when this your son came, who has devoured your living with prostitutes, you killed the fattened calf for him.",
+   "line": 9
+  },
+  {
+   "ref": "Luke 15:31",
+   "translation": "WEB",
+   "quoted_text": "Son, you are always with me, and all that is mine is yours.",
+   "line": 11
+  },
+  {
+   "ref": "Luke 15:32",
+   "translation": "WEB",
+   "quoted_text": "But it was appropriate to celebrate and be glad, for this, your brother, was dead, and is alive again. He was lost, and is found.",
+   "line": 12
+  }
+ ],
+ "questions": [
+  "why-was-he-so-angry",
+  "was-the-father-unfair",
+  "did-he-go-in",
+  "who-was-jesus-talking-to",
+  "why-this-your-son"
+ ],
  "answers_file": "answers/answers.json",
- "scenes": []
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "the-father-ran",
+   "start_ms": 0,
+   "end_ms": 8190,
+   "clip": "",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "the-house-at-dusk",
+   "start_ms": 8190,
+   "end_ms": 12171,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "in-the-field",
+   "start_ms": 12171,
+   "end_ms": 15181,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "coming-near",
+   "start_ms": 15181,
+   "end_ms": 17101,
+   "clip": "clips/04.mp4",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "music-and-dancing",
+   "start_ms": 17101,
+   "end_ms": 23991,
+   "clip": "clips/05.mp4",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "he-calls-a-servant",
+   "start_ms": 23991,
+   "end_ms": 28089,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "your-brother-has-come",
+   "start_ms": 28089,
+   "end_ms": 29619,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "the-feast-inside",
+   "start_ms": 29619,
+   "end_ms": 35968,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "angry",
+   "start_ms": 35968,
+   "end_ms": 39298,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "outside",
+   "start_ms": 39298,
+   "end_ms": 43434,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "the-father-comes-out",
+   "start_ms": 43434,
+   "end_ms": 47084,
+   "clip": "clips/11.mp4",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "father-and-son",
+   "start_ms": 47084,
+   "end_ms": 52628,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "these-many-years",
+   "start_ms": 52628,
+   "end_ms": 58758,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "never-a-goat",
+   "start_ms": 58758,
+   "end_ms": 62924,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "not-my-brother",
+   "start_ms": 62924,
+   "end_ms": 65832,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 16,
+   "slug": "this-your-son",
+   "start_ms": 65832,
+   "end_ms": 67962,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "the-younger-son-at-the-feast",
+   "start_ms": 67962,
+   "end_ms": 73732,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "the-father-listens",
+   "start_ms": 73732,
+   "end_ms": 76262,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 19,
+   "slug": "he-did-not-send-him-away",
+   "start_ms": 76262,
+   "end_ms": 78381,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 20,
+   "slug": "all-that-is-mine",
+   "start_ms": 78381,
+   "end_ms": 84310,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 21,
+   "slug": "it-was-right-to-celebrate",
+   "start_ms": 84310,
+   "end_ms": 87920,
+   "clip": "clips/20.mp4",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 22,
+   "slug": "lost-and-found",
+   "start_ms": 87920,
+   "end_ms": 95420,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 23,
+   "slug": "your-brother",
+   "start_ms": 95420,
+   "end_ms": 100226,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 24,
+   "slug": "the-open-door",
+   "start_ms": 100226,
+   "end_ms": 106475,
+   "clip": "clips/27.mp4",
+   "still": "stills/27.png"
+  },
+  {
+   "number": 25,
+   "slug": "those-who-grumbled",
+   "start_ms": 106475,
+   "end_ms": 111085,
+   "clip": "",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 26,
+   "slug": "at-the-door",
+   "start_ms": 111085,
+   "end_ms": 118459,
+   "clip": "",
+   "still": "stills/28.png"
+  },
+  {
+   "number": 27,
+   "slug": "waiting-outside",
+   "start_ms": 118459,
+   "end_ms": 126736,
+   "clip": "",
+   "still": "stills/29.png"
+  }
+ ]
 }

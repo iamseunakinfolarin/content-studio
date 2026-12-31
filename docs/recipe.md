@@ -84,3 +84,7 @@ Sounds: look in `production/library/sfx/` first (sheep-flock, lamb-cry, crowd-mu
 - The transcription check needs the speech node id, not the session id.
 - Archiving before `script.md` existed left it out of the layers zip; a second run changed both checksums and one zip had to be uploaded again.
 - Never call a generation again to retry. Check the status first.
+
+## Voice check: use the local listen-back, not the transcribe tool
+
+Found on 30 December 2026: `creative_transcribe_audio` connected to a speech node returns the node's own text and timings. It does not listen, so it proves nothing. Use `python3 pipeline/listen_back.py <series>/episode-NN` instead (free, runs here). On 31 December it was run over all 15 episodes made so far: every voice line and answer matched except one answer in The Empty Tomb.

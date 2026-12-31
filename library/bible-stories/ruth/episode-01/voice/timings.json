@@ -1,0 +1,1834 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. This is the story of two women, and a promise made on a road.",
+  "duration_secs": 6.48,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "me.",
+    "start": 0.56,
+    "end": 1.4
+   },
+   {
+    "text": "This",
+    "start": 1.44,
+    "end": 1.8
+   },
+   {
+    "text": "is",
+    "start": 1.84,
+    "end": 1.96
+   },
+   {
+    "text": "the",
+    "start": 2.0,
+    "end": 2.12
+   },
+   {
+    "text": "story",
+    "start": 2.16,
+    "end": 2.68
+   },
+   {
+    "text": "of",
+    "start": 2.72,
+    "end": 3.0
+   },
+   {
+    "text": "two",
+    "start": 3.04,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "women,",
+    "start": 3.28,
+    "end": 4.12
+   },
+   {
+    "text": "and",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "a",
+    "start": 4.28,
+    "end": 4.44
+   },
+   {
+    "text": "promise",
+    "start": 4.48,
+    "end": 5.16
+   },
+   {
+    "text": "made",
+    "start": 5.2,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "on",
+    "start": 5.52,
+    "end": 5.64
+   },
+   {
+    "text": "a",
+    "start": 5.68,
+    "end": 5.72
+   },
+   {
+    "text": "road.",
+    "start": 5.76,
+    "end": 6.48
+   }
+  ]
+ },
+ "L02-sean": {
+  "text": "In the days when the judges judged, there was a famine in the land. A man of Bethlehem took his wife and two sons to live in Moab.",
+  "duration_secs": 9.2,
+  "words": [
+   {
+    "text": "In",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "the",
+    "start": 0.2,
+    "end": 0.28
+   },
+   {
+    "text": "days",
+    "start": 0.32,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "when",
+    "start": 0.72,
+    "end": 0.84
+   },
+   {
+    "text": "the",
+    "start": 0.88,
+    "end": 1.08
+   },
+   {
+    "text": "judges",
+    "start": 1.12,
+    "end": 1.56
+   },
+   {
+    "text": "judged,",
+    "start": 1.6,
+    "end": 2.44
+   },
+   {
+    "text": "there",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "was",
+    "start": 2.64,
+    "end": 2.76
+   },
+   {
+    "text": "a",
+    "start": 2.8,
+    "end": 2.92
+   },
+   {
+    "text": "famine",
+    "start": 2.96,
+    "end": 3.36
+   },
+   {
+    "text": "in",
+    "start": 3.4,
+    "end": 3.48
+   },
+   {
+    "text": "the",
+    "start": 3.52,
+    "end": 3.56
+   },
+   {
+    "text": "land.",
+    "start": 3.6,
+    "end": 4.68
+   },
+   {
+    "text": "A",
+    "start": 4.72,
+    "end": 4.84
+   },
+   {
+    "text": "man",
+    "start": 4.88,
+    "end": 5.08
+   },
+   {
+    "text": "of",
+    "start": 5.12,
+    "end": 5.32
+   },
+   {
+    "text": "Bethlehem",
+    "start": 5.36,
+    "end": 6.04
+   },
+   {
+    "text": "took",
+    "start": 6.08,
+    "end": 6.28
+   },
+   {
+    "text": "his",
+    "start": 6.32,
+    "end": 6.52
+   },
+   {
+    "text": "wife",
+    "start": 6.56,
+    "end": 7.0
+   },
+   {
+    "text": "and",
+    "start": 7.04,
+    "end": 7.16
+   },
+   {
+    "text": "two",
+    "start": 7.2,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "sons",
+    "start": 7.52,
+    "end": 7.96
+   },
+   {
+    "text": "to",
+    "start": 8.0,
+    "end": 8.120000000000001
+   },
+   {
+    "text": "live",
+    "start": 8.16,
+    "end": 8.32
+   },
+   {
+    "text": "in",
+    "start": 8.36,
+    "end": 8.440000000000001
+   },
+   {
+    "text": "Moab.",
+    "start": 8.48,
+    "end": 9.2
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "His wife was Naomi. Her husband died there. Her sons married women of Moab, Orpah and Ruth. Then both sons died, and the woman was bereaved of her two children and of her husband.",
+  "duration_secs": 14.16,
+  "words": [
+   {
+    "text": "His",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "wife",
+    "start": 0.32,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "was",
+    "start": 0.72,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "Naomi.",
+    "start": 0.96,
+    "end": 2.04
+   },
+   {
+    "text": "Her",
+    "start": 2.08,
+    "end": 2.28
+   },
+   {
+    "text": "husband",
+    "start": 2.32,
+    "end": 2.787
+   },
+   {
+    "text": "died",
+    "start": 2.827,
+    "end": 3.12
+   },
+   {
+    "text": "there.",
+    "start": 3.16,
+    "end": 4.0
+   },
+   {
+    "text": "Her",
+    "start": 4.04,
+    "end": 4.32
+   },
+   {
+    "text": "sons",
+    "start": 4.36,
+    "end": 4.6
+   },
+   {
+    "text": "married",
+    "start": 4.64,
+    "end": 5.0
+   },
+   {
+    "text": "women",
+    "start": 5.04,
+    "end": 5.32
+   },
+   {
+    "text": "of",
+    "start": 5.36,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "Moab,",
+    "start": 5.52,
+    "end": 6.28
+   },
+   {
+    "text": "Orpah",
+    "start": 6.32,
+    "end": 6.92
+   },
+   {
+    "text": "and",
+    "start": 6.96,
+    "end": 7.08
+   },
+   {
+    "text": "Ruth.",
+    "start": 7.12,
+    "end": 8.280000000000001
+   },
+   {
+    "text": "Then",
+    "start": 8.32,
+    "end": 8.600000000000001
+   },
+   {
+    "text": "both",
+    "start": 8.64,
+    "end": 8.920000000000002
+   },
+   {
+    "text": "sons",
+    "start": 8.96,
+    "end": 9.360000000000001
+   },
+   {
+    "text": "died,",
+    "start": 9.4,
+    "end": 10.067
+   },
+   {
+    "text": "and",
+    "start": 10.107,
+    "end": 10.200000000000001
+   },
+   {
+    "text": "the",
+    "start": 10.24,
+    "end": 10.440000000000001
+   },
+   {
+    "text": "woman",
+    "start": 10.48,
+    "end": 10.72
+   },
+   {
+    "text": "was",
+    "start": 10.76,
+    "end": 11.0
+   },
+   {
+    "text": "bereaved",
+    "start": 11.04,
+    "end": 11.48
+   },
+   {
+    "text": "of",
+    "start": 11.52,
+    "end": 11.680000000000001
+   },
+   {
+    "text": "her",
+    "start": 11.72,
+    "end": 11.920000000000002
+   },
+   {
+    "text": "two",
+    "start": 11.96,
+    "end": 12.120000000000001
+   },
+   {
+    "text": "children",
+    "start": 12.16,
+    "end": 12.96
+   },
+   {
+    "text": "and",
+    "start": 13.0,
+    "end": 13.16
+   },
+   {
+    "text": "of",
+    "start": 13.2,
+    "end": 13.32
+   },
+   {
+    "text": "her",
+    "start": 13.36,
+    "end": 13.48
+   },
+   {
+    "text": "husband.",
+    "start": 13.52,
+    "end": 14.16
+   }
+  ]
+ },
+ "L04-sean": {
+  "text": "Then Naomi heard that the LORD had visited his people in giving them bread. So she set out for home, and the two young women walked with her.",
+  "duration_secs": 9.36,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "Naomi",
+    "start": 0.4,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "heard",
+    "start": 0.96,
+    "end": 1.32
+   },
+   {
+    "text": "that",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "text": "the",
+    "start": 1.52,
+    "end": 1.64
+   },
+   {
+    "text": "LORD",
+    "start": 1.68,
+    "end": 2.08
+   },
+   {
+    "text": "had",
+    "start": 2.12,
+    "end": 2.28
+   },
+   {
+    "text": "visited",
+    "start": 2.32,
+    "end": 2.8
+   },
+   {
+    "text": "his",
+    "start": 2.84,
+    "end": 3.0
+   },
+   {
+    "text": "people",
+    "start": 3.04,
+    "end": 3.4
+   },
+   {
+    "text": "in",
+    "start": 3.44,
+    "end": 3.6
+   },
+   {
+    "text": "giving",
+    "start": 3.64,
+    "end": 3.96
+   },
+   {
+    "text": "them",
+    "start": 4.0,
+    "end": 4.12
+   },
+   {
+    "text": "bread.",
+    "start": 4.16,
+    "end": 5.16
+   },
+   {
+    "text": "So",
+    "start": 5.2,
+    "end": 5.56
+   },
+   {
+    "text": "she",
+    "start": 5.6,
+    "end": 5.8
+   },
+   {
+    "text": "set",
+    "start": 5.84,
+    "end": 6.04
+   },
+   {
+    "text": "out",
+    "start": 6.08,
+    "end": 6.28
+   },
+   {
+    "text": "for",
+    "start": 6.32,
+    "end": 6.44
+   },
+   {
+    "text": "home,",
+    "start": 6.48,
+    "end": 7.2
+   },
+   {
+    "text": "and",
+    "start": 7.24,
+    "end": 7.32
+   },
+   {
+    "text": "the",
+    "start": 7.36,
+    "end": 7.56
+   },
+   {
+    "text": "two",
+    "start": 7.6,
+    "end": 7.72
+   },
+   {
+    "text": "young",
+    "start": 7.76,
+    "end": 8.040000000000001
+   },
+   {
+    "text": "women",
+    "start": 8.08,
+    "end": 8.440000000000001
+   },
+   {
+    "text": "walked",
+    "start": 8.48,
+    "end": 8.840000000000002
+   },
+   {
+    "text": "with",
+    "start": 8.88,
+    "end": 9.0
+   },
+   {
+    "text": "her.",
+    "start": 9.04,
+    "end": 9.36
+   }
+  ]
+ },
+ "L05-sean": {
+  "text": "On the road, Naomi stopped.",
+  "duration_secs": 2.4,
+  "words": [
+   {
+    "text": "On",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "the",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "road,",
+    "start": 0.4,
+    "end": 1.16
+   },
+   {
+    "text": "Naomi",
+    "start": 1.2,
+    "end": 1.64
+   },
+   {
+    "text": "stopped.",
+    "start": 1.68,
+    "end": 2.4
+   }
+  ]
+ },
+ "L06-naomi": {
+  "text": "Go, return each of you to her mother’s house. May the LORD deal kindly with you, as you have dealt with the dead and with me.",
+  "duration_secs": 8.0,
+  "words": [
+   {
+    "text": "Go,",
+    "start": 0.0,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "return",
+    "start": 0.72,
+    "end": 1.24
+   },
+   {
+    "text": "each",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "text": "of",
+    "start": 1.56,
+    "end": 1.64
+   },
+   {
+    "text": "you",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "to",
+    "start": 1.92,
+    "end": 2.04
+   },
+   {
+    "text": "her",
+    "start": 2.08,
+    "end": 2.2399999999999998
+   },
+   {
+    "text": "mother’s",
+    "start": 2.28,
+    "end": 2.64
+   },
+   {
+    "text": "house.",
+    "start": 2.68,
+    "end": 3.48
+   },
+   {
+    "text": "May",
+    "start": 3.52,
+    "end": 3.64
+   },
+   {
+    "text": "the",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "text": "LORD",
+    "start": 3.8,
+    "end": 4.12
+   },
+   {
+    "text": "deal",
+    "start": 4.16,
+    "end": 4.52
+   },
+   {
+    "text": "kindly",
+    "start": 4.56,
+    "end": 4.96
+   },
+   {
+    "text": "with",
+    "start": 5.0,
+    "end": 5.16
+   },
+   {
+    "text": "you,",
+    "start": 5.2,
+    "end": 5.56
+   },
+   {
+    "text": "as",
+    "start": 5.6,
+    "end": 5.72
+   },
+   {
+    "text": "you",
+    "start": 5.76,
+    "end": 5.96
+   },
+   {
+    "text": "have",
+    "start": 6.0,
+    "end": 6.16
+   },
+   {
+    "text": "dealt",
+    "start": 6.2,
+    "end": 6.44
+   },
+   {
+    "text": "with",
+    "start": 6.48,
+    "end": 6.6
+   },
+   {
+    "text": "the",
+    "start": 6.64,
+    "end": 6.88
+   },
+   {
+    "text": "dead",
+    "start": 6.92,
+    "end": 7.2
+   },
+   {
+    "text": "and",
+    "start": 7.24,
+    "end": 7.4
+   },
+   {
+    "text": "with",
+    "start": 7.44,
+    "end": 7.56
+   },
+   {
+    "text": "me.",
+    "start": 7.6,
+    "end": 8.0
+   }
+  ]
+ },
+ "L07-sean": {
+  "text": "Then she kissed them, and they lifted up their voices, and wept. They said they would go with her. Again she told them to go back.",
+  "duration_secs": 9.36,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "she",
+    "start": 0.48,
+    "end": 0.72
+   },
+   {
+    "text": "kissed",
+    "start": 0.76,
+    "end": 1.08
+   },
+   {
+    "text": "them,",
+    "start": 1.12,
+    "end": 1.72
+   },
+   {
+    "text": "and",
+    "start": 1.76,
+    "end": 1.92
+   },
+   {
+    "text": "they",
+    "start": 1.96,
+    "end": 2.16
+   },
+   {
+    "text": "lifted",
+    "start": 2.2,
+    "end": 2.52
+   },
+   {
+    "text": "up",
+    "start": 2.56,
+    "end": 2.7199999999999998
+   },
+   {
+    "text": "their",
+    "start": 2.76,
+    "end": 3.12
+   },
+   {
+    "text": "voices,",
+    "start": 3.16,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "and",
+    "start": 3.76,
+    "end": 3.96
+   },
+   {
+    "text": "wept.",
+    "start": 4.0,
+    "end": 5.12
+   },
+   {
+    "text": "They",
+    "start": 5.16,
+    "end": 5.36
+   },
+   {
+    "text": "said",
+    "start": 5.4,
+    "end": 5.56
+   },
+   {
+    "text": "they",
+    "start": 5.6,
+    "end": 5.76
+   },
+   {
+    "text": "would",
+    "start": 5.8,
+    "end": 5.96
+   },
+   {
+    "text": "go",
+    "start": 6.0,
+    "end": 6.12
+   },
+   {
+    "text": "with",
+    "start": 6.16,
+    "end": 6.4
+   },
+   {
+    "text": "her.",
+    "start": 6.44,
+    "end": 7.36
+   },
+   {
+    "text": "Again",
+    "start": 7.4,
+    "end": 7.8
+   },
+   {
+    "text": "she",
+    "start": 7.84,
+    "end": 8.040000000000001
+   },
+   {
+    "text": "told",
+    "start": 8.08,
+    "end": 8.360000000000001
+   },
+   {
+    "text": "them",
+    "start": 8.4,
+    "end": 8.520000000000001
+   },
+   {
+    "text": "to",
+    "start": 8.56,
+    "end": 8.680000000000001
+   },
+   {
+    "text": "go",
+    "start": 8.72,
+    "end": 8.840000000000002
+   },
+   {
+    "text": "back.",
+    "start": 8.88,
+    "end": 9.36
+   }
+  ]
+ },
+ "L08-sean": {
+  "text": "Orpah kissed her mother-in-law, but Ruth stayed with her.",
+  "duration_secs": 4.0,
+  "words": [
+   {
+    "text": "Orpah",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "kissed",
+    "start": 0.56,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "her",
+    "start": 0.96,
+    "end": 1.08
+   },
+   {
+    "text": "mother-in-law,",
+    "start": 1.12,
+    "end": 2.28
+   },
+   {
+    "text": "but",
+    "start": 2.32,
+    "end": 2.52
+   },
+   {
+    "text": "Ruth",
+    "start": 2.56,
+    "end": 3.0
+   },
+   {
+    "text": "stayed",
+    "start": 3.04,
+    "end": 3.4
+   },
+   {
+    "text": "with",
+    "start": 3.44,
+    "end": 3.68
+   },
+   {
+    "text": "her.",
+    "start": 3.72,
+    "end": 4.0
+   }
+  ]
+ },
+ "L09-naomi": {
+  "text": "Behold, your sister-in-law has gone back to her people and to her god. Follow your sister-in-law.",
+  "duration_secs": 6.48,
+  "words": [
+   {
+    "text": "Behold,",
+    "start": 0.0,
+    "end": 1.08
+   },
+   {
+    "text": "your",
+    "start": 1.12,
+    "end": 1.32
+   },
+   {
+    "text": "sister-in-law",
+    "start": 1.36,
+    "end": 2.04
+   },
+   {
+    "text": "has",
+    "start": 2.08,
+    "end": 2.2
+   },
+   {
+    "text": "gone",
+    "start": 2.24,
+    "end": 2.44
+   },
+   {
+    "text": "back",
+    "start": 2.48,
+    "end": 2.68
+   },
+   {
+    "text": "to",
+    "start": 2.72,
+    "end": 2.84
+   },
+   {
+    "text": "her",
+    "start": 2.88,
+    "end": 3.0
+   },
+   {
+    "text": "people",
+    "start": 3.04,
+    "end": 3.48
+   },
+   {
+    "text": "and",
+    "start": 3.52,
+    "end": 3.76
+   },
+   {
+    "text": "to",
+    "start": 3.8,
+    "end": 3.88
+   },
+   {
+    "text": "her",
+    "start": 3.92,
+    "end": 4.12
+   },
+   {
+    "text": "god.",
+    "start": 4.16,
+    "end": 5.0
+   },
+   {
+    "text": "Follow",
+    "start": 5.04,
+    "end": 5.4
+   },
+   {
+    "text": "your",
+    "start": 5.44,
+    "end": 5.667
+   },
+   {
+    "text": "sister-in-law.",
+    "start": 5.707,
+    "end": 6.48
+   }
+  ]
+ },
+ "L10-ruth": {
+  "text": "Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
+  "duration_secs": 13.04,
+  "words": [
+   {
+    "text": "Don’t",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "urge",
+    "start": 0.4,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "me",
+    "start": 0.72,
+    "end": 0.84
+   },
+   {
+    "text": "to",
+    "start": 0.88,
+    "end": 1.0
+   },
+   {
+    "text": "leave",
+    "start": 1.04,
+    "end": 1.32
+   },
+   {
+    "text": "you,",
+    "start": 1.36,
+    "end": 1.88
+   },
+   {
+    "text": "and",
+    "start": 1.92,
+    "end": 2.0
+   },
+   {
+    "text": "to",
+    "start": 2.04,
+    "end": 2.12
+   },
+   {
+    "text": "return",
+    "start": 2.16,
+    "end": 2.6
+   },
+   {
+    "text": "from",
+    "start": 2.64,
+    "end": 2.92
+   },
+   {
+    "text": "following",
+    "start": 2.96,
+    "end": 3.4
+   },
+   {
+    "text": "you,",
+    "start": 3.44,
+    "end": 4.04
+   },
+   {
+    "text": "for",
+    "start": 4.08,
+    "end": 4.28
+   },
+   {
+    "text": "where",
+    "start": 4.32,
+    "end": 4.6
+   },
+   {
+    "text": "you",
+    "start": 4.64,
+    "end": 4.76
+   },
+   {
+    "text": "go,",
+    "start": 4.8,
+    "end": 5.4
+   },
+   {
+    "text": "I",
+    "start": 5.44,
+    "end": 5.56
+   },
+   {
+    "text": "will",
+    "start": 5.6,
+    "end": 5.72
+   },
+   {
+    "text": "go;",
+    "start": 5.76,
+    "end": 6.44
+   },
+   {
+    "text": "and",
+    "start": 6.48,
+    "end": 6.6
+   },
+   {
+    "text": "where",
+    "start": 6.64,
+    "end": 6.76
+   },
+   {
+    "text": "you",
+    "start": 6.8,
+    "end": 7.0
+   },
+   {
+    "text": "stay,",
+    "start": 7.04,
+    "end": 7.8
+   },
+   {
+    "text": "I",
+    "start": 7.84,
+    "end": 7.96
+   },
+   {
+    "text": "will",
+    "start": 8.0,
+    "end": 8.120000000000001
+   },
+   {
+    "text": "stay.",
+    "start": 8.16,
+    "end": 9.08
+   },
+   {
+    "text": "Your",
+    "start": 9.12,
+    "end": 9.32
+   },
+   {
+    "text": "people",
+    "start": 9.36,
+    "end": 9.8
+   },
+   {
+    "text": "will",
+    "start": 9.84,
+    "end": 10.040000000000001
+   },
+   {
+    "text": "be",
+    "start": 10.08,
+    "end": 10.200000000000001
+   },
+   {
+    "text": "my",
+    "start": 10.24,
+    "end": 10.520000000000001
+   },
+   {
+    "text": "people,",
+    "start": 10.56,
+    "end": 11.24
+   },
+   {
+    "text": "and",
+    "start": 11.28,
+    "end": 11.4
+   },
+   {
+    "text": "your",
+    "start": 11.44,
+    "end": 11.64
+   },
+   {
+    "text": "God",
+    "start": 11.68,
+    "end": 12.280000000000001
+   },
+   {
+    "text": "my",
+    "start": 12.32,
+    "end": 12.520000000000001
+   },
+   {
+    "text": "God.",
+    "start": 12.56,
+    "end": 13.04
+   }
+  ]
+ },
+ "L11-ruth": {
+  "text": "Where you die, I will die, and there I will be buried. May the LORD do so to me, and more also, if anything but death parts you and me.",
+  "duration_secs": 10.48,
+  "words": [
+   {
+    "text": "Where",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "you",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "die,",
+    "start": 0.56,
+    "end": 1.24
+   },
+   {
+    "text": "I",
+    "start": 1.28,
+    "end": 1.4
+   },
+   {
+    "text": "will",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "text": "die,",
+    "start": 1.68,
+    "end": 2.36
+   },
+   {
+    "text": "and",
+    "start": 2.4,
+    "end": 2.6
+   },
+   {
+    "text": "there",
+    "start": 2.64,
+    "end": 3.0
+   },
+   {
+    "text": "I",
+    "start": 3.04,
+    "end": 3.16
+   },
+   {
+    "text": "will",
+    "start": 3.2,
+    "end": 3.32
+   },
+   {
+    "text": "be",
+    "start": 3.36,
+    "end": 3.48
+   },
+   {
+    "text": "buried.",
+    "start": 3.52,
+    "end": 4.44
+   },
+   {
+    "text": "May",
+    "start": 4.48,
+    "end": 4.6
+   },
+   {
+    "text": "the",
+    "start": 4.64,
+    "end": 4.76
+   },
+   {
+    "text": "LORD",
+    "start": 4.8,
+    "end": 5.16
+   },
+   {
+    "text": "do",
+    "start": 5.2,
+    "end": 5.4
+   },
+   {
+    "text": "so",
+    "start": 5.44,
+    "end": 5.64
+   },
+   {
+    "text": "to",
+    "start": 5.68,
+    "end": 5.8
+   },
+   {
+    "text": "me,",
+    "start": 5.84,
+    "end": 6.36
+   },
+   {
+    "text": "and",
+    "start": 6.4,
+    "end": 6.52
+   },
+   {
+    "text": "more",
+    "start": 6.56,
+    "end": 6.84
+   },
+   {
+    "text": "also,",
+    "start": 6.88,
+    "end": 7.68
+   },
+   {
+    "text": "if",
+    "start": 7.72,
+    "end": 7.88
+   },
+   {
+    "text": "anything",
+    "start": 7.92,
+    "end": 8.440000000000001
+   },
+   {
+    "text": "but",
+    "start": 8.48,
+    "end": 8.840000000000002
+   },
+   {
+    "text": "death",
+    "start": 8.88,
+    "end": 9.16
+   },
+   {
+    "text": "parts",
+    "start": 9.2,
+    "end": 9.56
+   },
+   {
+    "text": "you",
+    "start": 9.6,
+    "end": 9.8
+   },
+   {
+    "text": "and",
+    "start": 9.84,
+    "end": 9.96
+   },
+   {
+    "text": "me.",
+    "start": 10.0,
+    "end": 10.48
+   }
+  ]
+ },
+ "L12-sean": {
+  "text": "Naomi said no more. So they both went until they came to Bethlehem.",
+  "duration_secs": 5.28,
+  "words": [
+   {
+    "text": "Naomi",
+    "start": 0.0,
+    "end": 0.6
+   },
+   {
+    "text": "said",
+    "start": 0.64,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "no",
+    "start": 0.96,
+    "end": 1.16
+   },
+   {
+    "text": "more.",
+    "start": 1.2,
+    "end": 2.12
+   },
+   {
+    "text": "So",
+    "start": 2.16,
+    "end": 2.44
+   },
+   {
+    "text": "they",
+    "start": 2.48,
+    "end": 2.68
+   },
+   {
+    "text": "both",
+    "start": 2.72,
+    "end": 3.0
+   },
+   {
+    "text": "went",
+    "start": 3.04,
+    "end": 3.48
+   },
+   {
+    "text": "until",
+    "start": 3.52,
+    "end": 3.8
+   },
+   {
+    "text": "they",
+    "start": 3.84,
+    "end": 4.08
+   },
+   {
+    "text": "came",
+    "start": 4.12,
+    "end": 4.28
+   },
+   {
+    "text": "to",
+    "start": 4.32,
+    "end": 4.44
+   },
+   {
+    "text": "Bethlehem.",
+    "start": 4.48,
+    "end": 5.28
+   }
+  ]
+ },
+ "L13-sean": {
+  "text": "The whole town stirred. The women asked, Is this Naomi?",
+  "duration_secs": 5.04,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "whole",
+    "start": 0.32,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "town",
+    "start": 0.72,
+    "end": 1.32
+   },
+   {
+    "text": "stirred.",
+    "start": 1.36,
+    "end": 2.44
+   },
+   {
+    "text": "The",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "women",
+    "start": 2.64,
+    "end": 2.92
+   },
+   {
+    "text": "asked,",
+    "start": 2.96,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "Is",
+    "start": 3.76,
+    "end": 3.96
+   },
+   {
+    "text": "this",
+    "start": 4.0,
+    "end": 4.2
+   },
+   {
+    "text": "Naomi?",
+    "start": 4.24,
+    "end": 5.04
+   }
+  ]
+ },
+ "L14-naomi": {
+  "text": "Don’t call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me. I went out full, and the LORD has brought me home again empty.",
+  "duration_secs": 10.4,
+  "words": [
+   {
+    "text": "Don’t",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "call",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "me",
+    "start": 0.56,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "Naomi.",
+    "start": 0.72,
+    "end": 1.72
+   },
+   {
+    "text": "Call",
+    "start": 1.76,
+    "end": 1.96
+   },
+   {
+    "text": "me",
+    "start": 2.0,
+    "end": 2.12
+   },
+   {
+    "text": "Mara,",
+    "start": 2.16,
+    "end": 3.16
+   },
+   {
+    "text": "for",
+    "start": 3.2,
+    "end": 3.28
+   },
+   {
+    "text": "the",
+    "start": 3.32,
+    "end": 3.44
+   },
+   {
+    "text": "Almighty",
+    "start": 3.48,
+    "end": 3.96
+   },
+   {
+    "text": "has",
+    "start": 4.0,
+    "end": 4.2
+   },
+   {
+    "text": "dealt",
+    "start": 4.24,
+    "end": 4.6
+   },
+   {
+    "text": "very",
+    "start": 4.64,
+    "end": 4.92
+   },
+   {
+    "text": "bitterly",
+    "start": 4.96,
+    "end": 5.4
+   },
+   {
+    "text": "with",
+    "start": 5.44,
+    "end": 5.56
+   },
+   {
+    "text": "me.",
+    "start": 5.6,
+    "end": 6.44
+   },
+   {
+    "text": "I",
+    "start": 6.48,
+    "end": 6.64
+   },
+   {
+    "text": "went",
+    "start": 6.68,
+    "end": 6.84
+   },
+   {
+    "text": "out",
+    "start": 6.88,
+    "end": 7.08
+   },
+   {
+    "text": "full,",
+    "start": 7.12,
+    "end": 7.88
+   },
+   {
+    "text": "and",
+    "start": 7.92,
+    "end": 7.999999999999999
+   },
+   {
+    "text": "the",
+    "start": 8.04,
+    "end": 8.120000000000001
+   },
+   {
+    "text": "LORD",
+    "start": 8.16,
+    "end": 8.520000000000001
+   },
+   {
+    "text": "has",
+    "start": 8.56,
+    "end": 8.680000000000001
+   },
+   {
+    "text": "brought",
+    "start": 8.72,
+    "end": 8.920000000000002
+   },
+   {
+    "text": "me",
+    "start": 8.96,
+    "end": 9.08
+   },
+   {
+    "text": "home",
+    "start": 9.12,
+    "end": 9.32
+   },
+   {
+    "text": "again",
+    "start": 9.36,
+    "end": 9.72
+   },
+   {
+    "text": "empty.",
+    "start": 9.76,
+    "end": 10.4
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "Naomi means pleasant. Mara means bitter. But she had not come home alone.",
+  "duration_secs": 6.72,
+  "words": [
+   {
+    "text": "Naomi",
+    "start": 0.0,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "means",
+    "start": 0.72,
+    "end": 1.08
+   },
+   {
+    "text": "pleasant.",
+    "start": 1.12,
+    "end": 2.2
+   },
+   {
+    "text": "Mara",
+    "start": 2.24,
+    "end": 2.84
+   },
+   {
+    "text": "means",
+    "start": 2.88,
+    "end": 3.32
+   },
+   {
+    "text": "bitter.",
+    "start": 3.36,
+    "end": 4.44
+   },
+   {
+    "text": "But",
+    "start": 4.48,
+    "end": 4.68
+   },
+   {
+    "text": "she",
+    "start": 4.72,
+    "end": 4.84
+   },
+   {
+    "text": "had",
+    "start": 4.88,
+    "end": 5.08
+   },
+   {
+    "text": "not",
+    "start": 5.12,
+    "end": 5.44
+   },
+   {
+    "text": "come",
+    "start": 5.48,
+    "end": 5.64
+   },
+   {
+    "text": "home",
+    "start": 5.68,
+    "end": 6.16
+   },
+   {
+    "text": "alone.",
+    "start": 6.2,
+    "end": 6.72
+   }
+  ]
+ },
+ "L16-sean": {
+  "text": "They came to Bethlehem in the beginning of barley harvest. And that harvest is where the story goes next.",
+  "duration_secs": 6.88,
+  "words": [
+   {
+    "text": "They",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "came",
+    "start": 0.36,
+    "end": 0.52
+   },
+   {
+    "text": "to",
+    "start": 0.56,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "Bethlehem",
+    "start": 0.72,
+    "end": 1.4
+   },
+   {
+    "text": "in",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "the",
+    "start": 1.56,
+    "end": 1.64
+   },
+   {
+    "text": "beginning",
+    "start": 1.68,
+    "end": 2.12
+   },
+   {
+    "text": "of",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "text": "barley",
+    "start": 2.32,
+    "end": 2.68
+   },
+   {
+    "text": "harvest.",
+    "start": 2.72,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "And",
+    "start": 3.76,
+    "end": 3.96
+   },
+   {
+    "text": "that",
+    "start": 4.0,
+    "end": 4.28
+   },
+   {
+    "text": "harvest",
+    "start": 4.32,
+    "end": 4.92
+   },
+   {
+    "text": "is",
+    "start": 4.96,
+    "end": 5.16
+   },
+   {
+    "text": "where",
+    "start": 5.2,
+    "end": 5.32
+   },
+   {
+    "text": "the",
+    "start": 5.36,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "story",
+    "start": 5.52,
+    "end": 5.88
+   },
+   {
+    "text": "goes",
+    "start": 5.92,
+    "end": 6.2
+   },
+   {
+    "text": "next.",
+    "start": 6.24,
+    "end": 6.88
+   }
+  ]
+ },
+ "L17-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.24,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "are",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "wondering?",
+    "start": 0.56,
+    "end": 1.56
+   },
+   {
+    "text": "Ask",
+    "start": 1.6,
+    "end": 1.8
+   },
+   {
+    "text": "me.",
+    "start": 1.84,
+    "end": 2.24
+   }
+  ]
+ }
+}

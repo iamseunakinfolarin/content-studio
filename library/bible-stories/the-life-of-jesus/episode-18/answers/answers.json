@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "who-was-mary-magdalene",
+   "question": "Who was Mary Magdalene?",
+   "storyteller": "sean",
+   "audio": "answers/A01-who-was-mary-magdalene.mp3",
+   "duration_ms": 22439,
+   "verse_refs": [
+    "Luke 8:2-3",
+    "John 19:25"
+   ],
+   "transcript": "She was a follower of Jesus, called Magdalene, most likely after Magdala, a town by the Sea of Galilee. Luke says seven demons had gone out of her, and that she and other women supported Jesus from their own means. John places her near the cross. Nothing in the Bible calls her a prostitute; that idea came later."
+  },
+  {
+   "id": "A02",
+   "slug": "who-was-the-other-disciple",
+   "question": "Who was the other disciple?",
+   "storyteller": "sean",
+   "audio": "answers/A02-who-was-the-other-disciple.mp3",
+   "duration_ms": 21969,
+   "verse_refs": [
+    "John 20:2",
+    "John 21:24"
+   ],
+   "transcript": "John’s Gospel never gives his name. It calls him the disciple whom Jesus loved. From early times, most readers have taken him to be John, the son of Zebedee. The book itself says that this is the disciple who testifies about these things, and wrote these things. So he is telling us what he saw."
+  },
+  {
+   "id": "A03",
+   "slug": "why-mention-the-head-cloth",
+   "question": "Why does it mention the cloth rolled up by itself?",
+   "storyteller": "sean",
+   "audio": "answers/A03-why-mention-the-head-cloth.mp3",
+   "duration_ms": 22126,
+   "verse_refs": [
+    "John 20:6-8"
+   ],
+   "transcript": "John does not explain it, so we should be careful. He records that the linen cloths were lying there, and the head cloth was rolled up in a place by itself. Many readers notice that someone stealing a body would hardly unwrap it and leave the cloths in order. John only says the other disciple saw and believed."
+  },
+  {
+   "id": "A04",
+   "slug": "why-did-mary-not-know-him",
+   "question": "Why didn’t Mary know it was Jesus?",
+   "storyteller": "sean",
+   "audio": "answers/A04-why-did-mary-not-know-him.mp3",
+   "duration_ms": 19879,
+   "verse_refs": [
+    "John 20:14-16",
+    "Luke 24:15-16"
+   ],
+   "transcript": "John does not say why. It was early, she had been weeping, and she was not expecting to see him alive. She supposed he was the gardener. Luke tells of two others, on the road to Emmaus, who did not know the risen Jesus at first either. Mary knew him when he said her name."
+  },
+  {
+   "id": "A05",
+   "slug": "why-dont-hold-me",
+   "question": "Why did Jesus say, don’t hold me?",
+   "storyteller": "sean",
+   "audio": "answers/A05-why-dont-hold-me.mp3",
+   "duration_ms": 20506,
+   "verse_refs": [
+    "John 20:17-18"
+   ],
+   "transcript": "He gives his reason: he had not yet ascended to his Father. Many understand him to mean that Mary should not cling to him as though he were staying as before. Instead he gives her something to do. Go to my brothers and tell them. And she went, and told the disciples she had seen the Lord."
+  }
+ ]
+}

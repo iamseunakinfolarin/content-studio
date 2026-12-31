@@ -1,0 +1,320 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 110737,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4900,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. This is where the life of Jesus",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4900,
+   "end_ms": 8849,
+   "line": 1,
+   "speaker": "sean",
+   "text": "begins, and it begins with an order from Rome.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9449,
+   "end_ms": 12329,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“Now in those days, a decree went out from",
+   "verse_ref": "Luke 2:1"
+  },
+  {
+   "start_ms": 12329,
+   "end_ms": 15409,
+   "line": 2,
+   "speaker": "sean",
+   "text": "Caesar Augustus that all the world should be",
+   "verse_ref": "Luke 2:1"
+  },
+  {
+   "start_ms": 15409,
+   "end_ms": 16215,
+   "line": 2,
+   "speaker": "sean",
+   "text": "enrolled.”",
+   "verse_ref": "Luke 2:1"
+  },
+  {
+   "start_ms": 16665,
+   "end_ms": 19705,
+   "line": 3,
+   "speaker": "sean",
+   "text": "An enrollment was a counting of people.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 19705,
+   "end_ms": 22665,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Luke adds a detail to fix the date.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 22665,
+   "end_ms": 24905,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“This was the first enrollment made when",
+   "verse_ref": "Luke 2:2"
+  },
+  {
+   "start_ms": 24905,
+   "end_ms": 27271,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Quirinius was governor of Syria.”",
+   "verse_ref": "Luke 2:2"
+  },
+  {
+   "start_ms": 27721,
+   "end_ms": 29961,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“All went to enroll themselves,",
+   "verse_ref": "Luke 2:3"
+  },
+  {
+   "start_ms": 29961,
+   "end_ms": 31770,
+   "line": 4,
+   "speaker": "sean",
+   "text": "everyone to his own city.”",
+   "verse_ref": "Luke 2:3"
+  },
+  {
+   "start_ms": 32370,
+   "end_ms": 34930,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“Joseph also went up from Galilee,",
+   "verse_ref": "Luke 2:4"
+  },
+  {
+   "start_ms": 34930,
+   "end_ms": 37770,
+   "line": 5,
+   "speaker": "sean",
+   "text": "out of the city of Nazareth, into Judea,",
+   "verse_ref": "Luke 2:4"
+  },
+  {
+   "start_ms": 37770,
+   "end_ms": 41130,
+   "line": 5,
+   "speaker": "sean",
+   "text": "to David’s city, which is called Bethlehem,",
+   "verse_ref": "Luke 2:4"
+  },
+  {
+   "start_ms": 41130,
+   "end_ms": 44020,
+   "line": 5,
+   "speaker": "sean",
+   "text": "because he was of the house and family of David,”",
+   "verse_ref": "Luke 2:4"
+  },
+  {
+   "start_ms": 44470,
+   "end_ms": 47030,
+   "line": 6,
+   "speaker": "sean",
+   "text": "It was a journey of several days,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 47030,
+   "end_ms": 48950,
+   "line": 6,
+   "speaker": "sean",
+   "text": "south through the hills.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 48950,
+   "end_ms": 50818,
+   "line": 6,
+   "speaker": "sean",
+   "text": "And he did not go alone.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 51268,
+   "end_ms": 51668,
+   "line": 7,
+   "speaker": "sean",
+   "text": "He went",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 51668,
+   "end_ms": 54668,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“to enroll himself with Mary, who was pledged",
+   "verse_ref": "Luke 2:5"
+  },
+  {
+   "start_ms": 54668,
+   "end_ms": 57799,
+   "line": 7,
+   "speaker": "sean",
+   "text": "to be married to him as wife, being pregnant.”",
+   "verse_ref": "Luke 2:5"
+  },
+  {
+   "start_ms": 58499,
+   "end_ms": 60899,
+   "line": 8,
+   "speaker": "sean",
+   "text": "Luke does not describe the road.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 60899,
+   "end_ms": 63099,
+   "line": 8,
+   "speaker": "sean",
+   "text": "He does not tell us how they traveled,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 63099,
+   "end_ms": 64768,
+   "line": 8,
+   "speaker": "sean",
+   "text": "or how long they stayed.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 65218,
+   "end_ms": 67858,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“While they were there, the day had come for",
+   "verse_ref": "Luke 2:6"
+  },
+  {
+   "start_ms": 67858,
+   "end_ms": 69084,
+   "line": 9,
+   "speaker": "sean",
+   "text": "her to give birth.”",
+   "verse_ref": "Luke 2:6"
+  },
+  {
+   "start_ms": 69984,
+   "end_ms": 72753,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“She gave birth to her firstborn son.”",
+   "verse_ref": "Luke 2:7"
+  },
+  {
+   "start_ms": 73753,
+   "end_ms": 76473,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“She wrapped him in bands of cloth and laid",
+   "verse_ref": "Luke 2:7"
+  },
+  {
+   "start_ms": 76473,
+   "end_ms": 78037,
+   "line": 11,
+   "speaker": "sean",
+   "text": "him in a feeding trough,”",
+   "verse_ref": "Luke 2:7"
+  },
+  {
+   "start_ms": 78537,
+   "end_ms": 81123,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“because there was no room for them in the inn.”",
+   "verse_ref": "Luke 2:7"
+  },
+  {
+   "start_ms": 82123,
+   "end_ms": 85083,
+   "line": 13,
+   "speaker": "sean",
+   "text": "A feeding trough is where animals eat.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 85083,
+   "end_ms": 86878,
+   "line": 13,
+   "speaker": "sean",
+   "text": "That was his first bed.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 87328,
+   "end_ms": 90768,
+   "line": 14,
+   "speaker": "sean",
+   "text": "An emperor gave the order, and the whole world",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 90768,
+   "end_ms": 94448,
+   "line": 14,
+   "speaker": "sean",
+   "text": "moved. And in David’s city, a child was laid",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 94448,
+   "end_ms": 95687,
+   "line": 14,
+   "speaker": "sean",
+   "text": "where there was room.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 96137,
+   "end_ms": 99177,
+   "line": 15,
+   "speaker": "sean",
+   "text": "Luke tells it in a few plain sentences.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 99177,
+   "end_ms": 101497,
+   "line": 15,
+   "speaker": "sean",
+   "text": "No palace, and no room.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 101497,
+   "end_ms": 105384,
+   "line": 15,
+   "speaker": "sean",
+   "text": "A mother, her firstborn son, and bands of cloth.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 106084,
+   "end_ms": 108357,
+   "line": 16,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

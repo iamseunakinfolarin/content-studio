@@ -1,0 +1,887 @@
+{
+ "subject": "bible-stories",
+ "series": "beginnings",
+ "series_title": "Beginnings",
+ "slug": "in-the-beginning",
+ "number": 1,
+ "title": "In the Beginning",
+ "description": "Sean reads the Bible's first page: six days of making, and a seventh of rest.",
+ "honest_line": "A dramatized retelling of Genesis 1:1-2:3",
+ "bible_ref": "Genesis 1:1-2:3",
+ "storyteller": "sean",
+ "is_free": true,
+ "poster_still": "04",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. All the way back, to the first words of the Bible."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "In the beginning, God created the heavens and the earth.",
+     "ref": "Genesis 1:1"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters.",
+     "ref": "Genesis 1:2"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "God said, “Let there be light,” and there was light.",
+     "ref": "Genesis 1:3"
+    },
+    {
+     "text": "There was evening and there was morning, the first day.",
+     "ref": "Genesis 1:5"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "On the second day,"
+    },
+    {
+     "text": "God said, “Let there be an expanse in the middle of the waters, and let it divide the waters from the waters.”",
+     "ref": "Genesis 1:6"
+    },
+    {
+     "text": "God called the expanse “sky”.",
+     "ref": "Genesis 1:8"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The third day."
+    },
+    {
+     "text": "God said, “Let the waters under the sky be gathered together to one place, and let the dry land appear;” and it was so.",
+     "ref": "Genesis 1:9"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The earth yielded grass, herbs yielding seed after their kind, and trees bearing fruit,",
+     "ref": "Genesis 1:12"
+    },
+    {
+     "text": "and God saw that it was good.",
+     "ref": "Genesis 1:12"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The fourth day."
+    },
+    {
+     "text": "God made the two great lights: the greater light to rule the day, and the lesser light to rule the night. He also made the stars.",
+     "ref": "Genesis 1:16"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The fifth day."
+    },
+    {
+     "text": "God said, “Let the waters abound with living creatures, and let birds fly above the earth in the open expanse of the sky.”",
+     "ref": "Genesis 1:20"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The sixth day."
+    },
+    {
+     "text": "God made the animals of the earth after their kind, and the livestock after their kind, and everything that creeps on the ground after its kind. God saw that it was good.",
+     "ref": "Genesis 1:25"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Again and again, the same words. It was good. Then, one thing more."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "God said, “Let’s make man in our image, after our likeness.”",
+     "ref": "Genesis 1:26"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "God created man in his own image. In God’s image he created him; male and female he created them.",
+     "ref": "Genesis 1:27"
+    },
+    {
+     "text": "God blessed them.",
+     "ref": "Genesis 1:28"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "God saw everything that he had made, and, behold, it was very good.",
+     "ref": "Genesis 1:31"
+    },
+    {
+     "text": "Not only good. Very good."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done.",
+     "ref": "Genesis 2:2"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "God blessed the seventh day, and made it holy,",
+     "ref": "Genesis 2:3"
+    },
+    {
+     "text": "a day of rest."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Light. Sky. Land and sea. Stars. Living things. And us. Then rest."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "the-deep-of-space",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "02",
+   "slug": "dark-sea",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ],
+   "still": "01",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "03",
+   "slug": "formless-and-empty",
+   "end": [
+    "word",
+    3,
+    14
+   ],
+   "clip": "04"
+  },
+  {
+   "id": "04",
+   "slug": "the-surface-of-the-waters",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ],
+   "clip": "03"
+  },
+  {
+   "id": "05",
+   "slug": "let-there-be-light",
+   "end": [
+    "word",
+    4,
+    10
+   ]
+  },
+  {
+   "id": "06",
+   "slug": "first-day",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "05",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "07",
+   "slug": "expanse",
+   "end": [
+    "word",
+    5,
+    17
+   ]
+  },
+  {
+   "id": "08",
+   "slug": "sky",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "09",
+   "slug": "waters-gathered",
+   "end": [
+    "word",
+    6,
+    17
+   ]
+  },
+  {
+   "id": "10",
+   "slug": "dry-land",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ],
+   "still": "09",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "grass-and-herbs",
+   "end": [
+    "word",
+    7,
+    10
+   ],
+   "still": "10",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "fruit-trees",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "13",
+   "slug": "greater-light",
+   "end": [
+    "word",
+    8,
+    16
+   ]
+  },
+  {
+   "id": "14",
+   "slug": "lesser-light-and-stars",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "13",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "15",
+   "slug": "living-creatures",
+   "end": [
+    "word",
+    9,
+    12
+   ]
+  },
+  {
+   "id": "16",
+   "slug": "birds",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ]
+  },
+  {
+   "id": "17",
+   "slug": "animals",
+   "end": [
+    "word",
+    10,
+    13
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "18",
+   "slug": "livestock",
+   "end": [
+    "word",
+    10,
+    19
+   ],
+   "still": "17",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "19",
+   "slug": "creeping-things",
+   "end": [
+    "word",
+    10,
+    29
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "20",
+   "slug": "it-was-good",
+   "end": [
+    "word",
+    11,
+    9
+   ],
+   "still": "19",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "21",
+   "slug": "one-thing-more",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "male-and-female",
+   "end": [
+    "word",
+    13,
+    13
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.04
+  },
+  {
+   "id": "23",
+   "slug": "blessed-them",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ]
+  },
+  {
+   "id": "24",
+   "slug": "very-good",
+   "end": [
+    "word",
+    14,
+    13
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "25",
+   "slug": "not-only-good",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ],
+   "still": "24",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "26",
+   "slug": "seventh-day",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "27",
+   "slug": "made-it-holy",
+   "end": [
+    "line",
+    17,
+    -0.2
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "28",
+   "slug": "recap-light",
+   "end": [
+    "word",
+    17,
+    1
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.03
+  },
+  {
+   "id": "29",
+   "slug": "recap-sky",
+   "end": [
+    "word",
+    17,
+    2
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.03
+  },
+  {
+   "id": "30",
+   "slug": "recap-land-and-sea",
+   "end": [
+    "word",
+    17,
+    5
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.03
+  },
+  {
+   "id": "31",
+   "slug": "recap-stars",
+   "end": [
+    "word",
+    17,
+    6
+   ],
+   "still": "13",
+   "push": "in",
+   "zoom": 0.03
+  },
+  {
+   "id": "32",
+   "slug": "recap-living-things",
+   "end": [
+    "word",
+    17,
+    8
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.03
+  },
+  {
+   "id": "33",
+   "slug": "recap-us",
+   "end": [
+    "word",
+    17,
+    10
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.03
+  },
+  {
+   "id": "34",
+   "slug": "recap-rest",
+   "end": [
+    "line",
+    18,
+    -0.2
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.03
+  },
+  {
+   "id": "35",
+   "slug": "ask-me",
+   "end": [
+    "end"
+   ],
+   "still": "22",
+   "push": "out",
+   "zoom": 0.06
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    1.0
+   ],
+   "level": -41,
+   "fade_in": 1.0,
+   "fade_out": 5
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    8,
+    3.0
+   ],
+   "to": [
+    "line",
+    15,
+    3.0
+   ],
+   "level": -42,
+   "fade_in": 4,
+   "fade_out": 5
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    15,
+    -1.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 4,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "04"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/lake-shore-lapping.mp3",
+   "from": [
+    "shot",
+    "02",
+    0
+   ],
+   "to": [
+    "shotend",
+    "06"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "07",
+    0
+   ],
+   "to": [
+    "shotend",
+    "08"
+   ],
+   "level": -47,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/flood-water-rushing.mp3",
+   "from": [
+    "shot",
+    "09",
+    0
+   ],
+   "to": [
+    "shotend",
+    "09"
+   ],
+   "level": -40,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/lake-shore-lapping.mp3",
+   "from": [
+    "shot",
+    "10",
+    0
+   ],
+   "to": [
+    "shotend",
+    "10"
+   ],
+   "level": -43,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/wheat-field-breeze.mp3",
+   "from": [
+    "shot",
+    "11",
+    0
+   ],
+   "to": [
+    "shotend",
+    "12"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/dawn-birdsong.mp3",
+   "from": [
+    "shot",
+    "12",
+    0
+   ],
+   "to": [
+    "shotend",
+    "13"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "14",
+    0
+   ],
+   "to": [
+    "shotend",
+    "14"
+   ],
+   "level": -42,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/underwater-deep.mp3",
+   "from": [
+    "shot",
+    "15",
+    0
+   ],
+   "to": [
+    "shotend",
+    "15"
+   ],
+   "level": -37,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/seabirds-cliffs.mp3",
+   "from": [
+    "shot",
+    "16",
+    0
+   ],
+   "to": [
+    "shotend",
+    "16"
+   ],
+   "level": -38,
+   "fade": 0.6
+  },
+  {
+   "file": "audio/wheat-field-breeze.mp3",
+   "from": [
+    "shot",
+    "17",
+    0
+   ],
+   "to": [
+    "shotend",
+    "20"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/sheep-flock.mp3",
+   "from": [
+    "shot",
+    "18",
+    0.1
+   ],
+   "once": true,
+   "max": 3.4,
+   "level": -40
+  },
+  {
+   "file": "audio/dawn-birdsong.mp3",
+   "from": [
+    "shot",
+    "21",
+    0
+   ],
+   "to": [
+    "shotend",
+    "25"
+   ],
+   "level": -44,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/lake-shore-lapping.mp3",
+   "from": [
+    "shot",
+    "26",
+    0
+   ],
+   "to": [
+    "shotend",
+    "27"
+   ],
+   "level": -45,
+   "fade": 1.2
+  }
+ ],
+ "answers": [
+  {
+   "slug": "were-the-days-twenty-four-hours",
+   "question": "Were the days twenty-four hours long?",
+   "verse_refs": [
+    "Genesis 1:5",
+    "Genesis 1:16"
+   ],
+   "text": "Christians who love and trust the Bible read this differently. Some understand six ordinary days. Others point out that the Hebrew word for day can also mean a longer time, and that the sun is not made until the fourth day. What the text gives everyone is an order, and a maker."
+  },
+  {
+   "slug": "what-is-the-image-of-god",
+   "question": "What does it mean to be made in God’s image?",
+   "verse_refs": [
+    "Genesis 1:26-27"
+   ],
+   "text": "The chapter does not give a definition. But notice what it does say. It is said only of people, not of the animals. It is said of male and female alike. And it comes with a task, to look after the earth. Whatever else it means, every person carries it."
+  },
+  {
+   "slug": "why-did-god-rest",
+   "question": "Why did God rest? Was he tired?",
+   "verse_refs": [
+    "Genesis 2:2-3",
+    "Isaiah 40:28",
+    "Exodus 20:11"
+   ],
+   "text": "The text does not say he was tired, and the prophet Isaiah says God does not grow weary. Rested here means he stopped, because the work was finished. Then he blessed that day and made it holy. Later, the command to keep a day of rest points back to this one."
+  },
+  {
+   "slug": "who-is-us",
+   "question": "Who is God speaking to when he says, in our image?",
+   "verse_refs": [
+    "Genesis 1:26",
+    "Genesis 1:2"
+   ],
+   "text": "The chapter does not explain it, and readers have understood it in more than one way. Some hear God addressing his heavenly court. Many Christians hear an early hint of Father, Son, and Spirit, and notice the Spirit of God already present in verse two. The very next verse says, his own image."
+  },
+  {
+   "slug": "why-it-was-good",
+   "question": "Why does it keep saying it was good?",
+   "verse_refs": [
+    "Genesis 1:10",
+    "Genesis 1:31"
+   ],
+   "text": "It is the chapter’s refrain. Day after day, God looks at what he has made and sees that it is good. The world is not an accident, and the physical world is not something bad. At the end, looking at everything together, people included, the words change to very good."
+  }
+ ]
+}

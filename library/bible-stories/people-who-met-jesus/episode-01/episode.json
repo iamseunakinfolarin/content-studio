@@ -1,0 +1,272 @@
+{
+ "version": 1,
+ "series": "people-who-met-jesus",
+ "slug": "zacchaeus",
+ "number": 1,
+ "title": "Zacchaeus",
+ "series_title": "People Who Met Jesus",
+ "description": "A rich tax collector, too short to see over the crowd, climbs a tree to catch sight of Jesus. Then Jesus stops, looks up, and calls him by name.",
+ "honest_line": "A dramatized retelling of Luke 19:1-10",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 19:1-10",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": true,
+ "duration_ms": 106222,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "People Who Met Jesus",
+  "subtitle": "Episode 1 · Zacchaeus"
+ },
+ "end_credit": {
+  "start_ms": 104092,
+  "end_ms": 106222
+ },
+ "verses": [
+  {
+   "ref": "Luke 19:2",
+   "translation": "WEB",
+   "quoted_text": "There was a man named Zacchaeus. He was a chief tax collector, and he was rich.",
+   "line": 2
+  },
+  {
+   "ref": "Luke 19:3",
+   "translation": "WEB",
+   "quoted_text": "He was trying to see who Jesus was, and couldn’t because of the crowd, because he was short.",
+   "line": 4
+  },
+  {
+   "ref": "Luke 19:4",
+   "translation": "WEB",
+   "quoted_text": "He ran on ahead and climbed up into a sycamore tree to see him, for he was going to pass that way.",
+   "line": 5
+  },
+  {
+   "ref": "Luke 19:5",
+   "translation": "WEB",
+   "quoted_text": "Zacchaeus, hurry and come down, for today I must stay at your house.",
+   "line": 7
+  },
+  {
+   "ref": "Luke 19:6",
+   "translation": "WEB",
+   "quoted_text": "He hurried, came down, and received him joyfully.",
+   "line": 8
+  },
+  {
+   "ref": "Luke 19:7",
+   "translation": "WEB",
+   "quoted_text": "He has gone in to lodge with a man who is a sinner.",
+   "line": 10
+  },
+  {
+   "ref": "Luke 19:8",
+   "translation": "WEB",
+   "quoted_text": "Behold, Lord, half of my goods I give to the poor. If I have wrongfully exacted anything of anyone, I restore four times as much.",
+   "line": 12
+  },
+  {
+   "ref": "Luke 19:9",
+   "translation": "WEB",
+   "quoted_text": "Today, salvation has come to this house, because he also is a son of Abraham.",
+   "line": 13
+  },
+  {
+   "ref": "Luke 19:10",
+   "translation": "WEB",
+   "quoted_text": "For the Son of Man came to seek and to save that which was lost.",
+   "line": 14
+  }
+ ],
+ "questions": [
+  "why-were-tax-collectors-disliked",
+  "why-did-he-climb-a-tree",
+  "how-did-jesus-know-his-name",
+  "why-four-times-as-much",
+  "what-does-son-of-abraham-mean"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "jericho-road",
+   "start_ms": 0,
+   "end_ms": 5230,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "crowd-waiting",
+   "start_ms": 5230,
+   "end_ms": 9014,
+   "clip": "clips/02.mp4",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "zacchaeus-at-toll-table",
+   "start_ms": 9014,
+   "end_ms": 13544,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "coins-and-scales",
+   "start_ms": 13544,
+   "end_ms": 15499,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "neighbours-walk-away",
+   "start_ms": 15499,
+   "end_ms": 20938,
+   "clip": "clips/05.mp4",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "too-short-to-see",
+   "start_ms": 20938,
+   "end_ms": 27344,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "running-ahead",
+   "start_ms": 27344,
+   "end_ms": 32954,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "climbing-the-sycamore",
+   "start_ms": 32954,
+   "end_ms": 36034,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "watching-from-the-tree",
+   "start_ms": 36034,
+   "end_ms": 38321,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "crowd-passes-below",
+   "start_ms": 38321,
+   "end_ms": 40771,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "jesus-stops-under-the-tree",
+   "start_ms": 40771,
+   "end_ms": 47199,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "zacchaeus-called-by-name",
+   "start_ms": 47199,
+   "end_ms": 53113,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 13,
+   "slug": "hurrying-down",
+   "start_ms": 53113,
+   "end_ms": 57534,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 14,
+   "slug": "crowd-murmurs",
+   "start_ms": 57534,
+   "end_ms": 62396,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 15,
+   "slug": "going-in-to-lodge",
+   "start_ms": 62396,
+   "end_ms": 66357,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 16,
+   "slug": "the-house-at-dusk",
+   "start_ms": 66357,
+   "end_ms": 69861,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 17,
+   "slug": "zacchaeus-stands",
+   "start_ms": 69861,
+   "end_ms": 73991,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 18,
+   "slug": "his-goods",
+   "start_ms": 73991,
+   "end_ms": 80087,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 19,
+   "slug": "salvation-to-this-house",
+   "start_ms": 80087,
+   "end_ms": 88818,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 20,
+   "slug": "seek-and-save",
+   "start_ms": 88818,
+   "end_ms": 94650,
+   "clip": "clips/22.mp4",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 21,
+   "slug": "the-tree-at-dusk",
+   "start_ms": 94650,
+   "end_ms": 98060,
+   "clip": "clips/23.mp4",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 22,
+   "slug": "giving-at-the-door",
+   "start_ms": 98060,
+   "end_ms": 106222,
+   "clip": "",
+   "still": "stills/24.png"
+  }
+ ]
+}

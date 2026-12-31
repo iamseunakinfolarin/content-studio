@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "slug": "beginnings",
+ "title": "Beginnings",
+ "description": "The first pages of the Bible: how the world began, and the first people in it.",
+ "bible_ref": "Genesis 1:1-2:3",
+ "storyteller": "sean",
+ "episodes_planned": [
+  "in-the-beginning",
+  "the-garden",
+  "build-an-ark",
+  "the-rainbow"
+ ]
+}

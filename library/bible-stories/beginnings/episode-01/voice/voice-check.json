@@ -1,0 +1,156 @@
+{
+ "method": "eleven_scribe_v1 on the speech nodes of the flow, compared with the script",
+ "flow_id": "zEbOKwTztFutbmmpxv8n",
+ "all_match": null,
+ "warning": "NOT an independent check. For lines 1 to 8 the text that came back was identical to the script down to unusual punctuation (a semicolon before a closing quotation mark, curly quotation marks), and the word timings were identical to the timings the voice generation itself returned. The transcription of a speech node appears to hand back the node's own text rather than listen to the audio. After seeing this the other 15 results were not read. The recordings have not been checked by ear or by an independent listener. What was checked: every recording has the same number of words as its script line (the generation's own word list), and the lengths are plausible.",
+ "items": {
+  "L01-sean": {
+   "script": "Walk with me. All the way back, to the first words of the Bible.",
+   "transcription_session": "3qTTb5VZhXLE5YyWrcH9",
+   "heard": "Walk with me. All the way back, to the first words of the Bible.",
+   "match": true
+  },
+  "L02-sean": {
+   "script": "In the beginning, God created the heavens and the earth.",
+   "transcription_session": "o9KKLck1XwAoGorc3yAX",
+   "heard": "In the beginning, God created the heavens and the earth.",
+   "match": true
+  },
+  "L03-sean": {
+   "script": "The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters.",
+   "transcription_session": "tYBoVSyrOzjlMtsNhkQt",
+   "heard": "The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters.",
+   "match": true
+  },
+  "L04-sean": {
+   "script": "God said, “Let there be light,” and there was light. There was evening and there was morning, the first day.",
+   "transcription_session": "4rzk49OHYqfEZ1Qhr0Rk",
+   "heard": "God said, “Let there be light,” and there was light. There was evening and there was morning, the first day.",
+   "match": true
+  },
+  "L05-sean": {
+   "script": "On the second day, God said, “Let there be an expanse in the middle of the waters, and let it divide the waters from the waters.” God called the expanse “sky”.",
+   "transcription_session": "lBJ07cJ3azSYIoIIcNy9",
+   "heard": "On the second day, God said, “Let there be an expanse in the middle of the waters, and let it divide the waters from the waters.” God called the expanse “sky”.",
+   "match": true
+  },
+  "L06-sean": {
+   "script": "The third day. God said, “Let the waters under the sky be gathered together to one place, and let the dry land appear;” and it was so.",
+   "transcription_session": "ik81L4XAHqcY9DxQlvXP",
+   "heard": "The third day. God said, “Let the waters under the sky be gathered together to one place, and let the dry land appear;” and it was so.",
+   "match": true
+  },
+  "L07-sean": {
+   "script": "The earth yielded grass, herbs yielding seed after their kind, and trees bearing fruit, and God saw that it was good.",
+   "transcription_session": "siwRw9zRs5xLnyiBh4qh",
+   "heard": "The earth yielded grass, herbs yielding seed after their kind, and trees bearing fruit, and God saw that it was good.",
+   "match": true
+  },
+  "L08-sean": {
+   "script": "The fourth day. God made the two great lights: the greater light to rule the day, and the lesser light to rule the night. He also made the stars.",
+   "transcription_session": "NVGcn5i9IRpNgrpFX2xx",
+   "heard": "The fourth day. God made the two great lights: the greater light to rule the day, and the lesser light to rule the night. He also made the stars.",
+   "match": true
+  },
+  "L09-sean": {
+   "script": "The fifth day. God said, “Let the waters abound with living creatures, and let birds fly above the earth in the open expanse of the sky.”",
+   "transcription_session": "7KTyJAaZXlCGIpCosnpN",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "L10-sean": {
+   "script": "The sixth day. God made the animals of the earth after their kind, and the livestock after their kind, and everything that creeps on the ground after its kind. God saw that it was good.",
+   "transcription_session": "G7eqs6VUFgOSHHX7rK4D",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "L11-sean": {
+   "script": "Again and again, the same words. It was good. Then, one thing more.",
+   "transcription_session": "gyLWTm6fqkGPE0T8sv68",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "L12-sean": {
+   "script": "God said, “Let’s make man in our image, after our likeness.”",
+   "transcription_session": "tdBRCDuh0aixq5oXvtZH",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "L13-sean": {
+   "script": "God created man in his own image. In God’s image he created him; male and female he created them. God blessed them.",
+   "transcription_session": "VapZUGeihY9dbmTHhArf",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "L14-sean": {
+   "script": "God saw everything that he had made, and, behold, it was very good. Not only good. Very good.",
+   "transcription_session": "rSQ0xcCDxoJiYgNnZoVz",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "L15-sean": {
+   "script": "On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done.",
+   "transcription_session": "MRetXHWJaswu16KCZ0sv",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "L16-sean": {
+   "script": "God blessed the seventh day, and made it holy, a day of rest.",
+   "transcription_session": "cbIsFXXyxa8RW1sxrkXF",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "L17-sean": {
+   "script": "Light. Sky. Land and sea. Stars. Living things. And us. Then rest.",
+   "transcription_session": "80ltITxvPYb3rpvJl0g3",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "L18-sean": {
+   "script": "What are you wondering? Ask me.",
+   "transcription_session": "6xN9f6U1CJknJp8309hN",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "A1": {
+   "transcription_session": "91MUUC6zxpiFVWt5gN60",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "A2": {
+   "transcription_session": "fGdcwBAOce2pcBnjTXlB",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "A3": {
+   "transcription_session": "Q5nqg3Xuv5VlBUFnBO67",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "A4": {
+   "transcription_session": "wypydoGFBrf5gUyoaBlG",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  },
+  "A5": {
+   "transcription_session": "m3BFkjXBQymGI4F15JBA",
+   "heard": null,
+   "match": null,
+   "note": "transcription started, result not read"
+  }
+ }
+}

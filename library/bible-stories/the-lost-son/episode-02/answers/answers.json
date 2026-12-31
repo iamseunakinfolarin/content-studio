@@ -1,5 +1,67 @@
 {
  "version": 1,
- "note": "Placeholder episode: no answers.",
- "answers": []
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-was-he-so-angry",
+   "question": "Why was the older brother so angry?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-was-he-so-angry.mp3",
+   "duration_ms": 20767,
+   "verse_refs": [
+    "Luke 15:28-30"
+   ],
+   "transcript": "He felt overlooked. He says he has served for many years and never disobeyed, yet was never given even a goat for a feast with his friends. Now the brother who wasted everything gets the fattened calf. He is counting what each of them has earned, and by that count the party looks unjust."
+  },
+  {
+   "id": "A02",
+   "slug": "was-the-father-unfair",
+   "question": "Was the father unfair to him?",
+   "storyteller": "sean",
+   "audio": "answers/A02-was-the-father-unfair.mp3",
+   "duration_ms": 22282,
+   "verse_refs": [
+    "Luke 15:12",
+    "Luke 15:31"
+   ],
+   "transcript": "The father answers that himself. Son, you are always with me, and all that is mine is yours. Earlier the story says the father divided his livelihood between them, so the older son already had his share. The welcome given to his brother took nothing away from him. It was joy, not wages."
+  },
+  {
+   "id": "A03",
+   "slug": "did-he-go-in",
+   "question": "Did the older brother go in?",
+   "storyteller": "sean",
+   "audio": "answers/A03-did-he-go-in.mp3",
+   "duration_ms": 20689,
+   "verse_refs": [
+    "Luke 15:32"
+   ],
+   "transcript": "Jesus does not say. The story stops with the father’s last words, he was lost, and is found, and with the older son still outside. Many readers think Jesus left it open on purpose, so that each listener who feels like the older brother has to finish the story for themselves."
+  },
+  {
+   "id": "A04",
+   "slug": "who-was-jesus-talking-to",
+   "question": "Who was Jesus telling this to?",
+   "storyteller": "sean",
+   "audio": "answers/A04-who-was-jesus-talking-to.mp3",
+   "duration_ms": 22988,
+   "verse_refs": [
+    "Luke 15:1-2"
+   ],
+   "transcript": "Luke tells us at the start of the chapter. Tax collectors and sinners were coming close to hear Jesus, and the Pharisees and scribes murmured, saying, this man welcomes sinners, and eats with them. Jesus answered with three stories, the lost sheep, the lost coin, and this one. The older brother sounds very like those who murmured."
+  },
+  {
+   "id": "A05",
+   "slug": "why-this-your-son",
+   "question": "Why does he say “this your son”?",
+   "storyteller": "sean",
+   "audio": "answers/A05-why-this-your-son.mp3",
+   "duration_ms": 21002,
+   "verse_refs": [
+    "Luke 15:30",
+    "Luke 15:32"
+   ],
+   "transcript": "It is a way of keeping his distance. He will not call him my brother, so he says this your son, as if the younger man belonged only to their father. The father gently turns it around. He answers, this, your brother. Whatever has happened, the two of them still belong to each other."
+  }
+ ]
 }

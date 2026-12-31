@@ -70,10 +70,12 @@
    "status": "ordered"
   },
   "21": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "59": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "60": {
    "status": "ordered"
@@ -103,7 +105,8 @@
    "status": "ordered"
   },
   "69": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "70": {
    "status": "ordered"
@@ -118,7 +121,8 @@
    "status": "ordered"
   },
   "74": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "75": {
    "status": "ordered"
@@ -133,7 +137,8 @@
    "status": "ordered"
   },
   "79": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "80": {
    "status": "ordered"
@@ -151,7 +156,8 @@
    "status": "ordered"
   },
   "85": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "86": {
    "status": "ordered"
@@ -169,7 +175,8 @@
    "status": "ordered"
   },
   "22": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "23": {
    "status": "ordered"
@@ -214,7 +221,8 @@
    "status": "ordered"
   },
   "37": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "38": {
    "status": "ordered"
@@ -238,7 +246,8 @@
    "status": "ordered"
   },
   "45": {
-   "status": "ordered"
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "46": {
    "status": "ordered"
@@ -265,7 +274,9 @@
    "status": "ordered"
   },
   "54": {
-   "status": "ordered"
+   "status": "held",
+   "since": "2026-12-31",
+   "reason": "One recorded answer (why-mention-the-head-cloth) seems to say 'Remember, John only says the other disciples saw' where the script says 'John only says the other disciple saw'. Needs a listen, and a re-record of that one answer if confirmed. The video itself passed."
   },
   "55": {
    "status": "ordered"
@@ -280,5 +291,5 @@
    "status": "ordered"
   }
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }

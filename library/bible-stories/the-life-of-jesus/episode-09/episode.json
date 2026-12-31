@@ -1,0 +1,350 @@
+{
+ "version": 1,
+ "series": "the-life-of-jesus",
+ "slug": "the-storm",
+ "number": 9,
+ "title": "The Storm",
+ "series_title": "The Life of Jesus",
+ "description": "After a long day of teaching, Jesus and his disciples set out across the lake. A storm fills the boat while he sleeps. Then he speaks to the wind and the sea.",
+ "honest_line": "A dramatized retelling of Mark 4:35-41",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Mark 4:35-41",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 105940,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "The Life of Jesus",
+  "subtitle": "Episode 9 · The Storm"
+ },
+ "end_credit": {
+  "start_ms": 103810,
+  "end_ms": 105940
+ },
+ "verses": [
+  {
+   "ref": "Mark 4:35",
+   "translation": "WEB",
+   "quoted_text": "On that day, when evening had come, he said to them,",
+   "line": 2
+  },
+  {
+   "ref": "Mark 4:35",
+   "translation": "WEB",
+   "quoted_text": "Let’s go over to the other side.",
+   "line": 2
+  },
+  {
+   "ref": "Mark 4:36",
+   "translation": "WEB",
+   "quoted_text": "Leaving the multitude, they took him with them, even as he was, in the boat. Other small boats were also with him.",
+   "line": 3
+  },
+  {
+   "ref": "Mark 4:37",
+   "translation": "WEB",
+   "quoted_text": "A big wind storm arose, and the waves beat into the boat, so much that the boat was already filled.",
+   "line": 5
+  },
+  {
+   "ref": "Mark 4:38",
+   "translation": "WEB",
+   "quoted_text": "He himself was in the stern, asleep on the cushion;",
+   "line": 6
+  },
+  {
+   "ref": "Mark 4:38",
+   "translation": "WEB",
+   "quoted_text": "and they woke him up and asked him,",
+   "line": 7
+  },
+  {
+   "ref": "Mark 4:38",
+   "translation": "WEB",
+   "quoted_text": "Teacher, don’t you care that we are dying?",
+   "line": 8
+  },
+  {
+   "ref": "Mark 4:39",
+   "translation": "WEB",
+   "quoted_text": "He awoke and rebuked the wind, and said to the sea,",
+   "line": 9
+  },
+  {
+   "ref": "Mark 4:39",
+   "translation": "WEB",
+   "quoted_text": "Peace! Be still!",
+   "line": 9
+  },
+  {
+   "ref": "Mark 4:39",
+   "translation": "WEB",
+   "quoted_text": "The wind ceased and there was a great calm.",
+   "line": 10
+  },
+  {
+   "ref": "Mark 4:40",
+   "translation": "WEB",
+   "quoted_text": "He said to them,",
+   "line": 12
+  },
+  {
+   "ref": "Mark 4:40",
+   "translation": "WEB",
+   "quoted_text": "Why are you so afraid? How is it that you have no faith?",
+   "line": 12
+  },
+  {
+   "ref": "Mark 4:41",
+   "translation": "WEB",
+   "quoted_text": "They were greatly afraid and said to one another,",
+   "line": 13
+  },
+  {
+   "ref": "Mark 4:41",
+   "translation": "WEB",
+   "quoted_text": "Who then is this, that even the wind and the sea obey him?",
+   "line": 14
+  }
+ ],
+ "questions": [
+  "why-was-jesus-asleep",
+  "were-storms-common",
+  "why-more-afraid-after",
+  "was-jesus-angry",
+  "where-were-they-going"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "01",
+   "start_ms": 0,
+   "end_ms": 7060,
+   "clip": "",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "02",
+   "start_ms": 7060,
+   "end_ms": 9946,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "03",
+   "start_ms": 9946,
+   "end_ms": 12746,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "04",
+   "start_ms": 12746,
+   "end_ms": 16587,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "05",
+   "start_ms": 16587,
+   "end_ms": 21947,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "06",
+   "start_ms": 21947,
+   "end_ms": 24664,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "07",
+   "start_ms": 24664,
+   "end_ms": 28584,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "08",
+   "start_ms": 28584,
+   "end_ms": 31164,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "09",
+   "start_ms": 31164,
+   "end_ms": 35564,
+   "clip": "clips/09.mp4",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "10",
+   "start_ms": 35564,
+   "end_ms": 38771,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "11",
+   "start_ms": 38771,
+   "end_ms": 40931,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "12",
+   "start_ms": 40931,
+   "end_ms": 45249,
+   "clip": "clips/12.mp4",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "13",
+   "start_ms": 45249,
+   "end_ms": 47821,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "14",
+   "start_ms": 47821,
+   "end_ms": 51469,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "15",
+   "start_ms": 51469,
+   "end_ms": 53949,
+   "clip": "clips/15.mp4",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "16b",
+   "start_ms": 53949,
+   "end_ms": 57625,
+   "clip": "clips/16b.mp4",
+   "still": "stills/16b.png"
+  },
+  {
+   "number": 17,
+   "slug": "17",
+   "start_ms": 57625,
+   "end_ms": 63377,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "19",
+   "start_ms": 63377,
+   "end_ms": 66277,
+   "clip": "clips/19.mp4",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 19,
+   "slug": "22",
+   "start_ms": 66277,
+   "end_ms": 68582,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 20,
+   "slug": "20",
+   "start_ms": 68582,
+   "end_ms": 72022,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 21,
+   "slug": "21",
+   "start_ms": 72022,
+   "end_ms": 75259,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 22,
+   "slug": "24",
+   "start_ms": 75259,
+   "end_ms": 79899,
+   "clip": "clips/24.mp4",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 23,
+   "slug": "23",
+   "start_ms": 79899,
+   "end_ms": 85048,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 24,
+   "slug": "18",
+   "start_ms": 85048,
+   "end_ms": 88632,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 25,
+   "slug": "28",
+   "start_ms": 88632,
+   "end_ms": 91112,
+   "clip": "",
+   "still": "stills/28.png"
+  },
+  {
+   "number": 26,
+   "slug": "25",
+   "start_ms": 91112,
+   "end_ms": 96553,
+   "clip": "",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 27,
+   "slug": "27",
+   "start_ms": 96553,
+   "end_ms": 101287,
+   "clip": "clips/27.mp4",
+   "still": "stills/27.png"
+  },
+  {
+   "number": 28,
+   "slug": "29",
+   "start_ms": 101287,
+   "end_ms": 105940,
+   "clip": "",
+   "still": "stills/29.png"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-bethlehem",
+   "question": "Why did they go to Bethlehem?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-bethlehem.mp3",
+   "duration_ms": 20349,
+   "verse_refs": [
+    "Luke 2:4",
+    "Micah 5:2"
+   ],
+   "transcript": "Luke gives the reason. Joseph was of the house and family of David, and Bethlehem was David’s city, so that is where he went to be enrolled. Centuries earlier the prophet Micah had written that a ruler in Israel would come out of Bethlehem, small as it was among the clans of Judah."
+  },
+  {
+   "id": "A02",
+   "slug": "what-was-the-enrollment",
+   "question": "What was the enrollment?",
+   "storyteller": "sean",
+   "audio": "answers/A02-what-was-the-enrollment.mp3",
+   "duration_ms": 21159,
+   "verse_refs": [
+    "Luke 2:1-3"
+   ],
+   "transcript": "A registration of people, ordered by the emperor, Caesar Augustus. Rulers counted their people mainly so they could tax them. Luke names the emperor and the governor, Quirinius, to set the birth in real history. Historians still discuss exactly how this enrollment fits with other records of Quirinius."
+  },
+  {
+   "id": "A03",
+   "slug": "was-it-a-stable",
+   "question": "Was Jesus born in a stable?",
+   "storyteller": "sean",
+   "audio": "answers/A03-was-it-a-stable.mp3",
+   "duration_ms": 18834,
+   "verse_refs": [
+    "Luke 2:7"
+   ],
+   "transcript": "Luke never says stable. He says Mary laid him in a feeding trough, because there was no room for them in the inn. A trough suggests a place where animals were kept. The word translated inn can also mean a guest room, so it may have been part of a crowded house."
+  },
+  {
+   "id": "A04",
+   "slug": "what-are-bands-of-cloth",
+   "question": "What are bands of cloth?",
+   "storyteller": "sean",
+   "audio": "answers/A04-what-are-bands-of-cloth.mp3",
+   "duration_ms": 22361,
+   "verse_refs": [
+    "Luke 2:7",
+    "Luke 2:12"
+   ],
+   "transcript": "Long strips of cloth, wound snugly around a newborn. It was the ordinary way to care for a baby then, keeping him warm and held. So Mary did what any mother would do. Soon after, an angel told shepherds this would be their sign: a baby wrapped in strips of cloth, lying in a feeding trough."
+  },
+  {
+   "id": "A05",
+   "slug": "who-else-was-there",
+   "question": "Who else was there?",
+   "storyteller": "sean",
+   "audio": "answers/A05-who-else-was-there.mp3",
+   "duration_ms": 21629,
+   "verse_refs": [
+    "Luke 2:7",
+    "Luke 2:16",
+    "Matthew 2:11"
+   ],
+   "transcript": "Luke names only Joseph and Mary. He mentions no innkeeper, no midwife, and no animals, though a feeding trough suggests animals were near. The first visitors he records are shepherds, who came with haste after an angel told them. The wise men appear in Matthew’s account, at a house, some time afterward."
+  }
+ ]
+}

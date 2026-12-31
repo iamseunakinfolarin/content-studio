@@ -1,0 +1,440 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 142029,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 5220,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus had died, and been laid in",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 5220,
+   "end_ms": 9502,
+   "line": 1,
+   "speaker": "sean",
+   "text": "a tomb cut into rock. Now it is the third day.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 10202,
+   "end_ms": 12362,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“Now on the first day of the week,",
+   "verse_ref": "John 20:1"
+  },
+  {
+   "start_ms": 12362,
+   "end_ms": 15362,
+   "line": 2,
+   "speaker": "sean",
+   "text": "Mary Magdalene went early, while it was still",
+   "verse_ref": "John 20:1"
+  },
+  {
+   "start_ms": 15362,
+   "end_ms": 18522,
+   "line": 2,
+   "speaker": "sean",
+   "text": "dark, to the tomb, and saw that the stone had",
+   "verse_ref": "John 20:1"
+  },
+  {
+   "start_ms": 18522,
+   "end_ms": 20390,
+   "line": 2,
+   "speaker": "sean",
+   "text": "been taken away from the tomb.”",
+   "verse_ref": "John 20:1"
+  },
+  {
+   "start_ms": 20840,
+   "end_ms": 24000,
+   "line": 3,
+   "speaker": "sean",
+   "text": "She ran to Simon Peter and the other disciple,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 24000,
+   "end_ms": 25516,
+   "line": 3,
+   "speaker": "sean",
+   "text": "the one Jesus loved.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 25916,
+   "end_ms": 27916,
+   "line": 4,
+   "speaker": "mary",
+   "text": "“They have taken away the Lord out of the",
+   "verse_ref": "John 20:2"
+  },
+  {
+   "start_ms": 27916,
+   "end_ms": 30827,
+   "line": 4,
+   "speaker": "mary",
+   "text": "tomb, and we don’t know where they have laid him!”",
+   "verse_ref": "John 20:2"
+  },
+  {
+   "start_ms": 31527,
+   "end_ms": 33607,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“They both ran together.",
+   "verse_ref": "John 20:4"
+  },
+  {
+   "start_ms": 33607,
+   "end_ms": 36487,
+   "line": 5,
+   "speaker": "sean",
+   "text": "The other disciple outran Peter and came to",
+   "verse_ref": "John 20:4"
+  },
+  {
+   "start_ms": 36487,
+   "end_ms": 37718,
+   "line": 5,
+   "speaker": "sean",
+   "text": "the tomb first.”",
+   "verse_ref": "John 20:4"
+  },
+  {
+   "start_ms": 38168,
+   "end_ms": 40168,
+   "line": 6,
+   "speaker": "sean",
+   "text": "Peter went straight in.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 40168,
+   "end_ms": 42528,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“He saw the linen cloths lying,",
+   "verse_ref": "John 20:6-7"
+  },
+  {
+   "start_ms": 42528,
+   "end_ms": 44808,
+   "line": 6,
+   "speaker": "sean",
+   "text": "and the cloth that had been on his head,",
+   "verse_ref": "John 20:6-7"
+  },
+  {
+   "start_ms": 44808,
+   "end_ms": 47128,
+   "line": 6,
+   "speaker": "sean",
+   "text": "not lying with the linen cloths,",
+   "verse_ref": "John 20:6-7"
+  },
+  {
+   "start_ms": 47128,
+   "end_ms": 49636,
+   "line": 6,
+   "speaker": "sean",
+   "text": "but rolled up in a place by itself.”",
+   "verse_ref": "John 20:6-7"
+  },
+  {
+   "start_ms": 50086,
+   "end_ms": 52726,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“So then the other disciple who came first to",
+   "verse_ref": "John 20:8"
+  },
+  {
+   "start_ms": 52726,
+   "end_ms": 56166,
+   "line": 7,
+   "speaker": "sean",
+   "text": "the tomb also entered in, and he saw and",
+   "verse_ref": "John 20:8"
+  },
+  {
+   "start_ms": 56166,
+   "end_ms": 57087,
+   "line": 7,
+   "speaker": "sean",
+   "text": "believed.”",
+   "verse_ref": "John 20:8"
+  },
+  {
+   "start_ms": 57887,
+   "end_ms": 61247,
+   "line": 8,
+   "speaker": "sean",
+   "text": "Mary stayed outside, weeping.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 61247,
+   "end_ms": 62567,
+   "line": 8,
+   "speaker": "sean",
+   "text": "As she wept,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 62567,
+   "end_ms": 65487,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“she stooped and looked into the tomb,",
+   "verse_ref": "John 20:11-12"
+  },
+  {
+   "start_ms": 65487,
+   "end_ms": 68927,
+   "line": 8,
+   "speaker": "sean",
+   "text": "and she saw two angels in white sitting,",
+   "verse_ref": "John 20:11-12"
+  },
+  {
+   "start_ms": 68927,
+   "end_ms": 71407,
+   "line": 8,
+   "speaker": "sean",
+   "text": "one at the head and one at the feet,",
+   "verse_ref": "John 20:11-12"
+  },
+  {
+   "start_ms": 71407,
+   "end_ms": 73612,
+   "line": 8,
+   "speaker": "sean",
+   "text": "where the body of Jesus had lain.”",
+   "verse_ref": "John 20:11-12"
+  },
+  {
+   "start_ms": 74062,
+   "end_ms": 75582,
+   "line": 9,
+   "speaker": "sean",
+   "text": "They asked her,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 75582,
+   "end_ms": 77850,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“Woman, why are you weeping?”",
+   "verse_ref": "John 20:13"
+  },
+  {
+   "start_ms": 78350,
+   "end_ms": 80910,
+   "line": 10,
+   "speaker": "mary",
+   "text": "“Because they have taken away my Lord,",
+   "verse_ref": "John 20:13"
+  },
+  {
+   "start_ms": 80910,
+   "end_ms": 83261,
+   "line": 10,
+   "speaker": "mary",
+   "text": "and I don’t know where they have laid him.”",
+   "verse_ref": "John 20:13"
+  },
+  {
+   "start_ms": 83961,
+   "end_ms": 86841,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“When she had said this, she turned around and",
+   "verse_ref": "John 20:14"
+  },
+  {
+   "start_ms": 86841,
+   "end_ms": 89801,
+   "line": 11,
+   "speaker": "sean",
+   "text": "saw Jesus standing, and didn’t know that it",
+   "verse_ref": "John 20:14"
+  },
+  {
+   "start_ms": 89801,
+   "end_ms": 91241,
+   "line": 11,
+   "speaker": "sean",
+   "text": "was Jesus.”",
+   "verse_ref": "John 20:14"
+  },
+  {
+   "start_ms": 91241,
+   "end_ms": 92601,
+   "line": 11,
+   "speaker": "sean",
+   "text": "He said to her,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 92601,
+   "end_ms": 95081,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“Woman, why are you weeping?",
+   "verse_ref": "John 20:15"
+  },
+  {
+   "start_ms": 95081,
+   "end_ms": 96396,
+   "line": 11,
+   "speaker": "sean",
+   "text": "Who are you looking for?”",
+   "verse_ref": "John 20:15"
+  },
+  {
+   "start_ms": 96846,
+   "end_ms": 98648,
+   "line": 12,
+   "speaker": "sean",
+   "text": "She thought he was the gardener.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 99048,
+   "end_ms": 101728,
+   "line": 13,
+   "speaker": "mary",
+   "text": "“Sir, if you have carried him away,",
+   "verse_ref": "John 20:15"
+  },
+  {
+   "start_ms": 101728,
+   "end_ms": 103368,
+   "line": 13,
+   "speaker": "mary",
+   "text": "tell me where you have laid him,",
+   "verse_ref": "John 20:15"
+  },
+  {
+   "start_ms": 103368,
+   "end_ms": 104926,
+   "line": 13,
+   "speaker": "mary",
+   "text": "and I will take him away.”",
+   "verse_ref": "John 20:15"
+  },
+  {
+   "start_ms": 105826,
+   "end_ms": 107746,
+   "line": 14,
+   "speaker": "sean",
+   "text": "Jesus said to her,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 107746,
+   "end_ms": 108412,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“Mary.”",
+   "verse_ref": "John 20:16"
+  },
+  {
+   "start_ms": 109412,
+   "end_ms": 110483,
+   "line": 15,
+   "speaker": "mary",
+   "text": "“Rabboni!”",
+   "verse_ref": "John 20:16"
+  },
+  {
+   "start_ms": 111083,
+   "end_ms": 113930,
+   "line": 16,
+   "speaker": "sean",
+   "text": "It means Teacher. She knew him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 114530,
+   "end_ms": 116290,
+   "line": 17,
+   "speaker": "sean",
+   "text": "Jesus said to her,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 116290,
+   "end_ms": 119170,
+   "line": 17,
+   "speaker": "sean",
+   "text": "“Don’t hold me, for I haven’t yet ascended to",
+   "verse_ref": "John 20:17"
+  },
+  {
+   "start_ms": 119170,
+   "end_ms": 122330,
+   "line": 17,
+   "speaker": "sean",
+   "text": "my Father; but go to my brothers and tell",
+   "verse_ref": "John 20:17"
+  },
+  {
+   "start_ms": 122330,
+   "end_ms": 125730,
+   "line": 17,
+   "speaker": "sean",
+   "text": "them, ‘I am ascending to my Father and your",
+   "verse_ref": "John 20:17"
+  },
+  {
+   "start_ms": 125730,
+   "end_ms": 128741,
+   "line": 17,
+   "speaker": "sean",
+   "text": "Father, to my God and your God.’”",
+   "verse_ref": "John 20:17"
+  },
+  {
+   "start_ms": 129541,
+   "end_ms": 132421,
+   "line": 18,
+   "speaker": "sean",
+   "text": "“Mary Magdalene came and told the disciples",
+   "verse_ref": "John 20:18"
+  },
+  {
+   "start_ms": 132421,
+   "end_ms": 135221,
+   "line": 18,
+   "speaker": "sean",
+   "text": "that she had seen the Lord, and that he had",
+   "verse_ref": "John 20:18"
+  },
+  {
+   "start_ms": 135221,
+   "end_ms": 136777,
+   "line": 18,
+   "speaker": "sean",
+   "text": "said these things to her.”",
+   "verse_ref": "John 20:18"
+  },
+  {
+   "start_ms": 137377,
+   "end_ms": 139649,
+   "line": 19,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

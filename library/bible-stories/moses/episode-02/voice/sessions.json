@@ -1,0 +1,133 @@
+{
+ "flow_id": "pdqUyFgdIT69njnHaV45",
+ "lines": {
+  "1": {
+   "session": "74liSZT8iNhBrIgkIhjM",
+   "node": "5PJ5QOJF4C8IwYfdqju2",
+   "credits": 47
+  },
+  "2": {
+   "session": "UpeUal6jB7iQVHxpPYX2",
+   "node": "P41hs4MYiN8xO7K6MIVp",
+   "credits": 85
+  },
+  "3": {
+   "session": "4wdznNpsCdB7Op33R3ye",
+   "node": "MeALdzAH1lJwsu7HVPP8",
+   "credits": 81
+  },
+  "4": {
+   "session": "erjQnyuMFZwLmtdS6EVp",
+   "node": "uWGhtbtqWUCPGGEfjHGA",
+   "credits": 34
+  },
+  "5": {
+   "session": "ERuVfFaQhVhcJEsNsYL5",
+   "node": "frSf2ZDPICgktiS1wQ4i",
+   "credits": 37
+  },
+  "6": {
+   "session": "8buAPDQNju6ZmNY0ddVT",
+   "node": "sNkcYdWItzAkx0gKKrRC",
+   "credits": 5
+  },
+  "7": {
+   "session": "wQgJkXH4n45fY3nuCBZM",
+   "node": "WoEPMONxeZrEwx5ZcYzR",
+   "credits": 51
+  },
+  "8": {
+   "session": "MRegpwkh0QvBPEX7OIUs",
+   "node": "GTEyh3TMg3jKUsM2OOWn",
+   "credits": 73
+  },
+  "9": {
+   "session": "Wa3XU3m9RK4n4DrH47aL",
+   "node": "HQ6iIMKd3qVOBfq3A4R4",
+   "credits": 53
+  },
+  "10": {
+   "session": "jTfbEE8nXC9ehW5AOCTp",
+   "node": "WD4UQRwEECz9LTtU1SMD",
+   "credits": 60
+  },
+  "11": {
+   "session": "yZOkZ93yk1Q5o7638wn9",
+   "node": "dQ42y3sgdH0Ngwl5C8xP",
+   "credits": 50
+  },
+  "12": {
+   "session": "AKcmfsY8mxdzPSEVdDnr",
+   "node": "gllt4DYsBtmz4JJT1SbQ",
+   "credits": 39
+  },
+  "13": {
+   "session": "Wbiyd5bXVEeVeLhksC8X",
+   "node": "9gB33nLQ7G1jkKjU6cgK",
+   "credits": 33
+  },
+  "14": {
+   "session": "CFx7ESwBDr26IwIOvjYV",
+   "node": "yBgzntSOEjku1ybPP8uT",
+   "credits": 22
+  },
+  "15": {
+   "session": "UKQBIDocJh2idrWy1YLD",
+   "node": "MkgJmhIU9HZO6r9gT3Zz",
+   "credits": 61
+  },
+  "16": {
+   "session": "csgi9f1FtaldbLV5EIhh",
+   "node": "KPiNuMqGKdUff0g937b8",
+   "credits": 70
+  },
+  "17": {
+   "session": "UcZRK6mksYxF7oJoc45y",
+   "node": "ZoonyDsGNKVMeZUFkKms",
+   "credits": 41
+  },
+  "18": {
+   "session": "8FgkY5vybSFXWTXNUX9e",
+   "node": "RTa8XyNaorbrZ6kxbRXm",
+   "credits": 16
+  }
+ },
+ "answers": {
+  "1": {
+   "session": "nG2LXCuBvqPyP2u5Dsfy",
+   "node": "w8ZM1ygbIVfoAMTS6W6h",
+   "credits": 132
+  },
+  "2": {
+   "session": "hPV24hjL57Htwmfy0gGS",
+   "node": "unthJdvwFr3rarLZRyQi",
+   "credits": 141
+  },
+  "3": {
+   "session": "IVejtyRbKuyhxJ9uDcfo",
+   "node": "o7fr5gVJ4Xp69WJKYVcy",
+   "credits": 147
+  },
+  "4": {
+   "session": "C7RlEoTy9rkukJeFd7MQ",
+   "node": "MBgb6qVJp8dB0XuJ8qqa",
+   "credits": 146
+  },
+  "5": {
+   "session": "5fg93qLgpNKLaZDUHUSL",
+   "node": "c6s0lRmbwFg9i6ivPWD2",
+   "credits": 138
+  }
+ },
+ "music": {
+  "musA": {
+   "session": "C67qsn4L3z5JFbH4UEfq",
+   "node": "H924ZaprVl2FOJedlDfH",
+   "credits": 1125,
+   "model": "eleven_music_v2_5",
+   "seconds": 75,
+   "saved": "production/library/moses/musA.mp3"
+  }
+ },
+ "credits_total": 2687
+}

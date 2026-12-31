@@ -1,0 +1,414 @@
+{
+ "version": 1,
+ "series": "moses",
+ "slug": "the-burning-bush",
+ "number": 2,
+ "title": "The Burning Bush",
+ "series_title": "Moses",
+ "description": "Moses is a shepherd in the wilderness when he sees a bush on fire that does not burn up. A voice calls his name, and gives him a task he does not want.",
+ "honest_line": "A dramatized retelling of Exodus 3:1-15",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Exodus 3:1-15",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 142989,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Moses",
+  "subtitle": "Episode 2 · The Burning Bush"
+ },
+ "end_credit": {
+  "start_ms": 140859,
+  "end_ms": 142989
+ },
+ "verses": [
+  {
+   "ref": "Exodus 3:1",
+   "translation": "WEB",
+   "quoted_text": "Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb.",
+   "line": 2
+  },
+  {
+   "ref": "Exodus 3:2",
+   "translation": "WEB",
+   "quoted_text": "The LORD’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.",
+   "line": 3
+  },
+  {
+   "ref": "Exodus 3:3",
+   "translation": "WEB",
+   "quoted_text": "I will go now, and see this great sight, why the bush is not burned.",
+   "line": 4
+  },
+  {
+   "ref": "Exodus 3:4",
+   "translation": "WEB",
+   "quoted_text": "God called to him out of the middle of the bush, and said,",
+   "line": 5
+  },
+  {
+   "ref": "Exodus 3:4",
+   "translation": "WEB",
+   "quoted_text": "Moses! Moses!",
+   "line": 5
+  },
+  {
+   "ref": "Exodus 3:4",
+   "translation": "WEB",
+   "quoted_text": "Here I am.",
+   "line": 6
+  },
+  {
+   "ref": "Exodus 3:5",
+   "translation": "WEB",
+   "quoted_text": "He said,",
+   "line": 7
+  },
+  {
+   "ref": "Exodus 3:5",
+   "translation": "WEB",
+   "quoted_text": "Don’t come close. Take off your sandals, for the place you are standing on is holy ground.",
+   "line": 7
+  },
+  {
+   "ref": "Exodus 3:6",
+   "translation": "WEB",
+   "quoted_text": "I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.",
+   "line": 8
+  },
+  {
+   "ref": "Exodus 3:6",
+   "translation": "WEB",
+   "quoted_text": "Moses hid his face because he was afraid to look at God.",
+   "line": 8
+  },
+  {
+   "ref": "Exodus 3:7",
+   "translation": "WEB",
+   "quoted_text": "The LORD said,",
+   "line": 9
+  },
+  {
+   "ref": "Exodus 3:7",
+   "translation": "WEB",
+   "quoted_text": "I have surely seen the affliction of my people who are in Egypt, and have heard their cry",
+   "line": 9
+  },
+  {
+   "ref": "Exodus 3:10",
+   "translation": "WEB",
+   "quoted_text": "Come now therefore, and I will send you to Pharaoh, that you may bring my people, the children of Israel, out of Egypt.",
+   "line": 10
+  },
+  {
+   "ref": "Exodus 3:11",
+   "translation": "WEB",
+   "quoted_text": "Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?",
+   "line": 11
+  },
+  {
+   "ref": "Exodus 3:12",
+   "translation": "WEB",
+   "quoted_text": "He said,",
+   "line": 12
+  },
+  {
+   "ref": "Exodus 3:12",
+   "translation": "WEB",
+   "quoted_text": "Certainly I will be with you.",
+   "line": 12
+  },
+  {
+   "ref": "Exodus 3:13",
+   "translation": "WEB",
+   "quoted_text": "‘What is his name?’ what should I tell them?",
+   "line": 14
+  },
+  {
+   "ref": "Exodus 3:14",
+   "translation": "WEB",
+   "quoted_text": "God said to Moses,",
+   "line": 15
+  },
+  {
+   "ref": "Exodus 3:14",
+   "translation": "WEB",
+   "quoted_text": "I AM WHO I AM,",
+   "line": 15
+  },
+  {
+   "ref": "Exodus 3:14",
+   "translation": "WEB",
+   "quoted_text": "and he said,",
+   "line": 15
+  },
+  {
+   "ref": "Exodus 3:14",
+   "translation": "WEB",
+   "quoted_text": "You shall tell the children of Israel this: ‘I AM has sent me to you.’",
+   "line": 15
+  },
+  {
+   "ref": "Exodus 3:15",
+   "translation": "WEB",
+   "quoted_text": "‘The LORD, the God of your fathers, the God of Abraham, the God of Isaac, and the God of Jacob, has sent me to you.’ This is my name forever",
+   "line": 16
+  }
+ ],
+ "questions": [
+  "why-take-off-his-sandals",
+  "why-did-the-bush-not-burn-up",
+  "what-does-i-am-mean",
+  "why-was-moses-in-midian",
+  "did-moses-say-yes"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "egypt-on-the-nile",
+   "start_ms": 0,
+   "end_ms": 6030,
+   "clip": "",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "shepherd-in-midian",
+   "start_ms": 6030,
+   "end_ms": 9406,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "moses-leads-the-flock",
+   "start_ms": 9406,
+   "end_ms": 14736,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "back-of-the-wilderness",
+   "start_ms": 14736,
+   "end_ms": 17576,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "horeb",
+   "start_ms": 17576,
+   "end_ms": 20775,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "the-bush-burns",
+   "start_ms": 20775,
+   "end_ms": 26305,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "he-looked",
+   "start_ms": 26305,
+   "end_ms": 28905,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "not-consumed",
+   "start_ms": 28905,
+   "end_ms": 33026,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "i-will-go-and-see",
+   "start_ms": 33026,
+   "end_ms": 38559,
+   "clip": "clips/09.mp4",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "moses-moses",
+   "start_ms": 38559,
+   "end_ms": 45250,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "here-i-am",
+   "start_ms": 45250,
+   "end_ms": 49471,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 12,
+   "slug": "sandals-off",
+   "start_ms": 49471,
+   "end_ms": 54957,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "god-of-your-father",
+   "start_ms": 54957,
+   "end_ms": 59087,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 14,
+   "slug": "abraham-isaac-jacob",
+   "start_ms": 59087,
+   "end_ms": 61807,
+   "clip": "clips/23.mp4",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 15,
+   "slug": "moses-hid-his-face",
+   "start_ms": 61807,
+   "end_ms": 69211,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 16,
+   "slug": "affliction-in-egypt",
+   "start_ms": 69211,
+   "end_ms": 76210,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 17,
+   "slug": "come-now",
+   "start_ms": 76210,
+   "end_ms": 78900,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 18,
+   "slug": "to-pharaoh",
+   "start_ms": 78900,
+   "end_ms": 85134,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 19,
+   "slug": "who-am-i",
+   "start_ms": 85134,
+   "end_ms": 91790,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 20,
+   "slug": "i-will-be-with-you",
+   "start_ms": 91790,
+   "end_ms": 94800,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 21,
+   "slug": "not-about-moses",
+   "start_ms": 94800,
+   "end_ms": 98367,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 22,
+   "slug": "one-more-thing",
+   "start_ms": 98367,
+   "end_ms": 103657,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 23,
+   "slug": "what-is-his-name",
+   "start_ms": 103657,
+   "end_ms": 107226,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 24,
+   "slug": "i-am-who-i-am",
+   "start_ms": 107226,
+   "end_ms": 112716,
+   "clip": "clips/23.mp4",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 25,
+   "slug": "i-am-has-sent-me",
+   "start_ms": 112716,
+   "end_ms": 118866,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 26,
+   "slug": "the-lord-god-of-your-fathers",
+   "start_ms": 118866,
+   "end_ms": 123316,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 27,
+   "slug": "abraham-isaac-jacob-stars",
+   "start_ms": 123316,
+   "end_ms": 128036,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 28,
+   "slug": "my-name-forever",
+   "start_ms": 128036,
+   "end_ms": 131077,
+   "clip": "clips/23.mp4",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 29,
+   "slug": "a-shepherd-and-a-bush",
+   "start_ms": 131077,
+   "end_ms": 138136,
+   "clip": "clips/28.mp4",
+   "still": "stills/28.png"
+  },
+  {
+   "number": 30,
+   "slug": "horeb-at-dusk",
+   "start_ms": 138136,
+   "end_ms": 142989,
+   "clip": "",
+   "still": "stills/22.png"
+  }
+ ]
+}

@@ -1,0 +1,472 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 165999,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4140,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. All the way back,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4140,
+   "end_ms": 6368,
+   "line": 1,
+   "speaker": "sean",
+   "text": "to the first words of the Bible.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 7168,
+   "end_ms": 10568,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“In the beginning, God created the heavens and",
+   "verse_ref": "Genesis 1:1"
+  },
+  {
+   "start_ms": 10568,
+   "end_ms": 11295,
+   "line": 2,
+   "speaker": "sean",
+   "text": "the earth.”",
+   "verse_ref": "Genesis 1:1"
+  },
+  {
+   "start_ms": 12095,
+   "end_ms": 15135,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“The earth was formless and empty.",
+   "verse_ref": "Genesis 1:2"
+  },
+  {
+   "start_ms": 15135,
+   "end_ms": 17855,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Darkness was on the surface of the deep and",
+   "verse_ref": "Genesis 1:2"
+  },
+  {
+   "start_ms": 17855,
+   "end_ms": 20575,
+   "line": 3,
+   "speaker": "sean",
+   "text": "God’s Spirit was hovering over the surface of",
+   "verse_ref": "Genesis 1:2"
+  },
+  {
+   "start_ms": 20575,
+   "end_ms": 21421,
+   "line": 3,
+   "speaker": "sean",
+   "text": "the waters.”",
+   "verse_ref": "Genesis 1:2"
+  },
+  {
+   "start_ms": 22221,
+   "end_ms": 25181,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“God said, “Let there be light,”",
+   "verse_ref": "Genesis 1:3"
+  },
+  {
+   "start_ms": 25181,
+   "end_ms": 26701,
+   "line": 4,
+   "speaker": "sean",
+   "text": "and there was light.”",
+   "verse_ref": "Genesis 1:3"
+  },
+  {
+   "start_ms": 26701,
+   "end_ms": 29181,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“There was evening and there was morning,",
+   "verse_ref": "Genesis 1:5"
+  },
+  {
+   "start_ms": 29181,
+   "end_ms": 30267,
+   "line": 4,
+   "speaker": "sean",
+   "text": "the first day.”",
+   "verse_ref": "Genesis 1:5"
+  },
+  {
+   "start_ms": 31067,
+   "end_ms": 32507,
+   "line": 5,
+   "speaker": "sean",
+   "text": "On the second day,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 32507,
+   "end_ms": 35667,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“God said, “Let there be an expanse in the",
+   "verse_ref": "Genesis 1:6"
+  },
+  {
+   "start_ms": 35667,
+   "end_ms": 38107,
+   "line": 5,
+   "speaker": "sean",
+   "text": "middle of the waters, and let it divide the",
+   "verse_ref": "Genesis 1:6"
+  },
+  {
+   "start_ms": 38107,
+   "end_ms": 40267,
+   "line": 5,
+   "speaker": "sean",
+   "text": "waters from the waters.””",
+   "verse_ref": "Genesis 1:6"
+  },
+  {
+   "start_ms": 40267,
+   "end_ms": 42874,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“God called the expanse “sky”.”",
+   "verse_ref": "Genesis 1:8"
+  },
+  {
+   "start_ms": 43324,
+   "end_ms": 45084,
+   "line": 6,
+   "speaker": "sean",
+   "text": "The third day.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 45084,
+   "end_ms": 48524,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“God said, “Let the waters under the sky be",
+   "verse_ref": "Genesis 1:9"
+  },
+  {
+   "start_ms": 48524,
+   "end_ms": 51004,
+   "line": 6,
+   "speaker": "sean",
+   "text": "gathered together to one place,",
+   "verse_ref": "Genesis 1:9"
+  },
+  {
+   "start_ms": 51004,
+   "end_ms": 54478,
+   "line": 6,
+   "speaker": "sean",
+   "text": "and let the dry land appear;” and it was so.”",
+   "verse_ref": "Genesis 1:9"
+  },
+  {
+   "start_ms": 54928,
+   "end_ms": 58568,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“The earth yielded grass, herbs yielding seed",
+   "verse_ref": "Genesis 1:12"
+  },
+  {
+   "start_ms": 58568,
+   "end_ms": 61808,
+   "line": 7,
+   "speaker": "sean",
+   "text": "after their kind, and trees bearing fruit,”",
+   "verse_ref": "Genesis 1:12"
+  },
+  {
+   "start_ms": 61808,
+   "end_ms": 64176,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“and God saw that it was good.”",
+   "verse_ref": "Genesis 1:12"
+  },
+  {
+   "start_ms": 64626,
+   "end_ms": 66546,
+   "line": 8,
+   "speaker": "sean",
+   "text": "The fourth day.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 66546,
+   "end_ms": 69106,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“God made the two great lights:",
+   "verse_ref": "Genesis 1:16"
+  },
+  {
+   "start_ms": 69106,
+   "end_ms": 71266,
+   "line": 8,
+   "speaker": "sean",
+   "text": "the greater light to rule the day,",
+   "verse_ref": "Genesis 1:16"
+  },
+  {
+   "start_ms": 71266,
+   "end_ms": 73826,
+   "line": 8,
+   "speaker": "sean",
+   "text": "and the lesser light to rule the night.",
+   "verse_ref": "Genesis 1:16"
+  },
+  {
+   "start_ms": 73826,
+   "end_ms": 75780,
+   "line": 8,
+   "speaker": "sean",
+   "text": "He also made the stars.”",
+   "verse_ref": "Genesis 1:16"
+  },
+  {
+   "start_ms": 76230,
+   "end_ms": 78150,
+   "line": 9,
+   "speaker": "sean",
+   "text": "The fifth day.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 78150,
+   "end_ms": 81750,
+   "line": 9,
+   "speaker": "sean",
+   "text": "“God said, “Let the waters abound with living",
+   "verse_ref": "Genesis 1:20"
+  },
+  {
+   "start_ms": 81750,
+   "end_ms": 84870,
+   "line": 9,
+   "speaker": "sean",
+   "text": "creatures, and let birds fly above the earth",
+   "verse_ref": "Genesis 1:20"
+  },
+  {
+   "start_ms": 84870,
+   "end_ms": 87227,
+   "line": 9,
+   "speaker": "sean",
+   "text": "in the open expanse of the sky.””",
+   "verse_ref": "Genesis 1:20"
+  },
+  {
+   "start_ms": 87677,
+   "end_ms": 89757,
+   "line": 10,
+   "speaker": "sean",
+   "text": "The sixth day.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 89757,
+   "end_ms": 92517,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“God made the animals of the earth after their",
+   "verse_ref": "Genesis 1:25"
+  },
+  {
+   "start_ms": 92517,
+   "end_ms": 95477,
+   "line": 10,
+   "speaker": "sean",
+   "text": "kind, and the livestock after their kind,",
+   "verse_ref": "Genesis 1:25"
+  },
+  {
+   "start_ms": 95477,
+   "end_ms": 98077,
+   "line": 10,
+   "speaker": "sean",
+   "text": "and everything that creeps on the ground after",
+   "verse_ref": "Genesis 1:25"
+  },
+  {
+   "start_ms": 98077,
+   "end_ms": 101783,
+   "line": 10,
+   "speaker": "sean",
+   "text": "its kind. God saw that it was good.”",
+   "verse_ref": "Genesis 1:25"
+  },
+  {
+   "start_ms": 102233,
+   "end_ms": 105513,
+   "line": 11,
+   "speaker": "sean",
+   "text": "Again and again, the same words.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 105513,
+   "end_ms": 108660,
+   "line": 11,
+   "speaker": "sean",
+   "text": "It was good. Then, one thing more.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 109460,
+   "end_ms": 113380,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“God said, “Let’s make man in our image,",
+   "verse_ref": "Genesis 1:26"
+  },
+  {
+   "start_ms": 113380,
+   "end_ms": 115180,
+   "line": 12,
+   "speaker": "sean",
+   "text": "after our likeness.””",
+   "verse_ref": "Genesis 1:26"
+  },
+  {
+   "start_ms": 115780,
+   "end_ms": 119060,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“God created man in his own image.",
+   "verse_ref": "Genesis 1:27"
+  },
+  {
+   "start_ms": 119060,
+   "end_ms": 122980,
+   "line": 13,
+   "speaker": "sean",
+   "text": "In God’s image he created him; male and female",
+   "verse_ref": "Genesis 1:27"
+  },
+  {
+   "start_ms": 122980,
+   "end_ms": 124580,
+   "line": 13,
+   "speaker": "sean",
+   "text": "he created them.”",
+   "verse_ref": "Genesis 1:27"
+  },
+  {
+   "start_ms": 124580,
+   "end_ms": 125890,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“God blessed them.”",
+   "verse_ref": "Genesis 1:28"
+  },
+  {
+   "start_ms": 126690,
+   "end_ms": 129490,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“God saw everything that he had made,",
+   "verse_ref": "Genesis 1:31"
+  },
+  {
+   "start_ms": 129490,
+   "end_ms": 133250,
+   "line": 14,
+   "speaker": "sean",
+   "text": "and, behold, it was very good.”",
+   "verse_ref": "Genesis 1:31"
+  },
+  {
+   "start_ms": 133250,
+   "end_ms": 136016,
+   "line": 14,
+   "speaker": "sean",
+   "text": "Not only good. Very good.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 136816,
+   "end_ms": 139616,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“On the seventh day God finished his work",
+   "verse_ref": "Genesis 2:2"
+  },
+  {
+   "start_ms": 139616,
+   "end_ms": 142176,
+   "line": 15,
+   "speaker": "sean",
+   "text": "which he had done; and he rested on the",
+   "verse_ref": "Genesis 2:2"
+  },
+  {
+   "start_ms": 142176,
+   "end_ms": 145331,
+   "line": 15,
+   "speaker": "sean",
+   "text": "seventh day from all his work which he had done.”",
+   "verse_ref": "Genesis 2:2"
+  },
+  {
+   "start_ms": 145781,
+   "end_ms": 149581,
+   "line": 16,
+   "speaker": "sean",
+   "text": "“God blessed the seventh day, and made it holy,”",
+   "verse_ref": "Genesis 2:3"
+  },
+  {
+   "start_ms": 149581,
+   "end_ms": 150849,
+   "line": 16,
+   "speaker": "sean",
+   "text": "a day of rest.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 151649,
+   "end_ms": 155489,
+   "line": 17,
+   "speaker": "sean",
+   "text": "Light. Sky. Land and sea.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 155489,
+   "end_ms": 159249,
+   "line": 17,
+   "speaker": "sean",
+   "text": "Stars. Living things. And us.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 159249,
+   "end_ms": 160818,
+   "line": 17,
+   "speaker": "sean",
+   "text": "Then rest.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 161268,
+   "end_ms": 163619,
+   "line": 18,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

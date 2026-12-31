@@ -1,0 +1,770 @@
+{
+ "subject": "bible-stories",
+ "series": "daniel",
+ "series_title": "Daniel",
+ "slug": "the-fiery-furnace",
+ "number": 1,
+ "title": "The Fiery Furnace",
+ "description": "A king sets up a golden image and commands everyone to bow. Three young men from Judah refuse, and are thrown into the fire. Then the king sees a fourth.",
+ "honest_line": "A dramatized retelling of Daniel 3:1-30",
+ "bible_ref": "Daniel 3:1-30",
+ "storyteller": "sean",
+ "is_free": true,
+ "poster_still": "24",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "king": "ugIEyVF4FK9teC09rv0D",
+  "three": "32TIPOUydgftsnHwZZxA"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. In Babylon, far from home, three young men from Judah served a king."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Nebuchadnezzar the king made an image of gold, whose height was sixty cubits and its width six cubits.",
+     "ref": "Daniel 3:1"
+    },
+    {
+     "text": "About ninety feet of gold."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "When the music sounded, everyone was to fall down and worship it."
+    },
+    {
+     "text": "Whoever doesn’t fall down and worship shall be cast into the middle of a burning fiery furnace the same hour.",
+     "ref": "Daniel 3:6"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The music sounded, and the whole crowd fell down. Three men did not: Shadrach, Meshach, and Abednego."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "They were reported, and the king, in rage and fury, had them brought. He gave them one more chance: bow, or burn."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Who is that god who will deliver you out of my hands?",
+     "ref": "Daniel 3:15"
+    }
+   ],
+   "speaker": "king",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Nebuchadnezzar, we have no need to answer you in this matter. If it happens, our God whom we serve is able to deliver us from the burning fiery furnace; and he will deliver us out of your hand, O king. But if not, let it be known to you, O king, that we will not serve your gods or worship the golden image which you have set up.",
+     "ref": "Daniel 3:16-18"
+    }
+   ],
+   "speaker": "three",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "But if not. They did not know how it would end. The king ordered the furnace heated seven times hotter."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Then these men were bound in their pants, their tunics, and their mantles, and their other clothes, and were cast into the middle of the burning fiery furnace.",
+     "ref": "Daniel 3:21"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "Then Nebuchadnezzar the king was astonished and rose up in haste.",
+     "ref": "Daniel 3:24"
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "Didn’t we cast three men bound into the middle of the fire?",
+     "ref": "Daniel 3:24"
+    },
+    {
+     "text": "Look, I see four men loose, walking in the middle of the fire, and they are unharmed. The appearance of the fourth is like a son of the gods.",
+     "ref": "Daniel 3:25"
+    }
+   ],
+   "speaker": "king",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "The king came near and called them out."
+    },
+    {
+     "text": "Then Shadrach, Meshach, and Abednego came out of the middle of the fire.",
+     "ref": "Daniel 3:26"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The hair of their head wasn’t singed. Their pants weren’t changed. The smell of fire wasn’t even on them.",
+     "ref": "Daniel 3:27"
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Blessed be the God of Shadrach, Meshach, and Abednego, who has sent his angel and delivered his servants who trusted in him",
+     "ref": "Daniel 3:28"
+    }
+   ],
+   "speaker": "king",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "They had said, but if not. They would not bow, whether they were rescued or not. And they were not alone in the fire."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "babylon-at-dawn",
+   "end": [
+    "word",
+    1,
+    8
+   ],
+   "still": "01",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "02",
+   "slug": "three-from-judah",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ]
+  },
+  {
+   "id": "03",
+   "slug": "the-image-of-gold",
+   "end": [
+    "word",
+    2,
+    18
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "04",
+   "slug": "ninety-feet-of-gold",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ],
+   "still": "04",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "the-music-sounds",
+   "end": [
+    "word",
+    3,
+    12
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "06",
+   "slug": "the-furnace-far-off",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ]
+  },
+  {
+   "id": "07",
+   "slug": "the-crowd-falls-down",
+   "end": [
+    "word",
+    4,
+    9
+   ],
+   "still": "07",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "08",
+   "slug": "three-did-not",
+   "end": [
+    "line",
+    5,
+    -0.3
+   ],
+   "still": "08",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "09",
+   "slug": "they-were-reported",
+   "end": [
+    "word",
+    5,
+    10
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "brought-to-the-king",
+   "end": [
+    "word",
+    5,
+    18
+   ],
+   "still": "10",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "bow-or-burn",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "13",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "who-is-that-god",
+   "end": [
+    "line",
+    7,
+    -0.3
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "no-need-to-answer",
+   "end": [
+    "word",
+    7,
+    11
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "14",
+   "slug": "our-god-is-able",
+   "end": [
+    "word",
+    7,
+    40
+   ],
+   "still": "14",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "15",
+   "slug": "but-if-not",
+   "end": [
+    "word",
+    7,
+    51
+   ],
+   "still": "12",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "16",
+   "slug": "the-golden-image",
+   "end": [
+    "line",
+    8,
+    -0.3
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "17",
+   "slug": "the-king-orders",
+   "end": [
+    "word",
+    8,
+    14
+   ],
+   "still": "17",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "18",
+   "slug": "seven-times-hotter",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ]
+  },
+  {
+   "id": "19",
+   "slug": "bound-in-their-clothes",
+   "end": [
+    "word",
+    9,
+    17
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "20",
+   "slug": "cast-into-the-furnace",
+   "end": [
+    "line",
+    10,
+    -0.3
+   ]
+  },
+  {
+   "id": "21",
+   "slug": "the-king-watches",
+   "end": [
+    "word",
+    10,
+    6
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "rose-up-in-haste",
+   "end": [
+    "word",
+    11,
+    12
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "23",
+   "slug": "four-men-loose",
+   "end": [
+    "word",
+    11,
+    29
+   ]
+  },
+  {
+   "id": "24",
+   "slug": "the-fourth",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ]
+  },
+  {
+   "id": "25",
+   "slug": "the-king-came-near",
+   "end": [
+    "word",
+    12,
+    8
+   ]
+  },
+  {
+   "id": "26",
+   "slug": "they-came-out",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ]
+  },
+  {
+   "id": "27",
+   "slug": "hair-not-singed",
+   "end": [
+    "word",
+    13,
+    7
+   ],
+   "still": "28",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "28",
+   "slug": "clothes-not-changed",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "29",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "29",
+   "slug": "blessed-be-the-god",
+   "end": [
+    "word",
+    14,
+    9
+   ],
+   "still": "30",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "30",
+   "slug": "the-furnace-cold",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ],
+   "still": "32",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "31",
+   "slug": "they-would-not-bow",
+   "end": [
+    "word",
+    15,
+    16
+   ],
+   "still": "08",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "32",
+   "slug": "not-alone-in-the-fire",
+   "end": [
+    "line",
+    16,
+    -0.3
+   ],
+   "still": "24",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "33",
+   "slug": "walking-free",
+   "end": [
+    "end"
+   ]
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    7,
+    1.0
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    7,
+    -1.5
+   ],
+   "to": [
+    "line",
+    9,
+    3.0
+   ],
+   "level": -42,
+   "fade_in": 3,
+   "fade_out": 3.5
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    9,
+    1.0
+   ],
+   "to": [
+    "line",
+    12,
+    2.5
+   ],
+   "level": -42,
+   "fade_in": 3,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    12,
+    -0.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 3,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/dawn.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "02"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "03"
+   ],
+   "to": [
+    "shotend",
+    "08"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/horns.mp3",
+   "from": [
+    "shot",
+    "05",
+    0.2
+   ],
+   "once": true,
+   "max": 5,
+   "level": -33
+  },
+  {
+   "file": "audio/furnace.mp3",
+   "from": [
+    "shot",
+    "06"
+   ],
+   "to": [
+    "shotend",
+    "06"
+   ],
+   "level": -41,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/horns.mp3",
+   "from": [
+    "shot",
+    "07",
+    -0.3
+   ],
+   "once": true,
+   "max": 4,
+   "level": -35
+  },
+  {
+   "file": "audio/hall.mp3",
+   "from": [
+    "shot",
+    "09"
+   ],
+   "to": [
+    "shotend",
+    "17"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "10",
+    0.1
+   ],
+   "once": true,
+   "max": 2.5,
+   "level": -36
+  },
+  {
+   "file": "audio/furnace.mp3",
+   "from": [
+    "shot",
+    "18"
+   ],
+   "to": [
+    "shotend",
+    "26"
+   ],
+   "level": -38,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "27"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -45,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/dawn.mp3",
+   "from": [
+    "shot",
+    "30"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -46,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "who-were-the-three",
+   "question": "Who were Shadrach, Meshach, and Abednego?",
+   "verse_refs": [
+    "Daniel 1:6-7",
+    "Daniel 2:49"
+   ],
+   "text": "They were young men from Judah, taken to Babylon along with Daniel. Their Hebrew names were Hananiah, Mishael, and Azariah. The Babylonian court gave them the names we know. At Daniel’s request the king had set them over the affairs of the province, so they were officials, and their refusal was very public."
+  },
+  {
+   "slug": "where-was-daniel",
+   "question": "Where was Daniel?",
+   "verse_refs": [
+    "Daniel 3:12"
+   ],
+   "text": "The chapter does not say. Daniel is not mentioned anywhere in this story, and the Bible gives no reason. People have suggested he was away, or at the king’s court, but that is a guess. What we are told is that his three friends faced this test without him, and stood."
+  },
+  {
+   "slug": "who-was-the-fourth",
+   "question": "Who was the fourth man in the fire?",
+   "verse_refs": [
+    "Daniel 3:25",
+    "Daniel 3:28"
+   ],
+   "text": "The king says the fourth looked like a son of the gods, and afterwards says that God sent his angel. That is all the text tells us. Many Christians have understood this as Christ himself with them; others as an angel. Either way, God did not leave them alone in the fire."
+  },
+  {
+   "slug": "what-does-but-if-not-mean",
+   "question": "What does “but if not” mean?",
+   "verse_refs": [
+    "Daniel 3:17-18"
+   ],
+   "text": "They were sure God was able to save them, and they said so. But they did not make their obedience depend on it. But if not means, even if God does not rescue us, we still will not bow. Their trust was in God himself, not in getting a particular outcome."
+  },
+  {
+   "slug": "did-the-king-believe",
+   "question": "Did the king come to believe in God?",
+   "verse_refs": [
+    "Daniel 3:28-29",
+    "Daniel 4:37"
+   ],
+   "text": "He praised their God, and decreed that no one should speak against him, because no other god is able to deliver like this. But he still called him the God of Shadrach, Meshach, and Abednego. In the next chapter, Nebuchadnezzar tells how he himself was humbled before he praised the King of heaven."
+  }
+ ]
+}

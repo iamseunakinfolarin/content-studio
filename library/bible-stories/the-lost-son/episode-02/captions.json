@@ -1,7 +1,368 @@
 {
  "version": 1,
  "locale": "en",
- "duration_ms": 140750,
- "note": "Placeholder episode: no captions.",
- "cues": []
+ "duration_ms": 126736,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 5740,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Last time, a lost son came home,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 5740,
+   "end_ms": 8340,
+   "line": 1,
+   "speaker": "sean",
+   "text": "and his father ran to meet him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 8340,
+   "end_ms": 11671,
+   "line": 1,
+   "speaker": "sean",
+   "text": "But the story Jesus told does not end there.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 12371,
+   "end_ms": 15331,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“Now his elder son was in the field.",
+   "verse_ref": "Luke 15:25"
+  },
+  {
+   "start_ms": 15331,
+   "end_ms": 18371,
+   "line": 2,
+   "speaker": "sean",
+   "text": "As he came near to the house, he heard music",
+   "verse_ref": "Luke 15:25"
+  },
+  {
+   "start_ms": 18371,
+   "end_ms": 19371,
+   "line": 2,
+   "speaker": "sean",
+   "text": "and dancing.”",
+   "verse_ref": "Luke 15:25"
+  },
+  {
+   "start_ms": 19821,
+   "end_ms": 21941,
+   "line": 3,
+   "speaker": "sean",
+   "text": "He had been working since morning,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 21941,
+   "end_ms": 24141,
+   "line": 3,
+   "speaker": "sean",
+   "text": "and nobody had sent for him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 24141,
+   "end_ms": 26261,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“He called one of the servants to him and",
+   "verse_ref": "Luke 15:26"
+  },
+  {
+   "start_ms": 26261,
+   "end_ms": 27789,
+   "line": 3,
+   "speaker": "sean",
+   "text": "asked what was going on.”",
+   "verse_ref": "Luke 15:26"
+  },
+  {
+   "start_ms": 28289,
+   "end_ms": 30689,
+   "line": 4,
+   "speaker": "servant",
+   "text": "“Your brother has come, and your father has",
+   "verse_ref": "Luke 15:27"
+  },
+  {
+   "start_ms": 30689,
+   "end_ms": 33209,
+   "line": 4,
+   "speaker": "servant",
+   "text": "killed the fattened calf, because he has",
+   "verse_ref": "Luke 15:27"
+  },
+  {
+   "start_ms": 33209,
+   "end_ms": 35368,
+   "line": 4,
+   "speaker": "servant",
+   "text": "received him back safe and healthy.”",
+   "verse_ref": "Luke 15:27"
+  },
+  {
+   "start_ms": 36168,
+   "end_ms": 39448,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“But he was angry and would not go in.”",
+   "verse_ref": "Luke 15:28"
+  },
+  {
+   "start_ms": 39448,
+   "end_ms": 42934,
+   "line": 5,
+   "speaker": "sean",
+   "text": "He stood outside, with the feast a few steps away.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 43634,
+   "end_ms": 47234,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“Therefore his father came out and begged him.”",
+   "verse_ref": "Luke 15:28"
+  },
+  {
+   "start_ms": 47234,
+   "end_ms": 50794,
+   "line": 6,
+   "speaker": "sean",
+   "text": "The same father who ran down the road now left",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 50794,
+   "end_ms": 52228,
+   "line": 6,
+   "speaker": "sean",
+   "text": "his own feast.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 52828,
+   "end_ms": 56148,
+   "line": 7,
+   "speaker": "brother",
+   "text": "“Behold, these many years I have served you,",
+   "verse_ref": "Luke 15:29"
+  },
+  {
+   "start_ms": 56148,
+   "end_ms": 58908,
+   "line": 7,
+   "speaker": "brother",
+   "text": "and I never disobeyed a commandment of yours,",
+   "verse_ref": "Luke 15:29"
+  },
+  {
+   "start_ms": 58908,
+   "end_ms": 61188,
+   "line": 7,
+   "speaker": "brother",
+   "text": "but you never gave me a goat, that I might",
+   "verse_ref": "Luke 15:29"
+  },
+  {
+   "start_ms": 61188,
+   "end_ms": 62624,
+   "line": 7,
+   "speaker": "brother",
+   "text": "celebrate with my friends.”",
+   "verse_ref": "Luke 15:29"
+  },
+  {
+   "start_ms": 63124,
+   "end_ms": 65632,
+   "line": 8,
+   "speaker": "sean",
+   "text": "And he would not say, my brother.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 66032,
+   "end_ms": 68992,
+   "line": 9,
+   "speaker": "brother",
+   "text": "“But when this your son came, who has devoured",
+   "verse_ref": "Luke 15:30"
+  },
+  {
+   "start_ms": 68992,
+   "end_ms": 71712,
+   "line": 9,
+   "speaker": "brother",
+   "text": "your living with prostitutes, you killed the",
+   "verse_ref": "Luke 15:30"
+  },
+  {
+   "start_ms": 71712,
+   "end_ms": 73032,
+   "line": 9,
+   "speaker": "brother",
+   "text": "fattened calf for him.”",
+   "verse_ref": "Luke 15:30"
+  },
+  {
+   "start_ms": 73932,
+   "end_ms": 76412,
+   "line": 10,
+   "speaker": "sean",
+   "text": "The father did not argue with him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 76412,
+   "end_ms": 77981,
+   "line": 10,
+   "speaker": "sean",
+   "text": "He did not send him away.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 78581,
+   "end_ms": 82261,
+   "line": 11,
+   "speaker": "father",
+   "text": "“Son, you are always with me, and all that is",
+   "verse_ref": "Luke 15:31"
+  },
+  {
+   "start_ms": 82261,
+   "end_ms": 83910,
+   "line": 11,
+   "speaker": "father",
+   "text": "mine is yours.”",
+   "verse_ref": "Luke 15:31"
+  },
+  {
+   "start_ms": 84510,
+   "end_ms": 87070,
+   "line": 12,
+   "speaker": "father",
+   "text": "“But it was appropriate to celebrate and be",
+   "verse_ref": "Luke 15:32"
+  },
+  {
+   "start_ms": 87070,
+   "end_ms": 90670,
+   "line": 12,
+   "speaker": "father",
+   "text": "glad, for this, your brother, was dead,",
+   "verse_ref": "Luke 15:32"
+  },
+  {
+   "start_ms": 90670,
+   "end_ms": 93470,
+   "line": 12,
+   "speaker": "father",
+   "text": "and is alive again. He was lost,",
+   "verse_ref": "Luke 15:32"
+  },
+  {
+   "start_ms": 93470,
+   "end_ms": 94620,
+   "line": 12,
+   "speaker": "father",
+   "text": "and is found.”",
+   "verse_ref": "Luke 15:32"
+  },
+  {
+   "start_ms": 95620,
+   "end_ms": 98020,
+   "line": 13,
+   "speaker": "sean",
+   "text": "Your brother, the father said.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 98020,
+   "end_ms": 99826,
+   "line": 13,
+   "speaker": "sean",
+   "text": "He gave the word back to him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 100426,
+   "end_ms": 103146,
+   "line": 14,
+   "speaker": "sean",
+   "text": "And there, Jesus stopped.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 103146,
+   "end_ms": 106225,
+   "line": 14,
+   "speaker": "sean",
+   "text": "He does not tell us whether the older brother went in.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 106675,
+   "end_ms": 109235,
+   "line": 15,
+   "speaker": "sean",
+   "text": "He told this story to people who grumbled that",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 109235,
+   "end_ms": 112435,
+   "line": 15,
+   "speaker": "sean",
+   "text": "he welcomed sinners. The father had come out",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 112435,
+   "end_ms": 113519,
+   "line": 15,
+   "speaker": "sean",
+   "text": "for them, too.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 113969,
+   "end_ms": 116529,
+   "line": 16,
+   "speaker": "sean",
+   "text": "So the story ends at the door,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 116529,
+   "end_ms": 119489,
+   "line": 16,
+   "speaker": "sean",
+   "text": "with the music still playing, and a father",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 119489,
+   "end_ms": 121440,
+   "line": 16,
+   "speaker": "sean",
+   "text": "waiting outside with his son.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 122240,
+   "end_ms": 124356,
+   "line": 17,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
 }

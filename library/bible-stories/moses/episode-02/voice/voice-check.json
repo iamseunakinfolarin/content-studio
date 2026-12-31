@@ -1,0 +1,146 @@
+{
+ "method": "each file transcribed back with eleven_scribe_v1 (connected to its speech node) and the returned text compared with the script by reading both; all 18 lines and 5 answers came back identical",
+ "caution": "The returned text matched the script exactly, including capitals (LORD, I AM WHO I AM), curly quote marks and the same word timings as the speech tool gave. A true listening pass would be unlikely to reproduce those, so this check may be echoing the script text of the speech node rather than hearing the audio. Treat it as weak evidence. No independent check was possible in this session (a local speech model could not be downloaded). Nothing was listened to by ear.",
+ "flow_id": "pdqUyFgdIT69njnHaV45",
+ "all_match": true,
+ "items": {
+  "L01-sean": {
+   "script": "Walk with me. Moses, raised in Pharaoh’s house in Egypt, is now a shepherd far away in Midian.",
+   "heard": "Walk with me. Moses, raised in Pharaoh’s house in Egypt, is now a shepherd far away in Midian.",
+   "match": true,
+   "transcription_session": "jirjGFCul3Pofsycy91d"
+  },
+  "L02-sean": {
+   "script": "Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb.",
+   "heard": "Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb.",
+   "match": true,
+   "transcription_session": "tO5z9YBViBFJDFXuFJAK"
+  },
+  "L03-sean": {
+   "script": "The LORD’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.",
+   "heard": "The LORD’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.",
+   "match": true,
+   "transcription_session": "xSiTtgAhQ8i2N0v4TiG9"
+  },
+  "L04-moses": {
+   "script": "I will go now, and see this great sight, why the bush is not burned.",
+   "heard": "I will go now, and see this great sight, why the bush is not burned.",
+   "match": true,
+   "transcription_session": "peqpCk64USiRbWOrApOg"
+  },
+  "L05-sean": {
+   "script": "God called to him out of the middle of the bush, and said, “Moses! Moses!”",
+   "heard": "God called to him out of the middle of the bush, and said, “Moses! Moses!”",
+   "match": true,
+   "transcription_session": "m6xgZEobKUU2IcMtUm4D"
+  },
+  "L06-moses": {
+   "script": "Here I am.",
+   "heard": "Here I am.",
+   "match": true,
+   "transcription_session": "NY2f9MG6hJBjEy0KRwov"
+  },
+  "L07-sean": {
+   "script": "He said, “Don’t come close. Take off your sandals, for the place you are standing on is holy ground.”",
+   "heard": "He said, “Don’t come close. Take off your sandals, for the place you are standing on is holy ground.”",
+   "match": true,
+   "transcription_session": "MLkObUYZ9FU3em3540Ve"
+  },
+  "L08-sean": {
+   "script": "I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.” Moses hid his face because he was afraid to look at God.",
+   "heard": "I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.” Moses hid his face because he was afraid to look at God.",
+   "match": true,
+   "transcription_session": "lv54g51Y05CsdJQzU3HX"
+  },
+  "L09-sean": {
+   "script": "The LORD said, “I have surely seen the affliction of my people who are in Egypt, and have heard their cry",
+   "heard": "The LORD said, “I have surely seen the affliction of my people who are in Egypt, and have heard their cry",
+   "match": true,
+   "transcription_session": "eO9BAJ1G0ZtH58Jxg7T7"
+  },
+  "L10-sean": {
+   "script": "Come now therefore, and I will send you to Pharaoh, that you may bring my people, the children of Israel, out of Egypt.",
+   "heard": "Come now therefore, and I will send you to Pharaoh, that you may bring my people, the children of Israel, out of Egypt.",
+   "match": true,
+   "transcription_session": "4UVwKUNP9i7Q8YZcfknC"
+  },
+  "L11-moses": {
+   "script": "Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?",
+   "heard": "Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?",
+   "match": true,
+   "transcription_session": "cJaVgKiEZxvDGZ4KIxcS"
+  },
+  "L12-sean": {
+   "script": "He said, “Certainly I will be with you. The answer was not about Moses at all.",
+   "heard": "He said, “Certainly I will be with you. The answer was not about Moses at all.",
+   "match": true,
+   "transcription_session": "y63VyHKTLhYxcIBTY6HX"
+  },
+  "L13-sean": {
+   "script": "Then Moses asked one more thing. When the people ask who sent him,",
+   "heard": "Then Moses asked one more thing. When the people ask who sent him,",
+   "match": true,
+   "transcription_session": "Eltx9pb950xi9Sfylhrw"
+  },
+  "L14-moses": {
+   "script": "‘What is his name?’ what should I tell them?",
+   "heard": "‘What is his name?’ what should I tell them?",
+   "match": true,
+   "transcription_session": "vDFaEViF2cLOdYnqqJcN"
+  },
+  "L15-sean": {
+   "script": "God said to Moses, “I AM WHO I AM,” and he said, “You shall tell the children of Israel this: ‘I AM has sent me to you.’”",
+   "heard": "God said to Moses, “I AM WHO I AM,” and he said, “You shall tell the children of Israel this: ‘I AM has sent me to you.’”",
+   "match": true,
+   "transcription_session": "Yi4a65aMt0N2cFgVb04h"
+  },
+  "L16-sean": {
+   "script": "‘The LORD, the God of your fathers, the God of Abraham, the God of Isaac, and the God of Jacob, has sent me to you.’ This is my name forever",
+   "heard": "‘The LORD, the God of your fathers, the God of Abraham, the God of Isaac, and the God of Jacob, has sent me to you.’ This is my name forever",
+   "match": true,
+   "transcription_session": "cgp9gTbflC07Sq4aGCyF"
+  },
+  "L17-sean": {
+   "script": "A shepherd, a bush that would not burn up, and a God who had heard his people cry.",
+   "heard": "A shepherd, a bush that would not burn up, and a God who had heard his people cry.",
+   "match": true,
+   "transcription_session": "LufYTj6LEoaqxLFgfjYQ"
+  },
+  "L18-sean": {
+   "script": "What are you wondering? Ask me.",
+   "heard": "What are you wondering? Ask me.",
+   "match": true,
+   "transcription_session": "KTU6xJNzbJMGob165QZZ"
+  },
+  "A01-why-take-off-his-sandals.mp3": {
+   "script": "Because the place was holy ground. Taking off sandals was a sign of respect and humility, as it still is in many parts of the world. The ground was not special in itself. It was holy because God was present there. Joshua is told the same thing later, near Jericho.",
+   "heard": "Because the place was holy ground. Taking off sandals was a sign of respect and humility, as it still is in many parts of the world. The ground was not special in itself. It was holy because God was present there. Joshua is told the same thing later, near Jericho.",
+   "match": true,
+   "transcription_session": "RdoEi92LFHzFQXbU8Yko"
+  },
+  "A02-why-did-the-bush-not-burn-up.mp3": {
+   "script": "The text does not explain how. It says the bush burned with fire and was not consumed, and that this strange sight is what made Moses turn aside to look. This was not an ordinary fire feeding on wood. It marked the presence of God, and the story cares most about who spoke from it.",
+   "heard": "The text does not explain how. It says the bush burned with fire and was not consumed, and that this strange sight is what made Moses turn aside to look. This was not an ordinary fire feeding on wood. It marked the presence of God, and the story cares most about who spoke from it.",
+   "match": true,
+   "transcription_session": "36MfuniL5fZcSNUwnmLK"
+  },
+  "A03-what-does-i-am-mean.mp3": {
+   "script": "It is the answer God gives when Moses asks his name. The Hebrew can also be translated, I will be what I will be. It says that God simply is: not made by anyone, not dependent on anything, and present. The name printed as the LORD in English Bibles is connected to this same Hebrew verb, to be.",
+   "heard": "It is the answer God gives when Moses asks his name. The Hebrew can also be translated, I will be what I will be. It says that God simply is: not made by anyone, not dependent on anything, and present. The name printed as the LORD in English Bibles is connected to this same Hebrew verb, to be.",
+   "match": true,
+   "transcription_session": "rkMtyL5bNkHVgE2yHkCK"
+  },
+  "A04-why-was-moses-in-midian.mp3": {
+   "script": "He had fled there. Moses was born to Hebrew parents and raised by Pharaoh’s daughter. As a grown man he killed an Egyptian who was beating a Hebrew, and when Pharaoh heard of it, Moses ran to Midian. There he married Zipporah, a daughter of the priest of Midian, and kept the family’s flock.",
+   "heard": "He had fled there. Moses was born to Hebrew parents and raised by Pharaoh’s daughter. As a grown man he killed an Egyptian who was beating a Hebrew, and when Pharaoh heard of it, Moses ran to Midian. There he married Zipporah, a daughter of the priest of Midian, and kept the family’s flock.",
+   "match": true,
+   "transcription_session": "9eSpyBu7QFgdQRGB6Z30"
+  },
+  "A05-did-moses-say-yes.mp3": {
+   "script": "No. He asked, who am I? Then he raised more objections: the people would not believe him, and he was slow of speech. In the end he asked God to send someone else. God answered each objection, gave him signs, and sent his brother Aaron to speak alongside him. Then Moses went.",
+   "heard": "No. He asked, who am I? Then he raised more objections: the people would not believe him, and he was slow of speech. In the end he asked God to send someone else. God answered each objection, gave him signs, and sent his brother Aaron to speak alongside him. Then Moses went.",
+   "match": true,
+   "transcription_session": "Ec6rrqXlZND8DaNBFvpg"
+  }
+ }
+}

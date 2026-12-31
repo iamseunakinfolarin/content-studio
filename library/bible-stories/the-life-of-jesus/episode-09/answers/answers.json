@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-was-jesus-asleep",
+   "question": "Why was Jesus asleep?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-was-jesus-asleep.mp3",
+   "duration_ms": 21159,
+   "verse_refs": [
+    "Mark 4:1",
+    "Mark 4:38"
+   ],
+   "transcript": "Mark does not give a reason, but he does tell us about the day. Jesus had been teaching a great multitude by the sea, from a boat, until evening. Then he lay down in the stern, on the cushion, and slept. The same Jesus who commands the sea was tired enough to sleep through a storm."
+  },
+  {
+   "id": "A02",
+   "slug": "were-storms-common",
+   "question": "Were storms common on that sea?",
+   "storyteller": "sean",
+   "audio": "answers/A02-were-storms-common.mp3",
+   "duration_ms": 18834,
+   "verse_refs": [
+    "Mark 4:37"
+   ],
+   "transcript": "It seems so. The Sea of Galilee is a lake that lies far below sea level, with hills around it, and winds can come down onto the water quickly. Several of the disciples had fished there for a living. That they believed they were dying tells us how bad this storm was."
+  },
+  {
+   "id": "A03",
+   "slug": "why-more-afraid-after",
+   "question": "Why were they more afraid afterward?",
+   "storyteller": "sean",
+   "audio": "answers/A03-why-more-afraid-after.mp3",
+   "duration_ms": 21316,
+   "verse_refs": [
+    "Mark 4:41",
+    "Psalms 107:29"
+   ],
+   "transcript": "Because of what it meant. In their Scriptures, the one who rules the sea is God. A psalm says, He makes the storm a calm, so that its waves are still. They had just watched a man do that with a few words. So their question was no longer about the weather. It was about him."
+  },
+  {
+   "id": "A04",
+   "slug": "was-jesus-angry",
+   "question": "Was Jesus angry with them?",
+   "storyteller": "sean",
+   "audio": "answers/A04-was-jesus-angry.mp3",
+   "duration_ms": 21969,
+   "verse_refs": [
+    "Mark 4:39-40"
+   ],
+   "transcript": "Mark does not say he was. Notice the order. Jesus stills the storm first, and only then turns to them. And what he gives them is two questions. Why are you so afraid? How is it that you have no faith? He rebuked the wind. To his disciples he put a question to think about."
+  },
+  {
+   "id": "A05",
+   "slug": "where-were-they-going",
+   "question": "Where were they going?",
+   "storyteller": "sean",
+   "audio": "answers/A05-where-were-they-going.mp3",
+   "duration_ms": 18991,
+   "verse_refs": [
+    "Mark 4:35",
+    "Mark 5:1"
+   ],
+   "transcript": "To the other side of the lake. Mark says they came to the other side of the sea, into the country of the Gadarenes. That was largely Gentile land, away from the crowds of Galilee. The crossing was the idea of Jesus. He had said, Let’s go over to the other side."
+  }
+ ]
+}

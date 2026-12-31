@@ -1,0 +1,651 @@
+{
+ "subject": "bible-stories",
+ "series": "the-lost-son",
+ "series_title": "The Lost Son",
+ "slug": "the-older-brother",
+ "number": 2,
+ "title": "The Older Brother",
+ "description": "The lost son is home and the house is full of music. Out in the field, his older brother hears it, and will not go in. So the father comes out to him too.",
+ "honest_line": "A dramatized retelling of Luke 15:25-32",
+ "bible_ref": "Luke 15:25-32",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "24",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "servant": "32TIPOUydgftsnHwZZxA",
+  "brother": "9bd87D8XPvhzGcDSAcCv",
+  "father": "ugIEyVF4FK9teC09rv0D"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Last time, a lost son came home, and his father ran to meet him. But the story Jesus told does not end there."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Now his elder son was in the field. As he came near to the house, he heard music and dancing.",
+     "ref": "Luke 15:25"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He had been working since morning, and nobody had sent for him."
+    },
+    {
+     "text": "He called one of the servants to him and asked what was going on.",
+     "ref": "Luke 15:26"
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Your brother has come, and your father has killed the fattened calf, because he has received him back safe and healthy.",
+     "ref": "Luke 15:27"
+    }
+   ],
+   "speaker": "servant",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "But he was angry and would not go in.",
+     "ref": "Luke 15:28"
+    },
+    {
+     "text": "He stood outside, with the feast a few steps away."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Therefore his father came out and begged him.",
+     "ref": "Luke 15:28"
+    },
+    {
+     "text": "The same father who ran down the road now left his own feast."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Behold, these many years I have served you, and I never disobeyed a commandment of yours, but you never gave me a goat, that I might celebrate with my friends.",
+     "ref": "Luke 15:29"
+    }
+   ],
+   "speaker": "brother",
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "And he would not say, my brother."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "But when this your son came, who has devoured your living with prostitutes, you killed the fattened calf for him.",
+     "ref": "Luke 15:30"
+    }
+   ],
+   "speaker": "brother",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "The father did not argue with him. He did not send him away."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Son, you are always with me, and all that is mine is yours.",
+     "ref": "Luke 15:31"
+    }
+   ],
+   "speaker": "father",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "But it was appropriate to celebrate and be glad, for this, your brother, was dead, and is alive again. He was lost, and is found.",
+     "ref": "Luke 15:32"
+    }
+   ],
+   "speaker": "father",
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "Your brother, the father said. He gave the word back to him."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "And there, Jesus stopped. He does not tell us whether the older brother went in."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He told this story to people who grumbled that he welcomed sinners. The father had come out for them, too."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "So the story ends at the door, with the music still playing, and a father waiting outside with his son."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "the-father-ran",
+   "end": [
+    "word",
+    1,
+    17
+   ],
+   "still": "01",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "02",
+   "slug": "the-house-at-dusk",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "in-the-field",
+   "end": [
+    "word",
+    2,
+    8
+   ],
+   "still": "03",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "04",
+   "slug": "coming-near",
+   "end": [
+    "word",
+    2,
+    15
+   ]
+  },
+  {
+   "id": "05",
+   "slug": "music-and-dancing",
+   "end": [
+    "word",
+    3,
+    12
+   ]
+  },
+  {
+   "id": "06",
+   "slug": "he-calls-a-servant",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ]
+  },
+  {
+   "id": "07",
+   "slug": "your-brother-has-come",
+   "end": [
+    "word",
+    4,
+    4
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "08",
+   "slug": "the-feast-inside",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "angry",
+   "end": [
+    "word",
+    5,
+    9
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "outside",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "10",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "the-father-comes-out",
+   "end": [
+    "word",
+    6,
+    8
+   ]
+  },
+  {
+   "id": "12",
+   "slug": "father-and-son",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "these-many-years",
+   "end": [
+    "word",
+    7,
+    16
+   ],
+   "still": "13",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "14",
+   "slug": "never-a-goat",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ]
+  },
+  {
+   "id": "23",
+   "slug": "not-my-brother",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "16",
+   "slug": "this-your-son",
+   "end": [
+    "word",
+    9,
+    6
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "17",
+   "slug": "the-younger-son-at-the-feast",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "the-father-listens",
+   "end": [
+    "word",
+    10,
+    7
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "18",
+   "slug": "he-did-not-send-him-away",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "19",
+   "slug": "all-that-is-mine",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "20",
+   "slug": "it-was-right-to-celebrate",
+   "end": [
+    "word",
+    12,
+    9
+   ]
+  },
+  {
+   "id": "22",
+   "slug": "lost-and-found",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "24",
+   "slug": "your-brother",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "24",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "27",
+   "slug": "the-open-door",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ]
+  },
+  {
+   "id": "25",
+   "slug": "those-who-grumbled",
+   "end": [
+    "word",
+    15,
+    12
+   ],
+   "still": "25",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "28",
+   "slug": "at-the-door",
+   "end": [
+    "word",
+    16,
+    12
+   ],
+   "still": "28",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "29",
+   "slug": "waiting-outside",
+   "end": [
+    "end"
+   ],
+   "still": "29",
+   "push": "out",
+   "zoom": 0.06
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    2.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    9,
+    3.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 3,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/field.mp3",
+   "from": [
+    "shot",
+    "02",
+    1.0
+   ],
+   "to": [
+    "shotend",
+    "04"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "04",
+    0.1
+   ],
+   "once": true,
+   "max": 1.8,
+   "level": -36
+  },
+  {
+   "file": "audio/feast.mp3",
+   "from": [
+    "shot",
+    "05"
+   ],
+   "to": [
+    "shotend",
+    "08"
+   ],
+   "level": -40,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "09"
+   ],
+   "to": [
+    "shotend",
+    "24"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "11",
+    0.2
+   ],
+   "once": true,
+   "max": 3.2,
+   "level": -36
+  },
+  {
+   "file": "audio/feast.mp3",
+   "from": [
+    "shot",
+    "17"
+   ],
+   "to": [
+    "shotend",
+    "17"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/feast.mp3",
+   "from": [
+    "shot",
+    "27"
+   ],
+   "to": [
+    "shotend",
+    "27"
+   ],
+   "level": -42,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "25"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -44,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "why-was-he-so-angry",
+   "question": "Why was the older brother so angry?",
+   "verse_refs": [
+    "Luke 15:28-30"
+   ],
+   "text": "He felt overlooked. He says he has served for many years and never disobeyed, yet was never given even a goat for a feast with his friends. Now the brother who wasted everything gets the fattened calf. He is counting what each of them has earned, and by that count the party looks unjust."
+  },
+  {
+   "slug": "was-the-father-unfair",
+   "question": "Was the father unfair to him?",
+   "verse_refs": [
+    "Luke 15:12",
+    "Luke 15:31"
+   ],
+   "text": "The father answers that himself. Son, you are always with me, and all that is mine is yours. Earlier the story says the father divided his livelihood between them, so the older son already had his share. The welcome given to his brother took nothing away from him. It was joy, not wages."
+  },
+  {
+   "slug": "did-he-go-in",
+   "question": "Did the older brother go in?",
+   "verse_refs": [
+    "Luke 15:32"
+   ],
+   "text": "Jesus does not say. The story stops with the father’s last words, he was lost, and is found, and with the older son still outside. Many readers think Jesus left it open on purpose, so that each listener who feels like the older brother has to finish the story for themselves."
+  },
+  {
+   "slug": "who-was-jesus-talking-to",
+   "question": "Who was Jesus telling this to?",
+   "verse_refs": [
+    "Luke 15:1-2"
+   ],
+   "text": "Luke tells us at the start of the chapter. Tax collectors and sinners were coming close to hear Jesus, and the Pharisees and scribes murmured, saying, this man welcomes sinners, and eats with them. Jesus answered with three stories, the lost sheep, the lost coin, and this one. The older brother sounds very like those who murmured."
+  },
+  {
+   "slug": "why-this-your-son",
+   "question": "Why does he say “this your son”?",
+   "verse_refs": [
+    "Luke 15:30",
+    "Luke 15:32"
+   ],
+   "text": "It is a way of keeping his distance. He will not call him my brother, so he says this your son, as if the younger man belonged only to their father. The father gently turns it around. He answers, this, your brother. Whatever has happened, the two of them still belong to each other."
+  }
+ ]
+}

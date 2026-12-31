@@ -1,0 +1,1358 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. Jesus was passing through Jericho, and the road was full of people who wanted to see him.",
+  "duration_secs": 7.28,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "me.",
+    "start": 0.56,
+    "end": 1.64
+   },
+   {
+    "text": "Jesus",
+    "start": 1.68,
+    "end": 2.04
+   },
+   {
+    "text": "was",
+    "start": 2.08,
+    "end": 2.4
+   },
+   {
+    "text": "passing",
+    "start": 2.44,
+    "end": 2.76
+   },
+   {
+    "text": "through",
+    "start": 2.8,
+    "end": 3.08
+   },
+   {
+    "text": "Jericho,",
+    "start": 3.12,
+    "end": 4.04
+   },
+   {
+    "text": "and",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "the",
+    "start": 4.2,
+    "end": 4.28
+   },
+   {
+    "text": "road",
+    "start": 4.32,
+    "end": 4.72
+   },
+   {
+    "text": "was",
+    "start": 4.76,
+    "end": 5.0
+   },
+   {
+    "text": "full",
+    "start": 5.04,
+    "end": 5.32
+   },
+   {
+    "text": "of",
+    "start": 5.36,
+    "end": 5.64
+   },
+   {
+    "text": "people",
+    "start": 5.68,
+    "end": 5.88
+   },
+   {
+    "text": "who",
+    "start": 5.92,
+    "end": 6.12
+   },
+   {
+    "text": "wanted",
+    "start": 6.16,
+    "end": 6.44
+   },
+   {
+    "text": "to",
+    "start": 6.48,
+    "end": 6.6
+   },
+   {
+    "text": "see",
+    "start": 6.64,
+    "end": 6.76
+   },
+   {
+    "text": "him.",
+    "start": 6.8,
+    "end": 7.28
+   }
+  ]
+ },
+ "L02-sean": {
+  "text": "There was a man named Zacchaeus. He was a chief tax collector, and he was rich.",
+  "duration_secs": 6.0,
+  "words": [
+   {
+    "text": "There",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "was",
+    "start": 0.32,
+    "end": 0.41300000000000003
+   },
+   {
+    "text": "a",
+    "start": 0.453,
+    "end": 0.52
+   },
+   {
+    "text": "man",
+    "start": 0.56,
+    "end": 0.84
+   },
+   {
+    "text": "named",
+    "start": 0.88,
+    "end": 1.16
+   },
+   {
+    "text": "Zacchaeus.",
+    "start": 1.2,
+    "end": 2.44
+   },
+   {
+    "text": "He",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "was",
+    "start": 2.64,
+    "end": 2.76
+   },
+   {
+    "text": "a",
+    "start": 2.8,
+    "end": 2.92
+   },
+   {
+    "text": "chief",
+    "start": 2.96,
+    "end": 3.32
+   },
+   {
+    "text": "tax",
+    "start": 3.36,
+    "end": 3.64
+   },
+   {
+    "text": "collector,",
+    "start": 3.68,
+    "end": 4.44
+   },
+   {
+    "text": "and",
+    "start": 4.48,
+    "end": 4.68
+   },
+   {
+    "text": "he",
+    "start": 4.72,
+    "end": 4.92
+   },
+   {
+    "text": "was",
+    "start": 4.96,
+    "end": 5.32
+   },
+   {
+    "text": "rich.",
+    "start": 5.36,
+    "end": 6.0
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "He collected taxes for Rome, and his neighbours did not love him for it.",
+  "duration_secs": 4.96,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "collected",
+    "start": 0.24,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "taxes",
+    "start": 0.72,
+    "end": 1.32
+   },
+   {
+    "text": "for",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "text": "Rome,",
+    "start": 1.52,
+    "end": 2.28
+   },
+   {
+    "text": "and",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "his",
+    "start": 2.48,
+    "end": 2.68
+   },
+   {
+    "text": "neighbours",
+    "start": 2.72,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "did",
+    "start": 3.28,
+    "end": 3.56
+   },
+   {
+    "text": "not",
+    "start": 3.6,
+    "end": 3.88
+   },
+   {
+    "text": "love",
+    "start": 3.92,
+    "end": 4.12
+   },
+   {
+    "text": "him",
+    "start": 4.16,
+    "end": 4.36
+   },
+   {
+    "text": "for",
+    "start": 4.4,
+    "end": 4.64
+   },
+   {
+    "text": "it.",
+    "start": 4.68,
+    "end": 4.96
+   }
+  ]
+ },
+ "L04-sean": {
+  "text": "He was trying to see who Jesus was, and couldn’t because of the crowd, because he was short.",
+  "duration_secs": 5.92,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "was",
+    "start": 0.24,
+    "end": 0.44
+   },
+   {
+    "text": "trying",
+    "start": 0.48,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "to",
+    "start": 0.72,
+    "end": 0.84
+   },
+   {
+    "text": "see",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "who",
+    "start": 1.24,
+    "end": 1.4
+   },
+   {
+    "text": "Jesus",
+    "start": 1.44,
+    "end": 1.88
+   },
+   {
+    "text": "was,",
+    "start": 1.92,
+    "end": 2.56
+   },
+   {
+    "text": "and",
+    "start": 2.6,
+    "end": 2.8
+   },
+   {
+    "text": "couldn’t",
+    "start": 2.84,
+    "end": 3.32
+   },
+   {
+    "text": "because",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "text": "of",
+    "start": 3.56,
+    "end": 3.64
+   },
+   {
+    "text": "the",
+    "start": 3.68,
+    "end": 3.8
+   },
+   {
+    "text": "crowd,",
+    "start": 3.84,
+    "end": 4.76
+   },
+   {
+    "text": "because",
+    "start": 4.8,
+    "end": 4.96
+   },
+   {
+    "text": "he",
+    "start": 5.0,
+    "end": 5.08
+   },
+   {
+    "text": "was",
+    "start": 5.12,
+    "end": 5.32
+   },
+   {
+    "text": "short.",
+    "start": 5.36,
+    "end": 5.92
+   }
+  ]
+ },
+ "L05-sean": {
+  "text": "So this rich man did something rich men do not do. He ran on ahead and climbed up into a sycamore tree to see him, for he was going to pass that way.",
+  "duration_secs": 10.48,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "this",
+    "start": 0.48,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "rich",
+    "start": 0.72,
+    "end": 1.0
+   },
+   {
+    "text": "man",
+    "start": 1.04,
+    "end": 1.32
+   },
+   {
+    "text": "did",
+    "start": 1.36,
+    "end": 1.56
+   },
+   {
+    "text": "something",
+    "start": 1.6,
+    "end": 2.04
+   },
+   {
+    "text": "rich",
+    "start": 2.08,
+    "end": 2.36
+   },
+   {
+    "text": "men",
+    "start": 2.4,
+    "end": 2.68
+   },
+   {
+    "text": "do",
+    "start": 2.72,
+    "end": 3.0
+   },
+   {
+    "text": "not",
+    "start": 3.04,
+    "end": 3.32
+   },
+   {
+    "text": "do.",
+    "start": 3.36,
+    "end": 4.2
+   },
+   {
+    "text": "He",
+    "start": 4.24,
+    "end": 4.44
+   },
+   {
+    "text": "ran",
+    "start": 4.48,
+    "end": 4.76
+   },
+   {
+    "text": "on",
+    "start": 4.8,
+    "end": 4.92
+   },
+   {
+    "text": "ahead",
+    "start": 4.96,
+    "end": 5.52
+   },
+   {
+    "text": "and",
+    "start": 5.56,
+    "end": 5.72
+   },
+   {
+    "text": "climbed",
+    "start": 5.76,
+    "end": 6.12
+   },
+   {
+    "text": "up",
+    "start": 6.16,
+    "end": 6.28
+   },
+   {
+    "text": "into",
+    "start": 6.32,
+    "end": 6.52
+   },
+   {
+    "text": "a",
+    "start": 6.56,
+    "end": 6.68
+   },
+   {
+    "text": "sycamore",
+    "start": 6.72,
+    "end": 7.24
+   },
+   {
+    "text": "tree",
+    "start": 7.28,
+    "end": 7.6
+   },
+   {
+    "text": "to",
+    "start": 7.64,
+    "end": 7.8
+   },
+   {
+    "text": "see",
+    "start": 7.84,
+    "end": 7.96
+   },
+   {
+    "text": "him,",
+    "start": 8.0,
+    "end": 8.600000000000001
+   },
+   {
+    "text": "for",
+    "start": 8.64,
+    "end": 8.760000000000002
+   },
+   {
+    "text": "he",
+    "start": 8.8,
+    "end": 8.920000000000002
+   },
+   {
+    "text": "was",
+    "start": 8.96,
+    "end": 9.08
+   },
+   {
+    "text": "going",
+    "start": 9.12,
+    "end": 9.32
+   },
+   {
+    "text": "to",
+    "start": 9.36,
+    "end": 9.56
+   },
+   {
+    "text": "pass",
+    "start": 9.6,
+    "end": 9.840000000000002
+   },
+   {
+    "text": "that",
+    "start": 9.88,
+    "end": 10.120000000000001
+   },
+   {
+    "text": "way.",
+    "start": 10.16,
+    "end": 10.48
+   }
+  ]
+ },
+ "L06-sean": {
+  "text": "He only wanted to look. Then Jesus stopped under the tree.",
+  "duration_secs": 5.04,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "only",
+    "start": 0.32,
+    "end": 0.6
+   },
+   {
+    "text": "wanted",
+    "start": 0.64,
+    "end": 1.0
+   },
+   {
+    "text": "to",
+    "start": 1.04,
+    "end": 1.16
+   },
+   {
+    "text": "look.",
+    "start": 1.2,
+    "end": 2.36
+   },
+   {
+    "text": "Then",
+    "start": 2.4,
+    "end": 3.0
+   },
+   {
+    "text": "Jesus",
+    "start": 3.04,
+    "end": 3.48
+   },
+   {
+    "text": "stopped",
+    "start": 3.52,
+    "end": 4.04
+   },
+   {
+    "text": "under",
+    "start": 4.08,
+    "end": 4.28
+   },
+   {
+    "text": "the",
+    "start": 4.32,
+    "end": 4.44
+   },
+   {
+    "text": "tree.",
+    "start": 4.48,
+    "end": 5.04
+   }
+  ]
+ },
+ "L07-sean": {
+  "text": "He looked up, and called him by name. Zacchaeus, hurry and come down, for today I must stay at your house.",
+  "duration_secs": 8.08,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "looked",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "up,",
+    "start": 0.56,
+    "end": 1.1199999999999999
+   },
+   {
+    "text": "and",
+    "start": 1.16,
+    "end": 1.4
+   },
+   {
+    "text": "called",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "text": "him",
+    "start": 1.68,
+    "end": 1.8399999999999999
+   },
+   {
+    "text": "by",
+    "start": 1.88,
+    "end": 2.16
+   },
+   {
+    "text": "name.",
+    "start": 2.2,
+    "end": 2.92
+   },
+   {
+    "text": "Zacchaeus,",
+    "start": 2.96,
+    "end": 3.96
+   },
+   {
+    "text": "hurry",
+    "start": 4.0,
+    "end": 4.36
+   },
+   {
+    "text": "and",
+    "start": 4.4,
+    "end": 4.52
+   },
+   {
+    "text": "come",
+    "start": 4.56,
+    "end": 4.76
+   },
+   {
+    "text": "down,",
+    "start": 4.8,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "for",
+    "start": 5.52,
+    "end": 5.64
+   },
+   {
+    "text": "today",
+    "start": 5.68,
+    "end": 6.28
+   },
+   {
+    "text": "I",
+    "start": 6.32,
+    "end": 6.36
+   },
+   {
+    "text": "must",
+    "start": 6.4,
+    "end": 6.68
+   },
+   {
+    "text": "stay",
+    "start": 6.72,
+    "end": 6.96
+   },
+   {
+    "text": "at",
+    "start": 7.0,
+    "end": 7.16
+   },
+   {
+    "text": "your",
+    "start": 7.2,
+    "end": 7.4
+   },
+   {
+    "text": "house.",
+    "start": 7.44,
+    "end": 8.08
+   }
+  ]
+ },
+ "L08-sean": {
+  "text": "He hurried, came down, and received him joyfully.",
+  "duration_secs": 3.92,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.253
+   },
+   {
+    "text": "hurried,",
+    "start": 0.293,
+    "end": 1.08
+   },
+   {
+    "text": "came",
+    "start": 1.12,
+    "end": 1.4
+   },
+   {
+    "text": "down,",
+    "start": 1.44,
+    "end": 1.88
+   },
+   {
+    "text": "and",
+    "start": 1.92,
+    "end": 2.32
+   },
+   {
+    "text": "received",
+    "start": 2.36,
+    "end": 2.8
+   },
+   {
+    "text": "him",
+    "start": 2.84,
+    "end": 3.08
+   },
+   {
+    "text": "joyfully.",
+    "start": 3.12,
+    "end": 3.92
+   }
+  ]
+ },
+ "L09-sean": {
+  "text": "The crowd did not share his joy. They all murmured.",
+  "duration_secs": 4.32,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "crowd",
+    "start": 0.24,
+    "end": 0.7999999999999999
+   },
+   {
+    "text": "did",
+    "start": 0.84,
+    "end": 1.08
+   },
+   {
+    "text": "not",
+    "start": 1.12,
+    "end": 1.4
+   },
+   {
+    "text": "share",
+    "start": 1.44,
+    "end": 1.72
+   },
+   {
+    "text": "his",
+    "start": 1.76,
+    "end": 2.04
+   },
+   {
+    "text": "joy.",
+    "start": 2.08,
+    "end": 2.92
+   },
+   {
+    "text": "They",
+    "start": 2.96,
+    "end": 3.16
+   },
+   {
+    "text": "all",
+    "start": 3.2,
+    "end": 3.56
+   },
+   {
+    "text": "murmured.",
+    "start": 3.6,
+    "end": 4.32
+   }
+  ]
+ },
+ "L10-crowd": {
+  "text": "He has gone in to lodge with a man who is a sinner.",
+  "duration_secs": 3.12,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "has",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "gone",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "in",
+    "start": 0.64,
+    "end": 0.7999999999999999
+   },
+   {
+    "text": "to",
+    "start": 0.84,
+    "end": 1.0
+   },
+   {
+    "text": "lodge",
+    "start": 1.04,
+    "end": 1.4
+   },
+   {
+    "text": "with",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "a",
+    "start": 1.56,
+    "end": 1.64
+   },
+   {
+    "text": "man",
+    "start": 1.68,
+    "end": 2.04
+   },
+   {
+    "text": "who",
+    "start": 2.08,
+    "end": 2.2
+   },
+   {
+    "text": "is",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "a",
+    "start": 2.36,
+    "end": 2.52
+   },
+   {
+    "text": "sinner.",
+    "start": 2.56,
+    "end": 3.12
+   }
+  ]
+ },
+ "L11-sean": {
+  "text": "Inside the house, Zacchaeus stood up.",
+  "duration_secs": 2.96,
+  "words": [
+   {
+    "text": "Inside",
+    "start": 0.0,
+    "end": 0.5599999999999999
+   },
+   {
+    "text": "the",
+    "start": 0.6,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "house,",
+    "start": 0.72,
+    "end": 1.48
+   },
+   {
+    "text": "Zacchaeus",
+    "start": 1.52,
+    "end": 2.28
+   },
+   {
+    "text": "stood",
+    "start": 2.32,
+    "end": 2.52
+   },
+   {
+    "text": "up.",
+    "start": 2.56,
+    "end": 2.96
+   }
+  ]
+ },
+ "L12-zacchaeus": {
+  "text": "Behold, Lord, half of my goods I give to the poor. If I have wrongfully exacted anything of anyone, I restore four times as much.",
+  "duration_secs": 9.28,
+  "words": [
+   {
+    "text": "Behold,",
+    "start": 0.0,
+    "end": 0.72
+   },
+   {
+    "text": "Lord,",
+    "start": 0.76,
+    "end": 1.4
+   },
+   {
+    "text": "half",
+    "start": 1.44,
+    "end": 1.68
+   },
+   {
+    "text": "of",
+    "start": 1.72,
+    "end": 1.8
+   },
+   {
+    "text": "my",
+    "start": 1.84,
+    "end": 2.04
+   },
+   {
+    "text": "goods",
+    "start": 2.08,
+    "end": 2.44
+   },
+   {
+    "text": "I",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "give",
+    "start": 2.64,
+    "end": 2.84
+   },
+   {
+    "text": "to",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "text": "the",
+    "start": 3.0,
+    "end": 3.08
+   },
+   {
+    "text": "poor.",
+    "start": 3.12,
+    "end": 4.04
+   },
+   {
+    "text": "If",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "I",
+    "start": 4.24,
+    "end": 4.36
+   },
+   {
+    "text": "have",
+    "start": 4.4,
+    "end": 4.6
+   },
+   {
+    "text": "wrongfully",
+    "start": 4.64,
+    "end": 5.0
+   },
+   {
+    "text": "exacted",
+    "start": 5.04,
+    "end": 5.64
+   },
+   {
+    "text": "anything",
+    "start": 5.68,
+    "end": 6.2
+   },
+   {
+    "text": "of",
+    "start": 6.24,
+    "end": 6.36
+   },
+   {
+    "text": "anyone,",
+    "start": 6.4,
+    "end": 7.24
+   },
+   {
+    "text": "I",
+    "start": 7.28,
+    "end": 7.6
+   },
+   {
+    "text": "restore",
+    "start": 7.64,
+    "end": 7.999999999999999
+   },
+   {
+    "text": "four",
+    "start": 8.04,
+    "end": 8.200000000000001
+   },
+   {
+    "text": "times",
+    "start": 8.24,
+    "end": 8.600000000000001
+   },
+   {
+    "text": "as",
+    "start": 8.64,
+    "end": 8.760000000000002
+   },
+   {
+    "text": "much.",
+    "start": 8.8,
+    "end": 9.28
+   }
+  ]
+ },
+ "L13-sean": {
+  "text": "Jesus said to him, Today, salvation has come to this house, because he also is a son of Abraham.",
+  "duration_secs": 8.24,
+  "words": [
+   {
+    "text": "Jesus",
+    "start": 0.0,
+    "end": 0.5599999999999999
+   },
+   {
+    "text": "said",
+    "start": 0.6,
+    "end": 0.76
+   },
+   {
+    "text": "to",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "text": "him,",
+    "start": 1.0,
+    "end": 1.72
+   },
+   {
+    "text": "Today,",
+    "start": 1.76,
+    "end": 2.68
+   },
+   {
+    "text": "salvation",
+    "start": 2.72,
+    "end": 3.48
+   },
+   {
+    "text": "has",
+    "start": 3.52,
+    "end": 3.8
+   },
+   {
+    "text": "come",
+    "start": 3.84,
+    "end": 4.12
+   },
+   {
+    "text": "to",
+    "start": 4.16,
+    "end": 4.28
+   },
+   {
+    "text": "this",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "text": "house,",
+    "start": 4.68,
+    "end": 5.52
+   },
+   {
+    "text": "because",
+    "start": 5.56,
+    "end": 5.88
+   },
+   {
+    "text": "he",
+    "start": 5.92,
+    "end": 6.12
+   },
+   {
+    "text": "also",
+    "start": 6.16,
+    "end": 6.68
+   },
+   {
+    "text": "is",
+    "start": 6.72,
+    "end": 6.84
+   },
+   {
+    "text": "a",
+    "start": 6.88,
+    "end": 7.08
+   },
+   {
+    "text": "son",
+    "start": 7.12,
+    "end": 7.32
+   },
+   {
+    "text": "of",
+    "start": 7.36,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "Abraham.",
+    "start": 7.52,
+    "end": 8.24
+   }
+  ]
+ },
+ "L14-sean": {
+  "text": "For the Son of Man came to seek and to save that which was lost.",
+  "duration_secs": 4.8,
+  "words": [
+   {
+    "text": "For",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "the",
+    "start": 0.2,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "Son",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "of",
+    "start": 0.64,
+    "end": 0.76
+   },
+   {
+    "text": "Man",
+    "start": 0.8,
+    "end": 1.24
+   },
+   {
+    "text": "came",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "text": "to",
+    "start": 1.56,
+    "end": 1.8
+   },
+   {
+    "text": "seek",
+    "start": 1.84,
+    "end": 2.28
+   },
+   {
+    "text": "and",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "to",
+    "start": 2.48,
+    "end": 2.68
+   },
+   {
+    "text": "save",
+    "start": 2.72,
+    "end": 3.32
+   },
+   {
+    "text": "that",
+    "start": 3.36,
+    "end": 3.64
+   },
+   {
+    "text": "which",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "text": "was",
+    "start": 3.92,
+    "end": 4.12
+   },
+   {
+    "text": "lost.",
+    "start": 4.16,
+    "end": 4.8
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "Zacchaeus climbed a tree to look for Jesus. He found that Jesus had come looking for him.",
+  "duration_secs": 6.24,
+  "words": [
+   {
+    "text": "Zacchaeus",
+    "start": 0.0,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "climbed",
+    "start": 0.72,
+    "end": 1.08
+   },
+   {
+    "text": "a",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "tree",
+    "start": 1.48,
+    "end": 1.72
+   },
+   {
+    "text": "to",
+    "start": 1.76,
+    "end": 1.88
+   },
+   {
+    "text": "look",
+    "start": 1.92,
+    "end": 2.12
+   },
+   {
+    "text": "for",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "text": "Jesus.",
+    "start": 2.32,
+    "end": 3.32
+   },
+   {
+    "text": "He",
+    "start": 3.36,
+    "end": 3.56
+   },
+   {
+    "text": "found",
+    "start": 3.6,
+    "end": 3.92
+   },
+   {
+    "text": "that",
+    "start": 3.96,
+    "end": 4.12
+   },
+   {
+    "text": "Jesus",
+    "start": 4.16,
+    "end": 4.72
+   },
+   {
+    "text": "had",
+    "start": 4.76,
+    "end": 4.96
+   },
+   {
+    "text": "come",
+    "start": 5.0,
+    "end": 5.16
+   },
+   {
+    "text": "looking",
+    "start": 5.2,
+    "end": 5.56
+   },
+   {
+    "text": "for",
+    "start": 5.6,
+    "end": 5.84
+   },
+   {
+    "text": "him.",
+    "start": 5.88,
+    "end": 6.24
+   }
+  ]
+ },
+ "L16-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.24,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "are",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "wondering?",
+    "start": 0.56,
+    "end": 1.56
+   },
+   {
+    "text": "Ask",
+    "start": 1.6,
+    "end": 1.8
+   },
+   {
+    "text": "me.",
+    "start": 1.84,
+    "end": 2.24
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "were-the-days-twenty-four-hours",
+   "question": "Were the days twenty-four hours long?",
+   "storyteller": "sean",
+   "audio": "answers/A01-were-the-days-twenty-four-hours.mp3",
+   "duration_ms": 21002,
+   "verse_refs": [
+    "Genesis 1:5",
+    "Genesis 1:16"
+   ],
+   "transcript": "Christians who love and trust the Bible read this differently. Some understand six ordinary days. Others point out that the Hebrew word for day can also mean a longer time, and that the sun is not made until the fourth day. What the text gives everyone is an order, and a maker."
+  },
+  {
+   "id": "A02",
+   "slug": "what-is-the-image-of-god",
+   "question": "What does it mean to be made in God’s image?",
+   "storyteller": "sean",
+   "audio": "answers/A02-what-is-the-image-of-god.mp3",
+   "duration_ms": 20271,
+   "verse_refs": [
+    "Genesis 1:26-27"
+   ],
+   "transcript": "The chapter does not give a definition. But notice what it does say. It is said only of people, not of the animals. It is said of male and female alike. And it comes with a task, to look after the earth. Whatever else it means, every person carries it."
+  },
+  {
+   "id": "A03",
+   "slug": "why-did-god-rest",
+   "question": "Why did God rest? Was he tired?",
+   "storyteller": "sean",
+   "audio": "answers/A03-why-did-god-rest.mp3",
+   "duration_ms": 18756,
+   "verse_refs": [
+    "Genesis 2:2-3",
+    "Isaiah 40:28",
+    "Exodus 20:11"
+   ],
+   "transcript": "The text does not say he was tired, and the prophet Isaiah says God does not grow weary. Rested here means he stopped, because the work was finished. Then he blessed that day and made it holy. Later, the command to keep a day of rest points back to this one."
+  },
+  {
+   "id": "A04",
+   "slug": "who-is-us",
+   "question": "Who is God speaking to when he says, in our image?",
+   "storyteller": "sean",
+   "audio": "answers/A04-who-is-us.mp3",
+   "duration_ms": 20767,
+   "verse_refs": [
+    "Genesis 1:26",
+    "Genesis 1:2"
+   ],
+   "transcript": "The chapter does not explain it, and readers have understood it in more than one way. Some hear God addressing his heavenly court. Many Christians hear an early hint of Father, Son, and Spirit, and notice the Spirit of God already present in verse two. The very next verse says, his own image."
+  },
+  {
+   "id": "A05",
+   "slug": "why-it-was-good",
+   "question": "Why does it keep saying it was good?",
+   "storyteller": "sean",
+   "audio": "answers/A05-why-it-was-good.mp3",
+   "duration_ms": 20924,
+   "verse_refs": [
+    "Genesis 1:10",
+    "Genesis 1:31"
+   ],
+   "transcript": "It is the chapter’s refrain. Day after day, God looks at what he has made and sees that it is good. The world is not an accident, and the physical world is not something bad. At the end, looking at everything together, people included, the words change to very good."
+  }
+ ]
+}

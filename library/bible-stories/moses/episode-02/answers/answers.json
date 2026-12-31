@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-take-off-his-sandals",
+   "question": "Why did Moses have to take off his sandals?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-take-off-his-sandals.mp3",
+   "duration_ms": 19487,
+   "verse_refs": [
+    "Exodus 3:5",
+    "Joshua 5:15"
+   ],
+   "transcript": "Because the place was holy ground. Taking off sandals was a sign of respect and humility, as it still is in many parts of the world. The ground was not special in itself. It was holy because God was present there. Joshua is told the same thing later, near Jericho."
+  },
+  {
+   "id": "A02",
+   "slug": "why-did-the-bush-not-burn-up",
+   "question": "Why did the bush not burn up?",
+   "storyteller": "sean",
+   "audio": "answers/A02-why-did-the-bush-not-burn-up.mp3",
+   "duration_ms": 21316,
+   "verse_refs": [
+    "Exodus 3:2-3"
+   ],
+   "transcript": "The text does not explain how. It says the bush burned with fire and was not consumed, and that this strange sight is what made Moses turn aside to look. This was not an ordinary fire feeding on wood. It marked the presence of God, and the story cares most about who spoke from it."
+  },
+  {
+   "id": "A03",
+   "slug": "what-does-i-am-mean",
+   "question": "What does I AM WHO I AM mean?",
+   "storyteller": "sean",
+   "audio": "answers/A03-what-does-i-am-mean.mp3",
+   "duration_ms": 24999,
+   "verse_refs": [
+    "Exodus 3:14-15"
+   ],
+   "transcript": "It is the answer God gives when Moses asks his name. The Hebrew can also be translated, I will be what I will be. It says that God simply is: not made by anyone, not dependent on anything, and present. The name printed as the LORD in English Bibles is connected to this same Hebrew verb, to be."
+  },
+  {
+   "id": "A04",
+   "slug": "why-was-moses-in-midian",
+   "question": "Why was Moses in Midian?",
+   "storyteller": "sean",
+   "audio": "answers/A04-why-was-moses-in-midian.mp3",
+   "duration_ms": 20689,
+   "verse_refs": [
+    "Exodus 2:11-15",
+    "Exodus 2:21"
+   ],
+   "transcript": "He had fled there. Moses was born to Hebrew parents and raised by Pharaoh’s daughter. As a grown man he killed an Egyptian who was beating a Hebrew, and when Pharaoh heard of it, Moses ran to Midian. There he married Zipporah, a daughter of the priest of Midian, and kept the family’s flock."
+  },
+  {
+   "id": "A05",
+   "slug": "did-moses-say-yes",
+   "question": "Did Moses say yes straight away?",
+   "storyteller": "sean",
+   "audio": "answers/A05-did-moses-say-yes.mp3",
+   "duration_ms": 22439,
+   "verse_refs": [
+    "Exodus 3:11",
+    "Exodus 4:10-16"
+   ],
+   "transcript": "No. He asked, who am I? Then he raised more objections: the people would not believe him, and he was slow of speech. In the end he asked God to send someone else. God answered each objection, gave him signs, and sent his brother Aaron to speak alongside him. Then Moses went."
+  }
+ ]
+}

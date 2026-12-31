@@ -1,0 +1,33 @@
+{
+ "method": "ElevenLabs creative_transcribe_audio, eleven_scribe_v1, 0 credits",
+ "checked": "2026-12-30",
+ "result": "all 19 lines and all 5 answers match the script word for word",
+ "lines": {
+  "L01": "Walk with me. Jesus had died, and been laid in a tomb cut into rock. Now it is the third day.",
+  "L02": "Now on the first day of the week, Mary Magdalene went early, while it was still dark, to the tomb, and saw that the stone had been taken away from the tomb.",
+  "L03": "She ran to Simon Peter and the other disciple, the one Jesus loved.",
+  "L04": "They have taken away the Lord out of the tomb, and we don’t know where they have laid him!",
+  "L05": "They both ran together. The other disciple outran Peter and came to the tomb first.",
+  "L06": "Peter went straight in. He saw the linen cloths lying, and the cloth that had been on his head, not lying with the linen cloths, but rolled up in a place by itself.",
+  "L07": "So then the other disciple who came first to the tomb also entered in, and he saw and believed.",
+  "L08": "Mary stayed outside, weeping. As she wept, she stooped and looked into the tomb, and she saw two angels in white sitting, one at the head and one at the feet, where the body of Jesus had lain.",
+  "L09": "They asked her, Woman, why are you weeping?",
+  "L10": "Because they have taken away my Lord, and I don’t know where they have laid him.",
+  "L11": "When she had said this, she turned around and saw Jesus standing, and didn’t know that it was Jesus. He said to her, Woman, why are you weeping? Who are you looking for?",
+  "L12": "She thought he was the gardener.",
+  "L13": "Sir, if you have carried him away, tell me where you have laid him, and I will take him away.",
+  "L14": "Jesus said to her, Mary.",
+  "L15": "Rabboni!",
+  "L16": "It means Teacher. She knew him.",
+  "L17": "Jesus said to her, Don’t hold me, for I haven’t yet ascended to my Father; but go to my brothers and tell them, ‘I am ascending to my Father and your Father, to my God and your God.’",
+  "L18": "Mary Magdalene came and told the disciples that she had seen the Lord, and that he had said these things to her.",
+  "L19": "What are you wondering? Ask me."
+ },
+ "answers": {
+  "A01": "She was a follower of Jesus, called Magdalene, most likely after Magdala, a town by the Sea of Galilee. Luke says seven demons had gone out of her, and that she and other women supported Jesus from their own means. John places her near the cross. Nothing in the Bible calls her a prostitute; that idea came later.",
+  "A02": "John’s Gospel never gives his name. It calls him the disciple whom Jesus loved. From early times, most readers have taken him to be John, the son of Zebedee. The book itself says that this is the disciple who testifies about these things, and wrote these things. So he is telling us what he saw.",
+  "A03": "John does not explain it, so we should be careful. He records that the linen cloths were lying there, and the head cloth was rolled up in a place by itself. Many readers notice that someone stealing a body would hardly unwrap it and leave the cloths in order. John only says the other disciple saw and believed.",
+  "A04": "John does not say why. It was early, she had been weeping, and she was not expecting to see him alive. She supposed he was the gardener. Luke tells of two others, on the road to Emmaus, who did not know the risen Jesus at first either. Mary knew him when he said her name.",
+  "A05": "He gives his reason: he had not yet ascended to his Father. Many understand him to mean that Mary should not cling to him as though he were staying as before. Instead he gives her something to do. Go to my brothers and tell them. And she went, and told the disciples she had seen the Lord."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "slug": "moses",
+ "title": "Moses",
+ "description": "From a basket in the reeds to a burning bush, through the sea and into the wilderness: the man God sent to bring his people out of Egypt.",
+ "bible_ref": "Exodus 2:1-10",
+ "storyteller": "sean",
+ "episodes_planned": [
+  "the-basket-in-the-reeds",
+  "the-burning-bush",
+  "through-the-sea",
+  "bread-from-heaven"
+ ]
+}

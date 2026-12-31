@@ -1,0 +1,723 @@
+{
+ "subject": "bible-stories",
+ "series": "ruth",
+ "series_title": "Ruth",
+ "slug": "where-you-go-i-will-go",
+ "number": 1,
+ "title": "Where You Go, I Will Go",
+ "description": "A famine, three funerals, and a road home. Naomi tells her daughters-in-law to leave her. One of them will not.",
+ "honest_line": "A dramatized retelling of Ruth 1",
+ "bible_ref": "Ruth 1",
+ "storyteller": "sean",
+ "is_free": true,
+ "poster_still": "26",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "ruth": "5PRck20KwgjnuRwGS7v0",
+  "naomi": "kjru4e3T9JvEN2MRfe3n"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. This is the story of two women, and a promise made on a road."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "In the days when the judges judged, there was a famine in the land.",
+     "ref": "Ruth 1:1"
+    },
+    {
+     "text": "A man of Bethlehem took his wife and two sons to live in Moab."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "His wife was Naomi. Her husband died there. Her sons married women of Moab, Orpah and Ruth. Then both sons died,"
+    },
+    {
+     "text": "and the woman was bereaved of her two children and of her husband.",
+     "ref": "Ruth 1:5"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Then Naomi heard that"
+    },
+    {
+     "text": "the LORD had visited his people in giving them bread.",
+     "ref": "Ruth 1:6"
+    },
+    {
+     "text": "So she set out for home, and the two young women walked with her."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "On the road, Naomi stopped."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Go, return each of you to her mother’s house. May the LORD deal kindly with you, as you have dealt with the dead and with me.",
+     "ref": "Ruth 1:8"
+    }
+   ],
+   "speaker": "naomi",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Then she kissed them, and they lifted up their voices, and wept.",
+     "ref": "Ruth 1:9"
+    },
+    {
+     "text": "They said they would go with her. Again she told them to go back."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Orpah kissed her mother-in-law, but Ruth stayed with her.",
+     "ref": "Ruth 1:14"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Behold, your sister-in-law has gone back to her people and to her god. Follow your sister-in-law.",
+     "ref": "Ruth 1:15"
+    }
+   ],
+   "speaker": "naomi",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
+     "ref": "Ruth 1:16"
+    }
+   ],
+   "speaker": "ruth",
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Where you die, I will die, and there I will be buried. May the LORD do so to me, and more also, if anything but death parts you and me.",
+     "ref": "Ruth 1:17"
+    }
+   ],
+   "speaker": "ruth",
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "Naomi said no more."
+    },
+    {
+     "text": "So they both went until they came to Bethlehem.",
+     "ref": "Ruth 1:19"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The whole town stirred. The women asked,"
+    },
+    {
+     "text": "Is this Naomi?",
+     "ref": "Ruth 1:19"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Don’t call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me. I went out full, and the LORD has brought me home again empty.",
+     "ref": "Ruth 1:20-21"
+    }
+   ],
+   "speaker": "naomi",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "Naomi means pleasant. Mara means bitter. But she had not come home alone."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "They came to Bethlehem in the beginning of barley harvest.",
+     "ref": "Ruth 1:22"
+    },
+    {
+     "text": "And that harvest is where the story goes next."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "three-women-on-the-road",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "famine-in-the-land",
+   "end": [
+    "word",
+    2,
+    14,
+    -0.3
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "family-leaves-for-moab",
+   "end": [
+    "word",
+    3,
+    4,
+    -0.12
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "husband-died",
+   "end": [
+    "word",
+    3,
+    8,
+    -0.06
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "sons-married",
+   "end": [
+    "word",
+    3,
+    17,
+    -0.12
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "06",
+   "slug": "three-graves",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "07",
+   "slug": "bread-in-bethlehem",
+   "end": [
+    "word",
+    4,
+    14,
+    -0.15
+   ]
+  },
+  {
+   "id": "08",
+   "slug": "setting-out",
+   "end": [
+    "line",
+    5,
+    -0.15
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "naomi-stops",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "10",
+   "slug": "go-return",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ],
+   "still": "10",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "11",
+   "slug": "they-wept",
+   "end": [
+    "word",
+    7,
+    12,
+    -0.06
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "12",
+   "slug": "the-road-back",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ]
+  },
+  {
+   "id": "13",
+   "slug": "orpah-goes",
+   "end": [
+    "line",
+    9,
+    -0.25
+   ]
+  },
+  {
+   "id": "14",
+   "slug": "follow-her",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ],
+   "still": "14",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "15",
+   "slug": "dont-urge-me",
+   "end": [
+    "word",
+    10,
+    12,
+    -0.05
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "16",
+   "slug": "where-you-go",
+   "end": [
+    "word",
+    10,
+    26,
+    -0.25
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "18",
+   "slug": "your-people-my-people",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "14b",
+   "slug": "where-you-die",
+   "end": [
+    "word",
+    11,
+    12,
+    -0.05
+   ],
+   "still": "14",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "17",
+   "slug": "nothing-but-death",
+   "end": [
+    "line",
+    12,
+    -0.3
+   ],
+   "still": "17",
+   "push": "in",
+   "zoom": 0.08
+  },
+  {
+   "id": "19",
+   "slug": "they-both-went",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ]
+  },
+  {
+   "id": "20",
+   "slug": "bethlehem",
+   "end": [
+    "word",
+    13,
+    4,
+    -0.25
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "21",
+   "slug": "is-this-naomi",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "22",
+   "slug": "call-me-mara",
+   "end": [
+    "word",
+    14,
+    16,
+    -0.3
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "23",
+   "slug": "empty",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "24",
+   "slug": "not-alone",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ],
+   "still": "24",
+   "push": "out",
+   "zoom": 0.07
+  },
+  {
+   "id": "25",
+   "slug": "barley-harvest",
+   "end": [
+    "word",
+    16,
+    10,
+    -0.1
+   ]
+  },
+  {
+   "id": "26",
+   "slug": "the-field",
+   "end": [
+    "line",
+    17,
+    -0.25
+   ]
+  },
+  {
+   "id": "27",
+   "slug": "ask-me",
+   "end": [
+    "end"
+   ],
+   "still": "20",
+   "push": "out",
+   "zoom": 0.06
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    1.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    9,
+    0.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -41,
+   "align": "tail",
+   "fade_in": 3,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "06"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "01",
+    0.4
+   ],
+   "once": true,
+   "max": 5,
+   "level": -37
+  },
+  {
+   "file": "audio/barley-breeze.mp3",
+   "from": [
+    "shot",
+    "07"
+   ],
+   "to": [
+    "shotend",
+    "07"
+   ],
+   "level": -41,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "08"
+   ],
+   "to": [
+    "shotend",
+    "19"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "08",
+    0.2
+   ],
+   "once": true,
+   "max": 4,
+   "level": -37
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "13",
+    0.3
+   ],
+   "once": true,
+   "max": 4,
+   "level": -38
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "19",
+    0.2
+   ],
+   "once": true,
+   "max": 5,
+   "level": -37
+  },
+  {
+   "file": "audio/town-murmur.mp3",
+   "from": [
+    "shot",
+    "20",
+    1.0
+   ],
+   "to": [
+    "shotend",
+    "22"
+   ],
+   "level": -44,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "23"
+   ],
+   "to": [
+    "shotend",
+    "24"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/barley-breeze.mp3",
+   "from": [
+    "shot",
+    "25"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -41,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/birdsong.mp3",
+   "from": [
+    "shot",
+    "26"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -45,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "why-did-they-go-to-moab",
+   "question": "Why did the family go to Moab?",
+   "verse_refs": [
+    "Ruth 1:1-2"
+   ],
+   "text": "Because of hunger. There was a famine in the land, and it reached Bethlehem, a town whose name means house of bread. Moab lay to the east, across the Dead Sea, and there was food there. The family went to live for a while, and stayed about ten years."
+  },
+  {
+   "slug": "who-were-the-moabites",
+   "question": "Who were the Moabites?",
+   "verse_refs": [
+    "Genesis 19:37",
+    "Ruth 1:15"
+   ],
+   "text": "Neighbours of Israel, living east of the Dead Sea. Genesis traces them back to Lot, the nephew of Abraham, so they were distant relatives. But they worshipped other gods, and the two peoples were often enemies. That is why it matters that Ruth is called the Moabitess. She was an outsider."
+  },
+  {
+   "slug": "was-orpah-wrong",
+   "question": "Was Orpah wrong to go back?",
+   "verse_refs": [
+    "Ruth 1:8-14"
+   ],
+   "text": "The story does not say so. Naomi told both women to go home, twice, and prayed that the LORD would deal kindly with them. Orpah wept, kissed her mother-in-law, and did what she was asked. She is not blamed. Her choice shows how unexpected Ruth’s choice was."
+  },
+  {
+   "slug": "why-call-me-mara",
+   "question": "Why did Naomi ask to be called Mara?",
+   "verse_refs": [
+    "Ruth 1:20-21"
+   ],
+   "text": "Her name, Naomi, means pleasant, and it no longer fit. Mara means bitter. She had left Bethlehem with a husband and two sons and come back without them. She says plainly that the Almighty has dealt bitterly with her. The story lets her say it, and does not correct her."
+  },
+  {
+   "slug": "what-did-ruth-give-up",
+   "question": "What did Ruth give up?",
+   "verse_refs": [
+    "Ruth 1:16-17"
+   ],
+   "text": "Nearly everything she knew. Her own people, her country, and the gods she grew up with. In Bethlehem she would be a foreigner and a widow, with an older widow to care for and no promise of a husband or a home. She bound herself to Naomi for life, and to Naomi’s God."
+  }
+ ]
+}

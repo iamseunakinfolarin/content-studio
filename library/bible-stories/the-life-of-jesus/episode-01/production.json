@@ -1,0 +1,775 @@
+{
+ "subject": "bible-stories",
+ "series": "the-life-of-jesus",
+ "series_title": "The Life of Jesus",
+ "slug": "no-room",
+ "number": 1,
+ "title": "No Room",
+ "description": "An emperor orders the whole world to be counted. A man from Nazareth travels south with Mary. And in Bethlehem, her firstborn son is laid in a feeding trough.",
+ "honest_line": "A dramatized retelling of Luke 2:1-7",
+ "bible_ref": "Luke 2:1-7",
+ "storyteller": "sean",
+ "is_free": true,
+ "poster_still": "19",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. This is where the life of Jesus begins, and it begins with an order from Rome."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled.",
+     "ref": "Luke 2:1"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "An enrollment was a counting of people. Luke adds a detail to fix the date."
+    },
+    {
+     "text": "This was the first enrollment made when Quirinius was governor of Syria.",
+     "ref": "Luke 2:2"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "All went to enroll themselves, everyone to his own city.",
+     "ref": "Luke 2:3"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David,",
+     "ref": "Luke 2:4"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "It was a journey of several days, south through the hills. And he did not go alone."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He went"
+    },
+    {
+     "text": "to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant.",
+     "ref": "Luke 2:5"
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Luke does not describe the road. He does not tell us how they traveled, or how long they stayed."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "While they were there, the day had come for her to give birth.",
+     "ref": "Luke 2:6"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "She gave birth to her firstborn son.",
+     "ref": "Luke 2:7"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "She wrapped him in bands of cloth and laid him in a feeding trough,",
+     "ref": "Luke 2:7"
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "because there was no room for them in the inn.",
+     "ref": "Luke 2:7"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "A feeding trough is where animals eat. That was his first bed."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "An emperor gave the order, and the whole world moved. And in David’s city, a child was laid where there was room."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Luke tells it in a few plain sentences. No palace, and no room. A mother, her firstborn son, and bands of cloth."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "01",
+   "end": [
+    "line",
+    1,
+    4.8
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "02",
+   "end": [
+    "word",
+    2,
+    4,
+    0
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "03",
+   "end": [
+    "word",
+    2,
+    11,
+    0
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "04",
+   "end": [
+    "line",
+    3,
+    0
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "05",
+   "end": [
+    "line",
+    3,
+    6.0
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "06",
+   "slug": "06",
+   "end": [
+    "line",
+    4,
+    0
+   ],
+   "still": "06",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "07",
+   "slug": "07",
+   "end": [
+    "line",
+    5,
+    0
+   ]
+  },
+  {
+   "id": "08",
+   "slug": "08",
+   "end": [
+    "line",
+    5,
+    4.4
+   ],
+   "still": "08",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "10",
+   "end": [
+    "line",
+    5,
+    8.7
+   ],
+   "still": "10",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "09",
+   "slug": "09",
+   "end": [
+    "line",
+    6,
+    2.6
+   ]
+  },
+  {
+   "id": "11",
+   "slug": "11",
+   "end": [
+    "line",
+    7,
+    2.6
+   ]
+  },
+  {
+   "id": "12",
+   "slug": "12",
+   "end": [
+    "line",
+    8,
+    -0.35
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "14",
+   "slug": "14",
+   "end": [
+    "line",
+    8,
+    2.3
+   ],
+   "still": "14",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "13",
+   "end": [
+    "line",
+    8,
+    5.0
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "15",
+   "end": [
+    "line",
+    9,
+    1.4
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "16",
+   "slug": "16",
+   "end": [
+    "line",
+    10,
+    -0.3
+   ]
+  },
+  {
+   "id": "17",
+   "slug": "17",
+   "end": [
+    "line",
+    11,
+    -0.15
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "18",
+   "end": [
+    "line",
+    11,
+    2.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "19",
+   "slug": "19",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "20",
+   "slug": "20",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "20",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "21",
+   "slug": "21",
+   "end": [
+    "line",
+    13,
+    2.9
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "19b",
+   "slug": "19b",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "19",
+   "push": "out",
+   "zoom": 0.08
+  },
+  {
+   "id": "02b",
+   "slug": "02b",
+   "end": [
+    "line",
+    14,
+    2.0
+   ],
+   "still": "02",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "07b",
+   "slug": "07b",
+   "end": [
+    "line",
+    14,
+    4.4
+   ],
+   "clip": "07",
+   "from": 2.4
+  },
+  {
+   "id": "22",
+   "slug": "22",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "23",
+   "slug": "23",
+   "end": [
+    "line",
+    15,
+    2.95
+   ],
+   "still": "23",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "06b",
+   "slug": "06b",
+   "end": [
+    "line",
+    15,
+    4.2
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.04
+  },
+  {
+   "id": "20b",
+   "slug": "20b",
+   "end": [
+    "line",
+    15,
+    5.26
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.04
+  },
+  {
+   "id": "22b",
+   "slug": "22b",
+   "end": [
+    "line",
+    15,
+    6.3
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.04
+  },
+  {
+   "id": "19c",
+   "slug": "19c",
+   "end": [
+    "line",
+    15,
+    7.8
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "18b",
+   "slug": "18b",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ],
+   "still": "18",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "24",
+   "slug": "24",
+   "end": [
+    "end"
+   ],
+   "still": "24",
+   "push": "out",
+   "zoom": 0.07
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    8,
+    2.3
+   ],
+   "level": -41,
+   "fade_in": 1.2,
+   "fade_out": 5
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    12,
+    -0.3
+   ],
+   "to": [
+    "line",
+    16,
+    2.25
+   ],
+   "align": "tail",
+   "level": -40,
+   "fade_in": 2.5,
+   "fade_out": 2.5
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/hooves.mp3",
+   "from": [
+    "shot",
+    "03"
+   ],
+   "once": true,
+   "max": 3.2,
+   "level": -34
+  },
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "04"
+   ],
+   "to": [
+    "shotend",
+    "05"
+   ],
+   "level": -44,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "07"
+   ],
+   "to": [
+    "shotend",
+    "07"
+   ],
+   "level": -40,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "07"
+   ],
+   "to": [
+    "shotend",
+    "14"
+   ],
+   "level": -46,
+   "fade": 2.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "09"
+   ],
+   "to": [
+    "shotend",
+    "11"
+   ],
+   "level": -41,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "13"
+   ],
+   "to": [
+    "shotend",
+    "23"
+   ],
+   "level": -44,
+   "fade": 2.0
+  },
+  {
+   "file": "audio/fire.mp3",
+   "from": [
+    "shot",
+    "13"
+   ],
+   "to": [
+    "shotend",
+    "13"
+   ],
+   "level": -44,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "16"
+   ],
+   "to": [
+    "shotend",
+    "16"
+   ],
+   "level": -42,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/fire.mp3",
+   "from": [
+    "shot",
+    "17"
+   ],
+   "to": [
+    "shotend",
+    "19"
+   ],
+   "level": -40,
+   "fade": 1.2
+  },
+  {
+   "file": "audio/murmur.mp3",
+   "from": [
+    "shot",
+    "20"
+   ],
+   "to": [
+    "shotend",
+    "20"
+   ],
+   "level": -45,
+   "fade": 0.9
+  },
+  {
+   "file": "audio/fire.mp3",
+   "from": [
+    "shot",
+    "21"
+   ],
+   "to": [
+    "shotend",
+    "19b"
+   ],
+   "level": -41,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "07b"
+   ],
+   "to": [
+    "shotend",
+    "07b"
+   ],
+   "level": -42,
+   "fade": 0.6
+  },
+  {
+   "file": "audio/fire.mp3",
+   "from": [
+    "shot",
+    "22"
+   ],
+   "to": [
+    "shotend",
+    "22"
+   ],
+   "level": -41,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/fire.mp3",
+   "from": [
+    "shot",
+    "22b"
+   ],
+   "to": [
+    "shotend",
+    "18b"
+   ],
+   "level": -42,
+   "fade": 1.0
+  }
+ ],
+ "answers": [
+  {
+   "slug": "why-bethlehem",
+   "question": "Why did they go to Bethlehem?",
+   "verse_refs": [
+    "Luke 2:4",
+    "Micah 5:2"
+   ],
+   "text": "Luke gives the reason. Joseph was of the house and family of David, and Bethlehem was David’s city, so that is where he went to be enrolled. Centuries earlier the prophet Micah had written that a ruler in Israel would come out of Bethlehem, small as it was among the clans of Judah."
+  },
+  {
+   "slug": "what-was-the-enrollment",
+   "question": "What was the enrollment?",
+   "verse_refs": [
+    "Luke 2:1-3"
+   ],
+   "text": "A registration of people, ordered by the emperor, Caesar Augustus. Rulers counted their people mainly so they could tax them. Luke names the emperor and the governor, Quirinius, to set the birth in real history. Historians still discuss exactly how this enrollment fits with other records of Quirinius."
+  },
+  {
+   "slug": "was-it-a-stable",
+   "question": "Was Jesus born in a stable?",
+   "verse_refs": [
+    "Luke 2:7"
+   ],
+   "text": "Luke never says stable. He says Mary laid him in a feeding trough, because there was no room for them in the inn. A trough suggests a place where animals were kept. The word translated inn can also mean a guest room, so it may have been part of a crowded house."
+  },
+  {
+   "slug": "what-are-bands-of-cloth",
+   "question": "What are bands of cloth?",
+   "verse_refs": [
+    "Luke 2:7",
+    "Luke 2:12"
+   ],
+   "text": "Long strips of cloth, wound snugly around a newborn. It was the ordinary way to care for a baby then, keeping him warm and held. So Mary did what any mother would do. Soon after, an angel told shepherds this would be their sign: a baby wrapped in strips of cloth, lying in a feeding trough."
+  },
+  {
+   "slug": "who-else-was-there",
+   "question": "Who else was there?",
+   "verse_refs": [
+    "Luke 2:7",
+    "Luke 2:16",
+    "Matthew 2:11"
+   ],
+   "text": "Luke names only Joseph and Mary. He mentions no innkeeper, no midwife, and no animals, though a feeding trough suggests animals were near. The first visitors he records are shepherds, who came with haste after an angel told them. The wise men appear in Matthew’s account, at a house, some time afterward."
+  }
+ ]
+}
