@@ -1,0 +1,8 @@
+{
+ "method": "pipeline/listen_back.py (faster-whisper, on the downloaded files)",
+ "checked": "2026-12-31",
+ "files": 19,
+ "result": "pass",
+ "differences": [],
+ "re_recorded": []
+}

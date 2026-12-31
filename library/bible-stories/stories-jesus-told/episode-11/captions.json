@@ -1,0 +1,296 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 115152,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4700,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus knew his friends would",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4700,
+   "end_ms": 8458,
+   "line": 1,
+   "speaker": "sean",
+   "text": "grow tired of praying. So he told them a story.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9058,
+   "end_ms": 11738,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“He also spoke a parable to them that they",
+   "verse_ref": "Luke 18:1"
+  },
+  {
+   "start_ms": 11738,
+   "end_ms": 14622,
+   "line": 2,
+   "speaker": "sean",
+   "text": "must always pray and not give up”",
+   "verse_ref": "Luke 18:1"
+  },
+  {
+   "start_ms": 15322,
+   "end_ms": 17962,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“There was a judge in a certain city who",
+   "verse_ref": "Luke 18:2"
+  },
+  {
+   "start_ms": 17962,
+   "end_ms": 21356,
+   "line": 3,
+   "speaker": "sean",
+   "text": "didn’t fear God and didn’t respect man.”",
+   "verse_ref": "Luke 18:2"
+  },
+  {
+   "start_ms": 21806,
+   "end_ms": 25777,
+   "line": 4,
+   "speaker": "sean",
+   "text": "He answered to no one. And he was in no hurry.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 26227,
+   "end_ms": 30387,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“A widow was in that city, and she often came to him”",
+   "verse_ref": "Luke 18:3"
+  },
+  {
+   "start_ms": 30387,
+   "end_ms": 33347,
+   "line": 5,
+   "speaker": "sean",
+   "text": "In that world, a widow often had no one to",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 33347,
+   "end_ms": 34351,
+   "line": 5,
+   "speaker": "sean",
+   "text": "speak for her.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 34851,
+   "end_ms": 37358,
+   "line": 6,
+   "speaker": "widow",
+   "text": "“Defend me from my adversary!”",
+   "verse_ref": "Luke 18:3"
+  },
+  {
+   "start_ms": 38058,
+   "end_ms": 40058,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“He wouldn’t for a while”",
+   "verse_ref": "Luke 18:4"
+  },
+  {
+   "start_ms": 40058,
+   "end_ms": 43018,
+   "line": 7,
+   "speaker": "sean",
+   "text": "So she came back. And back.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 43018,
+   "end_ms": 44328,
+   "line": 7,
+   "speaker": "sean",
+   "text": "And back again.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 44828,
+   "end_ms": 47179,
+   "line": 8,
+   "speaker": "widow",
+   "text": "“Defend me from my adversary!”",
+   "verse_ref": "Luke 18:3"
+  },
+  {
+   "start_ms": 47979,
+   "end_ms": 52028,
+   "line": 9,
+   "speaker": "sean",
+   "text": "At last the judge spoke, but only to himself.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 52528,
+   "end_ms": 56208,
+   "line": 10,
+   "speaker": "judge",
+   "text": "“Though I neither fear God nor respect man,",
+   "verse_ref": "Luke 18:4-5"
+  },
+  {
+   "start_ms": 56208,
+   "end_ms": 58848,
+   "line": 10,
+   "speaker": "judge",
+   "text": "yet because this widow bothers me,",
+   "verse_ref": "Luke 18:4-5"
+  },
+  {
+   "start_ms": 58848,
+   "end_ms": 61488,
+   "line": 10,
+   "speaker": "judge",
+   "text": "I will defend her, or else she will wear me",
+   "verse_ref": "Luke 18:4-5"
+  },
+  {
+   "start_ms": 61488,
+   "end_ms": 63525,
+   "line": 10,
+   "speaker": "judge",
+   "text": "out by her continual coming.”",
+   "verse_ref": "Luke 18:4-5"
+  },
+  {
+   "start_ms": 64425,
+   "end_ms": 67545,
+   "line": 11,
+   "speaker": "sean",
+   "text": "She won. Not because he was good,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 67545,
+   "end_ms": 69989,
+   "line": 11,
+   "speaker": "sean",
+   "text": "but because she would not stop.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 70689,
+   "end_ms": 72449,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Then the Lord said,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 72449,
+   "end_ms": 75365,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“Listen to what the unrighteous judge says.”",
+   "verse_ref": "Luke 18:6"
+  },
+  {
+   "start_ms": 75815,
+   "end_ms": 78735,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“Won’t God avenge his chosen ones who are",
+   "verse_ref": "Luke 18:7"
+  },
+  {
+   "start_ms": 78735,
+   "end_ms": 81095,
+   "line": 13,
+   "speaker": "sean",
+   "text": "crying out to him day and night,",
+   "verse_ref": "Luke 18:7"
+  },
+  {
+   "start_ms": 81095,
+   "end_ms": 83861,
+   "line": 13,
+   "speaker": "sean",
+   "text": "and yet he exercises patience with them?”",
+   "verse_ref": "Luke 18:7"
+  },
+  {
+   "start_ms": 84311,
+   "end_ms": 87629,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“I tell you that he will avenge them quickly.”",
+   "verse_ref": "Luke 18:8"
+  },
+  {
+   "start_ms": 88429,
+   "end_ms": 91469,
+   "line": 15,
+   "speaker": "sean",
+   "text": "The judge is not a picture of God.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 91469,
+   "end_ms": 94909,
+   "line": 15,
+   "speaker": "sean",
+   "text": "He is the opposite. If even he answered in the",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 94909,
+   "end_ms": 97415,
+   "line": 15,
+   "speaker": "sean",
+   "text": "end, how much more will God.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 97865,
+   "end_ms": 100505,
+   "line": 16,
+   "speaker": "sean",
+   "text": "Jesus ended with a question.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 100505,
+   "end_ms": 103785,
+   "line": 16,
+   "speaker": "sean",
+   "text": "“Nevertheless, when the Son of Man comes,",
+   "verse_ref": "Luke 18:8"
+  },
+  {
+   "start_ms": 103785,
+   "end_ms": 105910,
+   "line": 16,
+   "speaker": "sean",
+   "text": "will he find faith on the earth?”",
+   "verse_ref": "Luke 18:8"
+  },
+  {
+   "start_ms": 106810,
+   "end_ms": 110050,
+   "line": 17,
+   "speaker": "sean",
+   "text": "So keep praying. Do not give up.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 110500,
+   "end_ms": 112772,
+   "line": 18,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-persistent-widow",
+ "number": 11,
+ "title": "The Persistent Widow",
+ "series_title": "Stories Jesus Told",
+ "description": "A widow with no one to speak for her keeps coming to a judge who cares for nobody. Jesus told the story so his friends would keep praying and not give up.",
+ "honest_line": "A dramatized retelling of Luke 18:1-8",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 18:1-8",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 115152,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 11 · The Persistent Widow"
+ },
+ "end_credit": {
+  "start_ms": 113022,
+  "end_ms": 115152
+ },
+ "verses": [
+  {
+   "ref": "Luke 18:1",
+   "translation": "WEB",
+   "quoted_text": "He also spoke a parable to them that they must always pray and not give up",
+   "line": 2
+  },
+  {
+   "ref": "Luke 18:2",
+   "translation": "WEB",
+   "quoted_text": "There was a judge in a certain city who didn’t fear God and didn’t respect man.",
+   "line": 3
+  },
+  {
+   "ref": "Luke 18:3",
+   "translation": "WEB",
+   "quoted_text": "A widow was in that city, and she often came to him",
+   "line": 5
+  },
+  {
+   "ref": "Luke 18:3",
+   "translation": "WEB",
+   "quoted_text": "Defend me from my adversary!",
+   "line": 6
+  },
+  {
+   "ref": "Luke 18:4",
+   "translation": "WEB",
+   "quoted_text": "He wouldn’t for a while",
+   "line": 7
+  },
+  {
+   "ref": "Luke 18:3",
+   "translation": "WEB",
+   "quoted_text": "Defend me from my adversary!",
+   "line": 8
+  },
+  {
+   "ref": "Luke 18:4-5",
+   "translation": "WEB",
+   "quoted_text": "Though I neither fear God nor respect man, yet because this widow bothers me, I will defend her, or else she will wear me out by her continual coming.",
+   "line": 10
+  },
+  {
+   "ref": "Luke 18:6",
+   "translation": "WEB",
+   "quoted_text": "Listen to what the unrighteous judge says.",
+   "line": 12
+  },
+  {
+   "ref": "Luke 18:7",
+   "translation": "WEB",
+   "quoted_text": "Won’t God avenge his chosen ones who are crying out to him day and night, and yet he exercises patience with them?",
+   "line": 13
+  },
+  {
+   "ref": "Luke 18:8",
+   "translation": "WEB",
+   "quoted_text": "I tell you that he will avenge them quickly.",
+   "line": 14
+  },
+  {
+   "ref": "Luke 18:8",
+   "translation": "WEB",
+   "quoted_text": "Nevertheless, when the Son of Man comes, will he find faith on the earth?",
+   "line": 16
+  }
+ ],
+ "questions": [
+  "is-god-like-the-judge",
+  "why-a-widow",
+  "should-i-nag-god",
+  "why-quickly",
+  "what-does-the-last-question-mean"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "road-above-the-lake",
+   "start_ms": 0,
+   "end_ms": 8858,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "teacher-from-behind",
+   "start_ms": 8858,
+   "end_ms": 15122,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 3,
+   "slug": "the-city",
+   "start_ms": 15122,
+   "end_ms": 17492,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "the-judge",
+   "start_ms": 17492,
+   "end_ms": 21606,
+   "clip": "clips/04.mp4",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "his-table",
+   "start_ms": 21606,
+   "end_ms": 26027,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "the-widow-walks",
+   "start_ms": 26027,
+   "end_ms": 30237,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "no-one-to-speak",
+   "start_ms": 30237,
+   "end_ms": 34751,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "defend-me",
+   "start_ms": 34751,
+   "end_ms": 37858,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "he-walks-away",
+   "start_ms": 37858,
+   "end_ms": 39908,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "back-at-dusk",
+   "start_ms": 39908,
+   "end_ms": 41668,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "back-at-dawn",
+   "start_ms": 41668,
+   "end_ms": 44728,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 12,
+   "slug": "defend-me-again",
+   "start_ms": 44728,
+   "end_ms": 47779,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 13,
+   "slug": "the-judge-alone",
+   "start_ms": 47779,
+   "end_ms": 52328,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "at-the-window",
+   "start_ms": 52328,
+   "end_ms": 58698,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "she-will-wear-me-out",
+   "start_ms": 58698,
+   "end_ms": 64225,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 16,
+   "slug": "she-walks-out",
+   "start_ms": 64225,
+   "end_ms": 70489,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 17,
+   "slug": "the-empty-seat",
+   "start_ms": 70489,
+   "end_ms": 75615,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 18,
+   "slug": "crying-out-by-night",
+   "start_ms": 75615,
+   "end_ms": 80945,
+   "clip": "clips/19.mp4",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 19,
+   "slug": "before-dawn",
+   "start_ms": 80945,
+   "end_ms": 84111,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 20,
+   "slug": "sunrise",
+   "start_ms": 84111,
+   "end_ms": 88229,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 21,
+   "slug": "not-a-picture-of-god",
+   "start_ms": 88229,
+   "end_ms": 93079,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 22,
+   "slug": "how-much-more",
+   "start_ms": 93079,
+   "end_ms": 97665,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 23,
+   "slug": "a-question",
+   "start_ms": 97665,
+   "end_ms": 100355,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 24,
+   "slug": "the-empty-road",
+   "start_ms": 100355,
+   "end_ms": 106610,
+   "clip": "clips/24.mp4",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 25,
+   "slug": "keep-praying",
+   "start_ms": 106610,
+   "end_ms": 110300,
+   "clip": "",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 26,
+   "slug": "ask-me",
+   "start_ms": 110300,
+   "end_ms": 115152,
+   "clip": "",
+   "still": "stills/01.png"
+  }
+ ]
+}

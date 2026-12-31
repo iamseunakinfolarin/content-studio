@@ -1,0 +1,109 @@
+{
+ "flow_id": "Thx7Tws5EknkhEIUnAqB",
+ "model": "eleven_v4",
+ "lines": {
+  "L01-sean": {
+   "session": "tj1wkst3L84ubeBl2H3F",
+   "node": "JyUDlC5bhfKMlgilfob2",
+   "credits": 59
+  },
+  "L02-sean": {
+   "session": "lJvuefptBYyN8M7oo1KQ",
+   "node": "0DOUJiBkxgyIpBjgT8QI",
+   "credits": 60
+  },
+  "L03-sean": {
+   "session": "mPCSGXXEEvNS2qvb1gqQ",
+   "node": "Rm11GGyXbb8ipiN1DRsV",
+   "credits": 71
+  },
+  "L04-sean": {
+   "session": "rf1ULf8lgRONp6KiW5Ts",
+   "node": "gyG2kwpOCYzvBMU3JVlR",
+   "credits": 26
+  },
+  "L05-pharisee": {
+   "session": "ASIUrpgwpBy9FTyeDzaE",
+   "node": "JhjPZ9jW0C0tV7BueWuD",
+   "credits": 63
+  },
+  "L06-pharisee": {
+   "session": "iUg0R8gECeQgiOPHPLuz",
+   "node": "P0f7KlmujS7g1m1CsacW",
+   "credits": 27
+  },
+  "L07-sean": {
+   "session": "PGPXhL5hFa5LQNHrvV5s",
+   "node": "JzPSe0MnuCXczy6NaB4l",
+   "credits": 37
+  },
+  "L08-sean": {
+   "session": "34epZltKFzujk6WYSQBq",
+   "node": "WZVjv89yKjyK1VnuCnnn",
+   "credits": 56
+  },
+  "L09-taxman": {
+   "session": "DQrRCopXtsl2jwuyUa2U",
+   "node": "xZiutk8hRnKM1BsuyaZR",
+   "credits": 17
+  },
+  "L10-sean": {
+   "session": "q87WetIRtcbtC1LxWgcK",
+   "node": "pX18qHyDga0FsFaXbdSH",
+   "credits": 29
+  },
+  "L11-sean": {
+   "session": "6gfvtAqfM9aO9sSlWoFW",
+   "node": "sHNTNp9xRytv4ORYFUwZ",
+   "credits": 53
+  },
+  "L12-sean": {
+   "session": "YdghDXl5bfWRJQf3UOog",
+   "node": "2ipddsgCnq0lcntAfg0S",
+   "credits": 26
+  },
+  "L13-sean": {
+   "session": "mauvu8i3AMEKapQlV1gC",
+   "node": "4AXDrNAIjPj8StJdGuhU",
+   "credits": 46
+  },
+  "L14-sean": {
+   "session": "FOnKxeHYLuql55a6qZgN",
+   "node": "YZU5ws0QHNhqlYcDEPdS",
+   "credits": 42
+  },
+  "L15-sean": {
+   "session": "pf7dlNYRGQnSTLGo3TwQ",
+   "node": "GqLvNYHwpsF2t54X5t1O",
+   "credits": 16
+  }
+ },
+ "answers": {
+  "A01": {
+   "session": "KugQxKc4DyxP7ZCSK1im",
+   "node": "5jEbh3E5jTaMBtAKyoJV",
+   "credits": 156
+  },
+  "A02": {
+   "session": "wHfkTsOfROqA0uPbW6xF",
+   "node": "edvKBbiErOcFFjqvb6Nx",
+   "credits": 137
+  },
+  "A03": {
+   "session": "r2yHZ3KMk4BEAs1tqlvY",
+   "node": "guGqQdBqEo42IyEkXYYT",
+   "credits": 145
+  },
+  "A04": {
+   "session": "uSYfs1RRMtitRddALYQw",
+   "node": "Lvkhn7PSKAC7VEi4nGbD",
+   "credits": 124
+  },
+  "A05": {
+   "session": "VxAiArsM9bm6ZUQa7fpo",
+   "node": "UG4J0vMt9stB1g3oqe4Q",
+   "credits": 153
+  }
+ },
+ "credits_total": 1343
+}

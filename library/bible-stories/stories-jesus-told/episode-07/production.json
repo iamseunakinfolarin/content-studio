@@ -1,0 +1,636 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-pharisee-and-the-tax-collector",
+ "number": 7,
+ "title": "The Pharisee and the Tax Collector",
+ "description": "Two men go up to the temple to pray. One lists what he has done. The other can only ask for mercy. Jesus says which of them went home right with God.",
+ "honest_line": "A dramatized retelling of Luke 18:9-14",
+ "bible_ref": "Luke 18:9-14",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "18",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "pharisee": "9bd87D8XPvhzGcDSAcCv",
+  "taxman": "32TIPOUydgftsnHwZZxA"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Some of the people listening to Jesus were sure of their own goodness, and looked down on everyone else."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "So he told them a story."
+    },
+    {
+     "text": "Two men went up into the temple to pray; one was a Pharisee, and the other was a tax collector.",
+     "ref": "Luke 18:10"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Pharisees were respected for keeping God’s law with great care. Tax collectors gathered money under Rome, and had a name for taking too much."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The Pharisee stood and prayed by himself like this:",
+     "ref": "Luke 18:11"
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "God, I thank you that I am not like the rest of men: extortionists, unrighteous, adulterers, or even like this tax collector.",
+     "ref": "Luke 18:11"
+    }
+   ],
+   "speaker": "pharisee",
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "I fast twice a week. I give tithes of all that I get.",
+     "ref": "Luke 18:12"
+    }
+   ],
+   "speaker": "pharisee",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "All of it may well have been true. But listen to who his prayer is about."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "But the tax collector, standing far away, wouldn’t even lift up his eyes to heaven, but beat his chest, saying,",
+     "ref": "Luke 18:13"
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "God, be merciful to me, a sinner!",
+     "ref": "Luke 18:13"
+    }
+   ],
+   "speaker": "taxman",
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "No list. No comparison. Seven words, and nothing to offer."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Then Jesus gave his verdict."
+    },
+    {
+     "text": "I tell you, this man went down to his house justified rather than the other;",
+     "ref": "Luke 18:14"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Justified. Right with God. The one nobody expected."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "for everyone who exalts himself will be humbled, but he who humbles himself will be exalted.",
+     "ref": "Luke 18:14"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "One man told God how good he was. The other asked for mercy, and went home with it."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "hillside-listeners",
+   "end": [
+    "word",
+    1,
+    10
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "sure-of-themselves",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "two-men-go-up",
+   "end": [
+    "word",
+    2,
+    15
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "the-pharisee",
+   "end": [
+    "word",
+    2,
+    19
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "05",
+   "slug": "the-tax-collector",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "06",
+   "slug": "respected-in-the-street",
+   "end": [
+    "word",
+    3,
+    10
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "07",
+   "slug": "toll-table",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "08",
+   "slug": "stands-in-the-court",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "arms-raised",
+   "end": [
+    "word",
+    5,
+    13
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "the-rest-of-men",
+   "end": [
+    "word",
+    5,
+    16
+   ]
+  },
+  {
+   "id": "11",
+   "slug": "this-tax-collector",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "12",
+   "slug": "fasts-and-tithes",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ],
+   "still": "12",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "alone-in-the-court",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ],
+   "still": "13",
+   "push": "out",
+   "zoom": 0.07
+  },
+  {
+   "id": "14",
+   "slug": "standing-far-away",
+   "end": [
+    "word",
+    8,
+    7
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "eyes-down",
+   "end": [
+    "word",
+    8,
+    15
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "16",
+   "slug": "beats-his-chest",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "17",
+   "slug": "be-merciful",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ],
+   "still": "17",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "18",
+   "slug": "two-prayers",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ],
+   "still": "18",
+   "push": "out",
+   "zoom": 0.07
+  },
+  {
+   "id": "19",
+   "slug": "jesus-gives-verdict",
+   "end": [
+    "word",
+    11,
+    8
+   ]
+  },
+  {
+   "id": "20",
+   "slug": "went-down-justified",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ]
+  },
+  {
+   "id": "21",
+   "slug": "at-his-door",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "exalts-himself",
+   "end": [
+    "word",
+    13,
+    8
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "23",
+   "slug": "humbles-himself",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ]
+  },
+  {
+   "id": "24",
+   "slug": "told-god-how-good",
+   "end": [
+    "word",
+    14,
+    8
+   ],
+   "still": "09",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "25",
+   "slug": "home-with-mercy",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ]
+  },
+  {
+   "id": "26",
+   "slug": "ask-me",
+   "end": [
+    "end"
+   ],
+   "still": "26",
+   "push": "in",
+   "zoom": 0.05
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    8,
+    0.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    8,
+    -0.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -41,
+   "fade_in": 3,
+   "fade_out": 2.5
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "02"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "03",
+    0.2
+   ],
+   "once": true,
+   "max": 5,
+   "level": -36
+  },
+  {
+   "file": "audio/crowd.mp3",
+   "from": [
+    "shot",
+    "06"
+   ],
+   "to": [
+    "shotend",
+    "07"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/hall-echo.mp3",
+   "from": [
+    "shot",
+    "08"
+   ],
+   "to": [
+    "shotend",
+    "18"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "19"
+   ],
+   "to": [
+    "shotend",
+    "19",
+    0.5
+   ],
+   "level": -45,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "20",
+    0.2
+   ],
+   "once": true,
+   "max": 4.5,
+   "level": -37
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "21"
+   ],
+   "to": [
+    "shotend",
+    "21"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/hall-echo.mp3",
+   "from": [
+    "shot",
+    "22"
+   ],
+   "to": [
+    "shotend",
+    "22"
+   ],
+   "level": -43,
+   "fade": 0.6
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "23",
+    0.2
+   ],
+   "once": true,
+   "max": 4,
+   "level": -37
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "25"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -43,
+   "fade": 1.2
+  }
+ ],
+ "answers": [
+  {
+   "slug": "who-were-the-pharisees",
+   "question": "Who were the Pharisees?",
+   "verse_refs": [
+    "Luke 18:9",
+    "Luke 18:12"
+   ],
+   "text": "They were a Jewish group devoted to keeping God’s law carefully in everyday life, and many people respected them. The Gospels show Jesus eating with Pharisees and also arguing with them. He does not fault this man for fasting or giving. The trouble in the story is that he trusted in himself and despised others."
+  },
+  {
+   "slug": "why-were-tax-collectors-disliked",
+   "question": "Why were tax collectors disliked?",
+   "verse_refs": [
+    "Luke 3:12-13"
+   ],
+   "text": "They collected taxes and tolls under Roman rule, so many saw them as working for the occupier. They also had a name for taking more than was due. When tax collectors asked John the Baptist what they should do, he told them to collect no more than what was appointed to them."
+  },
+  {
+   "slug": "was-the-pharisee-lying",
+   "question": "Was the Pharisee lying?",
+   "verse_refs": [
+    "Luke 18:11-12"
+   ],
+   "text": "Nothing in the story says so. He may well have fasted twice a week and given a tenth of everything he got. His prayer begins with thanks, but it is really a report on himself, measured against other people. He asks God for nothing. And Jesus says he was not the one who went home justified."
+  },
+  {
+   "slug": "what-does-justified-mean",
+   "question": "What does justified mean?",
+   "verse_refs": [
+    "Luke 18:14"
+   ],
+   "text": "It is a word from the law court. It means declared to be in the right. Jesus says the tax collector went home right with God. He had not earned it, and he did not claim to. He brought nothing except the truth about himself, and he asked for mercy."
+  },
+  {
+   "slug": "does-doing-good-not-matter",
+   "question": "Does this mean doing good does not matter?",
+   "verse_refs": [
+    "Luke 18:9",
+    "Matthew 6:1-18"
+   ],
+   "text": "No. Jesus taught his followers to give, to pray, and to fast. The warning is about what we trust, and how we look at other people. Luke says the story was for people convinced of their own righteousness, who despised all others. Good deeds turn dangerous when they become a reason to look down on someone."
+  }
+ ]
+}

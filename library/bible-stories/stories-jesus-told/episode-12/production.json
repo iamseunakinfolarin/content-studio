@@ -1,0 +1,598 @@
+{
+  "subject": "bible-stories",
+  "series": "stories-jesus-told",
+  "series_title": "Stories Jesus Told",
+  "slug": "the-mustard-seed",
+  "number": 12,
+  "title": "The Mustard Seed",
+  "description": "A seed small enough to lose between two fingers, and a lump of yeast hidden in a heap of flour. Jesus tells a crowd by the lake what the Kingdom of Heaven is like.",
+  "honest_line": "A dramatized retelling of Matthew 13:31-33",
+  "bible_ref": "Matthew 13:31-33",
+  "storyteller": "sean",
+  "is_free": false,
+  "poster_still": "12",
+  "voices": {
+    "sean": "NOpBlnGInO9m6vDvFkFC"
+  },
+  "lines": [
+    {
+      "parts": [
+        {
+          "text": "Walk with me. Jesus was teaching a crowd beside the lake, and he kept reaching for small things."
+        }
+      ],
+      "gap": 0.6
+    },
+    {
+      "parts": [
+        {
+          "text": "Things a farmer could hold in his palm. Things a woman kept in her kitchen."
+        }
+      ],
+      "gap": 0.7
+    },
+    {
+      "parts": [
+        {
+          "text": "The Kingdom of Heaven is like a grain of mustard seed which a man took, and sowed in his field,",
+          "ref": "Matthew 13:31"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "A seed so small you could lose it between two fingers."
+        }
+      ],
+      "gap": 0.5
+    },
+    {
+      "parts": [
+        {
+          "text": "which indeed is smaller than all seeds.",
+          "ref": "Matthew 13:32"
+        }
+      ],
+      "gap": 0.7
+    },
+    {
+      "parts": [
+        {
+          "text": "It went into the earth, and for a while nothing showed."
+        }
+      ],
+      "gap": 0.8
+    },
+    {
+      "parts": [
+        {
+          "text": "But when it is grown, it is greater than the herbs and becomes a tree,",
+          "ref": "Matthew 13:32"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "so that the birds of the air come and lodge in its branches.",
+          "ref": "Matthew 13:32"
+        }
+      ],
+      "gap": 1.0
+    },
+    {
+      "parts": [
+        {
+          "text": "Then he told them another, from the kitchen."
+        }
+      ],
+      "gap": 0.5
+    },
+    {
+      "parts": [
+        {
+          "text": "The Kingdom of Heaven is like yeast which a woman took and hid in three measures of meal,",
+          "ref": "Matthew 13:33"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "A little yeast, hidden in a great heap of flour. Soon you could not find it at all."
+        }
+      ],
+      "gap": 0.7
+    },
+    {
+      "parts": [
+        {
+          "text": "until it was all leavened.",
+          "ref": "Matthew 13:33"
+        }
+      ],
+      "gap": 1.0
+    },
+    {
+      "parts": [
+        {
+          "text": "A seed in the ground. Yeast in the dough. Both begin small. Both work where no one can see."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "And Jesus said that is what the Kingdom of Heaven is like."
+        }
+      ],
+      "gap": 0.8
+    },
+    {
+      "parts": [
+        {
+          "text": "What are you wondering? Ask me."
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "slug": "crowd-on-the-beach",
+      "end": [
+        "word",
+        1,
+        11
+      ]
+    },
+    {
+      "id": "19a",
+      "slug": "listeners-from-behind",
+      "end": [
+        "line",
+        2,
+        -0.2
+      ],
+      "still": "19",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "02",
+      "slug": "seeds-in-a-palm",
+      "end": [
+        "word",
+        2,
+        8,
+        -0.1
+      ],
+      "still": "02",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "03",
+      "slug": "kitchen-corner",
+      "end": [
+        "line",
+        3,
+        -0.2
+      ],
+      "still": "03",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "04",
+      "slug": "farmer-walks-into-field",
+      "end": [
+        "word",
+        3,
+        11
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "farmer-sows",
+      "end": [
+        "line",
+        4,
+        -0.2
+      ],
+      "still": "05",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "06",
+      "slug": "one-seed-on-soil",
+      "end": [
+        "line",
+        5,
+        -0.2
+      ],
+      "still": "06",
+      "push": "in",
+      "zoom": 0.08
+    },
+    {
+      "id": "07",
+      "slug": "seeds-side-by-side",
+      "end": [
+        "line",
+        6,
+        -0.2
+      ],
+      "still": "07",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "08",
+      "slug": "bare-field",
+      "end": [
+        "line",
+        7,
+        -0.2
+      ],
+      "still": "08",
+      "push": "in",
+      "zoom": 0.07
+    },
+    {
+      "id": "09",
+      "slug": "sprout",
+      "end": [
+        "word",
+        7,
+        5
+      ],
+      "still": "09",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "10",
+      "slug": "grown-mustard-plant",
+      "end": [
+        "line",
+        8,
+        -0.2
+      ]
+    },
+    {
+      "id": "11",
+      "slug": "birds-in-branches",
+      "end": [
+        "word",
+        8,
+        9
+      ]
+    },
+    {
+      "id": "12a",
+      "slug": "plant-with-birds-wide",
+      "end": [
+        "line",
+        9,
+        -0.2
+      ],
+      "still": "12",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "13",
+      "slug": "village-courtyard",
+      "end": [
+        "line",
+        10,
+        -0.2
+      ],
+      "still": "13",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "14",
+      "slug": "woman-at-the-trough",
+      "end": [
+        "word",
+        10,
+        11
+      ]
+    },
+    {
+      "id": "15",
+      "slug": "leaven-on-flour",
+      "end": [
+        "word",
+        11,
+        10,
+        -0.2
+      ],
+      "still": "15",
+      "push": "in",
+      "zoom": 0.08
+    },
+    {
+      "id": "16",
+      "slug": "dough-under-cloth",
+      "end": [
+        "line",
+        12,
+        -0.2
+      ],
+      "still": "16",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "17",
+      "slug": "dough-risen",
+      "end": [
+        "line",
+        13,
+        -0.2
+      ],
+      "still": "17",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "06b",
+      "slug": "seed-again",
+      "end": [
+        "word",
+        13,
+        5,
+        -0.15
+      ],
+      "still": "06",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "15b",
+      "slug": "leaven-again",
+      "end": [
+        "word",
+        13,
+        9,
+        -0.15
+      ],
+      "still": "15",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "09b",
+      "slug": "sprout-again",
+      "end": [
+        "word",
+        13,
+        12,
+        -0.15
+      ],
+      "still": "09",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "18",
+      "slug": "loaves-at-the-oven",
+      "end": [
+        "line",
+        14,
+        -0.2
+      ]
+    },
+    {
+      "id": "19",
+      "slug": "listeners-by-the-lake",
+      "end": [
+        "line",
+        15,
+        -0.2
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "mustard-plant-at-evening",
+      "end": [
+        "end"
+      ]
+    }
+  ],
+  "music": [
+    {
+      "file": "audio/musA.mp3",
+      "from": [
+        "start"
+      ],
+      "to": [
+        "line",
+        9,
+        1.5
+      ],
+      "level": -42,
+      "fade_in": 1.2,
+      "fade_out": 4
+    },
+    {
+      "file": "audio/musB.mp3",
+      "from": [
+        "line",
+        9,
+        -0.5
+      ],
+      "to": [
+        "end"
+      ],
+      "level": -40,
+      "align": "tail",
+      "fade_in": 3,
+      "fade_out": 2.2
+    }
+  ],
+  "sound": [
+    {
+      "file": "audio/lake.mp3",
+      "from": [
+        "start"
+      ],
+      "to": [
+        "shotend",
+        "19a",
+        0.6
+      ],
+      "level": -41,
+      "fade": 1.0
+    },
+    {
+      "file": "audio/murmur.mp3",
+      "from": [
+        "start"
+      ],
+      "to": [
+        "shotend",
+        "19a",
+        0.6
+      ],
+      "level": -45,
+      "fade": 1.0
+    },
+    {
+      "file": "audio/breeze.mp3",
+      "from": [
+        "shot",
+        "04"
+      ],
+      "to": [
+        "shotend",
+        "10"
+      ],
+      "level": -43,
+      "fade": 1.5
+    },
+    {
+      "file": "audio/sparrows.mp3",
+      "from": [
+        "shot",
+        "11",
+        -0.4
+      ],
+      "to": [
+        "shotend",
+        "12a",
+        0.5
+      ],
+      "level": -38,
+      "fade": 0.8
+    },
+    {
+      "file": "audio/breeze.mp3",
+      "from": [
+        "shot",
+        "10"
+      ],
+      "to": [
+        "shotend",
+        "12a",
+        0.5
+      ],
+      "level": -44,
+      "fade": 1.0
+    },
+    {
+      "file": "audio/fire.mp3",
+      "from": [
+        "shot",
+        "18",
+        -0.3
+      ],
+      "to": [
+        "shotend",
+        "18",
+        0.4
+      ],
+      "level": -38,
+      "fade": 0.6
+    },
+    {
+      "file": "audio/lake.mp3",
+      "from": [
+        "shot",
+        "19"
+      ],
+      "to": [
+        "shotend",
+        "19",
+        0.6
+      ],
+      "level": -41,
+      "fade": 1.0
+    },
+    {
+      "file": "audio/birdsong.mp3",
+      "from": [
+        "shot",
+        "12",
+        -0.3
+      ],
+      "to": [
+        "end"
+      ],
+      "level": -41,
+      "fade": 1.2
+    }
+  ],
+  "answers": [
+    {
+      "slug": "is-it-really-the-smallest-seed",
+      "question": "Is the mustard seed really the smallest seed?",
+      "verse_refs": [
+        "Matthew 13:32",
+        "Matthew 17:20"
+      ],
+      "text": "Not of every seed in the world. Jesus was speaking to farmers in Galilee, and among the seeds they sowed, mustard was the byword for something tiny. He uses it the same way elsewhere, for faith as small as a mustard seed. The point is the contrast: the smallest beginning, the largest plant in the garden."
+    },
+    {
+      "slug": "does-mustard-become-a-tree",
+      "question": "Does mustard really become a tree?",
+      "verse_refs": [
+        "Matthew 13:32"
+      ],
+      "text": "Mustard is a garden plant, not a timber tree. But in that land it can grow taller than a man in a single season, with stems stiff enough for small birds to perch on. Jesus says it is greater than the herbs and becomes a tree. From a speck to a shelter is the picture."
+    },
+    {
+      "slug": "what-do-the-birds-mean",
+      "question": "What do the birds mean?",
+      "verse_refs": [
+        "Matthew 13:32",
+        "Ezekiel 17:23",
+        "Daniel 4:12"
+      ],
+      "text": "Jesus does not explain them here. Many readers hear an echo of the prophets, where a great tree sheltering birds pictures a kingdom that gives a home to many peoples. Ezekiel and Daniel both use that picture. So the birds may hint that the Kingdom of Heaven will have room for all kinds of people."
+    },
+    {
+      "slug": "how-much-is-three-measures",
+      "question": "How much is three measures of meal?",
+      "verse_refs": [
+        "Matthew 13:33",
+        "Genesis 18:6"
+      ],
+      "text": "A great deal. Three measures comes to something like twenty litres of flour or more, enough bread for a large gathering, far more than one family’s meal. Abraham asked Sarah for the same amount when three guests arrived. The amount is part of the picture: a small lump of yeast working through a huge batch."
+    },
+    {
+      "slug": "why-did-jesus-teach-in-parables",
+      "question": "Why did Jesus teach in stories like these?",
+      "verse_refs": [
+        "Matthew 13:34-36"
+      ],
+      "text": "Matthew says Jesus spoke all these things in parables to the multitudes, and that without a parable he did not speak to them. Stories from fields and kitchens met people where they lived. They are easy to remember and slow to finish with. Afterward his disciples could ask him what a story meant, and they did."
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 83414,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4980,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus had sent the crowds away",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4980,
+   "end_ms": 6820,
+   "line": 1,
+   "speaker": "sean",
+   "text": "and gone into the house.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 6820,
+   "end_ms": 8536,
+   "line": 1,
+   "speaker": "sean",
+   "text": "His disciples were with him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9136,
+   "end_ms": 12096,
+   "line": 2,
+   "speaker": "sean",
+   "text": "He gave them two more pictures of the Kingdom.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 12096,
+   "end_ms": 14465,
+   "line": 2,
+   "speaker": "sean",
+   "text": "Each is only a sentence long.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 15165,
+   "end_ms": 18045,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“the Kingdom of Heaven is like treasure hidden",
+   "verse_ref": "Matthew 13:44"
+  },
+  {
+   "start_ms": 18045,
+   "end_ms": 21278,
+   "line": 3,
+   "speaker": "sean",
+   "text": "in the field, which a man found and hid.”",
+   "verse_ref": "Matthew 13:44"
+  },
+  {
+   "start_ms": 21878,
+   "end_ms": 24438,
+   "line": 4,
+   "speaker": "sean",
+   "text": "The story does not say what he was doing in",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 24438,
+   "end_ms": 27118,
+   "line": 4,
+   "speaker": "sean",
+   "text": "that field. Only that he found it,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 27118,
+   "end_ms": 28722,
+   "line": 4,
+   "speaker": "sean",
+   "text": "and covered it over again.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 29172,
+   "end_ms": 33172,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“In his joy, he goes and sells all that he has",
+   "verse_ref": "Matthew 13:44"
+  },
+  {
+   "start_ms": 33172,
+   "end_ms": 34736,
+   "line": 5,
+   "speaker": "sean",
+   "text": "and buys that field.”",
+   "verse_ref": "Matthew 13:44"
+  },
+  {
+   "start_ms": 35436,
+   "end_ms": 39036,
+   "line": 6,
+   "speaker": "sean",
+   "text": "Everything he owned, for one field.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 39036,
+   "end_ms": 42201,
+   "line": 6,
+   "speaker": "sean",
+   "text": "And Jesus says he did it in his joy.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 43001,
+   "end_ms": 44882,
+   "line": 7,
+   "speaker": "sean",
+   "text": "Then the second picture.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 45382,
+   "end_ms": 48262,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“the Kingdom of Heaven is like a man who is a",
+   "verse_ref": "Matthew 13:45"
+  },
+  {
+   "start_ms": 48262,
+   "end_ms": 50790,
+   "line": 8,
+   "speaker": "sean",
+   "text": "merchant seeking fine pearls,”",
+   "verse_ref": "Matthew 13:45"
+  },
+  {
+   "start_ms": 51240,
+   "end_ms": 54871,
+   "line": 9,
+   "speaker": "sean",
+   "text": "This man was looking. Pearls were his trade.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 55371,
+   "end_ms": 58731,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“who having found one pearl of great price,",
+   "verse_ref": "Matthew 13:46"
+  },
+  {
+   "start_ms": 58731,
+   "end_ms": 61980,
+   "line": 10,
+   "speaker": "sean",
+   "text": "he went and sold all that he had and bought it.”",
+   "verse_ref": "Matthew 13:46"
+  },
+  {
+   "start_ms": 62780,
+   "end_ms": 66750,
+   "line": 11,
+   "speaker": "sean",
+   "text": "One man came upon it. One man searched for it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 67200,
+   "end_ms": 69600,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Both saw what it was worth.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 69600,
+   "end_ms": 72608,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Both let go of everything else to have it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 73208,
+   "end_ms": 76128,
+   "line": 13,
+   "speaker": "sean",
+   "text": "Jesus does not count what they sold.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 76128,
+   "end_ms": 77962,
+   "line": 13,
+   "speaker": "sean",
+   "text": "He tells us what they found.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 78762,
+   "end_ms": 81034,
+   "line": 14,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

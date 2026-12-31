@@ -1,0 +1,738 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-rich-fool",
+ "number": 8,
+ "title": "The Rich Fool",
+ "description": "A man in the crowd wants Jesus to settle his inheritance. Jesus answers with a farmer, a harvest too big for his barns, and one night.",
+ "honest_line": "A dramatized retelling of Luke 12:13-21",
+ "bible_ref": "Luke 12:13-21",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "11",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "man": "9bd87D8XPvhzGcDSAcCv",
+  "farmer": "32TIPOUydgftsnHwZZxA"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. A great crowd had gathered around Jesus, and a man called out from the middle of it."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Teacher, tell my brother to divide the inheritance with me.",
+     "ref": "Luke 12:13"
+    }
+   ],
+   "speaker": "man",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus would not take a side. He said to him,"
+    },
+    {
+     "text": "Man, who made me a judge or an arbitrator over you?",
+     "ref": "Luke 12:14"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Then he spoke to all of them."
+    },
+    {
+     "text": "Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.",
+     "ref": "Luke 12:15"
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "And he told them a story."
+    },
+    {
+     "text": "The ground of a certain rich man produced abundantly.",
+     "ref": "Luke 12:16"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "It was more than his barns could hold."
+    },
+    {
+     "text": "He reasoned within himself, saying,",
+     "ref": "Luke 12:17"
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "What will I do, because I don’t have room to store my crops?",
+     "ref": "Luke 12:17"
+    }
+   ],
+   "speaker": "farmer",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "This is what I will do. I will pull down my barns, build bigger ones, and there I will store all my grain and my goods.",
+     "ref": "Luke 12:18"
+    }
+   ],
+   "speaker": "farmer",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "He could already see the years ahead."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "I will tell my soul, Soul, you have many goods laid up for many years. Take your ease, eat, drink, and be merry.",
+     "ref": "Luke 12:19"
+    }
+   ],
+   "speaker": "farmer",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Notice who he is talking to. Himself. In all his plans, there is no one else."
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "But God said to him,",
+     "ref": "Luke 12:20"
+    },
+    {
+     "text": "You foolish one, tonight your soul is required of you.",
+     "ref": "Luke 12:20"
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "The things which you have prepared—whose will they be?",
+     "ref": "Luke 12:20"
+    }
+   ],
+   "gap": 1.1
+  },
+  {
+   "parts": [
+    {
+     "text": "The story stops there. Full barns, and one night left."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus finished with this."
+    },
+    {
+     "text": "So is he who lays up treasure for himself, and is not rich toward God.",
+     "ref": "Luke 12:21"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "The man was not called foolish for a good harvest. He kept all of it for himself, and had nothing toward God."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "crowd-on-hillside",
+   "end": [
+    "word",
+    1,
+    10,
+    0
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "man-calls-out",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ]
+  },
+  {
+   "id": "03",
+   "slug": "teacher-open-hands",
+   "end": [
+    "word",
+    3,
+    10,
+    -0.1
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "04",
+   "slug": "two-brothers",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ],
+   "still": "04",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "teacher-from-behind",
+   "end": [
+    "word",
+    4,
+    8,
+    -0.1
+   ]
+  },
+  {
+   "id": "06",
+   "slug": "listeners",
+   "end": [
+    "word",
+    4,
+    15,
+    0
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "07",
+   "slug": "possessions",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "08",
+   "slug": "wheat-fields",
+   "end": [
+    "word",
+    5,
+    11,
+    0
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "farmer-in-wheat",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "barns-overflowing",
+   "end": [
+    "word",
+    6,
+    8,
+    -0.1
+   ],
+   "still": "10",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "farmer-faces-barns",
+   "end": [
+    "line",
+    7,
+    -0.1
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "workers-with-sacks",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ]
+  },
+  {
+   "id": "13",
+   "slug": "farmer-points",
+   "end": [
+    "word",
+    8,
+    6,
+    0
+   ],
+   "still": "13",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "14",
+   "slug": "bigger-barns",
+   "end": [
+    "word",
+    8,
+    15,
+    0
+   ],
+   "still": "14",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "15",
+   "slug": "storehouse",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "16",
+   "slug": "rooftop-years-ahead",
+   "end": [
+    "line",
+    10,
+    -0.1
+   ]
+  },
+  {
+   "id": "17",
+   "slug": "alone-with-cup",
+   "end": [
+    "word",
+    10,
+    15,
+    -0.1
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "feast-for-one",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "19",
+   "slug": "alone-on-roof",
+   "end": [
+    "word",
+    11,
+    7,
+    -0.1
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.08
+  },
+  {
+   "id": "20",
+   "slug": "empty-table",
+   "end": [
+    "line",
+    12,
+    -0.3
+   ],
+   "still": "20",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "21",
+   "slug": "night-sky",
+   "end": [
+    "word",
+    12,
+    8,
+    0
+   ]
+  },
+  {
+   "id": "22",
+   "slug": "empty-bed",
+   "end": [
+    "line",
+    13,
+    -0.3
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "23",
+   "slug": "barns-at-night",
+   "end": [
+    "line",
+    14,
+    -0.3
+   ],
+   "still": "23",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "24",
+   "slug": "dawn-barns",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ]
+  },
+  {
+   "id": "25",
+   "slug": "teacher-and-crowd",
+   "end": [
+    "word",
+    15,
+    13,
+    0
+   ],
+   "still": "25",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "26",
+   "slug": "open-sky",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ],
+   "still": "26",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "27",
+   "slug": "good-harvest",
+   "end": [
+    "word",
+    16,
+    10,
+    0
+   ],
+   "still": "27",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "28",
+   "slug": "barred-door",
+   "end": [
+    "line",
+    17,
+    -0.2
+   ],
+   "still": "28",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "29",
+   "slug": "path-through-wheat",
+   "end": [
+    "end"
+   ],
+   "still": "29",
+   "push": "out",
+   "zoom": 0.06
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    5,
+    1.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    5,
+    -0.5
+   ],
+   "to": [
+    "line",
+    12,
+    0
+   ],
+   "level": -42,
+   "fade_in": 3,
+   "fade_out": 3
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    11,
+    5.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 2.5,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/crowd.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "03"
+   ],
+   "level": -41,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "04"
+   ],
+   "to": [
+    "shotend",
+    "07"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wheat.mp3",
+   "from": [
+    "shot",
+    "08"
+   ],
+   "to": [
+    "shotend",
+    "11"
+   ],
+   "level": -41,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "12",
+    0.2
+   ],
+   "once": true,
+   "max": 4,
+   "level": -36
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "13"
+   ],
+   "to": [
+    "shotend",
+    "16"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "19"
+   ],
+   "to": [
+    "shotend",
+    "23"
+   ],
+   "level": -40,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/dawn.mp3",
+   "from": [
+    "shot",
+    "24"
+   ],
+   "to": [
+    "shotend",
+    "24"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "25"
+   ],
+   "to": [
+    "shotend",
+    "27"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/door-shut.mp3",
+   "from": [
+    "shot",
+    "28",
+    0.3
+   ],
+   "once": true,
+   "max": 4,
+   "level": -33
+  },
+  {
+   "file": "audio/wheat.mp3",
+   "from": [
+    "shot",
+    "29"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -41,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "why-would-jesus-not-settle-it",
+   "question": "Why would Jesus not settle the inheritance?",
+   "verse_refs": [
+    "Luke 12:13-15"
+   ],
+   "text": "People often brought disputes like this to a respected teacher. Jesus asks who made him a judge over them, and then speaks to what lies underneath the request. He does not say the man’s claim was wrong. He warns everyone listening against covetousness, because winning his share would not give the man life."
+  },
+  {
+   "slug": "is-it-wrong-to-save",
+   "question": "Is it wrong to save or to build barns?",
+   "verse_refs": [
+    "Luke 12:16",
+    "Luke 12:21",
+    "Genesis 41:48"
+   ],
+   "text": "The story does not say so. The ground produced the crop, and the man is not accused of cheating anyone. Elsewhere the Bible speaks well of storing grain in good years, as Joseph did in Egypt. The fault Jesus names is narrower. The man laid up treasure for himself, and was not rich toward God."
+  },
+  {
+   "slug": "what-does-soul-required-mean",
+   "question": "What does “your soul is required of you” mean?",
+   "verse_refs": [
+    "Luke 12:19-20"
+   ],
+   "text": "It means his life is being asked back, that very night. He had spoken to his soul as if it were his to keep for many years. God’s words treat it as something he was given and must return. He will die, and the only question left is who will have what he stored."
+  },
+  {
+   "slug": "what-is-rich-toward-god",
+   "question": "What does it mean to be rich toward God?",
+   "verse_refs": [
+    "Luke 12:22-23",
+    "Luke 12:33-34"
+   ],
+   "text": "Jesus explains it in the verses that follow. He tells his disciples not to be anxious about food or clothing, to sell what they have and give gifts to the needy, and to make a treasure in the heavens that doesn’t fail. For where your treasure is, he says, there will your heart be also."
+  },
+  {
+   "slug": "why-does-he-talk-only-to-himself",
+   "question": "Why does the man only talk to himself?",
+   "verse_refs": [
+    "Luke 12:17-20"
+   ],
+   "text": "Listen to his words. My crops, my barns, my grain, my goods, my soul. He mentions no family, no workers, no neighbor in need, and he offers no thanks. Jesus lets us overhear a man alone with his plans. The first other voice in the whole story is God’s, and it comes that night."
+  }
+ ]
+}

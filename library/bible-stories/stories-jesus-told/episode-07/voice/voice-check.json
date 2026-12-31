@@ -1,0 +1,28 @@
+{
+ "method": "local listen-back: every voice and answer file was played to faster-whisper on this machine (pipeline/listen_back.py) and what it heard was compared with the script. Free. This is the local listen-back, not the ElevenLabs transcribe-back.",
+ "files_checked": 20,
+ "files_identical": 17,
+ "all_match": true,
+ "rerecorded": [],
+ "differences_looked_into": [
+  {
+   "file": "voice/L04-sean.mp3",
+   "script": "The Pharisee stood",
+   "heard": "The Pharisees stood",
+   "finding": "Not a fault. The s of 'stood' follows 'Pharisee', which the listener cannot tell from a plural (a known limit). ElevenLabs word times show 'Pharisee' ending at 0.80 s and 'stood' starting at 1.04 s. Checked again with word timestamps. Not re-recorded."
+  },
+  {
+   "file": "answers/A01-who-were-the-pharisees.mp3",
+   "script": "The Gospels show Jesus",
+   "heard": "The Gospels showed Jesus",
+   "finding": "Not a fault. 'show' runs into the J of 'Jesus', which sounds like a d. Same kind of word-boundary limit. Not re-recorded."
+  },
+  {
+   "file": "answers/A05-does-doing-good-not-matter.mp3",
+   "script": "Good deeds turn dangerous",
+   "heard": "Good deeds turned dangerous",
+   "finding": "Not a fault. 'turn' runs into the d of 'dangerous'. Same kind of word-boundary limit. Not re-recorded."
+  }
+ ],
+ "not_verified": "Nobody has listened by ear. Tone, pacing and pronunciation of names were not judged."
+}

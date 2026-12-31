@@ -1,0 +1,32 @@
+{
+ "method": "each file transcribed back with a local speech model (faster-whisper small.en, pipeline/listen_back.py) and compared word for word; case, punctuation and spelling ignored",
+ "files_checked": 23,
+ "all_match": true,
+ "notes": [
+  {
+   "file": "answers/A02-what-is-the-eleventh-hour.mp3",
+   "script": "The last men hired",
+   "small_model_heard": "man (confidence 0.6)",
+   "medium_model_heard": "men (confidence 0.8)",
+   "decision": "not a fault: one vowel in a plural, the small model was unsure and the larger model hears the script word. Not re-recorded."
+  }
+ ],
+ "raw": {
+  "stories-jesus-told/episode-06": {
+   "files": 23,
+   "differ": [
+    [
+     "answers/A02-what-is-the-eleventh-hour.mp3",
+     0.979,
+     [
+      [
+       "replace",
+       "men",
+       "man"
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

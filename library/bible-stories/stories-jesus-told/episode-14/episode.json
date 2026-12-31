@@ -1,0 +1,412 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-wheat-and-the-weeds",
+ "number": 14,
+ "title": "The Wheat and the Weeds",
+ "series_title": "Stories Jesus Told",
+ "description": "A farmer sows good seed, and in the night an enemy sows weeds among it. The servants want to pull them up. The master says wait. Then Jesus explains the story himself.",
+ "honest_line": "A dramatized retelling of Matthew 13:24-30, 36-43",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Matthew 13:24-30, 36-43",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 127772,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 14 · The Wheat and the Weeds"
+ },
+ "end_credit": {
+  "start_ms": 125642,
+  "end_ms": 127772
+ },
+ "verses": [
+  {
+   "ref": "Matthew 13:24",
+   "translation": "WEB",
+   "quoted_text": "The Kingdom of Heaven is like a man who sowed good seed in his field,",
+   "line": 2
+  },
+  {
+   "ref": "Matthew 13:25",
+   "translation": "WEB",
+   "quoted_text": "but while people slept, his enemy came and sowed darnel weeds also among the wheat, and went away.",
+   "line": 2
+  },
+  {
+   "ref": "Matthew 13:26",
+   "translation": "WEB",
+   "quoted_text": "But when the blade sprang up and produced grain, then the darnel weeds appeared also.",
+   "line": 4
+  },
+  {
+   "ref": "Matthew 13:27",
+   "translation": "WEB",
+   "quoted_text": "Sir, didn’t you sow good seed in your field? Where did these darnel weeds come from?",
+   "line": 6
+  },
+  {
+   "ref": "Matthew 13:28",
+   "translation": "WEB",
+   "quoted_text": "An enemy has done this.",
+   "line": 7
+  },
+  {
+   "ref": "Matthew 13:28",
+   "translation": "WEB",
+   "quoted_text": "Do you want us to go and gather them up?",
+   "line": 8
+  },
+  {
+   "ref": "Matthew 13:29",
+   "translation": "WEB",
+   "quoted_text": "No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them.",
+   "line": 9
+  },
+  {
+   "ref": "Matthew 13:30",
+   "translation": "WEB",
+   "quoted_text": "Let both grow together until the harvest,",
+   "line": 9
+  },
+  {
+   "ref": "Matthew 13:30",
+   "translation": "WEB",
+   "quoted_text": "First, gather up the darnel weeds, and bind them in bundles to burn them; but gather the wheat into my barn.",
+   "line": 10
+  },
+  {
+   "ref": "Matthew 13:37",
+   "translation": "WEB",
+   "quoted_text": "He who sows the good seed is the Son of Man,",
+   "line": 12
+  },
+  {
+   "ref": "Matthew 13:38",
+   "translation": "WEB",
+   "quoted_text": "the field is the world, the good seeds are the children of the Kingdom, and the darnel weeds are the children of the evil one.",
+   "line": 12
+  },
+  {
+   "ref": "Matthew 13:39",
+   "translation": "WEB",
+   "quoted_text": "The enemy who sowed them is the devil. The harvest is the end of the age, and the reapers are angels.",
+   "line": 13
+  },
+  {
+   "ref": "Matthew 13:40",
+   "translation": "WEB",
+   "quoted_text": "As therefore the darnel weeds are gathered up and burned with fire; so will it be at the end of this age.",
+   "line": 14
+  },
+  {
+   "ref": "Matthew 13:43",
+   "translation": "WEB",
+   "quoted_text": "Then the righteous will shine like the sun in the Kingdom of their Father.",
+   "line": 15
+  },
+  {
+   "ref": "Matthew 13:43",
+   "translation": "WEB",
+   "quoted_text": "He who has ears to hear, let him hear.",
+   "line": 17
+  }
+ ],
+ "questions": [
+  "what-is-darnel",
+  "who-is-the-enemy",
+  "why-not-pull-the-weeds-now",
+  "what-happens-at-the-harvest",
+  "who-is-the-son-of-man"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "crowd-by-the-lake",
+   "start_ms": 0,
+   "end_ms": 5510,
+   "clip": "",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "seed-and-soil",
+   "start_ms": 5510,
+   "end_ms": 8522,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "the-sower",
+   "start_ms": 8522,
+   "end_ms": 13872,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "while-people-slept",
+   "start_ms": 13872,
+   "end_ms": 15552,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "the-enemy-sows",
+   "start_ms": 15552,
+   "end_ms": 21350,
+   "clip": "clips/05.mp4",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "young-shoots-alike",
+   "start_ms": 21350,
+   "end_ms": 26162,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 7,
+   "slug": "blade-and-grain",
+   "start_ms": 26162,
+   "end_ms": 29572,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 8,
+   "slug": "darnel-appears",
+   "start_ms": 29572,
+   "end_ms": 32640,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 9,
+   "slug": "servants-go-to-the-master",
+   "start_ms": 32640,
+   "end_ms": 35731,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 10,
+   "slug": "servant-asks",
+   "start_ms": 35731,
+   "end_ms": 39221,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 11,
+   "slug": "where-did-these-come-from",
+   "start_ms": 39221,
+   "end_ms": 41973,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 12,
+   "slug": "an-enemy-has-done-this",
+   "start_ms": 41973,
+   "end_ms": 44532,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 13,
+   "slug": "shall-we-gather-them",
+   "start_ms": 44532,
+   "end_ms": 47405,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 14,
+   "slug": "the-master-says-no",
+   "start_ms": 47405,
+   "end_ms": 53455,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 15,
+   "slug": "both-grow-together",
+   "start_ms": 53455,
+   "end_ms": 56656,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 16,
+   "slug": "the-harvest",
+   "start_ms": 56656,
+   "end_ms": 60486,
+   "clip": "clips/18.mp4",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 17,
+   "slug": "bind-them-in-bundles",
+   "start_ms": 60486,
+   "end_ms": 63206,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 18,
+   "slug": "the-field-fire",
+   "start_ms": 63206,
+   "end_ms": 65726,
+   "clip": "clips/20.mp4",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 19,
+   "slug": "wheat-into-the-barn",
+   "start_ms": 65726,
+   "end_ms": 68945,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 20,
+   "slug": "the-house",
+   "start_ms": 68945,
+   "end_ms": 70775,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 21,
+   "slug": "disciples-ask",
+   "start_ms": 70775,
+   "end_ms": 76176,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 22,
+   "slug": "the-son-of-man-sows",
+   "start_ms": 76176,
+   "end_ms": 79906,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 23,
+   "slug": "the-field-is-the-world",
+   "start_ms": 79906,
+   "end_ms": 81986,
+   "clip": "",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 24,
+   "slug": "good-seed",
+   "start_ms": 81986,
+   "end_ms": 84946,
+   "clip": "",
+   "still": "stills/26.png"
+  },
+  {
+   "number": 25,
+   "slug": "the-weeds",
+   "start_ms": 84946,
+   "end_ms": 88590,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 26,
+   "slug": "the-enemy",
+   "start_ms": 88590,
+   "end_ms": 91760,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 27,
+   "slug": "harvest-end-of-the-age",
+   "start_ms": 91760,
+   "end_ms": 94480,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 28,
+   "slug": "the-reapers",
+   "start_ms": 94480,
+   "end_ms": 97007,
+   "clip": "",
+   "still": "stills/30.png"
+  },
+  {
+   "number": 29,
+   "slug": "burned-with-fire",
+   "start_ms": 97007,
+   "end_ms": 101937,
+   "clip": "clips/20.mp4",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 30,
+   "slug": "end-of-this-age",
+   "start_ms": 101937,
+   "end_ms": 105178,
+   "clip": "",
+   "still": "stills/32.png"
+  },
+  {
+   "number": 31,
+   "slug": "shine-like-the-sun",
+   "start_ms": 105178,
+   "end_ms": 111486,
+   "clip": "clips/33.mp4",
+   "still": "stills/33.png"
+  },
+  {
+   "number": 32,
+   "slug": "servants-wanted-to-pull",
+   "start_ms": 111486,
+   "end_ms": 114836,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 33,
+   "slug": "the-master-said-wait",
+   "start_ms": 114836,
+   "end_ms": 118623,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 34,
+   "slug": "ears-to-hear",
+   "start_ms": 118623,
+   "end_ms": 122819,
+   "clip": "",
+   "still": "stills/36.png"
+  },
+  {
+   "number": 35,
+   "slug": "the-lake-at-dusk",
+   "start_ms": 122819,
+   "end_ms": 127772,
+   "clip": "clips/37.mp4",
+   "still": "stills/37.png"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "flow_id": "HbDoYsL0bqv9eU4NEvd1",
+ "model": "eleven_v4",
+ "lines": {
+  "L01-sean": {
+   "session": "6jHk74gUTCXsw7yuUTpT",
+   "node": "G9rVqQARCfTQ5PS1meZ1",
+   "credits": 49
+  },
+  "L02-man": {
+   "session": "pO7iS6blBe89Tm0EU7PD",
+   "node": "pgsYTERrypFbjNICKgba",
+   "credits": 30
+  },
+  "L03-sean": {
+   "session": "BtIfimXyAU3PjuLNpYRs",
+   "node": "NlFH5jjD0bpLXRqP35bP",
+   "credits": 48
+  },
+  "L04-sean": {
+   "session": "v6iQylZdfGFZNDiFAD93",
+   "node": "qURlQy3pQvUY8rJJFAb3",
+   "credits": 78
+  },
+  "L05-sean": {
+   "session": "OdCvhJeBRTbvAD8w3Ikd",
+   "node": "aylUROyn1hEKy6ihxCop",
+   "credits": 40
+  },
+  "L06-sean": {
+   "session": "GzCi89ESAz4Hi7BtQ0FQ",
+   "node": "BL7qV0kGzGdVQiCBahbF",
+   "credits": 37
+  },
+  "L07-farmer": {
+   "session": "WtnRvCnismiSbDHDg3mf",
+   "node": "uNoFMlmRVRmcyuLzJPk7",
+   "credits": 30
+  },
+  "L08-farmer": {
+   "session": "CpGhlU7wLJsEXmsRKUme",
+   "node": "bxnJn24QZmx85P0gQNqS",
+   "credits": 60
+  },
+  "L09-sean": {
+   "session": "d3D7cKIOlpvay09R2G6Y",
+   "node": "9oWiwFtXgFH1oi3EXNOz",
+   "credits": 19
+  },
+  "L10-farmer": {
+   "session": "24GC8sYcf1KEv9EmAQpL",
+   "node": "bLfyxeGfCtb7hx09Vf0A",
+   "credits": 56
+  },
+  "L11-sean": {
+   "session": "RAOPkBD4y5Ar2MgywrpM",
+   "node": "105RDASdp04umrsqMLxL",
+   "credits": 39
+  },
+  "L12-sean": {
+   "session": "wyaVdffTn0tTVf3y5VJd",
+   "node": "u9lq6I4Hp2VGScEf25p6",
+   "credits": 38
+  },
+  "L13-sean": {
+   "session": "NnTLeRn5WFxzD19G7rLm",
+   "node": "aIlcuJfnVGzBP0KnE2uG",
+   "credits": 27
+  },
+  "L14-sean": {
+   "session": "LHMnua933xvJuVMKzgah",
+   "node": "Pbx9Tatv9VM5gkMcpWcT",
+   "credits": 27
+  },
+  "L15-sean": {
+   "session": "P1wW3gWQl27lIe2Mq2gn",
+   "node": "EF0iNyXyZvCWBsks71LU",
+   "credits": 48
+  },
+  "L16-sean": {
+   "session": "Tx7trnnJGYZTfSHrqvs2",
+   "node": "RbFZn9TZwsM2K9wUJ7lv",
+   "credits": 55
+  },
+  "L17-sean": {
+   "session": "yqBKMe01Mxoy4gEmf4yH",
+   "node": "42svLqFwD0bFzXadqw3u",
+   "credits": 16
+  }
+ },
+ "answers": {
+  "A01": {
+   "session": "DTZPVTeyx8tqVsn86SH6",
+   "node": "qOrjVPg032M1IJnhQeSt",
+   "credits": 154
+  },
+  "A02": {
+   "session": "u3dLQU4LXHufzNM493NL",
+   "node": "qBEMwfGjus4bcfFKIt4S",
+   "credits": 147
+  },
+  "A03": {
+   "session": "ymPmYn9UB5IHvILQ1Kew",
+   "node": "CkFBSMiTDTVN6ACbuZOl",
+   "credits": 130
+  },
+  "A04": {
+   "session": "WusFfF7GwMcbeS2YLtWz",
+   "node": "ZvOpIWmRS8GMTMGOW2Ga",
+   "credits": 143
+  },
+  "A05": {
+   "session": "BjLykWMszZy97w6qXOGp",
+   "node": "4xk0qFm4Z1vb1dFUBjag",
+   "credits": 139
+  }
+ }
+}

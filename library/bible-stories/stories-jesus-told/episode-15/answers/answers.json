@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-hide-it-again",
+   "question": "Why did the man hide the treasure again?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-hide-it-again.mp3",
+   "duration_ms": 21002,
+   "verse_refs": [
+    "Matthew 13:44",
+    "Matthew 25:25"
+   ],
+   "transcript": "The story does not explain it. People in that time sometimes buried valuables in the ground to keep them safe, as a servant in another of Jesus’ stories does with his master’s money. Jesus is not teaching about how to buy land. The picture is about what the man was willing to give once he saw the treasure."
+  },
+  {
+   "id": "A02",
+   "slug": "was-it-honest",
+   "question": "Was it honest to buy the field?",
+   "storyteller": "sean",
+   "audio": "answers/A02-was-it-honest.mp3",
+   "duration_ms": 22126,
+   "verse_refs": [
+    "Matthew 13:44",
+    "Luke 18:6"
+   ],
+   "transcript": "Jesus does not say, and the story is not about that. His parables sometimes use people whose conduct is not a model, such as an unrighteous judge. The single point here is the man’s joy and what he gave for the field. We should be careful not to build rules about buying land from one sentence."
+  },
+  {
+   "id": "A03",
+   "slug": "what-is-the-treasure",
+   "question": "What is the treasure?",
+   "storyteller": "sean",
+   "audio": "answers/A03-what-is-the-treasure.mp3",
+   "duration_ms": 20506,
+   "verse_refs": [
+    "Matthew 13:44",
+    "Matthew 6:33",
+    "Matthew 6:21"
+   ],
+   "transcript": "Jesus says the Kingdom of Heaven is like it. Elsewhere he tells people to seek first God’s Kingdom, and says that where your treasure is, there your heart will be also. So the treasure is God’s Kingdom itself, life under God’s rule, worth more than everything a person owns."
+  },
+  {
+   "id": "A04",
+   "slug": "do-i-have-to-sell-everything",
+   "question": "Do I have to sell everything I own?",
+   "storyteller": "sean",
+   "audio": "answers/A04-do-i-have-to-sell-everything.mp3",
+   "duration_ms": 20036,
+   "verse_refs": [
+    "Matthew 19:21-22"
+   ],
+   "transcript": "These two sentences are pictures of worth, not instructions about property. Jesus did tell one rich young man to sell what he had, and that man went away sad. He did not say it to everyone he met. What both pictures ask is whether anything matters more to you than the Kingdom."
+  },
+  {
+   "id": "A05",
+   "slug": "why-two-stories",
+   "question": "Why tell two stories that say the same thing?",
+   "storyteller": "sean",
+   "audio": "answers/A05-why-two-stories.mp3",
+   "duration_ms": 22596,
+   "verse_refs": [
+    "Matthew 13:44-46"
+   ],
+   "transcript": "They are not quite the same. The first man found treasure he was not seeking, as far as the story tells. The merchant had been seeking fine pearls. People come to the Kingdom both ways, by surprise and after long searching. In both pictures the response is the same: he sold all that he had."
+  }
+ ]
+}

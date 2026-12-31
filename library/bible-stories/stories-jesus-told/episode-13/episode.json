@@ -1,0 +1,394 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-ten-bridesmaids",
+ "number": 13,
+ "title": "The Ten Bridesmaids",
+ "series_title": "Stories Jesus Told",
+ "description": "Ten young women wait at night for a bridegroom who is late. Five brought oil for a long wait and five did not. Then, at midnight, the cry goes up.",
+ "honest_line": "A dramatized retelling of Matthew 25:1-13",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Matthew 25:1-13",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 124942,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 13 · The Ten Bridesmaids"
+ },
+ "end_credit": {
+  "start_ms": 122812,
+  "end_ms": 124942
+ },
+ "verses": [
+  {
+   "ref": "Matthew 25:1",
+   "translation": "WEB",
+   "quoted_text": "the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom.",
+   "line": 2
+  },
+  {
+   "ref": "Matthew 25:2",
+   "translation": "WEB",
+   "quoted_text": "Five of them were foolish, and five were wise.",
+   "line": 4
+  },
+  {
+   "ref": "Matthew 25:3",
+   "translation": "WEB",
+   "quoted_text": "Those who were foolish, when they took their lamps, took no oil with them,",
+   "line": 4
+  },
+  {
+   "ref": "Matthew 25:4",
+   "translation": "WEB",
+   "quoted_text": "but the wise took oil in their vessels with their lamps.",
+   "line": 4
+  },
+  {
+   "ref": "Matthew 25:5",
+   "translation": "WEB",
+   "quoted_text": "Now while the bridegroom delayed, they all slumbered and slept.",
+   "line": 5
+  },
+  {
+   "ref": "Matthew 25:6",
+   "translation": "WEB",
+   "quoted_text": "But at midnight there was a cry,",
+   "line": 6
+  },
+  {
+   "ref": "Matthew 25:6",
+   "translation": "WEB",
+   "quoted_text": "Behold! The bridegroom is coming! Come out to meet him!",
+   "line": 6
+  },
+  {
+   "ref": "Matthew 25:7",
+   "translation": "WEB",
+   "quoted_text": "Then all those virgins arose, and trimmed their lamps.",
+   "line": 7
+  },
+  {
+   "ref": "Matthew 25:8",
+   "translation": "WEB",
+   "quoted_text": "Give us some of your oil, for our lamps are going out.",
+   "line": 8
+  },
+  {
+   "ref": "Matthew 25:9",
+   "translation": "WEB",
+   "quoted_text": "What if there isn’t enough for us and you? You go rather to those who sell, and buy for yourselves.",
+   "line": 9
+  },
+  {
+   "ref": "Matthew 25:10",
+   "translation": "WEB",
+   "quoted_text": "While they went away to buy, the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut.",
+   "line": 10
+  },
+  {
+   "ref": "Matthew 25:11",
+   "translation": "WEB",
+   "quoted_text": "Afterward the other virgins also came, saying,",
+   "line": 11
+  },
+  {
+   "ref": "Matthew 25:11",
+   "translation": "WEB",
+   "quoted_text": "Lord, Lord, open to us.",
+   "line": 12
+  },
+  {
+   "ref": "Matthew 25:12",
+   "translation": "WEB",
+   "quoted_text": "But he answered,",
+   "line": 13
+  },
+  {
+   "ref": "Matthew 25:12",
+   "translation": "WEB",
+   "quoted_text": "Most certainly I tell you, I don’t know you.",
+   "line": 13
+  },
+  {
+   "ref": "Matthew 25:13",
+   "translation": "WEB",
+   "quoted_text": "Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming.",
+   "line": 14
+  }
+ ],
+ "questions": [
+  "why-wait-with-lamps",
+  "why-not-share-the-oil",
+  "what-is-the-oil",
+  "why-i-dont-know-you",
+  "does-watch-mean-never-sleep"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "crowd-at-dusk-teacher-far",
+   "start_ms": 0,
+   "end_ms": 7340,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "wedding-courtyard-ready",
+   "start_ms": 7340,
+   "end_ms": 13039,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "ten-walk-out-with-lamps",
+   "start_ms": 13039,
+   "end_ms": 18102,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "waiting-by-the-wall",
+   "start_ms": 18102,
+   "end_ms": 23434,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "five-and-five",
+   "start_ms": 23434,
+   "end_ms": 27444,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "five-lamps-no-oil",
+   "start_ms": 27444,
+   "end_ms": 32294,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "five-lamps-with-flasks",
+   "start_ms": 32294,
+   "end_ms": 36040,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "empty-road-moon",
+   "start_ms": 36040,
+   "end_ms": 39800,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "all-asleep",
+   "start_ms": 39800,
+   "end_ms": 45556,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "rooftops-midnight",
+   "start_ms": 45556,
+   "end_ms": 48146,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "torches-far-off",
+   "start_ms": 48146,
+   "end_ms": 52765,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "they-rise",
+   "start_ms": 52765,
+   "end_ms": 56875,
+   "clip": "clips/12.mp4",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "five-lamps-burning-low",
+   "start_ms": 56875,
+   "end_ms": 59796,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "asking-for-oil",
+   "start_ms": 59796,
+   "end_ms": 64027,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "lamp-and-flask-held-close",
+   "start_ms": 64027,
+   "end_ms": 66857,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "shuttered-oil-stall",
+   "start_ms": 66857,
+   "end_ms": 70996,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "five-hurry-into-dark",
+   "start_ms": 70996,
+   "end_ms": 76156,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "bridegroom-arrives",
+   "start_ms": 76156,
+   "end_ms": 78996,
+   "clip": "clips/18.mp4",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 19,
+   "slug": "in-to-the-feast",
+   "start_ms": 78996,
+   "end_ms": 81236,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 20,
+   "slug": "door-closes",
+   "start_ms": 81236,
+   "end_ms": 83682,
+   "clip": "clips/20.mp4",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 21,
+   "slug": "five-come-to-shut-door",
+   "start_ms": 83682,
+   "end_ms": 87891,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 22,
+   "slug": "knocking",
+   "start_ms": 87891,
+   "end_ms": 91460,
+   "clip": "clips/22.mp4",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 23,
+   "slug": "door-stays-shut",
+   "start_ms": 91460,
+   "end_ms": 94840,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 24,
+   "slug": "five-outside-in-the-dark",
+   "start_ms": 94840,
+   "end_ms": 97236,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 25,
+   "slug": "teacher-from-behind-night",
+   "start_ms": 97236,
+   "end_ms": 102176,
+   "clip": "",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 26,
+   "slug": "night-sky",
+   "start_ms": 102176,
+   "end_ms": 106356,
+   "clip": "",
+   "still": "stills/26.png"
+  },
+  {
+   "number": 27,
+   "slug": "road-at-first-light",
+   "start_ms": 106356,
+   "end_ms": 109369,
+   "clip": "",
+   "still": "stills/27.png"
+  },
+  {
+   "number": 28,
+   "slug": "all-ten-invited",
+   "start_ms": 109369,
+   "end_ms": 111399,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 29,
+   "slug": "all-ten-waited",
+   "start_ms": 111399,
+   "end_ms": 113359,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 30,
+   "slug": "all-ten-asleep",
+   "start_ms": 113359,
+   "end_ms": 115669,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 31,
+   "slug": "filling-the-flask-by-day",
+   "start_ms": 115669,
+   "end_ms": 120168,
+   "clip": "clips/31.mp4",
+   "still": "stills/31.png"
+  },
+  {
+   "number": 32,
+   "slug": "lamp-and-flask-ready",
+   "start_ms": 120168,
+   "end_ms": 124942,
+   "clip": "",
+   "still": "stills/29.png"
+  }
+ ]
+}

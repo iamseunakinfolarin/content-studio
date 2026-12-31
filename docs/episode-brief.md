@@ -24,7 +24,7 @@ For whoever produces a single item of a Bible Shorts order. Read `docs/recipe.md
 
 - Series theme: if `production/library/<series>/` has music, reuse it and generate none. If not, and you were told you are the one to make it, make ONE instrumental cue of 75 seconds (about 1,125 credits), no vocals, in the same family as `stories-jesus-told` but its own mood, and save it as `production/library/<series>/musA.mp3`. Bring it back from its start or its last section where the episode runs longer; leave no long stretch without music. Never transcribe music (about 500 credits a file).
 - Effects: reuse `production/library/sfx/`; at most 3 new, one take each; save generic ones there under new names.
-- Voices: one take per line and per answer. Transcribe every line and every answer back (free) and compare words. A line that differs is recorded again once; if it still differs the episode is held.
+- Voices: one take per line and per answer. Do NOT use the transcribe tool as a check (it returns the script, it does not listen). Check with `HF_HUB_DISABLE_XET=1 python3 pipeline/listen_back.py <series>/episode-NN` (free; `pip install faster-whisper` first if missing). Spelling-only differences (99 for ninety-nine) are not faults. For any other difference read the limits at the end of `docs/recipe.md` and check with word timings before deciding; record a line again once only if a word truly differs, and if it still differs the episode is held. Write the result to `voice/voice-check.json`.
 
 ## Finish
 

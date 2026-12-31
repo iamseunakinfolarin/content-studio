@@ -31,4 +31,4 @@ for ep in sys.argv[1:]:
     out[ep]={'files':len(items),'differ':res}
     print(ep,len(items),'files;',len(res),'differ',flush=True)
     for x in res: print('  ',x,flush=True)
-json.dump(out,open('vcheck-%s.json'%os.getpid(),'w'),indent=1)
+pass

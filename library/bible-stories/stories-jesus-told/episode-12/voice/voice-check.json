@@ -1,0 +1,10 @@
+{
+ "method": "pipeline/listen_back.py (faster-whisper, on the downloaded files)",
+ "checked": "2026-12-31",
+ "files": 20,
+ "result": "pass",
+ "differences": [
+  {"file": "answers/A04-how-much-is-three-measures.mp3", "script": "twenty litres", "heard": "20 liters", "verdict": "same words, number form and spelling only; not a fault"}
+ ],
+ "re_recorded": []
+}

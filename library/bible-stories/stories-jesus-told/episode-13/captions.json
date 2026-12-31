@@ -1,0 +1,360 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 124942,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 5060,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus was speaking of a day that",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 5060,
+   "end_ms": 7340,
+   "line": 1,
+   "speaker": "sean",
+   "text": "no one can mark ahead of time,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 7340,
+   "end_ms": 9659,
+   "line": 1,
+   "speaker": "sean",
+   "text": "and he told a story about a wedding.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 10259,
+   "end_ms": 11139,
+   "line": 2,
+   "speaker": "sean",
+   "text": "He said,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 11139,
+   "end_ms": 13539,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“the Kingdom of Heaven will be like ten",
+   "verse_ref": "Matthew 25:1"
+  },
+  {
+   "start_ms": 13539,
+   "end_ms": 16539,
+   "line": 2,
+   "speaker": "sean",
+   "text": "virgins who took their lamps and went out to",
+   "verse_ref": "Matthew 25:1"
+  },
+  {
+   "start_ms": 16539,
+   "end_ms": 17652,
+   "line": 2,
+   "speaker": "sean",
+   "text": "meet the bridegroom.”",
+   "verse_ref": "Matthew 25:1"
+  },
+  {
+   "start_ms": 18102,
+   "end_ms": 20742,
+   "line": 3,
+   "speaker": "sean",
+   "text": "They were there to welcome him with light,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 20742,
+   "end_ms": 22934,
+   "line": 3,
+   "speaker": "sean",
+   "text": "and walk him in to the feast.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 23434,
+   "end_ms": 27594,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“Five of them were foolish, and five were wise.”",
+   "verse_ref": "Matthew 25:2"
+  },
+  {
+   "start_ms": 27594,
+   "end_ms": 29834,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“Those who were foolish, when they took their",
+   "verse_ref": "Matthew 25:3"
+  },
+  {
+   "start_ms": 29834,
+   "end_ms": 32394,
+   "line": 4,
+   "speaker": "sean",
+   "text": "lamps, took no oil with them,”",
+   "verse_ref": "Matthew 25:3"
+  },
+  {
+   "start_ms": 32394,
+   "end_ms": 34954,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“but the wise took oil in their vessels with",
+   "verse_ref": "Matthew 25:4"
+  },
+  {
+   "start_ms": 34954,
+   "end_ms": 35790,
+   "line": 4,
+   "speaker": "sean",
+   "text": "their lamps.”",
+   "verse_ref": "Matthew 25:4"
+  },
+  {
+   "start_ms": 36240,
+   "end_ms": 40000,
+   "line": 5,
+   "speaker": "sean",
+   "text": "The evening grew late, and he did not come.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 40000,
+   "end_ms": 42520,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“Now while the bridegroom delayed,",
+   "verse_ref": "Matthew 25:5"
+  },
+  {
+   "start_ms": 42520,
+   "end_ms": 44756,
+   "line": 5,
+   "speaker": "sean",
+   "text": "they all slumbered and slept.”",
+   "verse_ref": "Matthew 25:5"
+  },
+  {
+   "start_ms": 45656,
+   "end_ms": 48296,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“But at midnight there was a cry,”",
+   "verse_ref": "Matthew 25:6"
+  },
+  {
+   "start_ms": 48296,
+   "end_ms": 50936,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“Behold! The bridegroom is coming!",
+   "verse_ref": "Matthew 25:6"
+  },
+  {
+   "start_ms": 50936,
+   "end_ms": 52265,
+   "line": 6,
+   "speaker": "sean",
+   "text": "Come out to meet him!”",
+   "verse_ref": "Matthew 25:6"
+  },
+  {
+   "start_ms": 52865,
+   "end_ms": 55305,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“Then all those virgins arose,",
+   "verse_ref": "Matthew 25:7"
+  },
+  {
+   "start_ms": 55305,
+   "end_ms": 57025,
+   "line": 7,
+   "speaker": "sean",
+   "text": "and trimmed their lamps.”",
+   "verse_ref": "Matthew 25:7"
+  },
+  {
+   "start_ms": 57025,
+   "end_ms": 59396,
+   "line": 7,
+   "speaker": "sean",
+   "text": "And five lamps were burning low.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 59896,
+   "end_ms": 62496,
+   "line": 8,
+   "speaker": "foolish",
+   "text": "“Give us some of your oil, for our lamps are",
+   "verse_ref": "Matthew 25:8"
+  },
+  {
+   "start_ms": 62496,
+   "end_ms": 63527,
+   "line": 8,
+   "speaker": "foolish",
+   "text": "going out.”",
+   "verse_ref": "Matthew 25:8"
+  },
+  {
+   "start_ms": 64127,
+   "end_ms": 67007,
+   "line": 9,
+   "speaker": "wise",
+   "text": "“What if there isn’t enough for us and you?",
+   "verse_ref": "Matthew 25:9"
+  },
+  {
+   "start_ms": 67007,
+   "end_ms": 68967,
+   "line": 9,
+   "speaker": "wise",
+   "text": "You go rather to those who sell,",
+   "verse_ref": "Matthew 25:9"
+  },
+  {
+   "start_ms": 68967,
+   "end_ms": 70396,
+   "line": 9,
+   "speaker": "wise",
+   "text": "and buy for yourselves.”",
+   "verse_ref": "Matthew 25:9"
+  },
+  {
+   "start_ms": 71096,
+   "end_ms": 74536,
+   "line": 10,
+   "speaker": "sean",
+   "text": "So five of them hurried off into the dark.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 74536,
+   "end_ms": 77216,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“While they went away to buy, the bridegroom",
+   "verse_ref": "Matthew 25:10"
+  },
+  {
+   "start_ms": 77216,
+   "end_ms": 79776,
+   "line": 10,
+   "speaker": "sean",
+   "text": "came, and those who were ready went in with",
+   "verse_ref": "Matthew 25:10"
+  },
+  {
+   "start_ms": 79776,
+   "end_ms": 82982,
+   "line": 10,
+   "speaker": "sean",
+   "text": "him to the wedding feast, and the door was shut.”",
+   "verse_ref": "Matthew 25:10"
+  },
+  {
+   "start_ms": 83982,
+   "end_ms": 87691,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“Afterward the other virgins also came, saying,”",
+   "verse_ref": "Matthew 25:11"
+  },
+  {
+   "start_ms": 88091,
+   "end_ms": 90860,
+   "line": 12,
+   "speaker": "foolish",
+   "text": "“Lord, Lord, open to us.”",
+   "verse_ref": "Matthew 25:11"
+  },
+  {
+   "start_ms": 91660,
+   "end_ms": 92940,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“But he answered,”",
+   "verse_ref": "Matthew 25:12"
+  },
+  {
+   "start_ms": 92940,
+   "end_ms": 96336,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“Most certainly I tell you, I don’t know you.”",
+   "verse_ref": "Matthew 25:12"
+  },
+  {
+   "start_ms": 97336,
+   "end_ms": 100056,
+   "line": 14,
+   "speaker": "sean",
+   "text": "Jesus did not soften the ending.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 100056,
+   "end_ms": 102376,
+   "line": 14,
+   "speaker": "sean",
+   "text": "He gave it one sentence.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 102376,
+   "end_ms": 105496,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“Watch therefore, for you don’t know the day",
+   "verse_ref": "Matthew 25:13"
+  },
+  {
+   "start_ms": 105496,
+   "end_ms": 108569,
+   "line": 14,
+   "speaker": "sean",
+   "text": "nor the hour in which the Son of Man is coming.”",
+   "verse_ref": "Matthew 25:13"
+  },
+  {
+   "start_ms": 109469,
+   "end_ms": 113509,
+   "line": 15,
+   "speaker": "sean",
+   "text": "All ten were invited. All ten waited.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 113509,
+   "end_ms": 117029,
+   "line": 15,
+   "speaker": "sean",
+   "text": "All ten fell asleep. The difference was made",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 117029,
+   "end_ms": 119918,
+   "line": 15,
+   "speaker": "sean",
+   "text": "earlier, while there was still time to get ready.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 120368,
+   "end_ms": 122562,
+   "line": 16,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

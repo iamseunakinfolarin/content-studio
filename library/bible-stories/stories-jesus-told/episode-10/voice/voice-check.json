@@ -1,0 +1,13 @@
+{
+ "method": "pipeline/listen_back.py (faster-whisper small.en) over 18 lines and 5 answers; word timings from the same local model matched every script word of all 18 lines",
+ "files": 23,
+ "result": "pass",
+ "flagged": [
+  {
+   "file": "answers/A01-how-much-was-a-talent.mp3",
+   "small_en": "'six thousand' written '6 000', 'twenty' written '20'",
+   "verdict": "spelling only"
+  }
+ ],
+ "re_records": 0
+}

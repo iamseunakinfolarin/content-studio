@@ -1,0 +1,346 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-rich-fool",
+ "number": 8,
+ "title": "The Rich Fool",
+ "series_title": "Stories Jesus Told",
+ "description": "A man in the crowd wants Jesus to settle his inheritance. Jesus answers with a farmer, a harvest too big for his barns, and one night.",
+ "honest_line": "A dramatized retelling of Luke 12:13-21",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 12:13-21",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 119158,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 8 · The Rich Fool"
+ },
+ "end_credit": {
+  "start_ms": 117028,
+  "end_ms": 119158
+ },
+ "verses": [
+  {
+   "ref": "Luke 12:13",
+   "translation": "WEB",
+   "quoted_text": "Teacher, tell my brother to divide the inheritance with me.",
+   "line": 2
+  },
+  {
+   "ref": "Luke 12:14",
+   "translation": "WEB",
+   "quoted_text": "Man, who made me a judge or an arbitrator over you?",
+   "line": 3
+  },
+  {
+   "ref": "Luke 12:15",
+   "translation": "WEB",
+   "quoted_text": "Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.",
+   "line": 4
+  },
+  {
+   "ref": "Luke 12:16",
+   "translation": "WEB",
+   "quoted_text": "The ground of a certain rich man produced abundantly.",
+   "line": 5
+  },
+  {
+   "ref": "Luke 12:17",
+   "translation": "WEB",
+   "quoted_text": "He reasoned within himself, saying,",
+   "line": 6
+  },
+  {
+   "ref": "Luke 12:17",
+   "translation": "WEB",
+   "quoted_text": "What will I do, because I don’t have room to store my crops?",
+   "line": 7
+  },
+  {
+   "ref": "Luke 12:18",
+   "translation": "WEB",
+   "quoted_text": "This is what I will do. I will pull down my barns, build bigger ones, and there I will store all my grain and my goods.",
+   "line": 8
+  },
+  {
+   "ref": "Luke 12:19",
+   "translation": "WEB",
+   "quoted_text": "I will tell my soul, Soul, you have many goods laid up for many years. Take your ease, eat, drink, and be merry.",
+   "line": 10
+  },
+  {
+   "ref": "Luke 12:20",
+   "translation": "WEB",
+   "quoted_text": "But God said to him,",
+   "line": 12
+  },
+  {
+   "ref": "Luke 12:20",
+   "translation": "WEB",
+   "quoted_text": "You foolish one, tonight your soul is required of you.",
+   "line": 12
+  },
+  {
+   "ref": "Luke 12:20",
+   "translation": "WEB",
+   "quoted_text": "The things which you have prepared—whose will they be?",
+   "line": 13
+  },
+  {
+   "ref": "Luke 12:21",
+   "translation": "WEB",
+   "quoted_text": "So is he who lays up treasure for himself, and is not rich toward God.",
+   "line": 15
+  }
+ ],
+ "questions": [
+  "why-would-jesus-not-settle-it",
+  "is-it-wrong-to-save",
+  "what-does-soul-required-mean",
+  "what-is-rich-toward-god",
+  "why-does-he-talk-only-to-himself"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "crowd-on-hillside",
+   "start_ms": 0,
+   "end_ms": 5940,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "man-calls-out",
+   "start_ms": 5940,
+   "end_ms": 12875,
+   "clip": "clips/02.mp4",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "teacher-open-hands",
+   "start_ms": 12875,
+   "end_ms": 16975,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "two-brothers",
+   "start_ms": 16975,
+   "end_ms": 21606,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "teacher-from-behind",
+   "start_ms": 21606,
+   "end_ms": 25306,
+   "clip": "clips/05.mp4",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "listeners",
+   "start_ms": 25306,
+   "end_ms": 28766,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "possessions",
+   "start_ms": 28766,
+   "end_ms": 33539,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "wheat-fields",
+   "start_ms": 33539,
+   "end_ms": 37339,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "farmer-in-wheat",
+   "start_ms": 37339,
+   "end_ms": 40101,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "barns-overflowing",
+   "start_ms": 40101,
+   "end_ms": 43241,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "farmer-faces-barns",
+   "start_ms": 43241,
+   "end_ms": 45930,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "workers-with-sacks",
+   "start_ms": 45930,
+   "end_ms": 50218,
+   "clip": "clips/12.mp4",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "farmer-points",
+   "start_ms": 50218,
+   "end_ms": 52178,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "bigger-barns",
+   "start_ms": 52178,
+   "end_ms": 55418,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "storehouse",
+   "start_ms": 55418,
+   "end_ms": 59099,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "rooftop-years-ahead",
+   "start_ms": 59099,
+   "end_ms": 62446,
+   "clip": "clips/16.mp4",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "alone-with-cup",
+   "start_ms": 62446,
+   "end_ms": 68206,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "feast-for-one",
+   "start_ms": 68206,
+   "end_ms": 72237,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 19,
+   "slug": "alone-on-roof",
+   "start_ms": 72237,
+   "end_ms": 76177,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 20,
+   "slug": "empty-table",
+   "start_ms": 76177,
+   "end_ms": 80038,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 21,
+   "slug": "night-sky",
+   "start_ms": 80038,
+   "end_ms": 83938,
+   "clip": "clips/21.mp4",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 22,
+   "slug": "empty-bed",
+   "start_ms": 83938,
+   "end_ms": 87164,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 23,
+   "slug": "barns-at-night",
+   "start_ms": 87164,
+   "end_ms": 91895,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 24,
+   "slug": "dawn-barns",
+   "start_ms": 91895,
+   "end_ms": 97199,
+   "clip": "clips/24.mp4",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 25,
+   "slug": "teacher-and-crowd",
+   "start_ms": 97199,
+   "end_ms": 103079,
+   "clip": "",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 26,
+   "slug": "open-sky",
+   "start_ms": 103079,
+   "end_ms": 105888,
+   "clip": "",
+   "still": "stills/26.png"
+  },
+  {
+   "number": 27,
+   "slug": "good-harvest",
+   "start_ms": 105888,
+   "end_ms": 109768,
+   "clip": "",
+   "still": "stills/27.png"
+  },
+  {
+   "number": 28,
+   "slug": "barred-door",
+   "start_ms": 109768,
+   "end_ms": 114227,
+   "clip": "",
+   "still": "stills/28.png"
+  },
+  {
+   "number": 29,
+   "slug": "path-through-wheat",
+   "start_ms": 114227,
+   "end_ms": 119158,
+   "clip": "",
+   "still": "stills/29.png"
+  }
+ ]
+}

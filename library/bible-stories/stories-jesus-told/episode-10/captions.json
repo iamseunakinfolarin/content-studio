@@ -1,0 +1,400 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 146137,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 5040,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus told his disciples a story",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 5040,
+   "end_ms": 8301,
+   "line": 1,
+   "speaker": "sean",
+   "text": "about a man with a long journey ahead of him.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 8901,
+   "end_ms": 11561,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“it is like a man going into another country,",
+   "verse_ref": "Matthew 25:14"
+  },
+  {
+   "start_ms": 11561,
+   "end_ms": 15001,
+   "line": 2,
+   "speaker": "sean",
+   "text": "who called his own servants and entrusted his",
+   "verse_ref": "Matthew 25:14"
+  },
+  {
+   "start_ms": 15001,
+   "end_ms": 16137,
+   "line": 2,
+   "speaker": "sean",
+   "text": "goods to them.”",
+   "verse_ref": "Matthew 25:14"
+  },
+  {
+   "start_ms": 16587,
+   "end_ms": 20407,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“To one he gave five talents, to another two,",
+   "verse_ref": "Matthew 25:15"
+  },
+  {
+   "start_ms": 20407,
+   "end_ms": 23907,
+   "line": 3,
+   "speaker": "sean",
+   "text": "to another one, to each according to his own",
+   "verse_ref": "Matthew 25:15"
+  },
+  {
+   "start_ms": 23907,
+   "end_ms": 26853,
+   "line": 3,
+   "speaker": "sean",
+   "text": "ability. Then he went on his journey.”",
+   "verse_ref": "Matthew 25:15"
+  },
+  {
+   "start_ms": 27553,
+   "end_ms": 30433,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“Immediately he who received the five talents",
+   "verse_ref": "Matthew 25:16"
+  },
+  {
+   "start_ms": 30433,
+   "end_ms": 33393,
+   "line": 4,
+   "speaker": "sean",
+   "text": "went and traded with them, and made another",
+   "verse_ref": "Matthew 25:16"
+  },
+  {
+   "start_ms": 33393,
+   "end_ms": 34710,
+   "line": 4,
+   "speaker": "sean",
+   "text": "five talents.”",
+   "verse_ref": "Matthew 25:16"
+  },
+  {
+   "start_ms": 35160,
+   "end_ms": 38120,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“But he who received the one talent went away",
+   "verse_ref": "Matthew 25:18"
+  },
+  {
+   "start_ms": 38120,
+   "end_ms": 41691,
+   "line": 5,
+   "speaker": "sean",
+   "text": "and dug in the earth and hid his lord’s money.”",
+   "verse_ref": "Matthew 25:18"
+  },
+  {
+   "start_ms": 42591,
+   "end_ms": 45331,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“Now after a long time the lord of those",
+   "verse_ref": "Matthew 25:19"
+  },
+  {
+   "start_ms": 45331,
+   "end_ms": 48312,
+   "line": 6,
+   "speaker": "sean",
+   "text": "servants came, and settled accounts with them.”",
+   "verse_ref": "Matthew 25:19"
+  },
+  {
+   "start_ms": 48912,
+   "end_ms": 52432,
+   "line": 7,
+   "speaker": "first",
+   "text": "“Lord, you delivered to me five talents.",
+   "verse_ref": "Matthew 25:20"
+  },
+  {
+   "start_ms": 52432,
+   "end_ms": 55232,
+   "line": 7,
+   "speaker": "first",
+   "text": "Behold, I have gained another five talents in",
+   "verse_ref": "Matthew 25:20"
+  },
+  {
+   "start_ms": 55232,
+   "end_ms": 56226,
+   "line": 7,
+   "speaker": "first",
+   "text": "addition to them.”",
+   "verse_ref": "Matthew 25:20"
+  },
+  {
+   "start_ms": 56826,
+   "end_ms": 60246,
+   "line": 8,
+   "speaker": "master",
+   "text": "“Well done, good and faithful servant.",
+   "verse_ref": "Matthew 25:21"
+  },
+  {
+   "start_ms": 60246,
+   "end_ms": 62666,
+   "line": 8,
+   "speaker": "master",
+   "text": "You have been faithful over a few things,",
+   "verse_ref": "Matthew 25:21"
+  },
+  {
+   "start_ms": 62666,
+   "end_ms": 65186,
+   "line": 8,
+   "speaker": "master",
+   "text": "I will set you over many things.",
+   "verse_ref": "Matthew 25:21"
+  },
+  {
+   "start_ms": 65186,
+   "end_ms": 67510,
+   "line": 8,
+   "speaker": "master",
+   "text": "Enter into the joy of your lord.”",
+   "verse_ref": "Matthew 25:21"
+  },
+  {
+   "start_ms": 68310,
+   "end_ms": 70770,
+   "line": 9,
+   "speaker": "sean",
+   "text": "The servant with two talents had gained two",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 70770,
+   "end_ms": 73874,
+   "line": 9,
+   "speaker": "sean",
+   "text": "more, and heard the very same words.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 74324,
+   "end_ms": 76362,
+   "line": 10,
+   "speaker": "sean",
+   "text": "Then the third servant came.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 76962,
+   "end_ms": 80622,
+   "line": 11,
+   "speaker": "third",
+   "text": "“Lord, I knew you that you are a hard man”",
+   "verse_ref": "Matthew 25:24"
+  },
+  {
+   "start_ms": 80622,
+   "end_ms": 83242,
+   "line": 11,
+   "speaker": "third",
+   "text": "“I was afraid, and went away and hid your",
+   "verse_ref": "Matthew 25:25"
+  },
+  {
+   "start_ms": 83242,
+   "end_ms": 87411,
+   "line": 11,
+   "speaker": "third",
+   "text": "talent in the earth. Behold, you have what is yours.”",
+   "verse_ref": "Matthew 25:25"
+  },
+  {
+   "start_ms": 88311,
+   "end_ms": 91311,
+   "line": 12,
+   "speaker": "master",
+   "text": "“You wicked and slothful servant.”",
+   "verse_ref": "Matthew 25:26"
+  },
+  {
+   "start_ms": 91311,
+   "end_ms": 93411,
+   "line": 12,
+   "speaker": "master",
+   "text": "“You ought therefore to have deposited my",
+   "verse_ref": "Matthew 25:27"
+  },
+  {
+   "start_ms": 93411,
+   "end_ms": 96471,
+   "line": 12,
+   "speaker": "master",
+   "text": "money with the bankers, and at my coming I",
+   "verse_ref": "Matthew 25:27"
+  },
+  {
+   "start_ms": 96471,
+   "end_ms": 98451,
+   "line": 12,
+   "speaker": "master",
+   "text": "should have received back my own with",
+   "verse_ref": "Matthew 25:27"
+  },
+  {
+   "start_ms": 98451,
+   "end_ms": 99308,
+   "line": 12,
+   "speaker": "master",
+   "text": "interest.”",
+   "verse_ref": "Matthew 25:27"
+  },
+  {
+   "start_ms": 99908,
+   "end_ms": 102748,
+   "line": 13,
+   "speaker": "master",
+   "text": "“Take away therefore the talent from him and",
+   "verse_ref": "Matthew 25:28"
+  },
+  {
+   "start_ms": 102748,
+   "end_ms": 105316,
+   "line": 13,
+   "speaker": "master",
+   "text": "give it to him who has the ten talents.”",
+   "verse_ref": "Matthew 25:28"
+  },
+  {
+   "start_ms": 106116,
+   "end_ms": 108596,
+   "line": 14,
+   "speaker": "sean",
+   "text": "And the master gave his reason.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 108596,
+   "end_ms": 111396,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“For to everyone who has will be given,",
+   "verse_ref": "Matthew 25:29"
+  },
+  {
+   "start_ms": 111396,
+   "end_ms": 114576,
+   "line": 14,
+   "speaker": "sean",
+   "text": "and he will have abundance, but from him who",
+   "verse_ref": "Matthew 25:29"
+  },
+  {
+   "start_ms": 114576,
+   "end_ms": 117836,
+   "line": 14,
+   "speaker": "sean",
+   "text": "doesn’t have, even that which he has will be",
+   "verse_ref": "Matthew 25:29"
+  },
+  {
+   "start_ms": 117836,
+   "end_ms": 118785,
+   "line": 14,
+   "speaker": "sean",
+   "text": "taken away.”",
+   "verse_ref": "Matthew 25:29"
+  },
+  {
+   "start_ms": 119235,
+   "end_ms": 122755,
+   "line": 15,
+   "speaker": "sean",
+   "text": "The story ends hard. The master says,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 122755,
+   "end_ms": 125395,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“Throw out the unprofitable servant into the",
+   "verse_ref": "Matthew 25:30"
+  },
+  {
+   "start_ms": 125395,
+   "end_ms": 126863,
+   "line": 15,
+   "speaker": "sean",
+   "text": "outer darkness”",
+   "verse_ref": "Matthew 25:30"
+  },
+  {
+   "start_ms": 127863,
+   "end_ms": 130223,
+   "line": 16,
+   "speaker": "sean",
+   "text": "Two servants took a risk with what they were",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 130223,
+   "end_ms": 133783,
+   "line": 16,
+   "speaker": "sean",
+   "text": "trusted with. One was so afraid of losing it",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 133783,
+   "end_ms": 135256,
+   "line": 16,
+   "speaker": "sean",
+   "text": "that he did nothing.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 135706,
+   "end_ms": 138486,
+   "line": 17,
+   "speaker": "sean",
+   "text": "None of them was asked to match the others.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 138486,
+   "end_ms": 140956,
+   "line": 17,
+   "speaker": "sean",
+   "text": "Each answered for what he had been given.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 141406,
+   "end_ms": 143757,
+   "line": 18,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

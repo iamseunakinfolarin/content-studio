@@ -278,6 +278,456 @@
    ]
   },
   {
+   "label": "bible-stories_006_stories-jesus-told_e06_the-workers-in-the-vineyard",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 6,
+   "title": "The Workers in the Vineyard",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 6
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "55a8203f-b7bd-4619-a19c-09fa9eabcd10",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_006_stories-jesus-told_e06_the-workers-in-the-vineyard.zip",
+     "bytes": 72569977,
+     "sha256": "60df49731f8c55bc90b1581c49b6a0d6aa41e6a8ea78e1e8a032e4c3eb581b7b",
+     "files": 13,
+     "root": "bible-stories_006_stories-jesus-told_e06_the-workers-in-the-vineyard",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/8cc9ec84-5ab4-4953-b213-f0dfd75fb310.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_006_stories-jesus-told_e06_the-workers-in-the-vineyard_layers.zip",
+     "bytes": 218370582,
+     "sha256": "4e0a7b571ceac6460dcfdee010fb6c8d00b66238b7c2844ba4f31d8fefc9f7d4",
+     "files": 76,
+     "root": "bible-stories_006_stories-jesus-told_e06_the-workers-in-the-vineyard",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/250b21cd-bddf-434e-abfe-befd1b81e6e4.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_007_stories-jesus-told_e07_the-pharisee-and-the-tax-collector",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 7,
+   "title": "The Pharisee and the Tax Collector",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 7
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "abc70924-5bd8-46a8-b7d8-936f29285ad2",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_007_stories-jesus-told_e07_the-pharisee-and-the-tax-collector.zip",
+     "bytes": 55887139,
+     "sha256": "255829445ff25f99c338e9dabcefe18c9ae91604a879725fca272b440c19826d",
+     "files": 13,
+     "root": "bible-stories_007_stories-jesus-told_e07_the-pharisee-and-the-tax-collector",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/3914820d-ae72-435e-8541-17bdc0c3da50.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_007_stories-jesus-told_e07_the-pharisee-and-the-tax-collector_layers.zip",
+     "bytes": 192493763,
+     "sha256": "cc929beceea27eb7025180caeffdcf998f59149916ff5eb8576c4c2fbe3fddbb",
+     "files": 69,
+     "root": "bible-stories_007_stories-jesus-told_e07_the-pharisee-and-the-tax-collector",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/4d3c8166-792e-44a2-ac59-3195338ca337.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_008_stories-jesus-told_e08_the-rich-fool",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 8,
+   "title": "The Rich Fool",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 8
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "14ad87fa-0a3c-4535-bb81-8a6ebfdaf3f1",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_008_stories-jesus-told_e08_the-rich-fool.zip",
+     "bytes": 67179540,
+     "sha256": "ee6131cb766185a982719fd60e7329342e240ef64cd2b86893bf3ed07c1b7d13",
+     "files": 13,
+     "root": "bible-stories_008_stories-jesus-told_e08_the-rich-fool",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/a480b801-38d4-44ff-ad65-638b14655603.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_008_stories-jesus-told_e08_the-rich-fool_layers.zip",
+     "bytes": 223786598,
+     "sha256": "47b5e9615df81e1b3e0ef99bc9e28b6ed9b59c2ccc69edb68c49c488d914b985",
+     "files": 77,
+     "root": "bible-stories_008_stories-jesus-told_e08_the-rich-fool",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/8126aa63-3266-4f1e-9606-50a931e206df.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_009_stories-jesus-told_e09_the-great-banquet",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 9,
+   "title": "The Great Banquet",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 9
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "1a63850e-6540-4980-9333-2d9e5a634e06",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_009_stories-jesus-told_e09_the-great-banquet.zip",
+     "bytes": 63031596,
+     "sha256": "37f483e694b9dd17440054711bf3b8aaba1fa23bdf982938760ebaa87681d2db",
+     "files": 13,
+     "root": "bible-stories_009_stories-jesus-told_e09_the-great-banquet",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/e07c6059-04a8-4ecb-a075-5af22f410540.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_009_stories-jesus-told_e09_the-great-banquet_layers.zip",
+     "bytes": 189204843,
+     "sha256": "9a477d7eb40580a3b281be05c7a5c0520ab11b49daa5aa123ff19ec9c405b3e4",
+     "files": 75,
+     "root": "bible-stories_009_stories-jesus-told_e09_the-great-banquet",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/669ff9ed-6fea-4869-9308-e3bfec155191.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_010_stories-jesus-told_e10_the-talents",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 10,
+   "title": "The Talents",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 10
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "f4345a71-039d-4b57-ac1c-4086574770e1",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_010_stories-jesus-told_e10_the-talents.zip",
+     "bytes": 73289240,
+     "sha256": "80953d4fc0a703e57c4cab8dc7c02dc0cf44294e71e93149ae52d03b3574e95b",
+     "files": 13,
+     "root": "bible-stories_010_stories-jesus-told_e10_the-talents",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/b685266e-d58f-42ee-bf1e-5441f0ad3bc8.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_010_stories-jesus-told_e10_the-talents_layers.zip",
+     "bytes": 208786240,
+     "sha256": "bcfe92c7984008c68cb699b931bea1e2912173f4cc3334d4bcc726f45d9ac302",
+     "files": 81,
+     "root": "bible-stories_010_stories-jesus-told_e10_the-talents",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/e55912b5-d49a-45f3-a802-778c28c47f41.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_011_stories-jesus-told_e11_the-persistent-widow",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 11,
+   "title": "The Persistent Widow",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 11
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "e12fa52f-2c44-43f1-8ddb-b7696a5038be",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_011_stories-jesus-told_e11_the-persistent-widow.zip",
+     "bytes": 60825188,
+     "sha256": "1edc3fb58d1f79746b0098fc783ad5f648148e0c76a0526abd6da91c9977a1df",
+     "files": 13,
+     "root": "bible-stories_011_stories-jesus-told_e11_the-persistent-widow",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/e44cf964-ae3b-4ffc-803d-3452e8c2cdb2.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_011_stories-jesus-told_e11_the-persistent-widow_layers.zip",
+     "bytes": 173389267,
+     "sha256": "0b2814ca5cbba8326400463eaf39347c9c657ff40f9f77e07ea03f10a0c6e525",
+     "files": 70,
+     "root": "bible-stories_011_stories-jesus-told_e11_the-persistent-widow",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/d795e141-b32d-476b-b3f8-d6156d3309a4.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_012_stories-jesus-told_e12_the-mustard-seed",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 12,
+   "title": "The Mustard Seed",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 12
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "be264f3c-e494-439d-ac3a-1f9efc8a9d09",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_012_stories-jesus-told_e12_the-mustard-seed.zip",
+     "bytes": 47887073,
+     "sha256": "dd313723b9ba1ae35b728c142fa4de9eac936d7de3c5a691384ebadc1c1c3584",
+     "files": 13,
+     "root": "bible-stories_012_stories-jesus-told_e12_the-mustard-seed",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/5661067f-0045-4f0a-aeb2-9cbd54a73352.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_012_stories-jesus-told_e12_the-mustard-seed_layers.zip",
+     "bytes": 160010156,
+     "sha256": "c634ee5b7b812203fe82987a2d26532443de5b43fe644298d7dd1bb0291d47b7",
+     "files": 63,
+     "root": "bible-stories_012_stories-jesus-told_e12_the-mustard-seed",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/7c44b72c-4b5f-44ef-a44d-e7e8b64a6416.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_013_stories-jesus-told_e13_the-ten-bridesmaids",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 13,
+   "title": "The Ten Bridesmaids",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 13
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "5589d4fb-751b-45c0-97c5-fc37ab3aae87",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_013_stories-jesus-told_e13_the-ten-bridesmaids.zip",
+     "bytes": 57969911,
+     "sha256": "b99d01472f1ab562f568cc91de94f4117613b242141bb256696b950aed15458a",
+     "files": 13,
+     "root": "bible-stories_013_stories-jesus-told_e13_the-ten-bridesmaids",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/e43f0355-2f8d-4a87-a005-bd8b95899d98.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_013_stories-jesus-told_e13_the-ten-bridesmaids_layers.zip",
+     "bytes": 189370948,
+     "sha256": "43f9d9eab5e44fdbbea74f7a8ebae9f61337ee8c86e82e3fa8bcc5ee3cb9fe3e",
+     "files": 75,
+     "root": "bible-stories_013_stories-jesus-told_e13_the-ten-bridesmaids",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/69419767-6f19-46e0-b208-b74d7e4c9a26.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_014_stories-jesus-told_e14_the-wheat-and-the-weeds",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 14,
+   "title": "The Wheat and the Weeds",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 14
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "0ec9e562-838d-4a5f-bfb7-53d28568b043",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_014_stories-jesus-told_e14_the-wheat-and-the-weeds.zip",
+     "bytes": 75986842,
+     "sha256": "8339adc49f563028e1420a5428a7158e0e250cccdadceeb212b0bdbe27281cf5",
+     "files": 13,
+     "root": "bible-stories_014_stories-jesus-told_e14_the-wheat-and-the-weeds",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/729b16c6-0e03-4170-ac30-2ee3a693fd1d.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_014_stories-jesus-told_e14_the-wheat-and-the-weeds_layers.zip",
+     "bytes": 231546412,
+     "sha256": "f4c83fe5678887d89264dd88b0f944bd0393e85aa84f62c604dfb77f36889d7b",
+     "files": 78,
+     "root": "bible-stories_014_stories-jesus-told_e14_the-wheat-and-the-weeds",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/f7db3f00-704d-4846-8ebc-74d1bcdc05ba.zip"
+     }
+    }
+   ]
+  },
+  {
+   "label": "bible-stories_015_stories-jesus-told_e15_the-hidden-treasure-and-the-pearl",
+   "subject": "bible-stories",
+   "series": "stories-jesus-told",
+   "episode": 15,
+   "title": "The Hidden Treasure and the Pearl",
+   "language": "en",
+   "status": "ready",
+   "ordered_by": {
+    "app": "bible-shorts",
+    "order": "2026-12-launch-90",
+    "item": 15
+   },
+   "apps": [
+    "bible-shorts"
+   ],
+   "archived": "2026-12-31",
+   "higgsfield_folder": "96e52a60-e8ae-4319-a4d0-38a638fa8cdd",
+   "packages": [
+    {
+     "kind": "episode",
+     "file": "bible-stories_015_stories-jesus-told_e15_the-hidden-treasure-and-the-pearl.zip",
+     "bytes": 47773770,
+     "sha256": "361990f04190d56ac29e3007096be862703c514ea4a6c083ba0b5de39d0f1fa1",
+     "files": 13,
+     "root": "bible-stories_015_stories-jesus-told_e15_the-hidden-treasure-and-the-pearl",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/87983f5d-7acd-4bfe-8931-1422e3f1ad7f.zip"
+     }
+    },
+    {
+     "kind": "layers",
+     "file": "bible-stories_015_stories-jesus-told_e15_the-hidden-treasure-and-the-pearl_layers.zip",
+     "bytes": 139583626,
+     "sha256": "06715d0e9cc1001b452c96dd1ce615768b4b8fd74a40da94e3708d4ce65c09fd",
+     "files": 60,
+     "root": "bible-stories_015_stories-jesus-told_e15_the-hidden-treasure-and-the-pearl",
+     "where": {
+      "store": "higgsfield",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/8f8ec5f3-b311-4329-a575-fa7717e8c4be.zip"
+     }
+    }
+   ]
+  },
+  {
    "label": "bible-stories_021_the-lost-son_e02_the-older-brother",
    "subject": "bible-stories",
    "series": "the-lost-son",

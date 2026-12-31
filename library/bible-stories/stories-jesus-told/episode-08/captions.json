@@ -1,0 +1,352 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 119158,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4660,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. A great crowd had gathered",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4660,
+   "end_ms": 7460,
+   "line": 1,
+   "speaker": "sean",
+   "text": "around Jesus, and a man called out from the",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 7460,
+   "end_ms": 8222,
+   "line": 1,
+   "speaker": "sean",
+   "text": "middle of it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 8822,
+   "end_ms": 11062,
+   "line": 2,
+   "speaker": "man",
+   "text": "“Teacher, tell my brother to divide the",
+   "verse_ref": "Luke 12:13"
+  },
+  {
+   "start_ms": 11062,
+   "end_ms": 12375,
+   "line": 2,
+   "speaker": "man",
+   "text": "inheritance with me.”",
+   "verse_ref": "Luke 12:13"
+  },
+  {
+   "start_ms": 13075,
+   "end_ms": 15635,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Jesus would not take a side.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 15635,
+   "end_ms": 17075,
+   "line": 3,
+   "speaker": "sean",
+   "text": "He said to him,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 17075,
+   "end_ms": 20635,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“Man, who made me a judge or an arbitrator",
+   "verse_ref": "Luke 12:14"
+  },
+  {
+   "start_ms": 20635,
+   "end_ms": 21356,
+   "line": 3,
+   "speaker": "sean",
+   "text": "over you?”",
+   "verse_ref": "Luke 12:14"
+  },
+  {
+   "start_ms": 21806,
+   "end_ms": 24206,
+   "line": 4,
+   "speaker": "sean",
+   "text": "Then he spoke to all of them.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 24206,
+   "end_ms": 28046,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“Beware! Keep yourselves from covetousness,",
+   "verse_ref": "Luke 12:15"
+  },
+  {
+   "start_ms": 28046,
+   "end_ms": 30526,
+   "line": 4,
+   "speaker": "sean",
+   "text": "for a man’s life doesn’t consist of the",
+   "verse_ref": "Luke 12:15"
+  },
+  {
+   "start_ms": 30526,
+   "end_ms": 33039,
+   "line": 4,
+   "speaker": "sean",
+   "text": "abundance of the things which he possesses.”",
+   "verse_ref": "Luke 12:15"
+  },
+  {
+   "start_ms": 33739,
+   "end_ms": 35979,
+   "line": 5,
+   "speaker": "sean",
+   "text": "And he told them a story.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 35979,
+   "end_ms": 38699,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“The ground of a certain rich man produced",
+   "verse_ref": "Luke 12:16"
+  },
+  {
+   "start_ms": 38699,
+   "end_ms": 39851,
+   "line": 5,
+   "speaker": "sean",
+   "text": "abundantly.”",
+   "verse_ref": "Luke 12:16"
+  },
+  {
+   "start_ms": 40301,
+   "end_ms": 43341,
+   "line": 6,
+   "speaker": "sean",
+   "text": "It was more than his barns could hold.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 43341,
+   "end_ms": 45630,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“He reasoned within himself, saying,”",
+   "verse_ref": "Luke 12:17"
+  },
+  {
+   "start_ms": 46030,
+   "end_ms": 48590,
+   "line": 7,
+   "speaker": "farmer",
+   "text": "“What will I do, because I don’t have room to",
+   "verse_ref": "Luke 12:17"
+  },
+  {
+   "start_ms": 48590,
+   "end_ms": 49818,
+   "line": 7,
+   "speaker": "farmer",
+   "text": "store my crops?”",
+   "verse_ref": "Luke 12:17"
+  },
+  {
+   "start_ms": 50418,
+   "end_ms": 52178,
+   "line": 8,
+   "speaker": "farmer",
+   "text": "“This is what I will do.",
+   "verse_ref": "Luke 12:18"
+  },
+  {
+   "start_ms": 52178,
+   "end_ms": 55418,
+   "line": 8,
+   "speaker": "farmer",
+   "text": "I will pull down my barns, build bigger ones,",
+   "verse_ref": "Luke 12:18"
+  },
+  {
+   "start_ms": 55418,
+   "end_ms": 58699,
+   "line": 8,
+   "speaker": "farmer",
+   "text": "and there I will store all my grain and my goods.”",
+   "verse_ref": "Luke 12:18"
+  },
+  {
+   "start_ms": 59299,
+   "end_ms": 62146,
+   "line": 9,
+   "speaker": "sean",
+   "text": "He could already see the years ahead.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 62546,
+   "end_ms": 65986,
+   "line": 10,
+   "speaker": "farmer",
+   "text": "“I will tell my soul, Soul, you have many",
+   "verse_ref": "Luke 12:19"
+  },
+  {
+   "start_ms": 65986,
+   "end_ms": 68306,
+   "line": 10,
+   "speaker": "farmer",
+   "text": "goods laid up for many years.",
+   "verse_ref": "Luke 12:19"
+  },
+  {
+   "start_ms": 68306,
+   "end_ms": 71637,
+   "line": 10,
+   "speaker": "farmer",
+   "text": "Take your ease, eat, drink, and be merry.”",
+   "verse_ref": "Luke 12:19"
+  },
+  {
+   "start_ms": 72437,
+   "end_ms": 74917,
+   "line": 11,
+   "speaker": "sean",
+   "text": "Notice who he is talking to.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 74917,
+   "end_ms": 79438,
+   "line": 11,
+   "speaker": "sean",
+   "text": "Himself. In all his plans, there is no one else.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 80338,
+   "end_ms": 82258,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“But God said to him,”",
+   "verse_ref": "Luke 12:20"
+  },
+  {
+   "start_ms": 82258,
+   "end_ms": 85618,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“You foolish one, tonight your soul is",
+   "verse_ref": "Luke 12:20"
+  },
+  {
+   "start_ms": 85618,
+   "end_ms": 86764,
+   "line": 12,
+   "speaker": "sean",
+   "text": "required of you.”",
+   "verse_ref": "Luke 12:20"
+  },
+  {
+   "start_ms": 87464,
+   "end_ms": 90344,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“The things which you have prepared—whose will",
+   "verse_ref": "Luke 12:20"
+  },
+  {
+   "start_ms": 90344,
+   "end_ms": 91095,
+   "line": 13,
+   "speaker": "sean",
+   "text": "they be?”",
+   "verse_ref": "Luke 12:20"
+  },
+  {
+   "start_ms": 92195,
+   "end_ms": 95475,
+   "line": 14,
+   "speaker": "sean",
+   "text": "The story stops there. Full barns,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 95475,
+   "end_ms": 96949,
+   "line": 14,
+   "speaker": "sean",
+   "text": "and one night left.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 97399,
+   "end_ms": 99799,
+   "line": 15,
+   "speaker": "sean",
+   "text": "Jesus finished with this.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 99799,
+   "end_ms": 103079,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“So is he who lays up treasure for himself,",
+   "verse_ref": "Luke 12:21"
+  },
+  {
+   "start_ms": 103079,
+   "end_ms": 105288,
+   "line": 15,
+   "speaker": "sean",
+   "text": "and is not rich toward God.”",
+   "verse_ref": "Luke 12:21"
+  },
+  {
+   "start_ms": 106088,
+   "end_ms": 108648,
+   "line": 16,
+   "speaker": "sean",
+   "text": "The man was not called foolish for a good",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 108648,
+   "end_ms": 112008,
+   "line": 16,
+   "speaker": "sean",
+   "text": "harvest. He kept all of it for himself,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 112008,
+   "end_ms": 113977,
+   "line": 16,
+   "speaker": "sean",
+   "text": "and had nothing toward God.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 114427,
+   "end_ms": 116778,
+   "line": 17,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

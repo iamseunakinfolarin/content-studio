@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "is-it-really-the-smallest-seed",
+   "question": "Is the mustard seed really the smallest seed?",
+   "storyteller": "sean",
+   "audio": "answers/A01-is-it-really-the-smallest-seed.mp3",
+   "duration_ms": 22988,
+   "verse_refs": [
+    "Matthew 13:32",
+    "Matthew 17:20"
+   ],
+   "transcript": "Not of every seed in the world. Jesus was speaking to farmers in Galilee, and among the seeds they sowed, mustard was the byword for something tiny. He uses it the same way elsewhere, for faith as small as a mustard seed. The point is the contrast: the smallest beginning, the largest plant in the garden."
+  },
+  {
+   "id": "A02",
+   "slug": "does-mustard-become-a-tree",
+   "question": "Does mustard really become a tree?",
+   "storyteller": "sean",
+   "audio": "answers/A02-does-mustard-become-a-tree.mp3",
+   "duration_ms": 20506,
+   "verse_refs": [
+    "Matthew 13:32"
+   ],
+   "transcript": "Mustard is a garden plant, not a timber tree. But in that land it can grow taller than a man in a single season, with stems stiff enough for small birds to perch on. Jesus says it is greater than the herbs and becomes a tree. From a speck to a shelter is the picture."
+  },
+  {
+   "id": "A03",
+   "slug": "what-do-the-birds-mean",
+   "question": "What do the birds mean?",
+   "storyteller": "sean",
+   "audio": "answers/A03-what-do-the-birds-mean.mp3",
+   "duration_ms": 21238,
+   "verse_refs": [
+    "Matthew 13:32",
+    "Ezekiel 17:23",
+    "Daniel 4:12"
+   ],
+   "transcript": "Jesus does not explain them here. Many readers hear an echo of the prophets, where a great tree sheltering birds pictures a kingdom that gives a home to many peoples. Ezekiel and Daniel both use that picture. So the birds may hint that the Kingdom of Heaven will have room for all kinds of people."
+  },
+  {
+   "id": "A04",
+   "slug": "how-much-is-three-measures",
+   "question": "How much is three measures of meal?",
+   "storyteller": "sean",
+   "audio": "answers/A04-how-much-is-three-measures.mp3",
+   "duration_ms": 22596,
+   "verse_refs": [
+    "Matthew 13:33",
+    "Genesis 18:6"
+   ],
+   "transcript": "A great deal. Three measures comes to something like twenty litres of flour or more, enough bread for a large gathering, far more than one family’s meal. Abraham asked Sarah for the same amount when three guests arrived. The amount is part of the picture: a small lump of yeast working through a huge batch."
+  },
+  {
+   "id": "A05",
+   "slug": "why-did-jesus-teach-in-parables",
+   "question": "Why did Jesus teach in stories like these?",
+   "storyteller": "sean",
+   "audio": "answers/A05-why-did-jesus-teach-in-parables.mp3",
+   "duration_ms": 22204,
+   "verse_refs": [
+    "Matthew 13:34-36"
+   ],
+   "transcript": "Matthew says Jesus spoke all these things in parables to the multitudes, and that without a parable he did not speak to them. Stories from fields and kitchens met people where they lived. They are easy to remember and slow to finish with. Afterward his disciples could ask him what a story meant, and they did."
+  }
+ ]
+}

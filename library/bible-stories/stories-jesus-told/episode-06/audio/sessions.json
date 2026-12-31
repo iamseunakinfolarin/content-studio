@@ -1,0 +1,14 @@
+{
+ "music": "reused production/library/stories-jesus-told/musA.mp3 and musB.mp3, nothing generated",
+ "reused_sfx": {
+  "birds.mp3": "sfx/dawn-birdsong.mp3",
+  "crowd.mp3": "sfx/crowd-murmur.mp3",
+  "steps.mp3": "sfx/footsteps.mp3",
+  "coins.mp3": "sfx/coin-clink.mp3",
+  "breeze.mp3": "sfx/wheat-field-breeze.mp3",
+  "night.mp3": "sfx/night.mp3",
+  "wind.mp3": "sfx/wind.mp3"
+ },
+ "generated": {},
+ "credits_total": 0
+}

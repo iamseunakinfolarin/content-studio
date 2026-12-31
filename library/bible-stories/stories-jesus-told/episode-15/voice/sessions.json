@@ -1,0 +1,101 @@
+{
+ "flow_id": "CrxFL1qk7gcBglVODvH7",
+ "model": "eleven_v4",
+ "lines": {
+  "L01-sean": {
+   "session": "mKaff8y0WurFt19Gh6dO",
+   "generation": "oq4LYvlNZx13VFvXdAot",
+   "credits": 49
+  },
+  "L02-sean": {
+   "session": "OTFjLZ4Wr9tTvtcyv7VL",
+   "generation": "xQa7LL5EbK6e9oNw6Pqi",
+   "credits": 38
+  },
+  "L03-sean": {
+   "session": "EZ1oJt3c0VQpNyVNozPT",
+   "generation": "th1cDEVOzd2aGynAzOMt",
+   "credits": 43
+  },
+  "L04-sean": {
+   "session": "j2QJOixptQxhzZP8eAjz",
+   "generation": "XyfCTE1GxOZc5Yb8sXdY",
+   "credits": 53
+  },
+  "L05-sean": {
+   "session": "i7NKug5oRPRPDQxHH8Vq",
+   "generation": "ToicL75sAeUMdxYdlCQW",
+   "credits": 33
+  },
+  "L06-sean": {
+   "session": "q46VosipONbtrUHX0GYr",
+   "generation": "4tOfeI41odAZh5H4UBMS",
+   "credits": 36
+  },
+  "L07-sean": {
+   "session": "ZE5BxWIfekQAVdv3Uqwg",
+   "generation": "YPmO7vMHMRhs9h0372vu",
+   "credits": 12
+  },
+  "L08-sean": {
+   "session": "arDz7o4fLSrQZrIyLlUY",
+   "generation": "NZQQReGKOzATLlPORiOW",
+   "credits": 37
+  },
+  "L09-sean": {
+   "session": "dtjIv5BlZJwDMXKZsxKa",
+   "generation": "rAzaqdLKosGEbSfyzx8t",
+   "credits": 22
+  },
+  "L10-sean": {
+   "session": "mHzF6nJBi3nm670qNaLl",
+   "generation": "6nry4X4ubT5ToYQOWfUO",
+   "credits": 45
+  },
+  "L11-sean": {
+   "session": "AG8BFafTbV3GMoQwI9Qt",
+   "generation": "jvFWrePSsyEMs6WCyq6F",
+   "credits": 23
+  },
+  "L12-sean": {
+   "session": "UP53p7pzD1mZWBLfNnPT",
+   "generation": "kq1xVusbjulxLvzhX2qx",
+   "credits": 35
+  },
+  "L13-sean": {
+   "session": "GexXkEINFyaxNSb3iAAF",
+   "generation": "rt8Fa7KLZo9i5hfK7275",
+   "credits": 33
+  },
+  "L14-sean": {
+   "session": "EBGuZH446NwYwZGIIrwR",
+   "generation": "jrfAxCZzad1UzHDwqHoO",
+   "credits": 16
+  },
+  "A01": {
+   "session": "uPAtJkCxUpK4UVii5Wth",
+   "generation": "HDUJYknRmoVyPsgvpy3v",
+   "credits": 154
+  },
+  "A02": {
+   "session": "3tD3fYVZZIpkPx4noT5j",
+   "generation": "AUQEgH0sYQHpEzOvWbXp",
+   "credits": 147
+  },
+  "A03": {
+   "session": "WJOJ7Vrmy1s7lwXNHtzO",
+   "generation": "DbipgMFTrP9urI7GGdYU",
+   "credits": 137
+  },
+  "A04": {
+   "session": "txIT3PNht7tOHvckmvOK",
+   "generation": "rzyb15PWLH2Rs0I6UWC6",
+   "credits": 139
+  },
+  "A05": {
+   "session": "yWVH0WpDLiTQR3fRWdoE",
+   "generation": "YAYwaGftOsWMDcnWfVVR",
+   "credits": 146
+  }
+ }
+}

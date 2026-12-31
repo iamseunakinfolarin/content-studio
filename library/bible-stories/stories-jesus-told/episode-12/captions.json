@@ -1,0 +1,224 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 85113,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4700,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus was teaching a crowd",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4700,
+   "end_ms": 7220,
+   "line": 1,
+   "speaker": "sean",
+   "text": "beside the lake, and he kept reaching for",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 7220,
+   "end_ms": 8458,
+   "line": 1,
+   "speaker": "sean",
+   "text": "small things.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9058,
+   "end_ms": 12258,
+   "line": 2,
+   "speaker": "sean",
+   "text": "Things a farmer could hold in his palm.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 12258,
+   "end_ms": 14465,
+   "line": 2,
+   "speaker": "sean",
+   "text": "Things a woman kept in her kitchen.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 15165,
+   "end_ms": 17805,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“The Kingdom of Heaven is like a grain of",
+   "verse_ref": "Matthew 13:31"
+  },
+  {
+   "start_ms": 17805,
+   "end_ms": 20045,
+   "line": 3,
+   "speaker": "sean",
+   "text": "mustard seed which a man took,",
+   "verse_ref": "Matthew 13:31"
+  },
+  {
+   "start_ms": 20045,
+   "end_ms": 21852,
+   "line": 3,
+   "speaker": "sean",
+   "text": "and sowed in his field,”",
+   "verse_ref": "Matthew 13:31"
+  },
+  {
+   "start_ms": 22302,
+   "end_ms": 26508,
+   "line": 4,
+   "speaker": "sean",
+   "text": "A seed so small you could lose it between two fingers.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 27008,
+   "end_ms": 30247,
+   "line": 5,
+   "speaker": "sean",
+   "text": "“which indeed is smaller than all seeds.”",
+   "verse_ref": "Matthew 13:32"
+  },
+  {
+   "start_ms": 30947,
+   "end_ms": 34067,
+   "line": 6,
+   "speaker": "sean",
+   "text": "It went into the earth, and for a while",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 34067,
+   "end_ms": 35153,
+   "line": 6,
+   "speaker": "sean",
+   "text": "nothing showed.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 35953,
+   "end_ms": 38833,
+   "line": 7,
+   "speaker": "sean",
+   "text": "“But when it is grown, it is greater than the",
+   "verse_ref": "Matthew 13:32"
+  },
+  {
+   "start_ms": 38833,
+   "end_ms": 40942,
+   "line": 7,
+   "speaker": "sean",
+   "text": "herbs and becomes a tree,”",
+   "verse_ref": "Matthew 13:32"
+  },
+  {
+   "start_ms": 41392,
+   "end_ms": 44312,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“so that the birds of the air come and lodge",
+   "verse_ref": "Matthew 13:32"
+  },
+  {
+   "start_ms": 44312,
+   "end_ms": 45441,
+   "line": 8,
+   "speaker": "sean",
+   "text": "in its branches.”",
+   "verse_ref": "Matthew 13:32"
+  },
+  {
+   "start_ms": 46441,
+   "end_ms": 49210,
+   "line": 9,
+   "speaker": "sean",
+   "text": "Then he told them another, from the kitchen.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 49710,
+   "end_ms": 52910,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“The Kingdom of Heaven is like yeast which a",
+   "verse_ref": "Matthew 13:33"
+  },
+  {
+   "start_ms": 52910,
+   "end_ms": 56398,
+   "line": 10,
+   "speaker": "sean",
+   "text": "woman took and hid in three measures of meal,”",
+   "verse_ref": "Matthew 13:33"
+  },
+  {
+   "start_ms": 56848,
+   "end_ms": 60128,
+   "line": 11,
+   "speaker": "sean",
+   "text": "A little yeast, hidden in a great heap of",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 60128,
+   "end_ms": 63378,
+   "line": 11,
+   "speaker": "sean",
+   "text": "flour. Soon you could not find it at all.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 64078,
+   "end_ms": 66116,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“until it was all leavened.”",
+   "verse_ref": "Matthew 13:33"
+  },
+  {
+   "start_ms": 67116,
+   "end_ms": 71036,
+   "line": 13,
+   "speaker": "sean",
+   "text": "A seed in the ground. Yeast in the dough.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 71036,
+   "end_ms": 75161,
+   "line": 13,
+   "speaker": "sean",
+   "text": "Both begin small. Both work where no one can see.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 75611,
+   "end_ms": 78731,
+   "line": 14,
+   "speaker": "sean",
+   "text": "And Jesus said that is what the Kingdom of",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 78731,
+   "end_ms": 79817,
+   "line": 14,
+   "speaker": "sean",
+   "text": "Heaven is like.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 80617,
+   "end_ms": 82733,
+   "line": 15,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

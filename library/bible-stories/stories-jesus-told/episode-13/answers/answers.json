@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "why-wait-with-lamps",
+   "question": "Why were they waiting with lamps?",
+   "storyteller": "sean",
+   "audio": "answers/A01-why-wait-with-lamps.mp3",
+   "duration_ms": 20193,
+   "verse_refs": [
+    "Matthew 25:1"
+   ],
+   "transcript": "The story assumes a custom its first hearers knew. At a wedding, young women waited to welcome the bridegroom and walk with him, with lights, to the feast. The Bible does not describe the custom in detail, so we should not press it. What matters in the story is that they were there to meet him."
+  },
+  {
+   "id": "A02",
+   "slug": "why-not-share-the-oil",
+   "question": "Why would the wise not share their oil?",
+   "storyteller": "sean",
+   "audio": "answers/A02-why-not-share-the-oil.mp3",
+   "duration_ms": 21551,
+   "verse_refs": [
+    "Matthew 25:8-9"
+   ],
+   "transcript": "It sounds unkind, but look at their reason: what if there isn’t enough for us and you? Then all ten lamps might go out, and no one would light the bridegroom’s way. Many readers also see a deeper point. Some things cannot be borrowed at the last minute. Each person has to be ready for themselves."
+  },
+  {
+   "id": "A03",
+   "slug": "what-is-the-oil",
+   "question": "What does the oil stand for?",
+   "storyteller": "sean",
+   "audio": "answers/A03-what-is-the-oil.mp3",
+   "duration_ms": 21473,
+   "verse_refs": [
+    "Matthew 25:3-4"
+   ],
+   "transcript": "Jesus does not say. Readers have suggested faith, or good works, or the Holy Spirit, and we should hold each one loosely. Inside the story, the oil is simply what lets a lamp keep burning through a long wait. The foolish expected a short wait. The wise prepared for a long one."
+  },
+  {
+   "id": "A04",
+   "slug": "why-i-dont-know-you",
+   "question": "Why does he say, I don’t know you?",
+   "storyteller": "sean",
+   "audio": "answers/A04-why-i-dont-know-you.mp3",
+   "duration_ms": 21316,
+   "verse_refs": [
+    "Matthew 25:11-12",
+    "Matthew 7:21-23"
+   ],
+   "transcript": "It is the hardest line in the story. The door is shut, and the bridegroom answers, I don’t know you. Earlier in Matthew, Jesus says something similar about people who call him Lord, Lord, but do not do his Father’s will. The warning is that a late knock is not the same as being ready."
+  },
+  {
+   "id": "A05",
+   "slug": "does-watch-mean-never-sleep",
+   "question": "Does watch mean never sleep?",
+   "storyteller": "sean",
+   "audio": "answers/A05-does-watch-mean-never-sleep.mp3",
+   "duration_ms": 22831,
+   "verse_refs": [
+    "Matthew 25:5",
+    "Matthew 25:13"
+   ],
+   "transcript": "It cannot, because in the story all ten slept, the wise as well as the foolish, and no one is blamed for it. Watching here means being prepared before the moment comes. Jesus says no one knows the day nor the hour, so readiness is not a guess about the date. It is how you live while you wait."
+  }
+ ]
+}

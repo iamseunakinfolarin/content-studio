@@ -1,0 +1,1464 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. A great crowd had gathered around Jesus, and a man called out from the middle of it.",
+  "duration_secs": 6.88,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "me.",
+    "start": 0.56,
+    "end": 1.64
+   },
+   {
+    "text": "A",
+    "start": 1.68,
+    "end": 1.8
+   },
+   {
+    "text": "great",
+    "start": 1.84,
+    "end": 2.2
+   },
+   {
+    "text": "crowd",
+    "start": 2.24,
+    "end": 2.7199999999999998
+   },
+   {
+    "text": "had",
+    "start": 2.76,
+    "end": 2.92
+   },
+   {
+    "text": "gathered",
+    "start": 2.96,
+    "end": 3.32
+   },
+   {
+    "text": "around",
+    "start": 3.36,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "Jesus,",
+    "start": 3.76,
+    "end": 4.6
+   },
+   {
+    "text": "and",
+    "start": 4.64,
+    "end": 4.733
+   },
+   {
+    "text": "a",
+    "start": 4.773,
+    "end": 4.84
+   },
+   {
+    "text": "man",
+    "start": 4.88,
+    "end": 5.16
+   },
+   {
+    "text": "called",
+    "start": 5.2,
+    "end": 5.6
+   },
+   {
+    "text": "out",
+    "start": 5.64,
+    "end": 5.8
+   },
+   {
+    "text": "from",
+    "start": 5.84,
+    "end": 5.96
+   },
+   {
+    "text": "the",
+    "start": 6.0,
+    "end": 6.12
+   },
+   {
+    "text": "middle",
+    "start": 6.16,
+    "end": 6.44
+   },
+   {
+    "text": "of",
+    "start": 6.48,
+    "end": 6.6
+   },
+   {
+    "text": "it.",
+    "start": 6.64,
+    "end": 6.88
+   }
+  ]
+ },
+ "L02-man": {
+  "text": "Teacher, tell my brother to divide the inheritance with me.",
+  "duration_secs": 3.52,
+  "words": [
+   {
+    "text": "Teacher,",
+    "start": 0.0,
+    "end": 0.76
+   },
+   {
+    "text": "tell",
+    "start": 0.8,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "my",
+    "start": 0.96,
+    "end": 1.16
+   },
+   {
+    "text": "brother",
+    "start": 1.2,
+    "end": 1.56
+   },
+   {
+    "text": "to",
+    "start": 1.6,
+    "end": 1.72
+   },
+   {
+    "text": "divide",
+    "start": 1.76,
+    "end": 2.12
+   },
+   {
+    "text": "the",
+    "start": 2.16,
+    "end": 2.2
+   },
+   {
+    "text": "inheritance",
+    "start": 2.24,
+    "end": 2.84
+   },
+   {
+    "text": "with",
+    "start": 2.88,
+    "end": 3.08
+   },
+   {
+    "text": "me.",
+    "start": 3.12,
+    "end": 3.52
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "Jesus would not take a side. He said to him, Man, who made me a judge or an arbitrator over you?",
+  "duration_secs": 8.24,
+  "words": [
+   {
+    "text": "Jesus",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "would",
+    "start": 0.56,
+    "end": 0.84
+   },
+   {
+    "text": "not",
+    "start": 0.88,
+    "end": 1.16
+   },
+   {
+    "text": "take",
+    "start": 1.2,
+    "end": 1.4
+   },
+   {
+    "text": "a",
+    "start": 1.44,
+    "end": 1.72
+   },
+   {
+    "text": "side.",
+    "start": 1.76,
+    "end": 2.52
+   },
+   {
+    "text": "He",
+    "start": 2.56,
+    "end": 2.76
+   },
+   {
+    "text": "said",
+    "start": 2.8,
+    "end": 3.0
+   },
+   {
+    "text": "to",
+    "start": 3.04,
+    "end": 3.16
+   },
+   {
+    "text": "him,",
+    "start": 3.2,
+    "end": 3.96
+   },
+   {
+    "text": "Man,",
+    "start": 4.0,
+    "end": 4.68
+   },
+   {
+    "text": "who",
+    "start": 4.72,
+    "end": 5.04
+   },
+   {
+    "text": "made",
+    "start": 5.08,
+    "end": 5.32
+   },
+   {
+    "text": "me",
+    "start": 5.36,
+    "end": 5.56
+   },
+   {
+    "text": "a",
+    "start": 5.6,
+    "end": 5.8
+   },
+   {
+    "text": "judge",
+    "start": 5.84,
+    "end": 6.36
+   },
+   {
+    "text": "or",
+    "start": 6.4,
+    "end": 6.52
+   },
+   {
+    "text": "an",
+    "start": 6.56,
+    "end": 6.76
+   },
+   {
+    "text": "arbitrator",
+    "start": 6.8,
+    "end": 7.52
+   },
+   {
+    "text": "over",
+    "start": 7.56,
+    "end": 7.72
+   },
+   {
+    "text": "you?",
+    "start": 7.76,
+    "end": 8.24
+   }
+  ]
+ },
+ "L05-sean": {
+  "text": "And he told them a story. The ground of a certain rich man produced abundantly.",
+  "duration_secs": 6.08,
+  "words": [
+   {
+    "text": "And",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "he",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "told",
+    "start": 0.4,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "them",
+    "start": 0.72,
+    "end": 0.84
+   },
+   {
+    "text": "a",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "story.",
+    "start": 1.24,
+    "end": 2.2
+   },
+   {
+    "text": "The",
+    "start": 2.24,
+    "end": 2.56
+   },
+   {
+    "text": "ground",
+    "start": 2.6,
+    "end": 2.8
+   },
+   {
+    "text": "of",
+    "start": 2.84,
+    "end": 2.92
+   },
+   {
+    "text": "a",
+    "start": 2.96,
+    "end": 3.08
+   },
+   {
+    "text": "certain",
+    "start": 3.12,
+    "end": 3.56
+   },
+   {
+    "text": "rich",
+    "start": 3.6,
+    "end": 3.88
+   },
+   {
+    "text": "man",
+    "start": 3.92,
+    "end": 4.36
+   },
+   {
+    "text": "produced",
+    "start": 4.4,
+    "end": 4.92
+   },
+   {
+    "text": "abundantly.",
+    "start": 4.96,
+    "end": 6.08
+   }
+  ]
+ },
+ "L06-sean": {
+  "text": "It was more than his barns could hold. He reasoned within himself, saying,",
+  "duration_secs": 5.28,
+  "words": [
+   {
+    "text": "It",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "was",
+    "start": 0.24,
+    "end": 0.52
+   },
+   {
+    "text": "more",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "text": "than",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "his",
+    "start": 1.08,
+    "end": 1.24
+   },
+   {
+    "text": "barns",
+    "start": 1.28,
+    "end": 1.72
+   },
+   {
+    "text": "could",
+    "start": 1.76,
+    "end": 2.12
+   },
+   {
+    "text": "hold.",
+    "start": 2.16,
+    "end": 3.0
+   },
+   {
+    "text": "He",
+    "start": 3.04,
+    "end": 3.32
+   },
+   {
+    "text": "reasoned",
+    "start": 3.36,
+    "end": 3.64
+   },
+   {
+    "text": "within",
+    "start": 3.68,
+    "end": 3.96
+   },
+   {
+    "text": "himself,",
+    "start": 4.0,
+    "end": 4.68
+   },
+   {
+    "text": "saying,",
+    "start": 4.72,
+    "end": 5.28
+   }
+  ]
+ },
+ "L07-farmer": {
+  "text": "What will I do, because I don’t have room to store my crops?",
+  "duration_secs": 3.76,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "will",
+    "start": 0.32,
+    "end": 0.48000000000000004
+   },
+   {
+    "text": "I",
+    "start": 0.52,
+    "end": 0.76
+   },
+   {
+    "text": "do,",
+    "start": 0.8,
+    "end": 1.24
+   },
+   {
+    "text": "because",
+    "start": 1.28,
+    "end": 1.56
+   },
+   {
+    "text": "I",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "don’t",
+    "start": 1.72,
+    "end": 1.88
+   },
+   {
+    "text": "have",
+    "start": 1.92,
+    "end": 2.12
+   },
+   {
+    "text": "room",
+    "start": 2.16,
+    "end": 2.44
+   },
+   {
+    "text": "to",
+    "start": 2.48,
+    "end": 2.52
+   },
+   {
+    "text": "store",
+    "start": 2.56,
+    "end": 2.84
+   },
+   {
+    "text": "my",
+    "start": 2.88,
+    "end": 3.04
+   },
+   {
+    "text": "crops?",
+    "start": 3.08,
+    "end": 3.76
+   }
+  ]
+ },
+ "L08-farmer": {
+  "text": "This is what I will do. I will pull down my barns, build bigger ones, and there I will store all my grain and my goods.",
+  "duration_secs": 8.24,
+  "words": [
+   {
+    "text": "This",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "is",
+    "start": 0.32,
+    "end": 0.44
+   },
+   {
+    "text": "what",
+    "start": 0.48,
+    "end": 0.6
+   },
+   {
+    "text": "I",
+    "start": 0.64,
+    "end": 0.76
+   },
+   {
+    "text": "will",
+    "start": 0.8,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "do.",
+    "start": 0.96,
+    "end": 1.72
+   },
+   {
+    "text": "I",
+    "start": 1.76,
+    "end": 1.92
+   },
+   {
+    "text": "will",
+    "start": 1.96,
+    "end": 2.12
+   },
+   {
+    "text": "pull",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "text": "down",
+    "start": 2.32,
+    "end": 2.52
+   },
+   {
+    "text": "my",
+    "start": 2.56,
+    "end": 2.7199999999999998
+   },
+   {
+    "text": "barns,",
+    "start": 2.76,
+    "end": 3.6
+   },
+   {
+    "text": "build",
+    "start": 3.64,
+    "end": 3.8
+   },
+   {
+    "text": "bigger",
+    "start": 3.84,
+    "end": 4.2
+   },
+   {
+    "text": "ones,",
+    "start": 4.24,
+    "end": 4.96
+   },
+   {
+    "text": "and",
+    "start": 5.0,
+    "end": 5.16
+   },
+   {
+    "text": "there",
+    "start": 5.2,
+    "end": 5.64
+   },
+   {
+    "text": "I",
+    "start": 5.68,
+    "end": 5.72
+   },
+   {
+    "text": "will",
+    "start": 5.76,
+    "end": 5.88
+   },
+   {
+    "text": "store",
+    "start": 5.92,
+    "end": 6.36
+   },
+   {
+    "text": "all",
+    "start": 6.4,
+    "end": 6.6
+   },
+   {
+    "text": "my",
+    "start": 6.64,
+    "end": 6.76
+   },
+   {
+    "text": "grain",
+    "start": 6.8,
+    "end": 7.32
+   },
+   {
+    "text": "and",
+    "start": 7.36,
+    "end": 7.44
+   },
+   {
+    "text": "my",
+    "start": 7.48,
+    "end": 7.64
+   },
+   {
+    "text": "goods.",
+    "start": 7.68,
+    "end": 8.24
+   }
+  ]
+ },
+ "L09-sean": {
+  "text": "He could already see the years ahead.",
+  "duration_secs": 2.8,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "could",
+    "start": 0.28,
+    "end": 0.44
+   },
+   {
+    "text": "already",
+    "start": 0.48,
+    "end": 1.08
+   },
+   {
+    "text": "see",
+    "start": 1.12,
+    "end": 1.4
+   },
+   {
+    "text": "the",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "text": "years",
+    "start": 1.68,
+    "end": 2.32
+   },
+   {
+    "text": "ahead.",
+    "start": 2.36,
+    "end": 2.8
+   }
+  ]
+ },
+ "L10-farmer": {
+  "text": "I will tell my soul, Soul, you have many goods laid up for many years. Take your ease, eat, drink, and be merry.",
+  "duration_secs": 9.04,
+  "words": [
+   {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "will",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "tell",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "my",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "text": "soul,",
+    "start": 0.88,
+    "end": 1.8399999999999999
+   },
+   {
+    "text": "Soul,",
+    "start": 1.88,
+    "end": 2.68
+   },
+   {
+    "text": "you",
+    "start": 2.72,
+    "end": 2.84
+   },
+   {
+    "text": "have",
+    "start": 2.88,
+    "end": 3.08
+   },
+   {
+    "text": "many",
+    "start": 3.12,
+    "end": 3.4
+   },
+   {
+    "text": "goods",
+    "start": 3.44,
+    "end": 3.8
+   },
+   {
+    "text": "laid",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "text": "up",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "for",
+    "start": 4.24,
+    "end": 4.44
+   },
+   {
+    "text": "many",
+    "start": 4.48,
+    "end": 4.76
+   },
+   {
+    "text": "years.",
+    "start": 4.8,
+    "end": 5.72
+   },
+   {
+    "text": "Take",
+    "start": 5.76,
+    "end": 5.96
+   },
+   {
+    "text": "your",
+    "start": 6.0,
+    "end": 6.12
+   },
+   {
+    "text": "ease,",
+    "start": 6.16,
+    "end": 7.08
+   },
+   {
+    "text": "eat,",
+    "start": 7.12,
+    "end": 7.76
+   },
+   {
+    "text": "drink,",
+    "start": 7.8,
+    "end": 8.16
+   },
+   {
+    "text": "and",
+    "start": 8.2,
+    "end": 8.280000000000001
+   },
+   {
+    "text": "be",
+    "start": 8.32,
+    "end": 8.440000000000001
+   },
+   {
+    "text": "merry.",
+    "start": 8.48,
+    "end": 9.04
+   }
+  ]
+ },
+ "L11-sean": {
+  "text": "Notice who he is talking to. Himself. In all his plans, there is no one else.",
+  "duration_secs": 6.96,
+  "words": [
+   {
+    "text": "Notice",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "who",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "text": "he",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "text": "is",
+    "start": 1.0,
+    "end": 1.1199999999999999
+   },
+   {
+    "text": "talking",
+    "start": 1.16,
+    "end": 1.72
+   },
+   {
+    "text": "to.",
+    "start": 1.76,
+    "end": 2.44
+   },
+   {
+    "text": "Himself.",
+    "start": 2.48,
+    "end": 3.8
+   },
+   {
+    "text": "In",
+    "start": 3.84,
+    "end": 4.12
+   },
+   {
+    "text": "all",
+    "start": 4.16,
+    "end": 4.36
+   },
+   {
+    "text": "his",
+    "start": 4.4,
+    "end": 4.68
+   },
+   {
+    "text": "plans,",
+    "start": 4.72,
+    "end": 5.4
+   },
+   {
+    "text": "there",
+    "start": 5.44,
+    "end": 5.64
+   },
+   {
+    "text": "is",
+    "start": 5.68,
+    "end": 5.96
+   },
+   {
+    "text": "no",
+    "start": 6.0,
+    "end": 6.2
+   },
+   {
+    "text": "one",
+    "start": 6.24,
+    "end": 6.36
+   },
+   {
+    "text": "else.",
+    "start": 6.4,
+    "end": 6.96
+   }
+  ]
+ },
+ "L04-sean": {
+  "text": "Then he spoke to all of them. Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.",
+  "duration_secs": 11.2,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "he",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "spoke",
+    "start": 0.64,
+    "end": 1.0
+   },
+   {
+    "text": "to",
+    "start": 1.04,
+    "end": 1.16
+   },
+   {
+    "text": "all",
+    "start": 1.2,
+    "end": 1.32
+   },
+   {
+    "text": "of",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "text": "them.",
+    "start": 1.52,
+    "end": 2.36
+   },
+   {
+    "text": "Beware!",
+    "start": 2.4,
+    "end": 3.56
+   },
+   {
+    "text": "Keep",
+    "start": 3.6,
+    "end": 3.88
+   },
+   {
+    "text": "yourselves",
+    "start": 3.92,
+    "end": 4.52
+   },
+   {
+    "text": "from",
+    "start": 4.56,
+    "end": 4.84
+   },
+   {
+    "text": "covetousness,",
+    "start": 4.88,
+    "end": 6.2
+   },
+   {
+    "text": "for",
+    "start": 6.24,
+    "end": 6.32
+   },
+   {
+    "text": "a",
+    "start": 6.36,
+    "end": 6.44
+   },
+   {
+    "text": "man’s",
+    "start": 6.48,
+    "end": 6.92
+   },
+   {
+    "text": "life",
+    "start": 6.96,
+    "end": 7.32
+   },
+   {
+    "text": "doesn’t",
+    "start": 7.36,
+    "end": 7.72
+   },
+   {
+    "text": "consist",
+    "start": 7.76,
+    "end": 8.360000000000001
+   },
+   {
+    "text": "of",
+    "start": 8.4,
+    "end": 8.48
+   },
+   {
+    "text": "the",
+    "start": 8.52,
+    "end": 8.680000000000001
+   },
+   {
+    "text": "abundance",
+    "start": 8.72,
+    "end": 9.280000000000001
+   },
+   {
+    "text": "of",
+    "start": 9.32,
+    "end": 9.4
+   },
+   {
+    "text": "the",
+    "start": 9.44,
+    "end": 9.56
+   },
+   {
+    "text": "things",
+    "start": 9.6,
+    "end": 9.96
+   },
+   {
+    "text": "which",
+    "start": 10.0,
+    "end": 10.120000000000001
+   },
+   {
+    "text": "he",
+    "start": 10.16,
+    "end": 10.360000000000001
+   },
+   {
+    "text": "possesses.",
+    "start": 10.4,
+    "end": 11.2
+   }
+  ]
+ },
+ "L12-sean": {
+  "text": "But God said to him, You foolish one, tonight your soul is required of you.",
+  "duration_secs": 6.4,
+  "words": [
+   {
+    "text": "But",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "God",
+    "start": 0.32,
+    "end": 0.6
+   },
+   {
+    "text": "said",
+    "start": 0.64,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "to",
+    "start": 0.96,
+    "end": 1.1199999999999999
+   },
+   {
+    "text": "him,",
+    "start": 1.16,
+    "end": 1.88
+   },
+   {
+    "text": "You",
+    "start": 1.92,
+    "end": 2.28
+   },
+   {
+    "text": "foolish",
+    "start": 2.32,
+    "end": 2.76
+   },
+   {
+    "text": "one,",
+    "start": 2.8,
+    "end": 3.56
+   },
+   {
+    "text": "tonight",
+    "start": 3.6,
+    "end": 4.12
+   },
+   {
+    "text": "your",
+    "start": 4.16,
+    "end": 4.52
+   },
+   {
+    "text": "soul",
+    "start": 4.56,
+    "end": 5.08
+   },
+   {
+    "text": "is",
+    "start": 5.12,
+    "end": 5.24
+   },
+   {
+    "text": "required",
+    "start": 5.28,
+    "end": 5.88
+   },
+   {
+    "text": "of",
+    "start": 5.92,
+    "end": 6.08
+   },
+   {
+    "text": "you.",
+    "start": 6.12,
+    "end": 6.4
+   }
+  ]
+ },
+ "L13-sean": {
+  "text": "The things which you have prepared—whose will they be?",
+  "duration_secs": 3.6,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "things",
+    "start": 0.24,
+    "end": 0.6
+   },
+   {
+    "text": "which",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "text": "you",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "text": "have",
+    "start": 1.08,
+    "end": 1.48
+   },
+   {
+    "text": "prepared—whose",
+    "start": 1.52,
+    "end": 2.68
+   },
+   {
+    "text": "will",
+    "start": 2.72,
+    "end": 2.84
+   },
+   {
+    "text": "they",
+    "start": 2.88,
+    "end": 3.08
+   },
+   {
+    "text": "be?",
+    "start": 3.12,
+    "end": 3.6
+   }
+  ]
+ },
+ "L14-sean": {
+  "text": "The story stops there. Full barns, and one night left.",
+  "duration_secs": 4.72,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "story",
+    "start": 0.24,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "stops",
+    "start": 0.72,
+    "end": 1.28
+   },
+   {
+    "text": "there.",
+    "start": 1.32,
+    "end": 2.12
+   },
+   {
+    "text": "Full",
+    "start": 2.16,
+    "end": 2.44
+   },
+   {
+    "text": "barns,",
+    "start": 2.48,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "and",
+    "start": 3.28,
+    "end": 3.56
+   },
+   {
+    "text": "one",
+    "start": 3.6,
+    "end": 3.8
+   },
+   {
+    "text": "night",
+    "start": 3.84,
+    "end": 4.12
+   },
+   {
+    "text": "left.",
+    "start": 4.16,
+    "end": 4.72
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "Jesus finished with this. So is he who lays up treasure for himself, and is not rich toward God.",
+  "duration_secs": 7.84,
+  "words": [
+   {
+    "text": "Jesus",
+    "start": 0.0,
+    "end": 0.6
+   },
+   {
+    "text": "finished",
+    "start": 0.64,
+    "end": 1.0
+   },
+   {
+    "text": "with",
+    "start": 1.04,
+    "end": 1.16
+   },
+   {
+    "text": "this.",
+    "start": 1.2,
+    "end": 2.36
+   },
+   {
+    "text": "So",
+    "start": 2.4,
+    "end": 2.68
+   },
+   {
+    "text": "is",
+    "start": 2.72,
+    "end": 2.92
+   },
+   {
+    "text": "he",
+    "start": 2.96,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "who",
+    "start": 3.28,
+    "end": 3.48
+   },
+   {
+    "text": "lays",
+    "start": 3.52,
+    "end": 3.8
+   },
+   {
+    "text": "up",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "text": "treasure",
+    "start": 4.08,
+    "end": 4.52
+   },
+   {
+    "text": "for",
+    "start": 4.56,
+    "end": 4.68
+   },
+   {
+    "text": "himself,",
+    "start": 4.72,
+    "end": 5.64
+   },
+   {
+    "text": "and",
+    "start": 5.68,
+    "end": 5.92
+   },
+   {
+    "text": "is",
+    "start": 5.96,
+    "end": 6.12
+   },
+   {
+    "text": "not",
+    "start": 6.16,
+    "end": 6.6
+   },
+   {
+    "text": "rich",
+    "start": 6.64,
+    "end": 6.92
+   },
+   {
+    "text": "toward",
+    "start": 6.96,
+    "end": 7.24
+   },
+   {
+    "text": "God.",
+    "start": 7.28,
+    "end": 7.84
+   }
+  ]
+ },
+ "L16-sean": {
+  "text": "The man was not called foolish for a good harvest. He kept all of it for himself, and had nothing toward God.",
+  "duration_secs": 7.84,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "man",
+    "start": 0.24,
+    "end": 0.44
+   },
+   {
+    "text": "was",
+    "start": 0.48,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "not",
+    "start": 0.72,
+    "end": 1.0
+   },
+   {
+    "text": "called",
+    "start": 1.04,
+    "end": 1.48
+   },
+   {
+    "text": "foolish",
+    "start": 1.52,
+    "end": 2.04
+   },
+   {
+    "text": "for",
+    "start": 2.08,
+    "end": 2.2
+   },
+   {
+    "text": "a",
+    "start": 2.24,
+    "end": 2.28
+   },
+   {
+    "text": "good",
+    "start": 2.32,
+    "end": 2.52
+   },
+   {
+    "text": "harvest.",
+    "start": 2.56,
+    "end": 3.64
+   },
+   {
+    "text": "He",
+    "start": 3.68,
+    "end": 3.8
+   },
+   {
+    "text": "kept",
+    "start": 3.84,
+    "end": 4.2
+   },
+   {
+    "text": "all",
+    "start": 4.24,
+    "end": 4.44
+   },
+   {
+    "text": "of",
+    "start": 4.48,
+    "end": 4.6
+   },
+   {
+    "text": "it",
+    "start": 4.64,
+    "end": 4.76
+   },
+   {
+    "text": "for",
+    "start": 4.8,
+    "end": 5.0
+   },
+   {
+    "text": "himself,",
+    "start": 5.04,
+    "end": 5.88
+   },
+   {
+    "text": "and",
+    "start": 5.92,
+    "end": 6.04
+   },
+   {
+    "text": "had",
+    "start": 6.08,
+    "end": 6.44
+   },
+   {
+    "text": "nothing",
+    "start": 6.48,
+    "end": 6.947
+   },
+   {
+    "text": "toward",
+    "start": 6.987,
+    "end": 7.36
+   },
+   {
+    "text": "God.",
+    "start": 7.4,
+    "end": 7.84
+   }
+  ]
+ },
+ "L17-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.32,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "are",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "wondering?",
+    "start": 0.56,
+    "end": 1.64
+   },
+   {
+    "text": "Ask",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "me.",
+    "start": 1.92,
+    "end": 2.32
+   }
+  ]
+ }
+}

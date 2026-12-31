@@ -1,0 +1,830 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-workers-in-the-vineyard",
+ "number": 6,
+ "title": "The Workers in the Vineyard",
+ "description": "A master hires workers for his vineyard all through the day, some at dawn and some with one hour left. At evening he pays them all the same, and the first ones complain.",
+ "honest_line": "A dramatized retelling of Matthew 20:1-16",
+ "bible_ref": "Matthew 20:1-16",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "14",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "master": "ugIEyVF4FK9teC09rv0D",
+  "worker": "9bd87D8XPvhzGcDSAcCv",
+  "idle": "oNpMVE2MqQskWrhQebUe"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Peter had just asked Jesus what those who left everything to follow him would receive."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus answered with a story about a vineyard, and one long day."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "the Kingdom of Heaven is like a man who was the master of a household, who went out early in the morning to hire laborers for his vineyard.",
+     "ref": "Matthew 20:1"
+    },
+    {
+     "text": "When he had agreed with the laborers for a denarius a day, he sent them into his vineyard.",
+     "ref": "Matthew 20:2"
+    },
+    {
+     "text": "A denarius was a fair day’s wage."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He went out about the third hour, and saw others standing idle in the marketplace.",
+     "ref": "Matthew 20:3"
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "You also go into the vineyard, and whatever is right I will give you.",
+     "ref": "Matthew 20:4"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Again he went out about the sixth and the ninth hour, and did likewise.",
+     "ref": "Matthew 20:5"
+    },
+    {
+     "text": "About the eleventh hour he went out and found others standing idle.",
+     "ref": "Matthew 20:6"
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Why do you stand here all day idle?",
+     "ref": "Matthew 20:6"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Because no one has hired us.",
+     "ref": "Matthew 20:7"
+    }
+   ],
+   "speaker": "idle",
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "You also go into the vineyard, and you will receive whatever is right.",
+     "ref": "Matthew 20:7"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Evening came, and the workers lined up for their pay. The last to come were paid first, and"
+    },
+    {
+     "text": "they each received a denarius.",
+     "ref": "Matthew 20:9"
+    },
+    {
+     "text": "A full day’s pay, for one hour."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "When the first came, they supposed that they would receive more; and they likewise each received a denarius.",
+     "ref": "Matthew 20:10"
+    },
+    {
+     "text": "And they grumbled."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "These last have spent one hour, and you have made them equal to us who have borne the burden of the day and the scorching heat!",
+     "ref": "Matthew 20:12"
+    }
+   ],
+   "speaker": "worker",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Friend, I am doing you no wrong. Didn’t you agree with me for a denarius? Take that which is yours, and go your way. It is my desire to give to this last just as much as to you.",
+     "ref": "Matthew 20:13-14"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Isn’t it lawful for me to do what I want to with what I own? Or is your eye evil, because I am good?",
+     "ref": "Matthew 20:15"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "And Jesus finished with this."
+    },
+    {
+     "text": "So the last will be first, and the first last.",
+     "ref": "Matthew 20:16"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "No one in the story was paid less than he was promised. Some were simply given more than they had earned."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The master was fair to the first, and generous to the last."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "road-with-jesus",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "vineyard-at-dawn",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "master-goes-out",
+   "end": [
+    "word",
+    3,
+    22
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "laborers-waiting-at-dawn",
+   "end": [
+    "word",
+    3,
+    28
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "a-denarius-agreed",
+   "end": [
+    "word",
+    3,
+    40
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "06",
+   "slug": "into-the-vineyard",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ]
+  },
+  {
+   "id": "07",
+   "slug": "idle-at-the-third-hour",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "08",
+   "slug": "you-also-go",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "08",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "09",
+   "slug": "midday-in-the-vines",
+   "end": [
+    "word",
+    6,
+    14,
+    -0.15
+   ]
+  },
+  {
+   "id": "10",
+   "slug": "the-eleventh-hour",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ],
+   "still": "10",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "why-stand-idle",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "no-one-has-hired-us",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "the-last-go-in",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ]
+  },
+  {
+   "id": "14",
+   "slug": "lined-up-for-pay",
+   "end": [
+    "word",
+    10,
+    10,
+    -0.05
+   ],
+   "still": "14",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "15",
+   "slug": "the-pay-table",
+   "end": [
+    "word",
+    10,
+    18
+   ],
+   "still": "25",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "16",
+   "slug": "each-a-denarius",
+   "end": [
+    "word",
+    10,
+    23,
+    -0.05
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "17",
+   "slug": "a-full-days-pay",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "the-first-watch",
+   "end": [
+    "word",
+    11,
+    11,
+    -0.05
+   ],
+   "still": "17",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "19",
+   "slug": "likewise-a-denarius",
+   "end": [
+    "word",
+    11,
+    18,
+    -0.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "20",
+   "slug": "they-grumbled",
+   "end": [
+    "word",
+    12,
+    14,
+    -0.05
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "21",
+   "slug": "the-burden-of-the-day",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "09",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "friend-no-wrong",
+   "end": [
+    "word",
+    13,
+    15,
+    -0.05
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "23",
+   "slug": "take-what-is-yours",
+   "end": [
+    "word",
+    13,
+    24,
+    -0.05
+   ],
+   "still": "18",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "24",
+   "slug": "to-this-last",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "25",
+   "slug": "what-i-own",
+   "end": [
+    "word",
+    14,
+    15,
+    -0.15
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "26",
+   "slug": "is-your-eye-evil",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ]
+  },
+  {
+   "id": "27",
+   "slug": "jesus-finished",
+   "end": [
+    "word",
+    15,
+    5,
+    -0.2
+   ],
+   "still": "01",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "28",
+   "slug": "the-last-first",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ]
+  },
+  {
+   "id": "29",
+   "slug": "no-one-paid-less",
+   "end": [
+    "word",
+    16,
+    12,
+    -0.1
+   ],
+   "still": "14",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "30",
+   "slug": "given-more",
+   "end": [
+    "line",
+    17,
+    -0.2
+   ],
+   "still": "15",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "31",
+   "slug": "fair-and-generous",
+   "end": [
+    "line",
+    18,
+    -0.3
+   ]
+  },
+  {
+   "id": "32",
+   "slug": "vineyard-under-stars",
+   "end": [
+    "end"
+   ],
+   "still": "26",
+   "push": "in",
+   "zoom": 0.06
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    0.2
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    9,
+    -1.5
+   ],
+   "to": [
+    "line",
+    16,
+    4.0
+   ],
+   "level": -42,
+   "fade_in": 3,
+   "fade_out": 3
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    16,
+    2.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 2.5,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/birds.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "06"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "03",
+    0.2
+   ],
+   "once": true,
+   "max": 5,
+   "level": -37
+  },
+  {
+   "file": "audio/coins.mp3",
+   "from": [
+    "shot",
+    "05",
+    0.5
+   ],
+   "once": true,
+   "max": 2,
+   "level": -35
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "06",
+    0.2
+   ],
+   "once": true,
+   "max": 4.5,
+   "level": -37
+  },
+  {
+   "file": "audio/crowd.mp3",
+   "from": [
+    "shot",
+    "07"
+   ],
+   "to": [
+    "shotend",
+    "08"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/breeze.mp3",
+   "from": [
+    "shot",
+    "09"
+   ],
+   "to": [
+    "shotend",
+    "09"
+   ],
+   "level": -42,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "10"
+   ],
+   "to": [
+    "shotend",
+    "13"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "13",
+    0.2
+   ],
+   "once": true,
+   "max": 4.5,
+   "level": -37
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "14"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -44,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/coins.mp3",
+   "from": [
+    "shot",
+    "16",
+    0.3
+   ],
+   "once": true,
+   "max": 2,
+   "level": -35
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "17",
+    0.1
+   ],
+   "once": true,
+   "max": 3.2,
+   "level": -37
+  },
+  {
+   "file": "audio/coins.mp3",
+   "from": [
+    "shot",
+    "19",
+    0.3
+   ],
+   "once": true,
+   "max": 2,
+   "level": -35
+  },
+  {
+   "file": "audio/crowd.mp3",
+   "from": [
+    "shot",
+    "20"
+   ],
+   "to": [
+    "shotend",
+    "20"
+   ],
+   "level": -43,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "26",
+    0.2
+   ],
+   "once": true,
+   "max": 3.8,
+   "level": -37
+  }
+ ],
+ "answers": [
+  {
+   "slug": "what-was-a-denarius",
+   "question": "What was a denarius?",
+   "verse_refs": [
+    "Matthew 20:2"
+   ],
+   "text": "A denarius was a small silver Roman coin. In this story it is the wage agreed for a full day of work in the vineyard, which is why it is often described as a day’s pay for a laborer. It would keep a household going for a day or so, and left little to save."
+  },
+  {
+   "slug": "what-is-the-eleventh-hour",
+   "question": "What is the eleventh hour?",
+   "verse_refs": [
+    "Matthew 20:3",
+    "Matthew 20:5-6"
+   ],
+   "text": "The working day was counted from sunrise, about six in the morning, to sunset. So the third hour was about nine, the sixth about noon, the ninth about three, and the eleventh about five in the afternoon. The last men hired worked roughly one hour before evening came."
+  },
+  {
+   "slug": "was-the-master-unfair",
+   "question": "Was the master unfair to the first workers?",
+   "verse_refs": [
+    "Matthew 20:13-15"
+   ],
+   "text": "He says he was not, and gives his reason. They agreed to a denarius and received a denarius. Nothing was taken from them. Their complaint was not about what they got, but about what the others got. The master calls that an evil eye, a way of speaking about envy."
+  },
+  {
+   "slug": "why-pay-the-last-first",
+   "question": "Why were the last paid first?",
+   "verse_refs": [
+    "Matthew 20:8-10"
+   ],
+   "text": "The story does not say why the master ordered it. But it means the first workers stood and watched. Had they been paid first, they would have gone home content. Jesus tells it so that we see the generosity through their eyes, and feel their complaint before the master answers it."
+  },
+  {
+   "slug": "what-does-the-last-will-be-first-mean",
+   "question": "What does the last will be first mean?",
+   "verse_refs": [
+    "Matthew 19:27",
+    "Matthew 19:30",
+    "Matthew 20:16"
+   ],
+   "text": "Jesus says it just before this story and again at its end. Peter had asked what the disciples would receive for leaving everything. The story answers that God’s kingdom is not wages counted out by the hour. God keeps every promise, and he is free to give more than anyone has earned."
+  }
+ ]
+}

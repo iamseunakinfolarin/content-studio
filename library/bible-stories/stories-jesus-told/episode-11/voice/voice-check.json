@@ -1,0 +1,9 @@
+{
+ "method": "local listen-back: every voice and answer file was played to faster-whisper on this machine (pipeline/listen_back.py) and what it heard was compared with the script. Free. This is the local listen-back, not the ElevenLabs transcribe-back.",
+ "files_checked": 23,
+ "files_identical": 23,
+ "all_match": true,
+ "rerecorded": [],
+ "differences_looked_into": [],
+ "not_verified": "Nobody has listened by ear. Tone, pacing and pronunciation of names were not judged."
+}

@@ -1,0 +1,270 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-mustard-seed",
+ "number": 12,
+ "title": "The Mustard Seed",
+ "series_title": "Stories Jesus Told",
+ "description": "A seed small enough to lose between two fingers, and a lump of yeast hidden in a heap of flour. Jesus tells a crowd by the lake what the Kingdom of Heaven is like.",
+ "honest_line": "A dramatized retelling of Matthew 13:31-33",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Matthew 13:31-33",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 85113,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 12 · The Mustard Seed"
+ },
+ "end_credit": {
+  "start_ms": 82983,
+  "end_ms": 85113
+ },
+ "verses": [
+  {
+   "ref": "Matthew 13:31",
+   "translation": "WEB",
+   "quoted_text": "The Kingdom of Heaven is like a grain of mustard seed which a man took, and sowed in his field,",
+   "line": 3
+  },
+  {
+   "ref": "Matthew 13:32",
+   "translation": "WEB",
+   "quoted_text": "which indeed is smaller than all seeds.",
+   "line": 5
+  },
+  {
+   "ref": "Matthew 13:32",
+   "translation": "WEB",
+   "quoted_text": "But when it is grown, it is greater than the herbs and becomes a tree,",
+   "line": 7
+  },
+  {
+   "ref": "Matthew 13:32",
+   "translation": "WEB",
+   "quoted_text": "so that the birds of the air come and lodge in its branches.",
+   "line": 8
+  },
+  {
+   "ref": "Matthew 13:33",
+   "translation": "WEB",
+   "quoted_text": "The Kingdom of Heaven is like yeast which a woman took and hid in three measures of meal,",
+   "line": 10
+  },
+  {
+   "ref": "Matthew 13:33",
+   "translation": "WEB",
+   "quoted_text": "until it was all leavened.",
+   "line": 12
+  }
+ ],
+ "questions": [
+  "is-it-really-the-smallest-seed",
+  "does-mustard-become-a-tree",
+  "what-do-the-birds-mean",
+  "how-much-is-three-measures",
+  "why-did-jesus-teach-in-parables"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "crowd-on-the-beach",
+   "start_ms": 0,
+   "end_ms": 5710,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "listeners-from-behind",
+   "start_ms": 5710,
+   "end_ms": 8858,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 3,
+   "slug": "seeds-in-a-palm",
+   "start_ms": 8858,
+   "end_ms": 12158,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 4,
+   "slug": "kitchen-corner",
+   "start_ms": 12158,
+   "end_ms": 14965,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 5,
+   "slug": "farmer-walks-into-field",
+   "start_ms": 14965,
+   "end_ms": 18615,
+   "clip": "clips/04.mp4",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 6,
+   "slug": "farmer-sows",
+   "start_ms": 18615,
+   "end_ms": 22102,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 7,
+   "slug": "one-seed-on-soil",
+   "start_ms": 22102,
+   "end_ms": 26808,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 8,
+   "slug": "seeds-side-by-side",
+   "start_ms": 26808,
+   "end_ms": 30747,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 9,
+   "slug": "bare-field",
+   "start_ms": 30747,
+   "end_ms": 35753,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 10,
+   "slug": "sprout",
+   "start_ms": 35753,
+   "end_ms": 37483,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 11,
+   "slug": "grown-mustard-plant",
+   "start_ms": 37483,
+   "end_ms": 41192,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 12,
+   "slug": "birds-in-branches",
+   "start_ms": 41192,
+   "end_ms": 43722,
+   "clip": "clips/11.mp4",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 13,
+   "slug": "plant-with-birds-wide",
+   "start_ms": 43722,
+   "end_ms": 46241,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 14,
+   "slug": "village-courtyard",
+   "start_ms": 46241,
+   "end_ms": 49510,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 15,
+   "slug": "woman-at-the-trough",
+   "start_ms": 49510,
+   "end_ms": 53640,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 16,
+   "slug": "leaven-on-flour",
+   "start_ms": 53640,
+   "end_ms": 61048,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 17,
+   "slug": "dough-under-cloth",
+   "start_ms": 61048,
+   "end_ms": 63878,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 18,
+   "slug": "dough-risen",
+   "start_ms": 63878,
+   "end_ms": 66916,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 19,
+   "slug": "seed-again",
+   "start_ms": 66916,
+   "end_ms": 69046,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 20,
+   "slug": "leaven-again",
+   "start_ms": 69046,
+   "end_ms": 70886,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 21,
+   "slug": "sprout-again",
+   "start_ms": 70886,
+   "end_ms": 72726,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 22,
+   "slug": "loaves-at-the-oven",
+   "start_ms": 72726,
+   "end_ms": 75411,
+   "clip": "clips/18.mp4",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 23,
+   "slug": "listeners-by-the-lake",
+   "start_ms": 75411,
+   "end_ms": 80417,
+   "clip": "clips/19.mp4",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 24,
+   "slug": "mustard-plant-at-evening",
+   "start_ms": 80417,
+   "end_ms": 85113,
+   "clip": "clips/12.mp4",
+   "still": "stills/12.png"
+  }
+ ]
+}

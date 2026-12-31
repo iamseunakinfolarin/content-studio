@@ -1,0 +1,1590 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. Jesus was eating at the house of a ruler of the Pharisees, and one of the guests spoke up.",
+  "duration_secs": 7.68,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "me.",
+    "start": 0.56,
+    "end": 1.72
+   },
+   {
+    "text": "Jesus",
+    "start": 1.76,
+    "end": 2.12
+   },
+   {
+    "text": "was",
+    "start": 2.16,
+    "end": 2.44
+   },
+   {
+    "text": "eating",
+    "start": 2.48,
+    "end": 2.84
+   },
+   {
+    "text": "at",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "text": "the",
+    "start": 3.0,
+    "end": 3.08
+   },
+   {
+    "text": "house",
+    "start": 3.12,
+    "end": 3.44
+   },
+   {
+    "text": "of",
+    "start": 3.48,
+    "end": 3.56
+   },
+   {
+    "text": "a",
+    "start": 3.6,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "ruler",
+    "start": 3.76,
+    "end": 4.12
+   },
+   {
+    "text": "of",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "the",
+    "start": 4.28,
+    "end": 4.36
+   },
+   {
+    "text": "Pharisees,",
+    "start": 4.4,
+    "end": 5.64
+   },
+   {
+    "text": "and",
+    "start": 5.68,
+    "end": 5.88
+   },
+   {
+    "text": "one",
+    "start": 5.92,
+    "end": 6.0
+   },
+   {
+    "text": "of",
+    "start": 6.04,
+    "end": 6.12
+   },
+   {
+    "text": "the",
+    "start": 6.16,
+    "end": 6.28
+   },
+   {
+    "text": "guests",
+    "start": 6.32,
+    "end": 6.84
+   },
+   {
+    "text": "spoke",
+    "start": 6.88,
+    "end": 7.24
+   },
+   {
+    "text": "up.",
+    "start": 7.28,
+    "end": 7.68
+   }
+  ]
+ },
+ "L02-guest": {
+  "text": "Blessed is he who will feast in God’s Kingdom!",
+  "duration_secs": 3.28,
+  "words": [
+   {
+    "text": "Blessed",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "is",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "text": "he",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "text": "who",
+    "start": 1.12,
+    "end": 1.3599999999999999
+   },
+   {
+    "text": "will",
+    "start": 1.4,
+    "end": 1.56
+   },
+   {
+    "text": "feast",
+    "start": 1.6,
+    "end": 1.96
+   },
+   {
+    "text": "in",
+    "start": 2.0,
+    "end": 2.2
+   },
+   {
+    "text": "God’s",
+    "start": 2.24,
+    "end": 2.6
+   },
+   {
+    "text": "Kingdom!",
+    "start": 2.64,
+    "end": 3.28
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "Everyone at that table expected to be there. So Jesus told a story. A certain man made a great supper, and he invited many people.",
+  "duration_secs": 10.24,
+  "words": [
+   {
+    "text": "Everyone",
+    "start": 0.0,
+    "end": 0.6
+   },
+   {
+    "text": "at",
+    "start": 0.64,
+    "end": 0.7999999999999999
+   },
+   {
+    "text": "that",
+    "start": 0.84,
+    "end": 1.0
+   },
+   {
+    "text": "table",
+    "start": 1.04,
+    "end": 1.4
+   },
+   {
+    "text": "expected",
+    "start": 1.44,
+    "end": 2.12
+   },
+   {
+    "text": "to",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "text": "be",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "there.",
+    "start": 2.48,
+    "end": 3.32
+   },
+   {
+    "text": "So",
+    "start": 3.36,
+    "end": 3.88
+   },
+   {
+    "text": "Jesus",
+    "start": 3.92,
+    "end": 4.28
+   },
+   {
+    "text": "told",
+    "start": 4.32,
+    "end": 4.52
+   },
+   {
+    "text": "a",
+    "start": 4.56,
+    "end": 4.84
+   },
+   {
+    "text": "story.",
+    "start": 4.88,
+    "end": 5.72
+   },
+   {
+    "text": "A",
+    "start": 5.76,
+    "end": 5.88
+   },
+   {
+    "text": "certain",
+    "start": 5.92,
+    "end": 6.28
+   },
+   {
+    "text": "man",
+    "start": 6.32,
+    "end": 6.68
+   },
+   {
+    "text": "made",
+    "start": 6.72,
+    "end": 6.84
+   },
+   {
+    "text": "a",
+    "start": 6.88,
+    "end": 7.08
+   },
+   {
+    "text": "great",
+    "start": 7.12,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "supper,",
+    "start": 7.52,
+    "end": 8.200000000000001
+   },
+   {
+    "text": "and",
+    "start": 8.24,
+    "end": 8.360000000000001
+   },
+   {
+    "text": "he",
+    "start": 8.4,
+    "end": 8.520000000000001
+   },
+   {
+    "text": "invited",
+    "start": 8.56,
+    "end": 9.24
+   },
+   {
+    "text": "many",
+    "start": 9.28,
+    "end": 9.64
+   },
+   {
+    "text": "people.",
+    "start": 9.68,
+    "end": 10.24
+   }
+  ]
+ },
+ "L04-sean": {
+  "text": "He sent out his servant at supper time to tell those who were invited, Come, for everything is ready now.",
+  "duration_secs": 6.88,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "sent",
+    "start": 0.28,
+    "end": 0.44
+   },
+   {
+    "text": "out",
+    "start": 0.48,
+    "end": 0.64
+   },
+   {
+    "text": "his",
+    "start": 0.68,
+    "end": 0.84
+   },
+   {
+    "text": "servant",
+    "start": 0.88,
+    "end": 1.24
+   },
+   {
+    "text": "at",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "text": "supper",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "text": "time",
+    "start": 1.76,
+    "end": 2.2
+   },
+   {
+    "text": "to",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "text": "tell",
+    "start": 2.44,
+    "end": 2.68
+   },
+   {
+    "text": "those",
+    "start": 2.72,
+    "end": 2.92
+   },
+   {
+    "text": "who",
+    "start": 2.96,
+    "end": 3.04
+   },
+   {
+    "text": "were",
+    "start": 3.08,
+    "end": 3.16
+   },
+   {
+    "text": "invited,",
+    "start": 3.2,
+    "end": 4.2
+   },
+   {
+    "text": "Come,",
+    "start": 4.24,
+    "end": 4.96
+   },
+   {
+    "text": "for",
+    "start": 5.0,
+    "end": 5.24
+   },
+   {
+    "text": "everything",
+    "start": 5.28,
+    "end": 5.8
+   },
+   {
+    "text": "is",
+    "start": 5.84,
+    "end": 6.04
+   },
+   {
+    "text": "ready",
+    "start": 6.08,
+    "end": 6.36
+   },
+   {
+    "text": "now.",
+    "start": 6.4,
+    "end": 6.88
+   }
+  ]
+ },
+ "L05-sean": {
+  "text": "They all as one began to make excuses.",
+  "duration_secs": 3.68,
+  "words": [
+   {
+    "text": "They",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "all",
+    "start": 0.32,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "as",
+    "start": 0.72,
+    "end": 1.08
+   },
+   {
+    "text": "one",
+    "start": 1.12,
+    "end": 1.64
+   },
+   {
+    "text": "began",
+    "start": 1.68,
+    "end": 2.12
+   },
+   {
+    "text": "to",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "text": "make",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "excuses.",
+    "start": 2.48,
+    "end": 3.68
+   }
+  ]
+ },
+ "L06-sean": {
+  "text": "The first said to him, I have bought a field, and I must go and see it. Please have me excused.",
+  "duration_secs": 6.72,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "first",
+    "start": 0.44,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "said",
+    "start": 0.72,
+    "end": 0.96
+   },
+   {
+    "text": "to",
+    "start": 1.0,
+    "end": 1.08
+   },
+   {
+    "text": "him,",
+    "start": 1.12,
+    "end": 1.88
+   },
+   {
+    "text": "I",
+    "start": 1.92,
+    "end": 2.04
+   },
+   {
+    "text": "have",
+    "start": 2.08,
+    "end": 2.28
+   },
+   {
+    "text": "bought",
+    "start": 2.32,
+    "end": 2.48
+   },
+   {
+    "text": "a",
+    "start": 2.52,
+    "end": 2.68
+   },
+   {
+    "text": "field,",
+    "start": 2.72,
+    "end": 3.36
+   },
+   {
+    "text": "and",
+    "start": 3.4,
+    "end": 3.48
+   },
+   {
+    "text": "I",
+    "start": 3.52,
+    "end": 3.68
+   },
+   {
+    "text": "must",
+    "start": 3.72,
+    "end": 3.88
+   },
+   {
+    "text": "go",
+    "start": 3.92,
+    "end": 4.12
+   },
+   {
+    "text": "and",
+    "start": 4.16,
+    "end": 4.28
+   },
+   {
+    "text": "see",
+    "start": 4.32,
+    "end": 4.52
+   },
+   {
+    "text": "it.",
+    "start": 4.56,
+    "end": 5.24
+   },
+   {
+    "text": "Please",
+    "start": 5.28,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "have",
+    "start": 5.52,
+    "end": 5.68
+   },
+   {
+    "text": "me",
+    "start": 5.72,
+    "end": 5.8
+   },
+   {
+    "text": "excused.",
+    "start": 5.84,
+    "end": 6.72
+   }
+  ]
+ },
+ "L07-sean": {
+  "text": "Another said, I have bought five yoke of oxen, and I must go try them out. Please have me excused.",
+  "duration_secs": 7.44,
+  "words": [
+   {
+    "text": "Another",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "said,",
+    "start": 0.48,
+    "end": 1.32
+   },
+   {
+    "text": "I",
+    "start": 1.36,
+    "end": 1.56
+   },
+   {
+    "text": "have",
+    "start": 1.6,
+    "end": 1.72
+   },
+   {
+    "text": "bought",
+    "start": 1.76,
+    "end": 2.12
+   },
+   {
+    "text": "five",
+    "start": 2.16,
+    "end": 2.52
+   },
+   {
+    "text": "yoke",
+    "start": 2.56,
+    "end": 2.84
+   },
+   {
+    "text": "of",
+    "start": 2.88,
+    "end": 3.0
+   },
+   {
+    "text": "oxen,",
+    "start": 3.04,
+    "end": 3.84
+   },
+   {
+    "text": "and",
+    "start": 3.88,
+    "end": 4.04
+   },
+   {
+    "text": "I",
+    "start": 4.08,
+    "end": 4.24
+   },
+   {
+    "text": "must",
+    "start": 4.28,
+    "end": 4.44
+   },
+   {
+    "text": "go",
+    "start": 4.48,
+    "end": 4.6
+   },
+   {
+    "text": "try",
+    "start": 4.64,
+    "end": 4.92
+   },
+   {
+    "text": "them",
+    "start": 4.96,
+    "end": 5.08
+   },
+   {
+    "text": "out.",
+    "start": 5.12,
+    "end": 5.96
+   },
+   {
+    "text": "Please",
+    "start": 6.0,
+    "end": 6.28
+   },
+   {
+    "text": "have",
+    "start": 6.32,
+    "end": 6.44
+   },
+   {
+    "text": "me",
+    "start": 6.48,
+    "end": 6.68
+   },
+   {
+    "text": "excused.",
+    "start": 6.72,
+    "end": 7.44
+   }
+  ]
+ },
+ "L08-sean": {
+  "text": "Another said, I have married a wife, and therefore I can’t come.",
+  "duration_secs": 5.12,
+  "words": [
+   {
+    "text": "Another",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "said,",
+    "start": 0.48,
+    "end": 1.24
+   },
+   {
+    "text": "I",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "text": "have",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "text": "married",
+    "start": 1.76,
+    "end": 2.04
+   },
+   {
+    "text": "a",
+    "start": 2.08,
+    "end": 2.2
+   },
+   {
+    "text": "wife,",
+    "start": 2.24,
+    "end": 2.92
+   },
+   {
+    "text": "and",
+    "start": 2.96,
+    "end": 3.32
+   },
+   {
+    "text": "therefore",
+    "start": 3.36,
+    "end": 4.04
+   },
+   {
+    "text": "I",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "can’t",
+    "start": 4.24,
+    "end": 4.52
+   },
+   {
+    "text": "come.",
+    "start": 4.56,
+    "end": 5.12
+   }
+  ]
+ },
+ "L09-sean": {
+  "text": "A field. Oxen. A wedding. Good things, every one. And the table stood ready, with empty places.",
+  "duration_secs": 9.12,
+  "words": [
+   {
+    "text": "A",
+    "start": 0.0,
+    "end": 0.12
+   },
+   {
+    "text": "field.",
+    "start": 0.16,
+    "end": 0.76
+   },
+   {
+    "text": "Oxen.",
+    "start": 0.8,
+    "end": 2.28
+   },
+   {
+    "text": "A",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "wedding.",
+    "start": 2.48,
+    "end": 3.4
+   },
+   {
+    "text": "Good",
+    "start": 3.44,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "things,",
+    "start": 3.76,
+    "end": 4.56
+   },
+   {
+    "text": "every",
+    "start": 4.6,
+    "end": 4.92
+   },
+   {
+    "text": "one.",
+    "start": 4.96,
+    "end": 5.8
+   },
+   {
+    "text": "And",
+    "start": 5.84,
+    "end": 5.96
+   },
+   {
+    "text": "the",
+    "start": 6.0,
+    "end": 6.12
+   },
+   {
+    "text": "table",
+    "start": 6.16,
+    "end": 6.52
+   },
+   {
+    "text": "stood",
+    "start": 6.56,
+    "end": 6.92
+   },
+   {
+    "text": "ready,",
+    "start": 6.96,
+    "end": 7.68
+   },
+   {
+    "text": "with",
+    "start": 7.72,
+    "end": 7.88
+   },
+   {
+    "text": "empty",
+    "start": 7.92,
+    "end": 8.280000000000001
+   },
+   {
+    "text": "places.",
+    "start": 8.32,
+    "end": 9.12
+   }
+  ]
+ },
+ "L10-sean": {
+  "text": "That servant came, and told his lord these things. Then the master of the house, being angry, said to his servant,",
+  "duration_secs": 8.24,
+  "words": [
+   {
+    "text": "That",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "servant",
+    "start": 0.24,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "came,",
+    "start": 0.72,
+    "end": 1.48
+   },
+   {
+    "text": "and",
+    "start": 1.52,
+    "end": 1.64
+   },
+   {
+    "text": "told",
+    "start": 1.68,
+    "end": 1.96
+   },
+   {
+    "text": "his",
+    "start": 2.0,
+    "end": 2.2
+   },
+   {
+    "text": "lord",
+    "start": 2.24,
+    "end": 2.52
+   },
+   {
+    "text": "these",
+    "start": 2.56,
+    "end": 3.0
+   },
+   {
+    "text": "things.",
+    "start": 3.04,
+    "end": 3.96
+   },
+   {
+    "text": "Then",
+    "start": 4.0,
+    "end": 4.28
+   },
+   {
+    "text": "the",
+    "start": 4.32,
+    "end": 4.44
+   },
+   {
+    "text": "master",
+    "start": 4.48,
+    "end": 4.88
+   },
+   {
+    "text": "of",
+    "start": 4.92,
+    "end": 5.0
+   },
+   {
+    "text": "the",
+    "start": 5.04,
+    "end": 5.08
+   },
+   {
+    "text": "house,",
+    "start": 5.12,
+    "end": 5.88
+   },
+   {
+    "text": "being",
+    "start": 5.92,
+    "end": 6.28
+   },
+   {
+    "text": "angry,",
+    "start": 6.32,
+    "end": 7.08
+   },
+   {
+    "text": "said",
+    "start": 7.12,
+    "end": 7.32
+   },
+   {
+    "text": "to",
+    "start": 7.36,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "his",
+    "start": 7.52,
+    "end": 7.64
+   },
+   {
+    "text": "servant,",
+    "start": 7.68,
+    "end": 8.24
+   }
+  ]
+ },
+ "L11-master": {
+  "text": "Go out quickly into the streets and lanes of the city, and bring in the poor, maimed, blind, and lame.",
+  "duration_secs": 7.2,
+  "words": [
+   {
+    "text": "Go",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "out",
+    "start": 0.36,
+    "end": 0.52
+   },
+   {
+    "text": "quickly",
+    "start": 0.56,
+    "end": 1.1199999999999999
+   },
+   {
+    "text": "into",
+    "start": 1.16,
+    "end": 1.32
+   },
+   {
+    "text": "the",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "text": "streets",
+    "start": 1.52,
+    "end": 1.96
+   },
+   {
+    "text": "and",
+    "start": 2.0,
+    "end": 2.12
+   },
+   {
+    "text": "lanes",
+    "start": 2.16,
+    "end": 2.48
+   },
+   {
+    "text": "of",
+    "start": 2.52,
+    "end": 2.6
+   },
+   {
+    "text": "the",
+    "start": 2.64,
+    "end": 2.76
+   },
+   {
+    "text": "city,",
+    "start": 2.8,
+    "end": 3.48
+   },
+   {
+    "text": "and",
+    "start": 3.52,
+    "end": 3.64
+   },
+   {
+    "text": "bring",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "text": "in",
+    "start": 3.92,
+    "end": 4.04
+   },
+   {
+    "text": "the",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "poor,",
+    "start": 4.24,
+    "end": 4.92
+   },
+   {
+    "text": "maimed,",
+    "start": 4.96,
+    "end": 5.84
+   },
+   {
+    "text": "blind,",
+    "start": 5.88,
+    "end": 6.36
+   },
+   {
+    "text": "and",
+    "start": 6.4,
+    "end": 6.52
+   },
+   {
+    "text": "lame.",
+    "start": 6.56,
+    "end": 7.2
+   }
+  ]
+ },
+ "L12-sean": {
+  "text": "So they came in, the people no one else would have asked.",
+  "duration_secs": 4.16,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "they",
+    "start": 0.48,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "came",
+    "start": 0.72,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "in,",
+    "start": 0.96,
+    "end": 1.64
+   },
+   {
+    "text": "the",
+    "start": 1.68,
+    "end": 1.92
+   },
+   {
+    "text": "people",
+    "start": 1.96,
+    "end": 2.28
+   },
+   {
+    "text": "no",
+    "start": 2.32,
+    "end": 2.52
+   },
+   {
+    "text": "one",
+    "start": 2.56,
+    "end": 2.84
+   },
+   {
+    "text": "else",
+    "start": 2.88,
+    "end": 3.16
+   },
+   {
+    "text": "would",
+    "start": 3.2,
+    "end": 3.32
+   },
+   {
+    "text": "have",
+    "start": 3.36,
+    "end": 3.48
+   },
+   {
+    "text": "asked.",
+    "start": 3.52,
+    "end": 4.16
+   }
+  ]
+ },
+ "L13-servant": {
+  "text": "Lord, it is done as you commanded, and there is still room.",
+  "duration_secs": 4.16,
+  "words": [
+   {
+    "text": "Lord,",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "text": "it",
+    "start": 0.84,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "is",
+    "start": 0.96,
+    "end": 1.16
+   },
+   {
+    "text": "done",
+    "start": 1.2,
+    "end": 1.48
+   },
+   {
+    "text": "as",
+    "start": 1.52,
+    "end": 1.72
+   },
+   {
+    "text": "you",
+    "start": 1.76,
+    "end": 2.0
+   },
+   {
+    "text": "commanded,",
+    "start": 2.04,
+    "end": 2.76
+   },
+   {
+    "text": "and",
+    "start": 2.8,
+    "end": 2.92
+   },
+   {
+    "text": "there",
+    "start": 2.96,
+    "end": 3.08
+   },
+   {
+    "text": "is",
+    "start": 3.12,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "still",
+    "start": 3.28,
+    "end": 3.56
+   },
+   {
+    "text": "room.",
+    "start": 3.6,
+    "end": 4.16
+   }
+  ]
+ },
+ "L14-master": {
+  "text": "Go out into the highways and hedges, and compel them to come in, that my house may be filled.",
+  "duration_secs": 6.64,
+  "words": [
+   {
+    "text": "Go",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "out",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "into",
+    "start": 0.56,
+    "end": 0.76
+   },
+   {
+    "text": "the",
+    "start": 0.8,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "highways",
+    "start": 0.96,
+    "end": 1.56
+   },
+   {
+    "text": "and",
+    "start": 1.6,
+    "end": 1.8
+   },
+   {
+    "text": "hedges,",
+    "start": 1.84,
+    "end": 2.56
+   },
+   {
+    "text": "and",
+    "start": 2.6,
+    "end": 2.68
+   },
+   {
+    "text": "compel",
+    "start": 2.72,
+    "end": 3.32
+   },
+   {
+    "text": "them",
+    "start": 3.36,
+    "end": 3.56
+   },
+   {
+    "text": "to",
+    "start": 3.6,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "come",
+    "start": 3.76,
+    "end": 3.96
+   },
+   {
+    "text": "in,",
+    "start": 4.0,
+    "end": 4.52
+   },
+   {
+    "text": "that",
+    "start": 4.56,
+    "end": 4.76
+   },
+   {
+    "text": "my",
+    "start": 4.8,
+    "end": 5.0
+   },
+   {
+    "text": "house",
+    "start": 5.04,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "may",
+    "start": 5.52,
+    "end": 5.64
+   },
+   {
+    "text": "be",
+    "start": 5.68,
+    "end": 5.96
+   },
+   {
+    "text": "filled.",
+    "start": 6.0,
+    "end": 6.64
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "For I tell you that none of those men who were invited will taste of my supper.",
+  "duration_secs": 5.12,
+  "words": [
+   {
+    "text": "For",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "I",
+    "start": 0.24,
+    "end": 0.48000000000000004
+   },
+   {
+    "text": "tell",
+    "start": 0.52,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "you",
+    "start": 0.72,
+    "end": 1.08
+   },
+   {
+    "text": "that",
+    "start": 1.12,
+    "end": 1.48
+   },
+   {
+    "text": "none",
+    "start": 1.52,
+    "end": 1.68
+   },
+   {
+    "text": "of",
+    "start": 1.72,
+    "end": 1.8
+   },
+   {
+    "text": "those",
+    "start": 1.84,
+    "end": 2.12
+   },
+   {
+    "text": "men",
+    "start": 2.16,
+    "end": 2.44
+   },
+   {
+    "text": "who",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "were",
+    "start": 2.64,
+    "end": 2.84
+   },
+   {
+    "text": "invited",
+    "start": 2.88,
+    "end": 3.4
+   },
+   {
+    "text": "will",
+    "start": 3.44,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "taste",
+    "start": 3.76,
+    "end": 4.12
+   },
+   {
+    "text": "of",
+    "start": 4.16,
+    "end": 4.28
+   },
+   {
+    "text": "my",
+    "start": 4.32,
+    "end": 4.52
+   },
+   {
+    "text": "supper.",
+    "start": 4.56,
+    "end": 5.12
+   }
+  ]
+ },
+ "L16-sean": {
+  "text": "The first guests were not shut out. They were invited. They were busy.",
+  "duration_secs": 4.96,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "first",
+    "start": 0.24,
+    "end": 0.52
+   },
+   {
+    "text": "guests",
+    "start": 0.56,
+    "end": 1.0
+   },
+   {
+    "text": "were",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "not",
+    "start": 1.32,
+    "end": 1.48
+   },
+   {
+    "text": "shut",
+    "start": 1.52,
+    "end": 1.8
+   },
+   {
+    "text": "out.",
+    "start": 1.84,
+    "end": 2.44
+   },
+   {
+    "text": "They",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "were",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "invited.",
+    "start": 2.84,
+    "end": 3.88
+   },
+   {
+    "text": "They",
+    "start": 3.92,
+    "end": 4.08
+   },
+   {
+    "text": "were",
+    "start": 4.12,
+    "end": 4.44
+   },
+   {
+    "text": "busy.",
+    "start": 4.48,
+    "end": 4.96
+   }
+  ]
+ },
+ "L17-sean": {
+  "text": "And the host would not let his feast stand empty. He kept sending, further and further out, until his house was full.",
+  "duration_secs": 8.72,
+  "words": [
+   {
+    "text": "And",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "the",
+    "start": 0.2,
+    "end": 0.28
+   },
+   {
+    "text": "host",
+    "start": 0.32,
+    "end": 0.72
+   },
+   {
+    "text": "would",
+    "start": 0.76,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "not",
+    "start": 0.96,
+    "end": 1.24
+   },
+   {
+    "text": "let",
+    "start": 1.28,
+    "end": 1.4
+   },
+   {
+    "text": "his",
+    "start": 1.44,
+    "end": 1.72
+   },
+   {
+    "text": "feast",
+    "start": 1.76,
+    "end": 2.2
+   },
+   {
+    "text": "stand",
+    "start": 2.24,
+    "end": 2.6
+   },
+   {
+    "text": "empty.",
+    "start": 2.64,
+    "end": 3.48
+   },
+   {
+    "text": "He",
+    "start": 3.52,
+    "end": 3.8
+   },
+   {
+    "text": "kept",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "text": "sending,",
+    "start": 4.08,
+    "end": 4.8
+   },
+   {
+    "text": "further",
+    "start": 4.84,
+    "end": 5.44
+   },
+   {
+    "text": "and",
+    "start": 5.48,
+    "end": 5.64
+   },
+   {
+    "text": "further",
+    "start": 5.68,
+    "end": 6.04
+   },
+   {
+    "text": "out,",
+    "start": 6.08,
+    "end": 6.76
+   },
+   {
+    "text": "until",
+    "start": 6.8,
+    "end": 7.0
+   },
+   {
+    "text": "his",
+    "start": 7.04,
+    "end": 7.4
+   },
+   {
+    "text": "house",
+    "start": 7.44,
+    "end": 7.64
+   },
+   {
+    "text": "was",
+    "start": 7.68,
+    "end": 8.120000000000001
+   },
+   {
+    "text": "full.",
+    "start": 8.16,
+    "end": 8.72
+   }
+  ]
+ },
+ "L18-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.24,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "are",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "wondering?",
+    "start": 0.56,
+    "end": 1.48
+   },
+   {
+    "text": "Ask",
+    "start": 1.52,
+    "end": 1.8
+   },
+   {
+    "text": "me.",
+    "start": 1.84,
+    "end": 2.24
+   }
+  ]
+ }
+}

@@ -1,0 +1,1680 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. Jesus was teaching the crowds by the lake, in stories about seeds and soil.",
+  "duration_secs": 6.88,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "me.",
+    "start": 0.56,
+    "end": 1.56
+   },
+   {
+    "text": "Jesus",
+    "start": 1.6,
+    "end": 2.08
+   },
+   {
+    "text": "was",
+    "start": 2.12,
+    "end": 2.28
+   },
+   {
+    "text": "teaching",
+    "start": 2.32,
+    "end": 2.68
+   },
+   {
+    "text": "the",
+    "start": 2.72,
+    "end": 2.92
+   },
+   {
+    "text": "crowds",
+    "start": 2.96,
+    "end": 3.32
+   },
+   {
+    "text": "by",
+    "start": 3.36,
+    "end": 3.48
+   },
+   {
+    "text": "the",
+    "start": 3.52,
+    "end": 3.64
+   },
+   {
+    "text": "lake,",
+    "start": 3.68,
+    "end": 4.32
+   },
+   {
+    "text": "in",
+    "start": 4.36,
+    "end": 4.68
+   },
+   {
+    "text": "stories",
+    "start": 4.72,
+    "end": 5.0
+   },
+   {
+    "text": "about",
+    "start": 5.04,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "seeds",
+    "start": 5.52,
+    "end": 6.04
+   },
+   {
+    "text": "and",
+    "start": 6.08,
+    "end": 6.28
+   },
+   {
+    "text": "soil.",
+    "start": 6.32,
+    "end": 6.88
+   }
+  ]
+ },
+ "L02-sean": {
+  "text": "The Kingdom of Heaven is like a man who sowed good seed in his field, but while people slept, his enemy came and sowed darnel weeds also among the wheat, and went away.",
+  "duration_secs": 12.24,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "Kingdom",
+    "start": 0.24,
+    "end": 0.6
+   },
+   {
+    "text": "of",
+    "start": 0.64,
+    "end": 0.76
+   },
+   {
+    "text": "Heaven",
+    "start": 0.8,
+    "end": 1.32
+   },
+   {
+    "text": "is",
+    "start": 1.36,
+    "end": 1.56
+   },
+   {
+    "text": "like",
+    "start": 1.6,
+    "end": 1.76
+   },
+   {
+    "text": "a",
+    "start": 1.8,
+    "end": 1.96
+   },
+   {
+    "text": "man",
+    "start": 2.0,
+    "end": 2.28
+   },
+   {
+    "text": "who",
+    "start": 2.32,
+    "end": 2.52
+   },
+   {
+    "text": "sowed",
+    "start": 2.56,
+    "end": 2.92
+   },
+   {
+    "text": "good",
+    "start": 2.96,
+    "end": 3.32
+   },
+   {
+    "text": "seed",
+    "start": 3.36,
+    "end": 3.68
+   },
+   {
+    "text": "in",
+    "start": 3.72,
+    "end": 3.8
+   },
+   {
+    "text": "his",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "text": "field,",
+    "start": 4.08,
+    "end": 5.16
+   },
+   {
+    "text": "but",
+    "start": 5.2,
+    "end": 5.4
+   },
+   {
+    "text": "while",
+    "start": 5.44,
+    "end": 5.72
+   },
+   {
+    "text": "people",
+    "start": 5.76,
+    "end": 6.08
+   },
+   {
+    "text": "slept,",
+    "start": 6.12,
+    "end": 6.84
+   },
+   {
+    "text": "his",
+    "start": 6.88,
+    "end": 7.16
+   },
+   {
+    "text": "enemy",
+    "start": 7.2,
+    "end": 7.76
+   },
+   {
+    "text": "came",
+    "start": 7.8,
+    "end": 8.040000000000001
+   },
+   {
+    "text": "and",
+    "start": 8.08,
+    "end": 8.280000000000001
+   },
+   {
+    "text": "sowed",
+    "start": 8.32,
+    "end": 8.64
+   },
+   {
+    "text": "darnel",
+    "start": 8.68,
+    "end": 9.16
+   },
+   {
+    "text": "weeds",
+    "start": 9.2,
+    "end": 9.64
+   },
+   {
+    "text": "also",
+    "start": 9.68,
+    "end": 10.200000000000001
+   },
+   {
+    "text": "among",
+    "start": 10.24,
+    "end": 10.4
+   },
+   {
+    "text": "the",
+    "start": 10.44,
+    "end": 10.520000000000001
+   },
+   {
+    "text": "wheat,",
+    "start": 10.56,
+    "end": 11.24
+   },
+   {
+    "text": "and",
+    "start": 11.28,
+    "end": 11.4
+   },
+   {
+    "text": "went",
+    "start": 11.44,
+    "end": 11.56
+   },
+   {
+    "text": "away.",
+    "start": 11.6,
+    "end": 12.24
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "Darnel looks like wheat while it is young. Nobody could tell.",
+  "duration_secs": 4.32,
+  "words": [
+   {
+    "text": "Darnel",
+    "start": 0.0,
+    "end": 0.64
+   },
+   {
+    "text": "looks",
+    "start": 0.68,
+    "end": 0.84
+   },
+   {
+    "text": "like",
+    "start": 0.88,
+    "end": 1.16
+   },
+   {
+    "text": "wheat",
+    "start": 1.2,
+    "end": 1.64
+   },
+   {
+    "text": "while",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "it",
+    "start": 1.92,
+    "end": 2.04
+   },
+   {
+    "text": "is",
+    "start": 2.08,
+    "end": 2.2
+   },
+   {
+    "text": "young.",
+    "start": 2.24,
+    "end": 3.08
+   },
+   {
+    "text": "Nobody",
+    "start": 3.12,
+    "end": 3.56
+   },
+   {
+    "text": "could",
+    "start": 3.6,
+    "end": 3.92
+   },
+   {
+    "text": "tell.",
+    "start": 3.96,
+    "end": 4.32
+   }
+  ]
+ },
+ "L04-sean": {
+  "text": "But when the blade sprang up and produced grain, then the darnel weeds appeared also.",
+  "duration_secs": 5.84,
+  "words": [
+   {
+    "text": "But",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "when",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "text": "the",
+    "start": 0.44,
+    "end": 0.52
+   },
+   {
+    "text": "blade",
+    "start": 0.56,
+    "end": 1.04
+   },
+   {
+    "text": "sprang",
+    "start": 1.08,
+    "end": 1.4
+   },
+   {
+    "text": "up",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "text": "and",
+    "start": 1.68,
+    "end": 1.92
+   },
+   {
+    "text": "produced",
+    "start": 1.96,
+    "end": 2.36
+   },
+   {
+    "text": "grain,",
+    "start": 2.4,
+    "end": 3.32
+   },
+   {
+    "text": "then",
+    "start": 3.36,
+    "end": 3.6
+   },
+   {
+    "text": "the",
+    "start": 3.64,
+    "end": 3.88
+   },
+   {
+    "text": "darnel",
+    "start": 3.92,
+    "end": 4.36
+   },
+   {
+    "text": "weeds",
+    "start": 4.4,
+    "end": 4.8
+   },
+   {
+    "text": "appeared",
+    "start": 4.84,
+    "end": 5.28
+   },
+   {
+    "text": "also.",
+    "start": 5.32,
+    "end": 5.84
+   }
+  ]
+ },
+ "L05-sean": {
+  "text": "The servants came to the master of the house.",
+  "duration_secs": 2.64,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "servants",
+    "start": 0.24,
+    "end": 0.76
+   },
+   {
+    "text": "came",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "to",
+    "start": 1.08,
+    "end": 1.16
+   },
+   {
+    "text": "the",
+    "start": 1.2,
+    "end": 1.32
+   },
+   {
+    "text": "master",
+    "start": 1.36,
+    "end": 1.76
+   },
+   {
+    "text": "of",
+    "start": 1.8,
+    "end": 1.88
+   },
+   {
+    "text": "the",
+    "start": 1.92,
+    "end": 1.96
+   },
+   {
+    "text": "house.",
+    "start": 2.0,
+    "end": 2.64
+   }
+  ]
+ },
+ "L06-servant": {
+  "text": "Sir, didn’t you sow good seed in your field? Where did these darnel weeds come from?",
+  "duration_secs": 5.6,
+  "words": [
+   {
+    "text": "Sir,",
+    "start": 0.0,
+    "end": 0.84
+   },
+   {
+    "text": "didn’t",
+    "start": 0.88,
+    "end": 1.16
+   },
+   {
+    "text": "you",
+    "start": 1.2,
+    "end": 1.32
+   },
+   {
+    "text": "sow",
+    "start": 1.36,
+    "end": 1.64
+   },
+   {
+    "text": "good",
+    "start": 1.68,
+    "end": 1.96
+   },
+   {
+    "text": "seed",
+    "start": 2.0,
+    "end": 2.2399999999999998
+   },
+   {
+    "text": "in",
+    "start": 2.28,
+    "end": 2.36
+   },
+   {
+    "text": "your",
+    "start": 2.4,
+    "end": 2.7199999999999998
+   },
+   {
+    "text": "field?",
+    "start": 2.76,
+    "end": 3.4
+   },
+   {
+    "text": "Where",
+    "start": 3.44,
+    "end": 3.64
+   },
+   {
+    "text": "did",
+    "start": 3.68,
+    "end": 3.84
+   },
+   {
+    "text": "these",
+    "start": 3.88,
+    "end": 4.04
+   },
+   {
+    "text": "darnel",
+    "start": 4.08,
+    "end": 4.44
+   },
+   {
+    "text": "weeds",
+    "start": 4.48,
+    "end": 4.84
+   },
+   {
+    "text": "come",
+    "start": 4.88,
+    "end": 5.08
+   },
+   {
+    "text": "from?",
+    "start": 5.12,
+    "end": 5.6
+   }
+  ]
+ },
+ "L07-master": {
+  "text": "An enemy has done this.",
+  "duration_secs": 1.92,
+  "words": [
+   {
+    "text": "An",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "enemy",
+    "start": 0.32,
+    "end": 0.88
+   },
+   {
+    "text": "has",
+    "start": 0.92,
+    "end": 1.1199999999999999
+   },
+   {
+    "text": "done",
+    "start": 1.16,
+    "end": 1.32
+   },
+   {
+    "text": "this.",
+    "start": 1.36,
+    "end": 1.92
+   }
+  ]
+ },
+ "L08-servant": {
+  "text": "Do you want us to go and gather them up?",
+  "duration_secs": 2.24,
+  "words": [
+   {
+    "text": "Do",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "you",
+    "start": 0.2,
+    "end": 0.28
+   },
+   {
+    "text": "want",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "us",
+    "start": 0.56,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "to",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "text": "go",
+    "start": 0.92,
+    "end": 1.1199999999999999
+   },
+   {
+    "text": "and",
+    "start": 1.16,
+    "end": 1.32
+   },
+   {
+    "text": "gather",
+    "start": 1.36,
+    "end": 1.64
+   },
+   {
+    "text": "them",
+    "start": 1.68,
+    "end": 1.8
+   },
+   {
+    "text": "up?",
+    "start": 1.84,
+    "end": 2.24
+   }
+  ]
+ },
+ "L09-master": {
+  "text": "No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them. Let both grow together until the harvest,",
+  "duration_secs": 8.72,
+  "words": [
+   {
+    "text": "No,",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "lest",
+    "start": 0.48,
+    "end": 1.08
+   },
+   {
+    "text": "perhaps",
+    "start": 1.12,
+    "end": 1.64
+   },
+   {
+    "text": "while",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "you",
+    "start": 1.92,
+    "end": 2.04
+   },
+   {
+    "text": "gather",
+    "start": 2.08,
+    "end": 2.36
+   },
+   {
+    "text": "up",
+    "start": 2.4,
+    "end": 2.52
+   },
+   {
+    "text": "the",
+    "start": 2.56,
+    "end": 2.68
+   },
+   {
+    "text": "darnel",
+    "start": 2.72,
+    "end": 3.16
+   },
+   {
+    "text": "weeds,",
+    "start": 3.2,
+    "end": 3.8
+   },
+   {
+    "text": "you",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "text": "root",
+    "start": 4.08,
+    "end": 4.28
+   },
+   {
+    "text": "up",
+    "start": 4.32,
+    "end": 4.44
+   },
+   {
+    "text": "the",
+    "start": 4.48,
+    "end": 4.6
+   },
+   {
+    "text": "wheat",
+    "start": 4.64,
+    "end": 4.92
+   },
+   {
+    "text": "with",
+    "start": 4.96,
+    "end": 5.16
+   },
+   {
+    "text": "them.",
+    "start": 5.2,
+    "end": 5.96
+   },
+   {
+    "text": "Let",
+    "start": 6.0,
+    "end": 6.28
+   },
+   {
+    "text": "both",
+    "start": 6.32,
+    "end": 6.6
+   },
+   {
+    "text": "grow",
+    "start": 6.64,
+    "end": 6.84
+   },
+   {
+    "text": "together",
+    "start": 6.88,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "until",
+    "start": 7.52,
+    "end": 7.84
+   },
+   {
+    "text": "the",
+    "start": 7.88,
+    "end": 7.96
+   },
+   {
+    "text": "harvest,",
+    "start": 8.0,
+    "end": 8.72
+   }
+  ]
+ },
+ "L10-sean": {
+  "text": "And at the harvest, he said, he would tell the reapers, First, gather up the darnel weeds, and bind them in bundles to burn them; but gather the wheat into my barn.",
+  "duration_secs": 11.36,
+  "words": [
+   {
+    "text": "And",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "at",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "the",
+    "start": 0.36,
+    "end": 0.52
+   },
+   {
+    "text": "harvest,",
+    "start": 0.56,
+    "end": 1.107
+   },
+   {
+    "text": "he",
+    "start": 1.147,
+    "end": 1.24
+   },
+   {
+    "text": "said,",
+    "start": 1.28,
+    "end": 1.8399999999999999
+   },
+   {
+    "text": "he",
+    "start": 1.88,
+    "end": 1.96
+   },
+   {
+    "text": "would",
+    "start": 2.0,
+    "end": 2.2399999999999998
+   },
+   {
+    "text": "tell",
+    "start": 2.28,
+    "end": 2.4
+   },
+   {
+    "text": "the",
+    "start": 2.44,
+    "end": 2.52
+   },
+   {
+    "text": "reapers,",
+    "start": 2.56,
+    "end": 3.64
+   },
+   {
+    "text": "First,",
+    "start": 3.68,
+    "end": 4.52
+   },
+   {
+    "text": "gather",
+    "start": 4.56,
+    "end": 4.92
+   },
+   {
+    "text": "up",
+    "start": 4.96,
+    "end": 5.08
+   },
+   {
+    "text": "the",
+    "start": 5.12,
+    "end": 5.24
+   },
+   {
+    "text": "darnel",
+    "start": 5.28,
+    "end": 5.72
+   },
+   {
+    "text": "weeds,",
+    "start": 5.76,
+    "end": 6.36
+   },
+   {
+    "text": "and",
+    "start": 6.4,
+    "end": 6.52
+   },
+   {
+    "text": "bind",
+    "start": 6.56,
+    "end": 6.84
+   },
+   {
+    "text": "them",
+    "start": 6.88,
+    "end": 7.04
+   },
+   {
+    "text": "in",
+    "start": 7.08,
+    "end": 7.4
+   },
+   {
+    "text": "bundles",
+    "start": 7.44,
+    "end": 7.72
+   },
+   {
+    "text": "to",
+    "start": 7.76,
+    "end": 7.92
+   },
+   {
+    "text": "burn",
+    "start": 7.96,
+    "end": 8.16
+   },
+   {
+    "text": "them;",
+    "start": 8.2,
+    "end": 8.88
+   },
+   {
+    "text": "but",
+    "start": 8.92,
+    "end": 9.200000000000001
+   },
+   {
+    "text": "gather",
+    "start": 9.24,
+    "end": 9.440000000000001
+   },
+   {
+    "text": "the",
+    "start": 9.48,
+    "end": 9.64
+   },
+   {
+    "text": "wheat",
+    "start": 9.68,
+    "end": 10.200000000000001
+   },
+   {
+    "text": "into",
+    "start": 10.24,
+    "end": 10.440000000000001
+   },
+   {
+    "text": "my",
+    "start": 10.48,
+    "end": 10.64
+   },
+   {
+    "text": "barn.",
+    "start": 10.68,
+    "end": 11.36
+   }
+  ]
+ },
+ "L11-sean": {
+  "text": "Later, in the house, his disciples asked him to explain. And Jesus told them plainly.",
+  "duration_secs": 6.48,
+  "words": [
+   {
+    "text": "Later,",
+    "start": 0.0,
+    "end": 0.64
+   },
+   {
+    "text": "in",
+    "start": 0.68,
+    "end": 0.76
+   },
+   {
+    "text": "the",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "text": "house,",
+    "start": 1.12,
+    "end": 1.64
+   },
+   {
+    "text": "his",
+    "start": 1.68,
+    "end": 1.8
+   },
+   {
+    "text": "disciples",
+    "start": 1.84,
+    "end": 2.52
+   },
+   {
+    "text": "asked",
+    "start": 2.56,
+    "end": 2.84
+   },
+   {
+    "text": "him",
+    "start": 2.88,
+    "end": 3.08
+   },
+   {
+    "text": "to",
+    "start": 3.12,
+    "end": 3.52
+   },
+   {
+    "text": "explain.",
+    "start": 3.56,
+    "end": 4.44
+   },
+   {
+    "text": "And",
+    "start": 4.48,
+    "end": 4.68
+   },
+   {
+    "text": "Jesus",
+    "start": 4.72,
+    "end": 5.16
+   },
+   {
+    "text": "told",
+    "start": 5.2,
+    "end": 5.52
+   },
+   {
+    "text": "them",
+    "start": 5.56,
+    "end": 5.8
+   },
+   {
+    "text": "plainly.",
+    "start": 5.84,
+    "end": 6.48
+   }
+  ]
+ },
+ "L12-sean": {
+  "text": "He who sows the good seed is the Son of Man, the field is the world, the good seeds are the children of the Kingdom, and the darnel weeds are the children of the evil one.",
+  "duration_secs": 11.92,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "who",
+    "start": 0.24,
+    "end": 0.44
+   },
+   {
+    "text": "sows",
+    "start": 0.48,
+    "end": 0.84
+   },
+   {
+    "text": "the",
+    "start": 0.88,
+    "end": 1.0
+   },
+   {
+    "text": "good",
+    "start": 1.04,
+    "end": 1.32
+   },
+   {
+    "text": "seed",
+    "start": 1.36,
+    "end": 1.8
+   },
+   {
+    "text": "is",
+    "start": 1.84,
+    "end": 2.04
+   },
+   {
+    "text": "the",
+    "start": 2.08,
+    "end": 2.28
+   },
+   {
+    "text": "Son",
+    "start": 2.32,
+    "end": 2.52
+   },
+   {
+    "text": "of",
+    "start": 2.56,
+    "end": 2.68
+   },
+   {
+    "text": "Man,",
+    "start": 2.72,
+    "end": 3.64
+   },
+   {
+    "text": "the",
+    "start": 3.68,
+    "end": 3.8
+   },
+   {
+    "text": "field",
+    "start": 3.84,
+    "end": 4.36
+   },
+   {
+    "text": "is",
+    "start": 4.4,
+    "end": 4.6
+   },
+   {
+    "text": "the",
+    "start": 4.64,
+    "end": 4.76
+   },
+   {
+    "text": "world,",
+    "start": 4.8,
+    "end": 5.72
+   },
+   {
+    "text": "the",
+    "start": 5.76,
+    "end": 5.88
+   },
+   {
+    "text": "good",
+    "start": 5.92,
+    "end": 6.2
+   },
+   {
+    "text": "seeds",
+    "start": 6.24,
+    "end": 6.68
+   },
+   {
+    "text": "are",
+    "start": 6.72,
+    "end": 6.84
+   },
+   {
+    "text": "the",
+    "start": 6.88,
+    "end": 7.0
+   },
+   {
+    "text": "children",
+    "start": 7.04,
+    "end": 7.4799999999999995
+   },
+   {
+    "text": "of",
+    "start": 7.52,
+    "end": 7.6
+   },
+   {
+    "text": "the",
+    "start": 7.64,
+    "end": 7.8
+   },
+   {
+    "text": "Kingdom,",
+    "start": 7.84,
+    "end": 8.680000000000001
+   },
+   {
+    "text": "and",
+    "start": 8.72,
+    "end": 8.8
+   },
+   {
+    "text": "the",
+    "start": 8.84,
+    "end": 8.920000000000002
+   },
+   {
+    "text": "darnel",
+    "start": 8.96,
+    "end": 9.48
+   },
+   {
+    "text": "weeds",
+    "start": 9.52,
+    "end": 10.040000000000001
+   },
+   {
+    "text": "are",
+    "start": 10.08,
+    "end": 10.200000000000001
+   },
+   {
+    "text": "the",
+    "start": 10.24,
+    "end": 10.360000000000001
+   },
+   {
+    "text": "children",
+    "start": 10.4,
+    "end": 10.8
+   },
+   {
+    "text": "of",
+    "start": 10.84,
+    "end": 10.920000000000002
+   },
+   {
+    "text": "the",
+    "start": 10.96,
+    "end": 11.16
+   },
+   {
+    "text": "evil",
+    "start": 11.2,
+    "end": 11.48
+   },
+   {
+    "text": "one.",
+    "start": 11.52,
+    "end": 11.92
+   }
+  ]
+ },
+ "L13-sean": {
+  "text": "The enemy who sowed them is the devil. The harvest is the end of the age, and the reapers are angels.",
+  "duration_secs": 7.92,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "enemy",
+    "start": 0.24,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "who",
+    "start": 0.72,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "sowed",
+    "start": 0.96,
+    "end": 1.24
+   },
+   {
+    "text": "them",
+    "start": 1.28,
+    "end": 1.76
+   },
+   {
+    "text": "is",
+    "start": 1.8,
+    "end": 1.92
+   },
+   {
+    "text": "the",
+    "start": 1.96,
+    "end": 2.12
+   },
+   {
+    "text": "devil.",
+    "start": 2.16,
+    "end": 3.08
+   },
+   {
+    "text": "The",
+    "start": 3.12,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "harvest",
+    "start": 3.28,
+    "end": 3.96
+   },
+   {
+    "text": "is",
+    "start": 4.0,
+    "end": 4.16
+   },
+   {
+    "text": "the",
+    "start": 4.2,
+    "end": 4.44
+   },
+   {
+    "text": "end",
+    "start": 4.48,
+    "end": 4.68
+   },
+   {
+    "text": "of",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "the",
+    "start": 4.84,
+    "end": 5.0
+   },
+   {
+    "text": "age,",
+    "start": 5.04,
+    "end": 5.8
+   },
+   {
+    "text": "and",
+    "start": 5.84,
+    "end": 5.92
+   },
+   {
+    "text": "the",
+    "start": 5.96,
+    "end": 6.04
+   },
+   {
+    "text": "reapers",
+    "start": 6.08,
+    "end": 6.76
+   },
+   {
+    "text": "are",
+    "start": 6.8,
+    "end": 7.16
+   },
+   {
+    "text": "angels.",
+    "start": 7.2,
+    "end": 7.92
+   }
+  ]
+ },
+ "L14-sean": {
+  "text": "As therefore the darnel weeds are gathered up and burned with fire; so will it be at the end of this age.",
+  "duration_secs": 7.44,
+  "words": [
+   {
+    "text": "As",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "therefore",
+    "start": 0.32,
+    "end": 0.84
+   },
+   {
+    "text": "the",
+    "start": 0.88,
+    "end": 1.0
+   },
+   {
+    "text": "darnel",
+    "start": 1.04,
+    "end": 1.56
+   },
+   {
+    "text": "weeds",
+    "start": 1.6,
+    "end": 1.96
+   },
+   {
+    "text": "are",
+    "start": 2.0,
+    "end": 2.2
+   },
+   {
+    "text": "gathered",
+    "start": 2.24,
+    "end": 2.6
+   },
+   {
+    "text": "up",
+    "start": 2.64,
+    "end": 2.92
+   },
+   {
+    "text": "and",
+    "start": 2.96,
+    "end": 3.16
+   },
+   {
+    "text": "burned",
+    "start": 3.2,
+    "end": 3.48
+   },
+   {
+    "text": "with",
+    "start": 3.52,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "fire;",
+    "start": 3.76,
+    "end": 4.84
+   },
+   {
+    "text": "so",
+    "start": 4.88,
+    "end": 5.08
+   },
+   {
+    "text": "will",
+    "start": 5.12,
+    "end": 5.24
+   },
+   {
+    "text": "it",
+    "start": 5.28,
+    "end": 5.4
+   },
+   {
+    "text": "be",
+    "start": 5.44,
+    "end": 5.72
+   },
+   {
+    "text": "at",
+    "start": 5.76,
+    "end": 5.88
+   },
+   {
+    "text": "the",
+    "start": 5.92,
+    "end": 6.12
+   },
+   {
+    "text": "end",
+    "start": 6.16,
+    "end": 6.36
+   },
+   {
+    "text": "of",
+    "start": 6.4,
+    "end": 6.52
+   },
+   {
+    "text": "this",
+    "start": 6.56,
+    "end": 6.76
+   },
+   {
+    "text": "age.",
+    "start": 6.8,
+    "end": 7.44
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "Then the righteous will shine like the sun in the Kingdom of their Father.",
+  "duration_secs": 5.36,
+  "words": [
+   {
+    "text": "Then",
+    "start": 0.0,
+    "end": 0.6
+   },
+   {
+    "text": "the",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "text": "righteous",
+    "start": 0.88,
+    "end": 1.44
+   },
+   {
+    "text": "will",
+    "start": 1.48,
+    "end": 1.72
+   },
+   {
+    "text": "shine",
+    "start": 1.76,
+    "end": 2.2
+   },
+   {
+    "text": "like",
+    "start": 2.24,
+    "end": 2.44
+   },
+   {
+    "text": "the",
+    "start": 2.48,
+    "end": 2.68
+   },
+   {
+    "text": "sun",
+    "start": 2.72,
+    "end": 3.4
+   },
+   {
+    "text": "in",
+    "start": 3.44,
+    "end": 3.56
+   },
+   {
+    "text": "the",
+    "start": 3.6,
+    "end": 3.8
+   },
+   {
+    "text": "Kingdom",
+    "start": 3.84,
+    "end": 4.28
+   },
+   {
+    "text": "of",
+    "start": 4.32,
+    "end": 4.44
+   },
+   {
+    "text": "their",
+    "start": 4.48,
+    "end": 4.68
+   },
+   {
+    "text": "Father.",
+    "start": 4.72,
+    "end": 5.36
+   }
+  ]
+ },
+ "L16-sean": {
+  "text": "The servants wanted to pull the weeds at once. The master said wait, for the sake of the wheat.",
+  "duration_secs": 6.64,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "servants",
+    "start": 0.24,
+    "end": 0.76
+   },
+   {
+    "text": "wanted",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "text": "to",
+    "start": 1.12,
+    "end": 1.24
+   },
+   {
+    "text": "pull",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "text": "the",
+    "start": 1.52,
+    "end": 1.64
+   },
+   {
+    "text": "weeds",
+    "start": 1.68,
+    "end": 1.96
+   },
+   {
+    "text": "at",
+    "start": 2.0,
+    "end": 2.2
+   },
+   {
+    "text": "once.",
+    "start": 2.24,
+    "end": 3.16
+   },
+   {
+    "text": "The",
+    "start": 3.2,
+    "end": 3.32
+   },
+   {
+    "text": "master",
+    "start": 3.36,
+    "end": 3.8
+   },
+   {
+    "text": "said",
+    "start": 3.84,
+    "end": 4.44
+   },
+   {
+    "text": "wait,",
+    "start": 4.48,
+    "end": 5.16
+   },
+   {
+    "text": "for",
+    "start": 5.2,
+    "end": 5.32
+   },
+   {
+    "text": "the",
+    "start": 5.36,
+    "end": 5.56
+   },
+   {
+    "text": "sake",
+    "start": 5.6,
+    "end": 5.84
+   },
+   {
+    "text": "of",
+    "start": 5.88,
+    "end": 5.96
+   },
+   {
+    "text": "the",
+    "start": 6.0,
+    "end": 6.12
+   },
+   {
+    "text": "wheat.",
+    "start": 6.16,
+    "end": 6.64
+   }
+  ]
+ },
+ "L17-sean": {
+  "text": "He who has ears to hear, let him hear.",
+  "duration_secs": 3.36,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "who",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "has",
+    "start": 0.56,
+    "end": 0.84
+   },
+   {
+    "text": "ears",
+    "start": 0.88,
+    "end": 1.24
+   },
+   {
+    "text": "to",
+    "start": 1.28,
+    "end": 1.4
+   },
+   {
+    "text": "hear,",
+    "start": 1.44,
+    "end": 2.36
+   },
+   {
+    "text": "let",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "him",
+    "start": 2.68,
+    "end": 2.96
+   },
+   {
+    "text": "hear.",
+    "start": 3.0,
+    "end": 3.36
+   }
+  ]
+ },
+ "L18-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.24,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "are",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "wondering?",
+    "start": 0.56,
+    "end": 1.64
+   },
+   {
+    "text": "Ask",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "me.",
+    "start": 1.92,
+    "end": 2.24
+   }
+  ]
+ }
+}

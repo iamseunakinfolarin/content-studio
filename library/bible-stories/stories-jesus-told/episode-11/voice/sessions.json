@@ -1,0 +1,122 @@
+{
+ "flow_id": "J3AJDbayWEt2C9KnYtgO",
+ "model": "eleven_v4",
+ "lines": {
+  "L01-sean": {
+   "session": "Xxky63C7vMjB7FOWe3zj",
+   "generation": "5MyqP2JTqipR2WjGi9PS",
+   "credits": 45
+  },
+  "L02-sean": {
+   "session": "sa4CgLSRyysXYPCo53WG",
+   "generation": "eXdpx621IbfsNktuUynn",
+   "credits": 37
+  },
+  "L03-sean": {
+   "session": "redBLdyRh3MsLT2Tmn10",
+   "generation": "iRppdQovpXIk2KZnsmP6",
+   "credits": 40
+  },
+  "L04-sean": {
+   "session": "1QDDuE9kQgaAMXvOU92H",
+   "generation": "SiAxtYej40OC1d8lT70S",
+   "credits": 23
+  },
+  "L05-sean": {
+   "session": "lQv8yLCZRlhE8P60MxHb",
+   "generation": "1PYyUrrKFRCcU6KeXCPi",
+   "credits": 55
+  },
+  "L06-widow": {
+   "session": "QZ93DtS1BaipLdemixo1",
+   "generation": "Lbi23QT5boCrE5Ub2B3h",
+   "credits": 14
+  },
+  "L07-sean": {
+   "session": "9dydfm1RH0PubeFjwOjx",
+   "generation": "gkIfTiSnsW43WBIHab7C",
+   "credits": 34
+  },
+  "L08-widow": {
+   "session": "TIoOqJi3dwbnM3GKhb8S",
+   "generation": "X4QhcsOBAhZLPCvb9kLR",
+   "credits": 14
+  },
+  "L09-sean": {
+   "session": "yuFFzpApB5yP3cDwhxc4",
+   "generation": "Jq9UJRvEmS5KBLlfvmfK",
+   "credits": 23
+  },
+  "L10-judge": {
+   "session": "E6k14DQI3l9Fps6VIDHH",
+   "generation": "eujiT9pLyZSnOEcpC0WW",
+   "credits": 75
+  },
+  "L11-sean": {
+   "session": "S4K7L5aP3FuXl77O5W2W",
+   "generation": "xAQb4jlqs9qbpo3O83Y4",
+   "credits": 33
+  },
+  "L12-sean": {
+   "session": "sFRBnNaIP58mQqCO5T1I",
+   "generation": "j7gluQSVdME1HLjJmAP5",
+   "credits": 31
+  },
+  "L13-sean": {
+   "session": "byIY5tSRjDTIMzKsSAy7",
+   "generation": "2fqlPrLtRJv5dBtPG4Do",
+   "credits": 57
+  },
+  "L14-sean": {
+   "session": "Jftz5vDHclD2HdD5C4mf",
+   "generation": "Qtf4VD31n6sKIwvE7XTa",
+   "credits": 22
+  },
+  "L15-sean": {
+   "session": "oWaHtmfqN6HlYsxoV2G5",
+   "generation": "uxPIPtEK3YfvWY3cLSg1",
+   "credits": 55
+  },
+  "L16-sean": {
+   "session": "61G9rcHnaALvmiga3Thm",
+   "generation": "yhYZJIfzisbJ8Cs56jPN",
+   "credits": 51
+  },
+  "L17-sean": {
+   "session": "f9yepGYSY7G2A96C9Qtz",
+   "generation": "lQo4wAofaNJLl302MZrN",
+   "credits": 16
+  },
+  "L18-sean": {
+   "session": "HboW7tY8zF2fUyQ6FTYT",
+   "generation": "mU6FSiLBPYk7lSVVes0b",
+   "credits": 16
+  },
+  "A01": {
+   "session": "U82Dg3iikhDDY0Ceyfwv",
+   "generation": "49fTQXvqfajtocWxLKsJ",
+   "credits": 141
+  },
+  "A02": {
+   "session": "h98CNJ2GLXLjF5CQMHO4",
+   "generation": "ZxZyD0X22GcQ38IUxcsh",
+   "credits": 134
+  },
+  "A03": {
+   "session": "eEhZTSSNJkDWrgShlZ3e",
+   "generation": "TihtKpvLUb4JemGBjlqg",
+   "credits": 145
+  },
+  "A04": {
+   "session": "KcDGAkah0rgQ1bPJK6Ho",
+   "generation": "FVlobnh4q8fSQwQyF9U5",
+   "credits": 149
+  },
+  "A05": {
+   "session": "61qoTRLfsoRX3UmAC8Gm",
+   "generation": "cgQp5jfMsIEpAj1PjZjn",
+   "credits": 141
+  }
+ },
+ "credits_total": 1351
+}

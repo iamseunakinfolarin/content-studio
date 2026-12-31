@@ -1,0 +1,424 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 140500,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 5180,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Peter had just asked Jesus what",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 5180,
+   "end_ms": 8458,
+   "line": 1,
+   "speaker": "sean",
+   "text": "those who left everything to follow him would receive.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 9058,
+   "end_ms": 12378,
+   "line": 2,
+   "speaker": "sean",
+   "text": "Jesus answered with a story about a vineyard,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 12378,
+   "end_ms": 14204,
+   "line": 2,
+   "speaker": "sean",
+   "text": "and one long day.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 14654,
+   "end_ms": 17494,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“the Kingdom of Heaven is like a man who was",
+   "verse_ref": "Matthew 20:1"
+  },
+  {
+   "start_ms": 17494,
+   "end_ms": 20374,
+   "line": 3,
+   "speaker": "sean",
+   "text": "the master of a household, who went out early",
+   "verse_ref": "Matthew 20:1"
+  },
+  {
+   "start_ms": 20374,
+   "end_ms": 22694,
+   "line": 3,
+   "speaker": "sean",
+   "text": "in the morning to hire laborers for his",
+   "verse_ref": "Matthew 20:1"
+  },
+  {
+   "start_ms": 22694,
+   "end_ms": 23774,
+   "line": 3,
+   "speaker": "sean",
+   "text": "vineyard.”",
+   "verse_ref": "Matthew 20:1"
+  },
+  {
+   "start_ms": 23774,
+   "end_ms": 25854,
+   "line": 3,
+   "speaker": "sean",
+   "text": "“When he had agreed with the laborers for a",
+   "verse_ref": "Matthew 20:2"
+  },
+  {
+   "start_ms": 25854,
+   "end_ms": 28654,
+   "line": 3,
+   "speaker": "sean",
+   "text": "denarius a day, he sent them into his",
+   "verse_ref": "Matthew 20:2"
+  },
+  {
+   "start_ms": 28654,
+   "end_ms": 29734,
+   "line": 3,
+   "speaker": "sean",
+   "text": "vineyard.”",
+   "verse_ref": "Matthew 20:2"
+  },
+  {
+   "start_ms": 29734,
+   "end_ms": 32365,
+   "line": 3,
+   "speaker": "sean",
+   "text": "A denarius was a fair day’s wage.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 32815,
+   "end_ms": 35055,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“He went out about the third hour,",
+   "verse_ref": "Matthew 20:3"
+  },
+  {
+   "start_ms": 35055,
+   "end_ms": 37175,
+   "line": 4,
+   "speaker": "sean",
+   "text": "and saw others standing idle in the",
+   "verse_ref": "Matthew 20:3"
+  },
+  {
+   "start_ms": 37175,
+   "end_ms": 37961,
+   "line": 4,
+   "speaker": "sean",
+   "text": "marketplace.”",
+   "verse_ref": "Matthew 20:3"
+  },
+  {
+   "start_ms": 38461,
+   "end_ms": 40541,
+   "line": 5,
+   "speaker": "master",
+   "text": "“You also go into the vineyard,",
+   "verse_ref": "Matthew 20:4"
+  },
+  {
+   "start_ms": 40541,
+   "end_ms": 42980,
+   "line": 5,
+   "speaker": "master",
+   "text": "and whatever is right I will give you.”",
+   "verse_ref": "Matthew 20:4"
+  },
+  {
+   "start_ms": 43680,
+   "end_ms": 46400,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“Again he went out about the sixth and the",
+   "verse_ref": "Matthew 20:5"
+  },
+  {
+   "start_ms": 46400,
+   "end_ms": 49040,
+   "line": 6,
+   "speaker": "sean",
+   "text": "ninth hour, and did likewise.”",
+   "verse_ref": "Matthew 20:5"
+  },
+  {
+   "start_ms": 49040,
+   "end_ms": 51920,
+   "line": 6,
+   "speaker": "sean",
+   "text": "“About the eleventh hour he went out and found",
+   "verse_ref": "Matthew 20:6"
+  },
+  {
+   "start_ms": 51920,
+   "end_ms": 53476,
+   "line": 6,
+   "speaker": "sean",
+   "text": "others standing idle.”",
+   "verse_ref": "Matthew 20:6"
+  },
+  {
+   "start_ms": 53976,
+   "end_ms": 56823,
+   "line": 7,
+   "speaker": "master",
+   "text": "“Why do you stand here all day idle?”",
+   "verse_ref": "Matthew 20:6"
+  },
+  {
+   "start_ms": 57323,
+   "end_ms": 59518,
+   "line": 8,
+   "speaker": "idle",
+   "text": "“Because no one has hired us.”",
+   "verse_ref": "Matthew 20:7"
+  },
+  {
+   "start_ms": 60018,
+   "end_ms": 62138,
+   "line": 9,
+   "speaker": "master",
+   "text": "“You also go into the vineyard,",
+   "verse_ref": "Matthew 20:7"
+  },
+  {
+   "start_ms": 62138,
+   "end_ms": 64693,
+   "line": 9,
+   "speaker": "master",
+   "text": "and you will receive whatever is right.”",
+   "verse_ref": "Matthew 20:7"
+  },
+  {
+   "start_ms": 65493,
+   "end_ms": 68173,
+   "line": 10,
+   "speaker": "sean",
+   "text": "Evening came, and the workers lined up for",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 68173,
+   "end_ms": 71573,
+   "line": 10,
+   "speaker": "sean",
+   "text": "their pay. The last to come were paid first, and",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 71573,
+   "end_ms": 74093,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“they each received a denarius.”",
+   "verse_ref": "Matthew 20:9"
+  },
+  {
+   "start_ms": 74093,
+   "end_ms": 77222,
+   "line": 10,
+   "speaker": "sean",
+   "text": "A full day’s pay, for one hour.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 77922,
+   "end_ms": 80402,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“When the first came, they supposed that they",
+   "verse_ref": "Matthew 20:10"
+  },
+  {
+   "start_ms": 80402,
+   "end_ms": 83202,
+   "line": 11,
+   "speaker": "sean",
+   "text": "would receive more; and they likewise each",
+   "verse_ref": "Matthew 20:10"
+  },
+  {
+   "start_ms": 83202,
+   "end_ms": 85042,
+   "line": 11,
+   "speaker": "sean",
+   "text": "received a denarius.”",
+   "verse_ref": "Matthew 20:10"
+  },
+  {
+   "start_ms": 85042,
+   "end_ms": 86438,
+   "line": 11,
+   "speaker": "sean",
+   "text": "And they grumbled.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 86938,
+   "end_ms": 89418,
+   "line": 12,
+   "speaker": "worker",
+   "text": "“These last have spent one hour,",
+   "verse_ref": "Matthew 20:12"
+  },
+  {
+   "start_ms": 89418,
+   "end_ms": 91458,
+   "line": 12,
+   "speaker": "worker",
+   "text": "and you have made them equal to us who have",
+   "verse_ref": "Matthew 20:12"
+  },
+  {
+   "start_ms": 91458,
+   "end_ms": 94331,
+   "line": 12,
+   "speaker": "worker",
+   "text": "borne the burden of the day and the scorching heat!”",
+   "verse_ref": "Matthew 20:12"
+  },
+  {
+   "start_ms": 95131,
+   "end_ms": 98091,
+   "line": 13,
+   "speaker": "master",
+   "text": "“Friend, I am doing you no wrong.",
+   "verse_ref": "Matthew 20:13-14"
+  },
+  {
+   "start_ms": 98091,
+   "end_ms": 100651,
+   "line": 13,
+   "speaker": "master",
+   "text": "Didn’t you agree with me for a denarius?",
+   "verse_ref": "Matthew 20:13-14"
+  },
+  {
+   "start_ms": 100651,
+   "end_ms": 103291,
+   "line": 13,
+   "speaker": "master",
+   "text": "Take that which is yours, and go your way.",
+   "verse_ref": "Matthew 20:13-14"
+  },
+  {
+   "start_ms": 103291,
+   "end_ms": 106331,
+   "line": 13,
+   "speaker": "master",
+   "text": "It is my desire to give to this last just as",
+   "verse_ref": "Matthew 20:13-14"
+  },
+  {
+   "start_ms": 106331,
+   "end_ms": 107565,
+   "line": 13,
+   "speaker": "master",
+   "text": "much as to you.”",
+   "verse_ref": "Matthew 20:13-14"
+  },
+  {
+   "start_ms": 108065,
+   "end_ms": 110785,
+   "line": 14,
+   "speaker": "master",
+   "text": "“Isn’t it lawful for me to do what I want to",
+   "verse_ref": "Matthew 20:15"
+  },
+  {
+   "start_ms": 110785,
+   "end_ms": 114225,
+   "line": 14,
+   "speaker": "master",
+   "text": "with what I own? Or is your eye evil,",
+   "verse_ref": "Matthew 20:15"
+  },
+  {
+   "start_ms": 114225,
+   "end_ms": 115771,
+   "line": 14,
+   "speaker": "master",
+   "text": "because I am good?”",
+   "verse_ref": "Matthew 20:15"
+  },
+  {
+   "start_ms": 116671,
+   "end_ms": 119151,
+   "line": 15,
+   "speaker": "sean",
+   "text": "And Jesus finished with this.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 119151,
+   "end_ms": 123019,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“So the last will be first, and the first last.”",
+   "verse_ref": "Matthew 20:16"
+  },
+  {
+   "start_ms": 123819,
+   "end_ms": 126739,
+   "line": 16,
+   "speaker": "sean",
+   "text": "No one in the story was paid less than he was",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 126739,
+   "end_ms": 129739,
+   "line": 16,
+   "speaker": "sean",
+   "text": "promised. Some were simply given more than",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 129739,
+   "end_ms": 130663,
+   "line": 16,
+   "speaker": "sean",
+   "text": "they had earned.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 131113,
+   "end_ms": 133553,
+   "line": 17,
+   "speaker": "sean",
+   "text": "The master was fair to the first,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 133553,
+   "end_ms": 135397,
+   "line": 17,
+   "speaker": "sean",
+   "text": "and generous to the last.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 135847,
+   "end_ms": 138120,
+   "line": 18,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

@@ -1,0 +1,796 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-talents",
+ "number": 10,
+ "title": "The Talents",
+ "description": "A man leaves on a long journey and trusts three servants with his money. Two put it to work. One buries it in the ground. Then the master comes home.",
+ "honest_line": "A dramatized retelling of Matthew 25:14-30",
+ "bible_ref": "Matthew 25:14-30",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "02",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "first": "32TIPOUydgftsnHwZZxA",
+  "third": "oNpMVE2MqQskWrhQebUe",
+  "master": "ugIEyVF4FK9teC09rv0D"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Jesus told his disciples a story about a man with a long journey ahead of him."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "it is like a man going into another country, who called his own servants and entrusted his goods to them.",
+     "ref": "Matthew 25:14"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "To one he gave five talents, to another two, to another one, to each according to his own ability. Then he went on his journey.",
+     "ref": "Matthew 25:15"
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Immediately he who received the five talents went and traded with them, and made another five talents.",
+     "ref": "Matthew 25:16"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "But he who received the one talent went away and dug in the earth and hid his lord’s money.",
+     "ref": "Matthew 25:18"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "Now after a long time the lord of those servants came, and settled accounts with them.",
+     "ref": "Matthew 25:19"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Lord, you delivered to me five talents. Behold, I have gained another five talents in addition to them.",
+     "ref": "Matthew 25:20"
+    }
+   ],
+   "speaker": "first",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord.",
+     "ref": "Matthew 25:21"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "The servant with two talents had gained two more, and heard the very same words."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Then the third servant came."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Lord, I knew you that you are a hard man",
+     "ref": "Matthew 25:24"
+    },
+    {
+     "text": "I was afraid, and went away and hid your talent in the earth. Behold, you have what is yours.",
+     "ref": "Matthew 25:25"
+    }
+   ],
+   "speaker": "third",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "You wicked and slothful servant.",
+     "ref": "Matthew 25:26"
+    },
+    {
+     "text": "You ought therefore to have deposited my money with the bankers, and at my coming I should have received back my own with interest.",
+     "ref": "Matthew 25:27"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Take away therefore the talent from him and give it to him who has the ten talents.",
+     "ref": "Matthew 25:28"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "And the master gave his reason."
+    },
+    {
+     "text": "For to everyone who has will be given, and he will have abundance, but from him who doesn’t have, even that which he has will be taken away.",
+     "ref": "Matthew 25:29"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The story ends hard. The master says,"
+    },
+    {
+     "text": "Throw out the unprofitable servant into the outer darkness",
+     "ref": "Matthew 25:30"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "Two servants took a risk with what they were trusted with. One was so afraid of losing it that he did nothing."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "None of them was asked to match the others. Each answered for what he had been given."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "house-at-dawn",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ],
+   "still": "01",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "02",
+   "slug": "master-and-three-servants",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ]
+  },
+  {
+   "id": "03",
+   "slug": "five-two-one",
+   "end": [
+    "word",
+    3,
+    12
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "04",
+   "slug": "master-leaves",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ]
+  },
+  {
+   "id": "05",
+   "slug": "trading-at-market",
+   "end": [
+    "word",
+    4,
+    12
+   ]
+  },
+  {
+   "id": "06",
+   "slug": "scales-and-silver",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "07",
+   "slug": "third-servant-walks-off",
+   "end": [
+    "word",
+    5,
+    9
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "08",
+   "slug": "digging",
+   "end": [
+    "word",
+    5,
+    16
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "bag-in-the-earth",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "a-long-time",
+   "end": [
+    "word",
+    6,
+    5
+   ],
+   "still": "10",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "master-returns",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ]
+  },
+  {
+   "id": "12",
+   "slug": "first-servant-reports",
+   "end": [
+    "word",
+    7,
+    7
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12a",
+   "slug": "ten-talents",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ],
+   "still": "12a",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "13",
+   "slug": "well-done",
+   "end": [
+    "word",
+    8,
+    14
+   ]
+  },
+  {
+   "id": "23a",
+   "slug": "over-many-things",
+   "end": [
+    "word",
+    8,
+    21
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "14",
+   "slug": "the-joy-of-your-lord",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "14",
+   "push": "in",
+   "zoom": 0.08
+  },
+  {
+   "id": "15",
+   "slug": "second-servant",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "16",
+   "slug": "third-servant-comes",
+   "end": [
+    "word",
+    11,
+    10
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "08b",
+   "slug": "hid-your-talent",
+   "end": [
+    "word",
+    11,
+    23
+   ],
+   "still": "08b",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "18",
+   "slug": "what-is-yours",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "19a",
+   "slug": "master-answers",
+   "end": [
+    "word",
+    12,
+    5
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.04
+  },
+  {
+   "id": "20",
+   "slug": "the-bankers",
+   "end": [
+    "word",
+    12,
+    16
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "19",
+   "slug": "head-bowed",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ]
+  },
+  {
+   "id": "21",
+   "slug": "given-to-the-first",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "master-at-the-door",
+   "end": [
+    "word",
+    14,
+    6
+   ],
+   "from": 2.6
+  },
+  {
+   "id": "23",
+   "slug": "abundance",
+   "end": [
+    "word",
+    14,
+    19
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "24",
+   "slug": "taken-away",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ],
+   "still": "24",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22b",
+   "slug": "the-master-says",
+   "end": [
+    "word",
+    15,
+    7
+   ],
+   "still": "22",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "25",
+   "slug": "into-the-outer-darkness",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ]
+  },
+  {
+   "id": "05b",
+   "slug": "took-a-risk",
+   "end": [
+    "word",
+    16,
+    11
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "09b",
+   "slug": "did-nothing",
+   "end": [
+    "line",
+    17,
+    -0.2
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03c",
+   "slug": "each-answered",
+   "end": [
+    "line",
+    18,
+    -0.2
+   ],
+   "still": "03",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "28",
+   "slug": "house-at-night",
+   "end": [
+    "end"
+   ],
+   "still": "28",
+   "push": "out",
+   "zoom": 0.07
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    8,
+    1.0
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    8,
+    -0.5
+   ],
+   "to": [
+    "line",
+    15,
+    6.0
+   ],
+   "level": -42,
+   "fade_in": 3,
+   "fade_out": 3
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    15,
+    4.0
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 2.5,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "04"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/crowd-murmur.mp3",
+   "from": [
+    "shot",
+    "05"
+   ],
+   "to": [
+    "shotend",
+    "06"
+   ],
+   "level": -42,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/coin-clink.mp3",
+   "from": [
+    "shot",
+    "06",
+    0.3
+   ],
+   "once": true,
+   "max": 2,
+   "level": -34
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "07"
+   ],
+   "to": [
+    "shotend",
+    "11"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/dig.mp3",
+   "from": [
+    "shot",
+    "08",
+    0.1
+   ],
+   "once": true,
+   "max": 2.6,
+   "level": -33
+  },
+  {
+   "file": "audio/footsteps.mp3",
+   "from": [
+    "shot",
+    "11",
+    0.2
+   ],
+   "once": true,
+   "max": 4,
+   "level": -37
+  },
+  {
+   "file": "audio/stone-hall-echo.mp3",
+   "from": [
+    "shot",
+    "12"
+   ],
+   "to": [
+    "shotend",
+    "21"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/coin-clink.mp3",
+   "from": [
+    "shot",
+    "12a",
+    0.4
+   ],
+   "once": true,
+   "max": 2,
+   "level": -34
+  },
+  {
+   "file": "audio/village-rejoicing.mp3",
+   "from": [
+    "shot",
+    "14"
+   ],
+   "to": [
+    "shotend",
+    "14"
+   ],
+   "level": -40,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/coin-clink.mp3",
+   "from": [
+    "shot",
+    "21",
+    0.8
+   ],
+   "once": true,
+   "max": 2,
+   "level": -34
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "25"
+   ],
+   "to": [
+    "shotend",
+    "25"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "28"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -42,
+   "fade": 1.0
+  }
+ ],
+ "answers": [
+  {
+   "slug": "how-much-was-a-talent",
+   "question": "How much was a talent?",
+   "verse_refs": [
+    "Matthew 25:15"
+   ],
+   "text": "A talent was a weight of silver or gold, not a coin. It was worth about six thousand denarii, and a denarius was a day’s wage, so one talent was roughly twenty years of work. Even the servant given one was trusted with a fortune. Our word talent, meaning an ability, comes from this story."
+  },
+  {
+   "slug": "why-different-amounts",
+   "question": "Why did they get different amounts?",
+   "verse_refs": [
+    "Matthew 25:15",
+    "Matthew 25:23"
+   ],
+   "text": "The story says each received according to his own ability. The master knew his servants. Notice that the servant with two talents hears exactly the same praise as the servant with five. The reward is not for the size of the result. It is for being faithful with what was placed in his hands."
+  },
+  {
+   "slug": "why-was-the-third-servant-afraid",
+   "question": "Why was the third servant afraid?",
+   "verse_refs": [
+    "Matthew 25:24-27"
+   ],
+   "text": "He says he knew his master as a hard man, and that fear made him bury the money. The master does not argue about the description. He answers the servant from his own words: if you believed that, even the bankers would have been better than a hole in the ground. Fear became his reason for doing nothing."
+  },
+  {
+   "slug": "is-this-about-money",
+   "question": "Is this story about money?",
+   "verse_refs": [
+    "Matthew 25:13-14"
+   ],
+   "text": "Not only. In the story the talents are money, but Jesus told it while teaching his disciples to be ready for his return. Many readers understand the talents as everything a person is trusted with: time, abilities, opportunities. The question is what we do with them while the master is away."
+  },
+  {
+   "slug": "why-is-the-ending-so-severe",
+   "question": "Why is the ending so severe?",
+   "verse_refs": [
+    "Matthew 25:26-30"
+   ],
+   "text": "Jesus often ended a story with a warning strong enough to be remembered. The master calls the servant wicked and slothful, takes back the talent, and has him put out into the outer darkness. The picture is of being shut outside the joy the others entered. Jesus wanted his hearers to take doing nothing seriously."
+  }
+ ]
+}

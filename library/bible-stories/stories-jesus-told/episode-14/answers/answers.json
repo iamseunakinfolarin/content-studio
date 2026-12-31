@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "what-is-darnel",
+   "question": "What is darnel?",
+   "storyteller": "sean",
+   "audio": "answers/A01-what-is-darnel.mp3",
+   "duration_ms": 18521,
+   "verse_refs": [
+    "Matthew 13:26",
+    "Matthew 13:29"
+   ],
+   "transcript": "Darnel is a weed grass that grows among grain. While it is young it looks very much like wheat, and only when the ears form can the two be told apart. By then the roots are tangled together. That is why the master says pulling the weeds would pull up the wheat too."
+  },
+  {
+   "id": "A02",
+   "slug": "who-is-the-enemy",
+   "question": "Who is the enemy?",
+   "storyteller": "sean",
+   "audio": "answers/A02-who-is-the-enemy.mp3",
+   "duration_ms": 21002,
+   "verse_refs": [
+    "Matthew 13:28",
+    "Matthew 13:39"
+   ],
+   "transcript": "Jesus names him. The enemy who sowed them is the devil. In the story he comes while people sleep, sows, and goes away. Jesus does not say the weeds came from the master or from the soil. The servants ask where they came from, and the answer is, an enemy has done this."
+  },
+  {
+   "id": "A03",
+   "slug": "why-not-pull-the-weeds-now",
+   "question": "Why not pull the weeds up now?",
+   "storyteller": "sean",
+   "audio": "answers/A03-why-not-pull-the-weeds-now.mp3",
+   "duration_ms": 18991,
+   "verse_refs": [
+    "Matthew 13:29-30"
+   ],
+   "transcript": "Because of the wheat. The master says, No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them. The servants cannot yet tell the two apart safely. So both grow together until the harvest, and the sorting is left to the reapers, at the right time."
+  },
+  {
+   "id": "A04",
+   "slug": "what-happens-at-the-harvest",
+   "question": "What happens at the harvest?",
+   "storyteller": "sean",
+   "audio": "answers/A04-what-happens-at-the-harvest.mp3",
+   "duration_ms": 19331,
+   "verse_refs": [
+    "Matthew 13:39-43"
+   ],
+   "transcript": "Jesus says the harvest is the end of the age. The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity. He speaks of a furnace of fire, and then of the righteous shining like the sun."
+  },
+  {
+   "id": "A05",
+   "slug": "who-is-the-son-of-man",
+   "question": "Who is the Son of Man?",
+   "storyteller": "sean",
+   "audio": "answers/A05-who-is-the-son-of-man.mp3",
+   "duration_ms": 17711,
+   "verse_refs": [
+    "Matthew 13:37",
+    "Daniel 7:13-14"
+   ],
+   "transcript": "It is the name Jesus most often uses for himself in the Gospels. Here he says, He who sows the good seed is the Son of Man. The name echoes the book of Daniel, where one like a son of man is given a kingdom that will not be destroyed."
+  }
+ ]
+}

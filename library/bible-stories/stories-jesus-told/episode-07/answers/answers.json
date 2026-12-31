@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "who-were-the-pharisees",
+   "question": "Who were the Pharisees?",
+   "storyteller": "sean",
+   "audio": "answers/A01-who-were-the-pharisees.mp3",
+   "duration_ms": 22282,
+   "verse_refs": [
+    "Luke 18:9",
+    "Luke 18:12"
+   ],
+   "transcript": "They were a Jewish group devoted to keeping God’s law carefully in everyday life, and many people respected them. The Gospels show Jesus eating with Pharisees and also arguing with them. He does not fault this man for fasting or giving. The trouble in the story is that he trusted in himself and despised others."
+  },
+  {
+   "id": "A02",
+   "slug": "why-were-tax-collectors-disliked",
+   "question": "Why were tax collectors disliked?",
+   "storyteller": "sean",
+   "audio": "answers/A02-why-were-tax-collectors-disliked.mp3",
+   "duration_ms": 18364,
+   "verse_refs": [
+    "Luke 3:12-13"
+   ],
+   "transcript": "They collected taxes and tolls under Roman rule, so many saw them as working for the occupier. They also had a name for taking more than was due. When tax collectors asked John the Baptist what they should do, he told them to collect no more than what was appointed to them."
+  },
+  {
+   "id": "A03",
+   "slug": "was-the-pharisee-lying",
+   "question": "Was the Pharisee lying?",
+   "storyteller": "sean",
+   "audio": "answers/A03-was-the-pharisee-lying.mp3",
+   "duration_ms": 21316,
+   "verse_refs": [
+    "Luke 18:11-12"
+   ],
+   "transcript": "Nothing in the story says so. He may well have fasted twice a week and given a tenth of everything he got. His prayer begins with thanks, but it is really a report on himself, measured against other people. He asks God for nothing. And Jesus says he was not the one who went home justified."
+  },
+  {
+   "id": "A04",
+   "slug": "what-does-justified-mean",
+   "question": "What does justified mean?",
+   "storyteller": "sean",
+   "audio": "answers/A04-what-does-justified-mean.mp3",
+   "duration_ms": 17868,
+   "verse_refs": [
+    "Luke 18:14"
+   ],
+   "transcript": "It is a word from the law court. It means declared to be in the right. Jesus says the tax collector went home right with God. He had not earned it, and he did not claim to. He brought nothing except the truth about himself, and he asked for mercy."
+  },
+  {
+   "id": "A05",
+   "slug": "does-doing-good-not-matter",
+   "question": "Does this mean doing good does not matter?",
+   "storyteller": "sean",
+   "audio": "answers/A05-does-doing-good-not-matter.mp3",
+   "duration_ms": 22596,
+   "verse_refs": [
+    "Luke 18:9",
+    "Matthew 6:1-18"
+   ],
+   "transcript": "No. Jesus taught his followers to give, to pray, and to fast. The warning is about what we trust, and how we look at other people. Luke says the story was for people convinced of their own righteousness, who despised all others. Good deeds turn dangerous when they become a reason to look down on someone."
+  }
+ ]
+}

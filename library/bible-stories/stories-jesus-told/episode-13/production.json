@@ -1,0 +1,754 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-ten-bridesmaids",
+ "number": 13,
+ "title": "The Ten Bridesmaids",
+ "description": "Ten young women wait at night for a bridegroom who is late. Five brought oil for a long wait and five did not. Then, at midnight, the cry goes up.",
+ "honest_line": "A dramatized retelling of Matthew 25:1-13",
+ "bible_ref": "Matthew 25:1-13",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "05",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "foolish": "5PRck20KwgjnuRwGS7v0",
+  "wise": "kjru4e3T9JvEN2MRfe3n"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Jesus was speaking of a day that no one can mark ahead of time, and he told a story about a wedding."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "He said,"
+    },
+    {
+     "text": "the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom.",
+     "ref": "Matthew 25:1"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "They were there to welcome him with light, and walk him in to the feast."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Five of them were foolish, and five were wise.",
+     "ref": "Matthew 25:2"
+    },
+    {
+     "text": "Those who were foolish, when they took their lamps, took no oil with them,",
+     "ref": "Matthew 25:3"
+    },
+    {
+     "text": "but the wise took oil in their vessels with their lamps.",
+     "ref": "Matthew 25:4"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The evening grew late, and he did not come."
+    },
+    {
+     "text": "Now while the bridegroom delayed, they all slumbered and slept.",
+     "ref": "Matthew 25:5"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "But at midnight there was a cry,",
+     "ref": "Matthew 25:6"
+    },
+    {
+     "text": "Behold! The bridegroom is coming! Come out to meet him!",
+     "ref": "Matthew 25:6"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Then all those virgins arose, and trimmed their lamps.",
+     "ref": "Matthew 25:7"
+    },
+    {
+     "text": "And five lamps were burning low."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Give us some of your oil, for our lamps are going out.",
+     "ref": "Matthew 25:8"
+    }
+   ],
+   "speaker": "foolish",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "What if there isn’t enough for us and you? You go rather to those who sell, and buy for yourselves.",
+     "ref": "Matthew 25:9"
+    }
+   ],
+   "speaker": "wise",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "So five of them hurried off into the dark."
+    },
+    {
+     "text": "While they went away to buy, the bridegroom came, and those who were ready went in with him to the wedding feast, and the door was shut.",
+     "ref": "Matthew 25:10"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "Afterward the other virgins also came, saying,",
+     "ref": "Matthew 25:11"
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "Lord, Lord, open to us.",
+     "ref": "Matthew 25:11"
+    }
+   ],
+   "speaker": "foolish",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "But he answered,",
+     "ref": "Matthew 25:12"
+    },
+    {
+     "text": "Most certainly I tell you, I don’t know you.",
+     "ref": "Matthew 25:12"
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus did not soften the ending. He gave it one sentence."
+    },
+    {
+     "text": "Watch therefore, for you don’t know the day nor the hour in which the Son of Man is coming.",
+     "ref": "Matthew 25:13"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "All ten were invited. All ten waited. All ten fell asleep. The difference was made earlier, while there was still time to get ready."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "crowd-at-dusk-teacher-far",
+   "end": [
+    "word",
+    1,
+    17,
+    0
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "wedding-courtyard-ready",
+   "end": [
+    "word",
+    2,
+    9,
+    -0.1
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "ten-walk-out-with-lamps",
+   "end": [
+    "line",
+    3,
+    0
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "waiting-by-the-wall",
+   "end": [
+    "line",
+    4,
+    0
+   ],
+   "still": "04",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "05",
+   "slug": "five-and-five",
+   "end": [
+    "word",
+    4,
+    9,
+    -0.15
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "06",
+   "slug": "five-lamps-no-oil",
+   "end": [
+    "word",
+    4,
+    23,
+    -0.1
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "07",
+   "slug": "five-lamps-with-flasks",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "08",
+   "slug": "empty-road-moon",
+   "end": [
+    "word",
+    5,
+    9,
+    -0.2
+   ],
+   "still": "08",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "09",
+   "slug": "all-asleep",
+   "end": [
+    "line",
+    6,
+    -0.1
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "10",
+   "slug": "rooftops-midnight",
+   "end": [
+    "word",
+    6,
+    7,
+    -0.15
+   ],
+   "still": "10",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "torches-far-off",
+   "end": [
+    "line",
+    7,
+    -0.1
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.08
+  },
+  {
+   "id": "12",
+   "slug": "they-rise",
+   "end": [
+    "word",
+    7,
+    9,
+    -0.15
+   ]
+  },
+  {
+   "id": "13",
+   "slug": "five-lamps-burning-low",
+   "end": [
+    "line",
+    8,
+    -0.1
+   ]
+  },
+  {
+   "id": "14",
+   "slug": "asking-for-oil",
+   "end": [
+    "line",
+    9,
+    -0.1
+   ],
+   "still": "14",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "15",
+   "slug": "lamp-and-flask-held-close",
+   "end": [
+    "word",
+    9,
+    9,
+    -0.15
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "16",
+   "slug": "shuttered-oil-stall",
+   "end": [
+    "line",
+    10,
+    -0.1
+   ],
+   "still": "16",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "17",
+   "slug": "five-hurry-into-dark",
+   "end": [
+    "word",
+    10,
+    15,
+    -0.1
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "bridegroom-arrives",
+   "end": [
+    "word",
+    10,
+    23,
+    -0.1
+   ]
+  },
+  {
+   "id": "19",
+   "slug": "in-to-the-feast",
+   "end": [
+    "word",
+    10,
+    31,
+    -0.1
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "20",
+   "slug": "door-closes",
+   "end": [
+    "line",
+    11,
+    -0.3
+   ]
+  },
+  {
+   "id": "21",
+   "slug": "five-come-to-shut-door",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "knocking",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ]
+  },
+  {
+   "id": "23",
+   "slug": "door-stays-shut",
+   "end": [
+    "word",
+    13,
+    8,
+    -0.1
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "24",
+   "slug": "five-outside-in-the-dark",
+   "end": [
+    "line",
+    14,
+    -0.1
+   ],
+   "still": "24",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "25",
+   "slug": "teacher-from-behind-night",
+   "end": [
+    "word",
+    14,
+    11,
+    -0.2
+   ],
+   "still": "25",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "26",
+   "slug": "night-sky",
+   "end": [
+    "word",
+    14,
+    22,
+    -0.1
+   ],
+   "still": "26",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "27",
+   "slug": "road-at-first-light",
+   "end": [
+    "line",
+    15,
+    -0.1
+   ],
+   "still": "27",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "28",
+   "slug": "all-ten-invited",
+   "end": [
+    "word",
+    15,
+    4,
+    -0.15
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "29",
+   "slug": "all-ten-waited",
+   "end": [
+    "word",
+    15,
+    7,
+    -0.15
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "30",
+   "slug": "all-ten-asleep",
+   "end": [
+    "word",
+    15,
+    11,
+    -0.2
+   ],
+   "still": "09",
+   "push": "out",
+   "zoom": 0.05
+  },
+  {
+   "id": "31",
+   "slug": "filling-the-flask-by-day",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ]
+  },
+  {
+   "id": "32",
+   "slug": "lamp-and-flask-ready",
+   "end": [
+    "end"
+   ],
+   "still": "29",
+   "push": "in",
+   "zoom": 0.07
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    6,
+    1.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    6,
+    -0.5
+   ],
+   "to": [
+    "line",
+    14,
+    0
+   ],
+   "level": -42,
+   "fade_in": 3,
+   "fade_out": 3
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    14,
+    -1.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 2.5,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/crowd-murmur.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "01"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "02"
+   ],
+   "to": [
+    "shotend",
+    "17"
+   ],
+   "level": -42,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/footsteps.mp3",
+   "from": [
+    "shot",
+    "17",
+    0.2
+   ],
+   "once": true,
+   "max": 4,
+   "level": -35
+  },
+  {
+   "file": "audio/village-rejoicing.mp3",
+   "from": [
+    "shot",
+    "18"
+   ],
+   "to": [
+    "shotend",
+    "19"
+   ],
+   "level": -38,
+   "fade": 0.8
+  },
+  {
+   "file": "audio/heavy-door-shut.mp3",
+   "from": [
+    "shot",
+    "20",
+    1.3
+   ],
+   "once": true,
+   "max": 4,
+   "level": -33
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "21"
+   ],
+   "to": [
+    "shotend",
+    "30"
+   ],
+   "level": -42,
+   "fade": 1.5
+  },
+  {
+   "file": "audio/door-knock-wood.mp3",
+   "from": [
+    "shot",
+    "22",
+    0.3
+   ],
+   "once": true,
+   "max": 3,
+   "level": -33
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "32"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -43,
+   "fade": 1.0
+  }
+ ],
+ "answers": [
+  {
+   "slug": "why-wait-with-lamps",
+   "question": "Why were they waiting with lamps?",
+   "verse_refs": [
+    "Matthew 25:1"
+   ],
+   "text": "The story assumes a custom its first hearers knew. At a wedding, young women waited to welcome the bridegroom and walk with him, with lights, to the feast. The Bible does not describe the custom in detail, so we should not press it. What matters in the story is that they were there to meet him."
+  },
+  {
+   "slug": "why-not-share-the-oil",
+   "question": "Why would the wise not share their oil?",
+   "verse_refs": [
+    "Matthew 25:8-9"
+   ],
+   "text": "It sounds unkind, but look at their reason: what if there isn’t enough for us and you? Then all ten lamps might go out, and no one would light the bridegroom’s way. Many readers also see a deeper point. Some things cannot be borrowed at the last minute. Each person has to be ready for themselves."
+  },
+  {
+   "slug": "what-is-the-oil",
+   "question": "What does the oil stand for?",
+   "verse_refs": [
+    "Matthew 25:3-4"
+   ],
+   "text": "Jesus does not say. Readers have suggested faith, or good works, or the Holy Spirit, and we should hold each one loosely. Inside the story, the oil is simply what lets a lamp keep burning through a long wait. The foolish expected a short wait. The wise prepared for a long one."
+  },
+  {
+   "slug": "why-i-dont-know-you",
+   "question": "Why does he say, I don’t know you?",
+   "verse_refs": [
+    "Matthew 25:11-12",
+    "Matthew 7:21-23"
+   ],
+   "text": "It is the hardest line in the story. The door is shut, and the bridegroom answers, I don’t know you. Earlier in Matthew, Jesus says something similar about people who call him Lord, Lord, but do not do his Father’s will. The warning is that a late knock is not the same as being ready."
+  },
+  {
+   "slug": "does-watch-mean-never-sleep",
+   "question": "Does watch mean never sleep?",
+   "verse_refs": [
+    "Matthew 25:5",
+    "Matthew 25:13"
+   ],
+   "text": "It cannot, because in the story all ten slept, the wise as well as the foolish, and no one is blamed for it. Watching here means being prepared before the moment comes. Jesus says no one knows the day nor the hour, so readiness is not a guess about the date. It is how you live while you wait."
+  }
+ ]
+}

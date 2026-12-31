@@ -1,0 +1,59 @@
+{
+ "method": "pipeline/listen_back.py (faster-whisper small.en)",
+ "files": 23,
+ "result": "pass",
+ "flagged": [
+  {
+   "file": "voice/L02-sean.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "voice/L03-sean.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "voice/L04-sean.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "voice/L06-servant.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "voice/L09-master.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "voice/L10-sean.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "voice/L12-sean.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "voice/L14-sean.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "answers/A01-what-is-darnel.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "answers/A03-why-not-pull-the-weeds-now.mp3",
+   "small_en": "'darnel' written 'darnal' or 'darnell'",
+   "verdict": "spelling only"
+  }
+ ],
+ "re_records": 0,
+ "note": "Every other word in all 18 lines and 5 answers matched. The only difference is how the listener spells the plant name darnel."
+}

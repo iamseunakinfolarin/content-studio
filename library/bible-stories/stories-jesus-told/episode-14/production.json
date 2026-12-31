@@ -1,0 +1,839 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-wheat-and-the-weeds",
+ "number": 14,
+ "title": "The Wheat and the Weeds",
+ "description": "A farmer sows good seed, and in the night an enemy sows weeds among it. The servants want to pull them up. The master says wait. Then Jesus explains the story himself.",
+ "honest_line": "A dramatized retelling of Matthew 13:24-30, 36-43",
+ "bible_ref": "Matthew 13:24-30, 36-43",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "15",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "master": "ugIEyVF4FK9teC09rv0D",
+  "servant": "oNpMVE2MqQskWrhQebUe"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Jesus was teaching the crowds by the lake, in stories about seeds and soil."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "The Kingdom of Heaven is like a man who sowed good seed in his field,",
+     "ref": "Matthew 13:24"
+    },
+    {
+     "text": "but while people slept, his enemy came and sowed darnel weeds also among the wheat, and went away.",
+     "ref": "Matthew 13:25"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Darnel looks like wheat while it is young. Nobody could tell."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "But when the blade sprang up and produced grain, then the darnel weeds appeared also.",
+     "ref": "Matthew 13:26"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "The servants came to the master of the house."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "parts": [
+    {
+     "text": "Sir, didn’t you sow good seed in your field? Where did these darnel weeds come from?",
+     "ref": "Matthew 13:27"
+    }
+   ],
+   "speaker": "servant",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "An enemy has done this.",
+     "ref": "Matthew 13:28"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "Do you want us to go and gather them up?",
+     "ref": "Matthew 13:28"
+    }
+   ],
+   "speaker": "servant",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them.",
+     "ref": "Matthew 13:29"
+    },
+    {
+     "text": "Let both grow together until the harvest,",
+     "ref": "Matthew 13:30"
+    }
+   ],
+   "speaker": "master",
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "And at the harvest, he said, he would tell the reapers,"
+    },
+    {
+     "text": "First, gather up the darnel weeds, and bind them in bundles to burn them; but gather the wheat into my barn.",
+     "ref": "Matthew 13:30"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "Later, in the house, his disciples asked him to explain. And Jesus told them plainly."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "He who sows the good seed is the Son of Man,",
+     "ref": "Matthew 13:37"
+    },
+    {
+     "text": "the field is the world, the good seeds are the children of the Kingdom, and the darnel weeds are the children of the evil one.",
+     "ref": "Matthew 13:38"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "The enemy who sowed them is the devil. The harvest is the end of the age, and the reapers are angels.",
+     "ref": "Matthew 13:39"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "As therefore the darnel weeds are gathered up and burned with fire; so will it be at the end of this age.",
+     "ref": "Matthew 13:40"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "Then the righteous will shine like the sun in the Kingdom of their Father.",
+     "ref": "Matthew 13:43"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "The servants wanted to pull the weeds at once. The master said wait, for the sake of the wheat."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He who has ears to hear, let him hear.",
+     "ref": "Matthew 13:43"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "crowd-by-the-lake",
+   "end": [
+    "word",
+    1,
+    11
+   ],
+   "still": "01",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "02",
+   "slug": "seed-and-soil",
+   "end": [
+    "line",
+    2,
+    -0.3
+   ],
+   "still": "02",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "the-sower",
+   "end": [
+    "word",
+    2,
+    15
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "while-people-slept",
+   "end": [
+    "word",
+    2,
+    19
+   ],
+   "still": "04",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "05",
+   "slug": "the-enemy-sows",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ]
+  },
+  {
+   "id": "07",
+   "slug": "young-shoots-alike",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ]
+  },
+  {
+   "id": "08",
+   "slug": "blade-and-grain",
+   "end": [
+    "word",
+    4,
+    9
+   ],
+   "still": "08",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "09",
+   "slug": "darnel-appears",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "09",
+   "push": "out",
+   "zoom": 0.07
+  },
+  {
+   "id": "10",
+   "slug": "servants-go-to-the-master",
+   "end": [
+    "line",
+    6,
+    -0.2
+   ]
+  },
+  {
+   "id": "11",
+   "slug": "servant-asks",
+   "end": [
+    "word",
+    6,
+    9
+   ],
+   "still": "11",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "where-did-these-come-from",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "13",
+   "slug": "an-enemy-has-done-this",
+   "end": [
+    "line",
+    8,
+    -0.2
+   ],
+   "still": "13",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "14",
+   "slug": "shall-we-gather-them",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "14",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "15",
+   "slug": "the-master-says-no",
+   "end": [
+    "word",
+    9,
+    17
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "17",
+   "slug": "both-grow-together",
+   "end": [
+    "line",
+    10,
+    -0.3
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "the-harvest",
+   "end": [
+    "word",
+    10,
+    11
+   ]
+  },
+  {
+   "id": "19",
+   "slug": "bind-them-in-bundles",
+   "end": [
+    "word",
+    10,
+    17
+   ],
+   "still": "19",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "20",
+   "slug": "the-field-fire",
+   "end": [
+    "word",
+    10,
+    25
+   ]
+  },
+  {
+   "id": "21",
+   "slug": "wheat-into-the-barn",
+   "end": [
+    "line",
+    11,
+    -0.3
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "the-house",
+   "end": [
+    "word",
+    11,
+    4
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "23",
+   "slug": "disciples-ask",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "24",
+   "slug": "the-son-of-man-sows",
+   "end": [
+    "word",
+    12,
+    11
+   ],
+   "still": "24",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "25",
+   "slug": "the-field-is-the-world",
+   "end": [
+    "word",
+    12,
+    16
+   ],
+   "still": "25",
+   "push": "out",
+   "zoom": 0.07
+  },
+  {
+   "id": "26",
+   "slug": "good-seed",
+   "end": [
+    "word",
+    12,
+    25
+   ],
+   "still": "26",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "27",
+   "slug": "the-weeds",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "28",
+   "slug": "the-enemy",
+   "end": [
+    "word",
+    13,
+    8
+   ],
+   "still": "05",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "29",
+   "slug": "harvest-end-of-the-age",
+   "end": [
+    "word",
+    13,
+    16
+   ],
+   "still": "18",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "30",
+   "slug": "the-reapers",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "30",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "31",
+   "slug": "burned-with-fire",
+   "end": [
+    "word",
+    14,
+    12
+   ],
+   "clip": "20"
+  },
+  {
+   "id": "32",
+   "slug": "end-of-this-age",
+   "end": [
+    "line",
+    15,
+    -0.3
+   ],
+   "still": "32",
+   "push": "in",
+   "zoom": 0.05
+  },
+  {
+   "id": "33",
+   "slug": "shine-like-the-sun",
+   "end": [
+    "line",
+    16,
+    -0.3
+   ]
+  },
+  {
+   "id": "34",
+   "slug": "servants-wanted-to-pull",
+   "end": [
+    "word",
+    16,
+    9
+   ],
+   "still": "14",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "35",
+   "slug": "the-master-said-wait",
+   "end": [
+    "line",
+    17,
+    -0.3
+   ],
+   "still": "15",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "36",
+   "slug": "ears-to-hear",
+   "end": [
+    "line",
+    18,
+    -0.3
+   ],
+   "still": "36",
+   "push": "in",
+   "zoom": 0.07
+  },
+  {
+   "id": "37",
+   "slug": "the-lake-at-dusk",
+   "end": [
+    "end"
+   ]
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    11,
+    0.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    11,
+    -0.5
+   ],
+   "to": [
+    "line",
+    16,
+    0.5
+   ],
+   "level": -42,
+   "fade_in": 3,
+   "fade_out": 3
+  },
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "line",
+    16,
+    -0.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -40,
+   "align": "tail",
+   "fade_in": 2.5,
+   "fade_out": 2.2
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/lake-shore-lapping.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "01"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/crowd-murmur.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "01"
+   ],
+   "level": -45,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/dawn-birdsong.mp3",
+   "from": [
+    "shot",
+    "02"
+   ],
+   "to": [
+    "shotend",
+    "03"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "04"
+   ],
+   "to": [
+    "shotend",
+    "05"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wheat-field-breeze.mp3",
+   "from": [
+    "shot",
+    "07"
+   ],
+   "to": [
+    "shotend",
+    "09"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/footsteps.mp3",
+   "from": [
+    "shot",
+    "10",
+    0.2
+   ],
+   "once": true,
+   "max": 3,
+   "level": -36
+  },
+  {
+   "file": "audio/wheat-field-breeze.mp3",
+   "from": [
+    "shot",
+    "12"
+   ],
+   "to": [
+    "shotend",
+    "19"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/small-fire-crackle.mp3",
+   "from": [
+    "shot",
+    "20"
+   ],
+   "to": [
+    "shotend",
+    "20"
+   ],
+   "level": -42,
+   "fade": 0.6
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "22"
+   ],
+   "to": [
+    "shotend",
+    "23"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/small-fire-crackle.mp3",
+   "from": [
+    "shot",
+    "31"
+   ],
+   "to": [
+    "shotend",
+    "31"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/dawn-birdsong.mp3",
+   "from": [
+    "shot",
+    "33"
+   ],
+   "to": [
+    "shotend",
+    "33"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wheat-field-breeze.mp3",
+   "from": [
+    "shot",
+    "34"
+   ],
+   "to": [
+    "shotend",
+    "36"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/lake-shore-lapping.mp3",
+   "from": [
+    "shot",
+    "37"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -41,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "what-is-darnel",
+   "question": "What is darnel?",
+   "verse_refs": [
+    "Matthew 13:26",
+    "Matthew 13:29"
+   ],
+   "text": "Darnel is a weed grass that grows among grain. While it is young it looks very much like wheat, and only when the ears form can the two be told apart. By then the roots are tangled together. That is why the master says pulling the weeds would pull up the wheat too."
+  },
+  {
+   "slug": "who-is-the-enemy",
+   "question": "Who is the enemy?",
+   "verse_refs": [
+    "Matthew 13:28",
+    "Matthew 13:39"
+   ],
+   "text": "Jesus names him. The enemy who sowed them is the devil. In the story he comes while people sleep, sows, and goes away. Jesus does not say the weeds came from the master or from the soil. The servants ask where they came from, and the answer is, an enemy has done this."
+  },
+  {
+   "slug": "why-not-pull-the-weeds-now",
+   "question": "Why not pull the weeds up now?",
+   "verse_refs": [
+    "Matthew 13:29-30"
+   ],
+   "text": "Because of the wheat. The master says, No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them. The servants cannot yet tell the two apart safely. So both grow together until the harvest, and the sorting is left to the reapers, at the right time."
+  },
+  {
+   "slug": "what-happens-at-the-harvest",
+   "question": "What happens at the harvest?",
+   "verse_refs": [
+    "Matthew 13:39-43"
+   ],
+   "text": "Jesus says the harvest is the end of the age. The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling and those who do iniquity. He speaks of a furnace of fire, and then of the righteous shining like the sun."
+  },
+  {
+   "slug": "who-is-the-son-of-man",
+   "question": "Who is the Son of Man?",
+   "verse_refs": [
+    "Matthew 13:37",
+    "Daniel 7:13-14"
+   ],
+   "text": "It is the name Jesus most often uses for himself in the Gospels. Here he says, He who sows the good seed is the Son of Man. The name echoes the book of Daniel, where one like a son of man is given a kingdom that will not be destroyed."
+  }
+ ]
+}

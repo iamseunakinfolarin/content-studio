@@ -1,0 +1,258 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-hidden-treasure-and-the-pearl",
+ "number": 15,
+ "title": "The Hidden Treasure and the Pearl",
+ "series_title": "Stories Jesus Told",
+ "description": "Two pictures of the Kingdom of Heaven, each one sentence long. A man finds treasure in a field. A merchant finds one pearl. Both sell all they have.",
+ "honest_line": "A dramatized retelling of Matthew 13:44-46",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Matthew 13:44-46",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 83414,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 15 · The Hidden Treasure and the Pearl"
+ },
+ "end_credit": {
+  "start_ms": 81284,
+  "end_ms": 83414
+ },
+ "verses": [
+  {
+   "ref": "Matthew 13:44",
+   "translation": "WEB",
+   "quoted_text": "the Kingdom of Heaven is like treasure hidden in the field, which a man found and hid.",
+   "line": 3
+  },
+  {
+   "ref": "Matthew 13:44",
+   "translation": "WEB",
+   "quoted_text": "In his joy, he goes and sells all that he has and buys that field.",
+   "line": 5
+  },
+  {
+   "ref": "Matthew 13:45",
+   "translation": "WEB",
+   "quoted_text": "the Kingdom of Heaven is like a man who is a merchant seeking fine pearls,",
+   "line": 8
+  },
+  {
+   "ref": "Matthew 13:46",
+   "translation": "WEB",
+   "quoted_text": "who having found one pearl of great price, he went and sold all that he had and bought it.",
+   "line": 10
+  }
+ ],
+ "questions": [
+  "why-hide-it-again",
+  "was-it-honest",
+  "what-is-the-treasure",
+  "do-i-have-to-sell-everything",
+  "why-two-stories"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "crowd-walks-away",
+   "start_ms": 0,
+   "end_ms": 4430,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "disciples-in-the-house",
+   "start_ms": 4430,
+   "end_ms": 9436,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "oil-lamp-in-the-niche",
+   "start_ms": 9436,
+   "end_ms": 15065,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "man-in-the-field",
+   "start_ms": 15065,
+   "end_ms": 16985,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "treasure-in-the-jar",
+   "start_ms": 16985,
+   "end_ms": 21778,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "man-in-the-field-again",
+   "start_ms": 21778,
+   "end_ms": 25578,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 7,
+   "slug": "covering-it-over",
+   "start_ms": 25578,
+   "end_ms": 29072,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 8,
+   "slug": "hurrying-away",
+   "start_ms": 29072,
+   "end_ms": 31442,
+   "clip": "clips/07.mp4",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 9,
+   "slug": "everything-laid-out",
+   "start_ms": 31442,
+   "end_ms": 33072,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 10,
+   "slug": "standing-at-the-field",
+   "start_ms": 33072,
+   "end_ms": 35336,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 11,
+   "slug": "everything-he-owned",
+   "start_ms": 35336,
+   "end_ms": 37096,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 12,
+   "slug": "the-field-at-evening",
+   "start_ms": 37096,
+   "end_ms": 42801,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 13,
+   "slug": "market-street",
+   "start_ms": 42801,
+   "end_ms": 45282,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 14,
+   "slug": "merchant-walks-the-market",
+   "start_ms": 45282,
+   "end_ms": 48802,
+   "clip": "clips/11.mp4",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 15,
+   "slug": "small-pearls-on-cloth",
+   "start_ms": 48802,
+   "end_ms": 55271,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 16,
+   "slug": "one-pearl",
+   "start_ms": 55271,
+   "end_ms": 58631,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 17,
+   "slug": "goods-carried-away",
+   "start_ms": 58631,
+   "end_ms": 61031,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 18,
+   "slug": "pearl-in-the-box",
+   "start_ms": 61031,
+   "end_ms": 62680,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 19,
+   "slug": "the-man-who-came-upon-it",
+   "start_ms": 62680,
+   "end_ms": 64960,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 20,
+   "slug": "the-man-who-searched",
+   "start_ms": 64960,
+   "end_ms": 67100,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 21,
+   "slug": "field-in-evening-light",
+   "start_ms": 67100,
+   "end_ms": 73108,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 22,
+   "slug": "back-in-the-house",
+   "start_ms": 73108,
+   "end_ms": 76028,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 23,
+   "slug": "what-they-found",
+   "start_ms": 76028,
+   "end_ms": 78562,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 24,
+   "slug": "house-at-night",
+   "start_ms": 78562,
+   "end_ms": 83414,
+   "clip": "",
+   "still": "stills/18.png"
+  }
+ ]
+}

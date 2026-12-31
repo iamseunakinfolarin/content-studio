@@ -1,0 +1,1905 @@
+{
+ "L01-sean": {
+  "text": "Walk with me. Peter had just asked Jesus what those who left everything to follow him would receive.",
+  "duration_secs": 7.12,
+  "words": [
+   {
+    "text": "Walk",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "with",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "me.",
+    "start": 0.56,
+    "end": 1.48
+   },
+   {
+    "text": "Peter",
+    "start": 1.52,
+    "end": 1.92
+   },
+   {
+    "text": "had",
+    "start": 1.96,
+    "end": 2.12
+   },
+   {
+    "text": "just",
+    "start": 2.16,
+    "end": 2.44
+   },
+   {
+    "text": "asked",
+    "start": 2.48,
+    "end": 2.92
+   },
+   {
+    "text": "Jesus",
+    "start": 2.96,
+    "end": 3.48
+   },
+   {
+    "text": "what",
+    "start": 3.52,
+    "end": 3.84
+   },
+   {
+    "text": "those",
+    "start": 3.88,
+    "end": 4.04
+   },
+   {
+    "text": "who",
+    "start": 4.08,
+    "end": 4.2
+   },
+   {
+    "text": "left",
+    "start": 4.24,
+    "end": 4.6
+   },
+   {
+    "text": "everything",
+    "start": 4.64,
+    "end": 5.28
+   },
+   {
+    "text": "to",
+    "start": 5.32,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "follow",
+    "start": 5.52,
+    "end": 5.8
+   },
+   {
+    "text": "him",
+    "start": 5.84,
+    "end": 6.2
+   },
+   {
+    "text": "would",
+    "start": 6.24,
+    "end": 6.36
+   },
+   {
+    "text": "receive.",
+    "start": 6.4,
+    "end": 7.12
+   }
+  ]
+ },
+ "L02-sean": {
+  "text": "Jesus answered with a story about a vineyard, and one long day.",
+  "duration_secs": 5.12,
+  "words": [
+   {
+    "text": "Jesus",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "answered",
+    "start": 0.56,
+    "end": 1.08
+   },
+   {
+    "text": "with",
+    "start": 1.12,
+    "end": 1.24
+   },
+   {
+    "text": "a",
+    "start": 1.28,
+    "end": 1.4
+   },
+   {
+    "text": "story",
+    "start": 1.44,
+    "end": 1.88
+   },
+   {
+    "text": "about",
+    "start": 1.92,
+    "end": 2.2
+   },
+   {
+    "text": "a",
+    "start": 2.24,
+    "end": 2.36
+   },
+   {
+    "text": "vineyard,",
+    "start": 2.4,
+    "end": 3.28
+   },
+   {
+    "text": "and",
+    "start": 3.32,
+    "end": 3.56
+   },
+   {
+    "text": "one",
+    "start": 3.6,
+    "end": 3.96
+   },
+   {
+    "text": "long",
+    "start": 4.0,
+    "end": 4.44
+   },
+   {
+    "text": "day.",
+    "start": 4.48,
+    "end": 5.12
+   }
+  ]
+ },
+ "L03-sean": {
+  "text": "the Kingdom of Heaven is like a man who was the master of a household, who went out early in the morning to hire laborers for his vineyard. When he had agreed with the laborers for a denarius a day, he sent them into his vineyard. A denarius was a fair day’s wage.",
+  "duration_secs": 17.68,
+  "words": [
+   {
+    "text": "the",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "Kingdom",
+    "start": 0.24,
+    "end": 0.6
+   },
+   {
+    "text": "of",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "text": "Heaven",
+    "start": 0.88,
+    "end": 1.4
+   },
+   {
+    "text": "is",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "text": "like",
+    "start": 1.68,
+    "end": 1.8399999999999999
+   },
+   {
+    "text": "a",
+    "start": 1.88,
+    "end": 2.04
+   },
+   {
+    "text": "man",
+    "start": 2.08,
+    "end": 2.44
+   },
+   {
+    "text": "who",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "was",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "the",
+    "start": 2.84,
+    "end": 3.0
+   },
+   {
+    "text": "master",
+    "start": 3.04,
+    "end": 3.44
+   },
+   {
+    "text": "of",
+    "start": 3.48,
+    "end": 3.56
+   },
+   {
+    "text": "a",
+    "start": 3.6,
+    "end": 3.64
+   },
+   {
+    "text": "household,",
+    "start": 3.68,
+    "end": 4.76
+   },
+   {
+    "text": "who",
+    "start": 4.8,
+    "end": 4.92
+   },
+   {
+    "text": "went",
+    "start": 4.96,
+    "end": 5.08
+   },
+   {
+    "text": "out",
+    "start": 5.12,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "early",
+    "start": 5.52,
+    "end": 5.68
+   },
+   {
+    "text": "in",
+    "start": 5.72,
+    "end": 5.8
+   },
+   {
+    "text": "the",
+    "start": 5.84,
+    "end": 6.0
+   },
+   {
+    "text": "morning",
+    "start": 6.04,
+    "end": 6.44
+   },
+   {
+    "text": "to",
+    "start": 6.48,
+    "end": 6.64
+   },
+   {
+    "text": "hire",
+    "start": 6.68,
+    "end": 6.92
+   },
+   {
+    "text": "laborers",
+    "start": 6.96,
+    "end": 7.56
+   },
+   {
+    "text": "for",
+    "start": 7.6,
+    "end": 7.72
+   },
+   {
+    "text": "his",
+    "start": 7.76,
+    "end": 7.999999999999999
+   },
+   {
+    "text": "vineyard.",
+    "start": 8.04,
+    "end": 9.08
+   },
+   {
+    "text": "When",
+    "start": 9.12,
+    "end": 9.24
+   },
+   {
+    "text": "he",
+    "start": 9.28,
+    "end": 9.360000000000001
+   },
+   {
+    "text": "had",
+    "start": 9.4,
+    "end": 9.48
+   },
+   {
+    "text": "agreed",
+    "start": 9.52,
+    "end": 10.040000000000001
+   },
+   {
+    "text": "with",
+    "start": 10.08,
+    "end": 10.200000000000001
+   },
+   {
+    "text": "the",
+    "start": 10.24,
+    "end": 10.387
+   },
+   {
+    "text": "laborers",
+    "start": 10.427,
+    "end": 10.920000000000002
+   },
+   {
+    "text": "for",
+    "start": 10.96,
+    "end": 11.040000000000001
+   },
+   {
+    "text": "a",
+    "start": 11.08,
+    "end": 11.16
+   },
+   {
+    "text": "denarius",
+    "start": 11.2,
+    "end": 11.8
+   },
+   {
+    "text": "a",
+    "start": 11.84,
+    "end": 11.96
+   },
+   {
+    "text": "day,",
+    "start": 12.0,
+    "end": 12.8
+   },
+   {
+    "text": "he",
+    "start": 12.84,
+    "end": 13.040000000000001
+   },
+   {
+    "text": "sent",
+    "start": 13.08,
+    "end": 13.280000000000001
+   },
+   {
+    "text": "them",
+    "start": 13.32,
+    "end": 13.56
+   },
+   {
+    "text": "into",
+    "start": 13.6,
+    "end": 13.8
+   },
+   {
+    "text": "his",
+    "start": 13.84,
+    "end": 13.96
+   },
+   {
+    "text": "vineyard.",
+    "start": 14.0,
+    "end": 15.040000000000001
+   },
+   {
+    "text": "A",
+    "start": 15.08,
+    "end": 15.200000000000001
+   },
+   {
+    "text": "denarius",
+    "start": 15.24,
+    "end": 15.88
+   },
+   {
+    "text": "was",
+    "start": 15.92,
+    "end": 16.04
+   },
+   {
+    "text": "a",
+    "start": 16.08,
+    "end": 16.32
+   },
+   {
+    "text": "fair",
+    "start": 16.36,
+    "end": 16.6
+   },
+   {
+    "text": "day’s",
+    "start": 16.64,
+    "end": 16.96
+   },
+   {
+    "text": "wage.",
+    "start": 17.0,
+    "end": 17.68
+   }
+  ]
+ },
+ "L04-sean": {
+  "text": "He went out about the third hour, and saw others standing idle in the marketplace.",
+  "duration_secs": 5.12,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "went",
+    "start": 0.24,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "out",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "about",
+    "start": 0.64,
+    "end": 0.96
+   },
+   {
+    "text": "the",
+    "start": 1.0,
+    "end": 1.24
+   },
+   {
+    "text": "third",
+    "start": 1.28,
+    "end": 1.72
+   },
+   {
+    "text": "hour,",
+    "start": 1.76,
+    "end": 2.2
+   },
+   {
+    "text": "and",
+    "start": 2.24,
+    "end": 2.36
+   },
+   {
+    "text": "saw",
+    "start": 2.4,
+    "end": 2.6
+   },
+   {
+    "text": "others",
+    "start": 2.64,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "standing",
+    "start": 3.28,
+    "end": 3.56
+   },
+   {
+    "text": "idle",
+    "start": 3.6,
+    "end": 3.92
+   },
+   {
+    "text": "in",
+    "start": 3.96,
+    "end": 4.04
+   },
+   {
+    "text": "the",
+    "start": 4.08,
+    "end": 4.32
+   },
+   {
+    "text": "marketplace.",
+    "start": 4.36,
+    "end": 5.12
+   }
+  ]
+ },
+ "L05-master": {
+  "text": "You also go into the vineyard, and whatever is right I will give you.",
+  "duration_secs": 4.48,
+  "words": [
+   {
+    "text": "You",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "also",
+    "start": 0.44,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "go",
+    "start": 0.72,
+    "end": 0.96
+   },
+   {
+    "text": "into",
+    "start": 1.0,
+    "end": 1.16
+   },
+   {
+    "text": "the",
+    "start": 1.2,
+    "end": 1.24
+   },
+   {
+    "text": "vineyard,",
+    "start": 1.28,
+    "end": 2.04
+   },
+   {
+    "text": "and",
+    "start": 2.08,
+    "end": 2.4
+   },
+   {
+    "text": "whatever",
+    "start": 2.44,
+    "end": 2.68
+   },
+   {
+    "text": "is",
+    "start": 2.72,
+    "end": 2.92
+   },
+   {
+    "text": "right",
+    "start": 2.96,
+    "end": 3.4
+   },
+   {
+    "text": "I",
+    "start": 3.44,
+    "end": 3.56
+   },
+   {
+    "text": "will",
+    "start": 3.6,
+    "end": 3.8
+   },
+   {
+    "text": "give",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "text": "you.",
+    "start": 4.08,
+    "end": 4.48
+   }
+  ]
+ },
+ "L06-sean": {
+  "text": "Again he went out about the sixth and the ninth hour, and did likewise. About the eleventh hour he went out and found others standing idle.",
+  "duration_secs": 9.76,
+  "words": [
+   {
+    "text": "Again",
+    "start": 0.0,
+    "end": 0.6
+   },
+   {
+    "text": "he",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "text": "went",
+    "start": 0.88,
+    "end": 1.0
+   },
+   {
+    "text": "out",
+    "start": 1.04,
+    "end": 1.24
+   },
+   {
+    "text": "about",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "text": "the",
+    "start": 1.56,
+    "end": 1.72
+   },
+   {
+    "text": "sixth",
+    "start": 1.76,
+    "end": 2.36
+   },
+   {
+    "text": "and",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "the",
+    "start": 2.52,
+    "end": 2.68
+   },
+   {
+    "text": "ninth",
+    "start": 2.72,
+    "end": 3.0
+   },
+   {
+    "text": "hour,",
+    "start": 3.04,
+    "end": 3.64
+   },
+   {
+    "text": "and",
+    "start": 3.68,
+    "end": 3.88
+   },
+   {
+    "text": "did",
+    "start": 3.92,
+    "end": 4.04
+   },
+   {
+    "text": "likewise.",
+    "start": 4.08,
+    "end": 5.32
+   },
+   {
+    "text": "About",
+    "start": 5.36,
+    "end": 5.68
+   },
+   {
+    "text": "the",
+    "start": 5.72,
+    "end": 5.8
+   },
+   {
+    "text": "eleventh",
+    "start": 5.84,
+    "end": 6.36
+   },
+   {
+    "text": "hour",
+    "start": 6.4,
+    "end": 6.84
+   },
+   {
+    "text": "he",
+    "start": 6.88,
+    "end": 7.08
+   },
+   {
+    "text": "went",
+    "start": 7.12,
+    "end": 7.32
+   },
+   {
+    "text": "out",
+    "start": 7.36,
+    "end": 7.68
+   },
+   {
+    "text": "and",
+    "start": 7.72,
+    "end": 7.96
+   },
+   {
+    "text": "found",
+    "start": 8.0,
+    "end": 8.200000000000001
+   },
+   {
+    "text": "others",
+    "start": 8.24,
+    "end": 8.840000000000002
+   },
+   {
+    "text": "standing",
+    "start": 8.88,
+    "end": 9.16
+   },
+   {
+    "text": "idle.",
+    "start": 9.2,
+    "end": 9.76
+   }
+  ]
+ },
+ "L07-master": {
+  "text": "Why do you stand here all day idle?",
+  "duration_secs": 2.8,
+  "words": [
+   {
+    "text": "Why",
+    "start": 0.0,
+    "end": 0.24000000000000002
+   },
+   {
+    "text": "do",
+    "start": 0.28,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.6
+   },
+   {
+    "text": "stand",
+    "start": 0.64,
+    "end": 1.0
+   },
+   {
+    "text": "here",
+    "start": 1.04,
+    "end": 1.32
+   },
+   {
+    "text": "all",
+    "start": 1.36,
+    "end": 1.64
+   },
+   {
+    "text": "day",
+    "start": 1.68,
+    "end": 2.12
+   },
+   {
+    "text": "idle?",
+    "start": 2.16,
+    "end": 2.8
+   }
+  ]
+ },
+ "L08-idle": {
+  "text": "Because no one has hired us.",
+  "duration_secs": 2.16,
+  "words": [
+   {
+    "text": "Because",
+    "start": 0.0,
+    "end": 0.6
+   },
+   {
+    "text": "no",
+    "start": 0.64,
+    "end": 0.84
+   },
+   {
+    "text": "one",
+    "start": 0.88,
+    "end": 1.0
+   },
+   {
+    "text": "has",
+    "start": 1.04,
+    "end": 1.24
+   },
+   {
+    "text": "hired",
+    "start": 1.28,
+    "end": 1.64
+   },
+   {
+    "text": "us.",
+    "start": 1.68,
+    "end": 2.16
+   }
+  ]
+ },
+ "L09-master": {
+  "text": "You also go into the vineyard, and you will receive whatever is right.",
+  "duration_secs": 4.64,
+  "words": [
+   {
+    "text": "You",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "also",
+    "start": 0.32,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "go",
+    "start": 0.72,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "into",
+    "start": 0.96,
+    "end": 1.16
+   },
+   {
+    "text": "the",
+    "start": 1.2,
+    "end": 1.32
+   },
+   {
+    "text": "vineyard,",
+    "start": 1.36,
+    "end": 2.08
+   },
+   {
+    "text": "and",
+    "start": 2.12,
+    "end": 2.28
+   },
+   {
+    "text": "you",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "will",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "receive",
+    "start": 2.64,
+    "end": 3.2399999999999998
+   },
+   {
+    "text": "whatever",
+    "start": 3.28,
+    "end": 3.8
+   },
+   {
+    "text": "is",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "text": "right.",
+    "start": 4.08,
+    "end": 4.64
+   }
+  ]
+ },
+ "L10-sean": {
+  "text": "Evening came, and the workers lined up for their pay. The last to come were paid first, and they each received a denarius. A full day’s pay, for one hour.",
+  "duration_secs": 11.68,
+  "words": [
+   {
+    "text": "Evening",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "came,",
+    "start": 0.56,
+    "end": 1.16
+   },
+   {
+    "text": "and",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "the",
+    "start": 1.32,
+    "end": 1.4
+   },
+   {
+    "text": "workers",
+    "start": 1.44,
+    "end": 1.88
+   },
+   {
+    "text": "lined",
+    "start": 1.92,
+    "end": 2.28
+   },
+   {
+    "text": "up",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "for",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "their",
+    "start": 2.68,
+    "end": 2.92
+   },
+   {
+    "text": "pay.",
+    "start": 2.96,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "The",
+    "start": 3.76,
+    "end": 3.96
+   },
+   {
+    "text": "last",
+    "start": 4.0,
+    "end": 4.2
+   },
+   {
+    "text": "to",
+    "start": 4.24,
+    "end": 4.4
+   },
+   {
+    "text": "come",
+    "start": 4.44,
+    "end": 4.6
+   },
+   {
+    "text": "were",
+    "start": 4.64,
+    "end": 4.92
+   },
+   {
+    "text": "paid",
+    "start": 4.96,
+    "end": 5.16
+   },
+   {
+    "text": "first,",
+    "start": 5.2,
+    "end": 5.92
+   },
+   {
+    "text": "and",
+    "start": 5.96,
+    "end": 6.04
+   },
+   {
+    "text": "they",
+    "start": 6.08,
+    "end": 6.36
+   },
+   {
+    "text": "each",
+    "start": 6.4,
+    "end": 6.6
+   },
+   {
+    "text": "received",
+    "start": 6.64,
+    "end": 7.16
+   },
+   {
+    "text": "a",
+    "start": 7.2,
+    "end": 7.36
+   },
+   {
+    "text": "denarius.",
+    "start": 7.4,
+    "end": 8.56
+   },
+   {
+    "text": "A",
+    "start": 8.6,
+    "end": 8.760000000000002
+   },
+   {
+    "text": "full",
+    "start": 8.8,
+    "end": 9.16
+   },
+   {
+    "text": "day’s",
+    "start": 9.2,
+    "end": 9.64
+   },
+   {
+    "text": "pay,",
+    "start": 9.68,
+    "end": 10.360000000000001
+   },
+   {
+    "text": "for",
+    "start": 10.4,
+    "end": 10.680000000000001
+   },
+   {
+    "text": "one",
+    "start": 10.72,
+    "end": 11.0
+   },
+   {
+    "text": "hour.",
+    "start": 11.04,
+    "end": 11.68
+   }
+  ]
+ },
+ "L11-sean": {
+  "text": "When the first came, they supposed that they would receive more; and they likewise each received a denarius. And they grumbled.",
+  "duration_secs": 8.48,
+  "words": [
+   {
+    "text": "When",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "the",
+    "start": 0.2,
+    "end": 0.28
+   },
+   {
+    "text": "first",
+    "start": 0.32,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "came,",
+    "start": 0.72,
+    "end": 1.4
+   },
+   {
+    "text": "they",
+    "start": 1.44,
+    "end": 1.5999999999999999
+   },
+   {
+    "text": "supposed",
+    "start": 1.64,
+    "end": 2.12
+   },
+   {
+    "text": "that",
+    "start": 2.16,
+    "end": 2.28
+   },
+   {
+    "text": "they",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "would",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "receive",
+    "start": 2.64,
+    "end": 3.08
+   },
+   {
+    "text": "more;",
+    "start": 3.12,
+    "end": 3.96
+   },
+   {
+    "text": "and",
+    "start": 4.0,
+    "end": 4.12
+   },
+   {
+    "text": "they",
+    "start": 4.16,
+    "end": 4.28
+   },
+   {
+    "text": "likewise",
+    "start": 4.32,
+    "end": 4.92
+   },
+   {
+    "text": "each",
+    "start": 4.96,
+    "end": 5.24
+   },
+   {
+    "text": "received",
+    "start": 5.28,
+    "end": 5.76
+   },
+   {
+    "text": "a",
+    "start": 5.8,
+    "end": 5.92
+   },
+   {
+    "text": "denarius.",
+    "start": 5.96,
+    "end": 7.08
+   },
+   {
+    "text": "And",
+    "start": 7.12,
+    "end": 7.24
+   },
+   {
+    "text": "they",
+    "start": 7.28,
+    "end": 7.56
+   },
+   {
+    "text": "grumbled.",
+    "start": 7.6,
+    "end": 8.48
+   }
+  ]
+ },
+ "L12-worker": {
+  "text": "These last have spent one hour, and you have made them equal to us who have borne the burden of the day and the scorching heat!",
+  "duration_secs": 7.36,
+  "words": [
+   {
+    "text": "These",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "last",
+    "start": 0.4,
+    "end": 0.76
+   },
+   {
+    "text": "have",
+    "start": 0.8,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "spent",
+    "start": 0.96,
+    "end": 1.32
+   },
+   {
+    "text": "one",
+    "start": 1.36,
+    "end": 1.64
+   },
+   {
+    "text": "hour,",
+    "start": 1.68,
+    "end": 2.44
+   },
+   {
+    "text": "and",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "you",
+    "start": 2.64,
+    "end": 2.76
+   },
+   {
+    "text": "have",
+    "start": 2.8,
+    "end": 2.92
+   },
+   {
+    "text": "made",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "text": "them",
+    "start": 3.24,
+    "end": 3.4
+   },
+   {
+    "text": "equal",
+    "start": 3.44,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "to",
+    "start": 3.76,
+    "end": 3.88
+   },
+   {
+    "text": "us",
+    "start": 3.92,
+    "end": 4.12
+   },
+   {
+    "text": "who",
+    "start": 4.16,
+    "end": 4.28
+   },
+   {
+    "text": "have",
+    "start": 4.32,
+    "end": 4.4799999999999995
+   },
+   {
+    "text": "borne",
+    "start": 4.52,
+    "end": 4.68
+   },
+   {
+    "text": "the",
+    "start": 4.72,
+    "end": 4.84
+   },
+   {
+    "text": "burden",
+    "start": 4.88,
+    "end": 5.2
+   },
+   {
+    "text": "of",
+    "start": 5.24,
+    "end": 5.32
+   },
+   {
+    "text": "the",
+    "start": 5.36,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "day",
+    "start": 5.52,
+    "end": 5.88
+   },
+   {
+    "text": "and",
+    "start": 5.92,
+    "end": 6.0
+   },
+   {
+    "text": "the",
+    "start": 6.04,
+    "end": 6.2
+   },
+   {
+    "text": "scorching",
+    "start": 6.24,
+    "end": 6.76
+   },
+   {
+    "text": "heat!",
+    "start": 6.8,
+    "end": 7.36
+   }
+  ]
+ },
+ "L13-master": {
+  "text": "Friend, I am doing you no wrong. Didn’t you agree with me for a denarius? Take that which is yours, and go your way. It is my desire to give to this last just as much as to you.",
+  "duration_secs": 12.4,
+  "words": [
+   {
+    "text": "Friend,",
+    "start": 0.0,
+    "end": 0.76
+   },
+   {
+    "text": "I",
+    "start": 0.8,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "am",
+    "start": 0.96,
+    "end": 1.08
+   },
+   {
+    "text": "doing",
+    "start": 1.12,
+    "end": 1.4
+   },
+   {
+    "text": "you",
+    "start": 1.44,
+    "end": 1.64
+   },
+   {
+    "text": "no",
+    "start": 1.68,
+    "end": 1.96
+   },
+   {
+    "text": "wrong.",
+    "start": 2.0,
+    "end": 2.92
+   },
+   {
+    "text": "Didn’t",
+    "start": 2.96,
+    "end": 3.16
+   },
+   {
+    "text": "you",
+    "start": 3.2,
+    "end": 3.44
+   },
+   {
+    "text": "agree",
+    "start": 3.48,
+    "end": 3.7199999999999998
+   },
+   {
+    "text": "with",
+    "start": 3.76,
+    "end": 3.88
+   },
+   {
+    "text": "me",
+    "start": 3.92,
+    "end": 4.12
+   },
+   {
+    "text": "for",
+    "start": 4.16,
+    "end": 4.28
+   },
+   {
+    "text": "a",
+    "start": 4.32,
+    "end": 4.36
+   },
+   {
+    "text": "denarius?",
+    "start": 4.4,
+    "end": 5.4799999999999995
+   },
+   {
+    "text": "Take",
+    "start": 5.52,
+    "end": 5.72
+   },
+   {
+    "text": "that",
+    "start": 5.76,
+    "end": 5.96
+   },
+   {
+    "text": "which",
+    "start": 6.0,
+    "end": 6.12
+   },
+   {
+    "text": "is",
+    "start": 6.16,
+    "end": 6.28
+   },
+   {
+    "text": "yours,",
+    "start": 6.32,
+    "end": 6.84
+   },
+   {
+    "text": "and",
+    "start": 6.88,
+    "end": 7.0
+   },
+   {
+    "text": "go",
+    "start": 7.04,
+    "end": 7.24
+   },
+   {
+    "text": "your",
+    "start": 7.28,
+    "end": 7.4
+   },
+   {
+    "text": "way.",
+    "start": 7.44,
+    "end": 8.120000000000001
+   },
+   {
+    "text": "It",
+    "start": 8.16,
+    "end": 8.280000000000001
+   },
+   {
+    "text": "is",
+    "start": 8.32,
+    "end": 8.440000000000001
+   },
+   {
+    "text": "my",
+    "start": 8.48,
+    "end": 8.72
+   },
+   {
+    "text": "desire",
+    "start": 8.76,
+    "end": 9.16
+   },
+   {
+    "text": "to",
+    "start": 9.2,
+    "end": 9.32
+   },
+   {
+    "text": "give",
+    "start": 9.36,
+    "end": 9.56
+   },
+   {
+    "text": "to",
+    "start": 9.6,
+    "end": 9.72
+   },
+   {
+    "text": "this",
+    "start": 9.76,
+    "end": 9.96
+   },
+   {
+    "text": "last",
+    "start": 10.0,
+    "end": 10.680000000000001
+   },
+   {
+    "text": "just",
+    "start": 10.72,
+    "end": 11.0
+   },
+   {
+    "text": "as",
+    "start": 11.04,
+    "end": 11.16
+   },
+   {
+    "text": "much",
+    "start": 11.2,
+    "end": 11.48
+   },
+   {
+    "text": "as",
+    "start": 11.52,
+    "end": 11.72
+   },
+   {
+    "text": "to",
+    "start": 11.76,
+    "end": 11.88
+   },
+   {
+    "text": "you.",
+    "start": 11.92,
+    "end": 12.4
+   }
+  ]
+ },
+ "L14-master": {
+  "text": "Isn’t it lawful for me to do what I want to with what I own? Or is your eye evil, because I am good?",
+  "duration_secs": 7.68,
+  "words": [
+   {
+    "text": "Isn’t",
+    "start": 0.0,
+    "end": 0.36000000000000004
+   },
+   {
+    "text": "it",
+    "start": 0.4,
+    "end": 0.52
+   },
+   {
+    "text": "lawful",
+    "start": 0.56,
+    "end": 1.08
+   },
+   {
+    "text": "for",
+    "start": 1.12,
+    "end": 1.24
+   },
+   {
+    "text": "me",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "text": "to",
+    "start": 1.52,
+    "end": 1.64
+   },
+   {
+    "text": "do",
+    "start": 1.68,
+    "end": 1.8
+   },
+   {
+    "text": "what",
+    "start": 1.84,
+    "end": 1.96
+   },
+   {
+    "text": "I",
+    "start": 2.0,
+    "end": 2.2399999999999998
+   },
+   {
+    "text": "want",
+    "start": 2.28,
+    "end": 2.44
+   },
+   {
+    "text": "to",
+    "start": 2.48,
+    "end": 2.68
+   },
+   {
+    "text": "with",
+    "start": 2.72,
+    "end": 2.92
+   },
+   {
+    "text": "what",
+    "start": 2.96,
+    "end": 3.08
+   },
+   {
+    "text": "I",
+    "start": 3.12,
+    "end": 3.32
+   },
+   {
+    "text": "own?",
+    "start": 3.36,
+    "end": 4.12
+   },
+   {
+    "text": "Or",
+    "start": 4.16,
+    "end": 4.52
+   },
+   {
+    "text": "is",
+    "start": 4.56,
+    "end": 4.76
+   },
+   {
+    "text": "your",
+    "start": 4.8,
+    "end": 5.16
+   },
+   {
+    "text": "eye",
+    "start": 5.2,
+    "end": 5.4
+   },
+   {
+    "text": "evil,",
+    "start": 5.44,
+    "end": 6.12
+   },
+   {
+    "text": "because",
+    "start": 6.16,
+    "end": 6.6
+   },
+   {
+    "text": "I",
+    "start": 6.64,
+    "end": 6.84
+   },
+   {
+    "text": "am",
+    "start": 6.88,
+    "end": 7.08
+   },
+   {
+    "text": "good?",
+    "start": 7.12,
+    "end": 7.68
+   }
+  ]
+ },
+ "L15-sean": {
+  "text": "And Jesus finished with this. So the last will be first, and the first last.",
+  "duration_secs": 6.32,
+  "words": [
+   {
+    "text": "And",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "Jesus",
+    "start": 0.24,
+    "end": 0.6799999999999999
+   },
+   {
+    "text": "finished",
+    "start": 0.72,
+    "end": 1.16
+   },
+   {
+    "text": "with",
+    "start": 1.2,
+    "end": 1.52
+   },
+   {
+    "text": "this.",
+    "start": 1.56,
+    "end": 2.44
+   },
+   {
+    "text": "So",
+    "start": 2.48,
+    "end": 2.64
+   },
+   {
+    "text": "the",
+    "start": 2.68,
+    "end": 2.84
+   },
+   {
+    "text": "last",
+    "start": 2.88,
+    "end": 3.4
+   },
+   {
+    "text": "will",
+    "start": 3.44,
+    "end": 3.56
+   },
+   {
+    "text": "be",
+    "start": 3.6,
+    "end": 3.8
+   },
+   {
+    "text": "first,",
+    "start": 3.84,
+    "end": 4.68
+   },
+   {
+    "text": "and",
+    "start": 4.72,
+    "end": 4.8
+   },
+   {
+    "text": "the",
+    "start": 4.84,
+    "end": 5.0
+   },
+   {
+    "text": "first",
+    "start": 5.04,
+    "end": 5.64
+   },
+   {
+    "text": "last.",
+    "start": 5.68,
+    "end": 6.32
+   }
+  ]
+ },
+ "L16-sean": {
+  "text": "No one in the story was paid less than he was promised. Some were simply given more than they had earned.",
+  "duration_secs": 6.8,
+  "words": [
+   {
+    "text": "No",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "one",
+    "start": 0.32,
+    "end": 0.48000000000000004
+   },
+   {
+    "text": "in",
+    "start": 0.52,
+    "end": 0.6
+   },
+   {
+    "text": "the",
+    "start": 0.64,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "story",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "text": "was",
+    "start": 1.32,
+    "end": 1.56
+   },
+   {
+    "text": "paid",
+    "start": 1.6,
+    "end": 1.88
+   },
+   {
+    "text": "less",
+    "start": 1.92,
+    "end": 2.28
+   },
+   {
+    "text": "than",
+    "start": 2.32,
+    "end": 2.44
+   },
+   {
+    "text": "he",
+    "start": 2.48,
+    "end": 2.6
+   },
+   {
+    "text": "was",
+    "start": 2.64,
+    "end": 2.88
+   },
+   {
+    "text": "promised.",
+    "start": 2.92,
+    "end": 4.04
+   },
+   {
+    "text": "Some",
+    "start": 4.08,
+    "end": 4.28
+   },
+   {
+    "text": "were",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "text": "simply",
+    "start": 4.68,
+    "end": 4.92
+   },
+   {
+    "text": "given",
+    "start": 4.96,
+    "end": 5.44
+   },
+   {
+    "text": "more",
+    "start": 5.48,
+    "end": 5.64
+   },
+   {
+    "text": "than",
+    "start": 5.68,
+    "end": 5.88
+   },
+   {
+    "text": "they",
+    "start": 5.92,
+    "end": 6.04
+   },
+   {
+    "text": "had",
+    "start": 6.08,
+    "end": 6.32
+   },
+   {
+    "text": "earned.",
+    "start": 6.36,
+    "end": 6.8
+   }
+  ]
+ },
+ "L17-sean": {
+  "text": "The master was fair to the first, and generous to the last.",
+  "duration_secs": 4.24,
+  "words": [
+   {
+    "text": "The",
+    "start": 0.0,
+    "end": 0.19999999999999998
+   },
+   {
+    "text": "master",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "was",
+    "start": 0.76,
+    "end": 0.9199999999999999
+   },
+   {
+    "text": "fair",
+    "start": 0.96,
+    "end": 1.32
+   },
+   {
+    "text": "to",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "the",
+    "start": 1.48,
+    "end": 1.56
+   },
+   {
+    "text": "first,",
+    "start": 1.6,
+    "end": 2.4
+   },
+   {
+    "text": "and",
+    "start": 2.44,
+    "end": 2.68
+   },
+   {
+    "text": "generous",
+    "start": 2.72,
+    "end": 3.28
+   },
+   {
+    "text": "to",
+    "start": 3.32,
+    "end": 3.4
+   },
+   {
+    "text": "the",
+    "start": 3.44,
+    "end": 3.76
+   },
+   {
+    "text": "last.",
+    "start": 3.8,
+    "end": 4.24
+   }
+  ]
+ },
+ "L18-sean": {
+  "text": "What are you wondering? Ask me.",
+  "duration_secs": 2.24,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "are",
+    "start": 0.32,
+    "end": 0.44
+   },
+   {
+    "text": "you",
+    "start": 0.48,
+    "end": 0.627
+   },
+   {
+    "text": "wondering?",
+    "start": 0.667,
+    "end": 1.64
+   },
+   {
+    "text": "Ask",
+    "start": 1.68,
+    "end": 1.88
+   },
+   {
+    "text": "me.",
+    "start": 1.92,
+    "end": 2.24
+   }
+  ]
+ }
+}

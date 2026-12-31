@@ -1,0 +1,388 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-workers-in-the-vineyard",
+ "number": 6,
+ "title": "The Workers in the Vineyard",
+ "series_title": "Stories Jesus Told",
+ "description": "A master hires workers for his vineyard all through the day, some at dawn and some with one hour left. At evening he pays them all the same, and the first ones complain.",
+ "honest_line": "A dramatized retelling of Matthew 20:1-16",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Matthew 20:1-16",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 140500,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 6 · The Workers in the Vineyard"
+ },
+ "end_credit": {
+  "start_ms": 138370,
+  "end_ms": 140500
+ },
+ "verses": [
+  {
+   "ref": "Matthew 20:1",
+   "translation": "WEB",
+   "quoted_text": "the Kingdom of Heaven is like a man who was the master of a household, who went out early in the morning to hire laborers for his vineyard.",
+   "line": 3
+  },
+  {
+   "ref": "Matthew 20:2",
+   "translation": "WEB",
+   "quoted_text": "When he had agreed with the laborers for a denarius a day, he sent them into his vineyard.",
+   "line": 3
+  },
+  {
+   "ref": "Matthew 20:3",
+   "translation": "WEB",
+   "quoted_text": "He went out about the third hour, and saw others standing idle in the marketplace.",
+   "line": 4
+  },
+  {
+   "ref": "Matthew 20:4",
+   "translation": "WEB",
+   "quoted_text": "You also go into the vineyard, and whatever is right I will give you.",
+   "line": 5
+  },
+  {
+   "ref": "Matthew 20:5",
+   "translation": "WEB",
+   "quoted_text": "Again he went out about the sixth and the ninth hour, and did likewise.",
+   "line": 6
+  },
+  {
+   "ref": "Matthew 20:6",
+   "translation": "WEB",
+   "quoted_text": "About the eleventh hour he went out and found others standing idle.",
+   "line": 6
+  },
+  {
+   "ref": "Matthew 20:6",
+   "translation": "WEB",
+   "quoted_text": "Why do you stand here all day idle?",
+   "line": 7
+  },
+  {
+   "ref": "Matthew 20:7",
+   "translation": "WEB",
+   "quoted_text": "Because no one has hired us.",
+   "line": 8
+  },
+  {
+   "ref": "Matthew 20:7",
+   "translation": "WEB",
+   "quoted_text": "You also go into the vineyard, and you will receive whatever is right.",
+   "line": 9
+  },
+  {
+   "ref": "Matthew 20:9",
+   "translation": "WEB",
+   "quoted_text": "they each received a denarius.",
+   "line": 10
+  },
+  {
+   "ref": "Matthew 20:10",
+   "translation": "WEB",
+   "quoted_text": "When the first came, they supposed that they would receive more; and they likewise each received a denarius.",
+   "line": 11
+  },
+  {
+   "ref": "Matthew 20:12",
+   "translation": "WEB",
+   "quoted_text": "These last have spent one hour, and you have made them equal to us who have borne the burden of the day and the scorching heat!",
+   "line": 12
+  },
+  {
+   "ref": "Matthew 20:13-14",
+   "translation": "WEB",
+   "quoted_text": "Friend, I am doing you no wrong. Didn’t you agree with me for a denarius? Take that which is yours, and go your way. It is my desire to give to this last just as much as to you.",
+   "line": 13
+  },
+  {
+   "ref": "Matthew 20:15",
+   "translation": "WEB",
+   "quoted_text": "Isn’t it lawful for me to do what I want to with what I own? Or is your eye evil, because I am good?",
+   "line": 14
+  },
+  {
+   "ref": "Matthew 20:16",
+   "translation": "WEB",
+   "quoted_text": "So the last will be first, and the first last.",
+   "line": 15
+  }
+ ],
+ "questions": [
+  "what-was-a-denarius",
+  "what-is-the-eleventh-hour",
+  "was-the-master-unfair",
+  "why-pay-the-last-first",
+  "what-does-the-last-will-be-first-mean"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "road-with-jesus",
+   "start_ms": 0,
+   "end_ms": 8858,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "vineyard-at-dawn",
+   "start_ms": 8858,
+   "end_ms": 14454,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "master-goes-out",
+   "start_ms": 14454,
+   "end_ms": 20984,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "laborers-waiting-at-dawn",
+   "start_ms": 20984,
+   "end_ms": 23624,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "a-denarius-agreed",
+   "start_ms": 23624,
+   "end_ms": 27344,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "into-the-vineyard",
+   "start_ms": 27344,
+   "end_ms": 32615,
+   "clip": "clips/06.mp4",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "idle-at-the-third-hour",
+   "start_ms": 32615,
+   "end_ms": 38261,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "you-also-go",
+   "start_ms": 38261,
+   "end_ms": 43480,
+   "clip": "",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "midday-in-the-vines",
+   "start_ms": 43480,
+   "end_ms": 48890,
+   "clip": "clips/09.mp4",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "the-eleventh-hour",
+   "start_ms": 48890,
+   "end_ms": 53776,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "why-stand-idle",
+   "start_ms": 53776,
+   "end_ms": 57123,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "no-one-has-hired-us",
+   "start_ms": 57123,
+   "end_ms": 59818,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "the-last-go-in",
+   "start_ms": 59818,
+   "end_ms": 65293,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "lined-up-for-pay",
+   "start_ms": 65293,
+   "end_ms": 69203,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "the-pay-table",
+   "start_ms": 69203,
+   "end_ms": 71423,
+   "clip": "",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 16,
+   "slug": "each-a-denarius",
+   "start_ms": 71423,
+   "end_ms": 74043,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 17,
+   "slug": "a-full-days-pay",
+   "start_ms": 74043,
+   "end_ms": 77722,
+   "clip": "clips/17.mp4",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "the-first-watch",
+   "start_ms": 77722,
+   "end_ms": 81872,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 19,
+   "slug": "likewise-a-denarius",
+   "start_ms": 81872,
+   "end_ms": 84842,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 20,
+   "slug": "they-grumbled",
+   "start_ms": 84842,
+   "end_ms": 91048,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 21,
+   "slug": "the-burden-of-the-day",
+   "start_ms": 91048,
+   "end_ms": 94931,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 22,
+   "slug": "friend-no-wrong",
+   "start_ms": 94931,
+   "end_ms": 100601,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 23,
+   "slug": "take-what-is-yours",
+   "start_ms": 100601,
+   "end_ms": 103241,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 24,
+   "slug": "to-this-last",
+   "start_ms": 103241,
+   "end_ms": 107865,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 25,
+   "slug": "what-i-own",
+   "start_ms": 107865,
+   "end_ms": 112075,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 26,
+   "slug": "is-your-eye-evil",
+   "start_ms": 112075,
+   "end_ms": 116471,
+   "clip": "clips/26.mp4",
+   "still": "stills/26.png"
+  },
+  {
+   "number": 27,
+   "slug": "jesus-finished",
+   "start_ms": 116471,
+   "end_ms": 118951,
+   "clip": "",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 28,
+   "slug": "the-last-first",
+   "start_ms": 118951,
+   "end_ms": 123619,
+   "clip": "clips/28.mp4",
+   "still": "stills/28.png"
+  },
+  {
+   "number": 29,
+   "slug": "no-one-paid-less",
+   "start_ms": 123619,
+   "end_ms": 127799,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 30,
+   "slug": "given-more",
+   "start_ms": 127799,
+   "end_ms": 130913,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 31,
+   "slug": "fair-and-generous",
+   "start_ms": 130913,
+   "end_ms": 135547,
+   "clip": "clips/31.mp4",
+   "still": "stills/31.png"
+  },
+  {
+   "number": 32,
+   "slug": "vineyard-under-stars",
+   "start_ms": 135547,
+   "end_ms": 140500,
+   "clip": "",
+   "still": "stills/26.png"
+  }
+ ]
+}

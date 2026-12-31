@@ -1,0 +1,390 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-talents",
+ "number": 10,
+ "title": "The Talents",
+ "series_title": "Stories Jesus Told",
+ "description": "A man leaves on a long journey and trusts three servants with his money. Two put it to work. One buries it in the ground. Then the master comes home.",
+ "honest_line": "A dramatized retelling of Matthew 25:14-30",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Matthew 25:14-30",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 146137,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 10 · The Talents"
+ },
+ "end_credit": {
+  "start_ms": 144007,
+  "end_ms": 146137
+ },
+ "verses": [
+  {
+   "ref": "Matthew 25:14",
+   "translation": "WEB",
+   "quoted_text": "it is like a man going into another country, who called his own servants and entrusted his goods to them.",
+   "line": 2
+  },
+  {
+   "ref": "Matthew 25:15",
+   "translation": "WEB",
+   "quoted_text": "To one he gave five talents, to another two, to another one, to each according to his own ability. Then he went on his journey.",
+   "line": 3
+  },
+  {
+   "ref": "Matthew 25:16",
+   "translation": "WEB",
+   "quoted_text": "Immediately he who received the five talents went and traded with them, and made another five talents.",
+   "line": 4
+  },
+  {
+   "ref": "Matthew 25:18",
+   "translation": "WEB",
+   "quoted_text": "But he who received the one talent went away and dug in the earth and hid his lord’s money.",
+   "line": 5
+  },
+  {
+   "ref": "Matthew 25:19",
+   "translation": "WEB",
+   "quoted_text": "Now after a long time the lord of those servants came, and settled accounts with them.",
+   "line": 6
+  },
+  {
+   "ref": "Matthew 25:20",
+   "translation": "WEB",
+   "quoted_text": "Lord, you delivered to me five talents. Behold, I have gained another five talents in addition to them.",
+   "line": 7
+  },
+  {
+   "ref": "Matthew 25:21",
+   "translation": "WEB",
+   "quoted_text": "Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord.",
+   "line": 8
+  },
+  {
+   "ref": "Matthew 25:24",
+   "translation": "WEB",
+   "quoted_text": "Lord, I knew you that you are a hard man",
+   "line": 11
+  },
+  {
+   "ref": "Matthew 25:25",
+   "translation": "WEB",
+   "quoted_text": "I was afraid, and went away and hid your talent in the earth. Behold, you have what is yours.",
+   "line": 11
+  },
+  {
+   "ref": "Matthew 25:26",
+   "translation": "WEB",
+   "quoted_text": "You wicked and slothful servant.",
+   "line": 12
+  },
+  {
+   "ref": "Matthew 25:27",
+   "translation": "WEB",
+   "quoted_text": "You ought therefore to have deposited my money with the bankers, and at my coming I should have received back my own with interest.",
+   "line": 12
+  },
+  {
+   "ref": "Matthew 25:28",
+   "translation": "WEB",
+   "quoted_text": "Take away therefore the talent from him and give it to him who has the ten talents.",
+   "line": 13
+  },
+  {
+   "ref": "Matthew 25:29",
+   "translation": "WEB",
+   "quoted_text": "For to everyone who has will be given, and he will have abundance, but from him who doesn’t have, even that which he has will be taken away.",
+   "line": 14
+  },
+  {
+   "ref": "Matthew 25:30",
+   "translation": "WEB",
+   "quoted_text": "Throw out the unprofitable servant into the outer darkness",
+   "line": 15
+  }
+ ],
+ "questions": [
+  "how-much-was-a-talent",
+  "why-different-amounts",
+  "why-was-the-third-servant-afraid",
+  "is-this-about-money",
+  "why-is-the-ending-so-severe"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "house-at-dawn",
+   "start_ms": 0,
+   "end_ms": 8701,
+   "clip": "",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "master-and-three-servants",
+   "start_ms": 8701,
+   "end_ms": 16387,
+   "clip": "clips/02.mp4",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "five-two-one",
+   "start_ms": 16387,
+   "end_ms": 21857,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "master-leaves",
+   "start_ms": 21857,
+   "end_ms": 27353,
+   "clip": "clips/04.mp4",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "trading-at-market",
+   "start_ms": 27353,
+   "end_ms": 32003,
+   "clip": "clips/05.mp4",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "scales-and-silver",
+   "start_ms": 32003,
+   "end_ms": 34960,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "third-servant-walks-off",
+   "start_ms": 34960,
+   "end_ms": 37970,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "digging",
+   "start_ms": 37970,
+   "end_ms": 40250,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "bag-in-the-earth",
+   "start_ms": 40250,
+   "end_ms": 42391,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "a-long-time",
+   "start_ms": 42391,
+   "end_ms": 44441,
+   "clip": "",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "master-returns",
+   "start_ms": 44441,
+   "end_ms": 48712,
+   "clip": "clips/11.mp4",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "first-servant-reports",
+   "start_ms": 48712,
+   "end_ms": 52282,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "ten-talents",
+   "start_ms": 52282,
+   "end_ms": 56626,
+   "clip": "",
+   "still": "stills/12a.png"
+  },
+  {
+   "number": 14,
+   "slug": "well-done",
+   "start_ms": 56626,
+   "end_ms": 62516,
+   "clip": "clips/13.mp4",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 15,
+   "slug": "over-many-things",
+   "start_ms": 62516,
+   "end_ms": 65036,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 16,
+   "slug": "the-joy-of-your-lord",
+   "start_ms": 65036,
+   "end_ms": 68110,
+   "clip": "",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 17,
+   "slug": "second-servant",
+   "start_ms": 68110,
+   "end_ms": 74124,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 18,
+   "slug": "third-servant-comes",
+   "start_ms": 74124,
+   "end_ms": 80472,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 19,
+   "slug": "hid-your-talent",
+   "start_ms": 80472,
+   "end_ms": 84752,
+   "clip": "",
+   "still": "stills/08b.png"
+  },
+  {
+   "number": 20,
+   "slug": "what-is-yours",
+   "start_ms": 84752,
+   "end_ms": 88111,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 21,
+   "slug": "master-answers",
+   "start_ms": 88111,
+   "end_ms": 91161,
+   "clip": "",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 22,
+   "slug": "the-bankers",
+   "start_ms": 91161,
+   "end_ms": 94741,
+   "clip": "",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 23,
+   "slug": "head-bowed",
+   "start_ms": 94741,
+   "end_ms": 99708,
+   "clip": "clips/19.mp4",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 24,
+   "slug": "given-to-the-first",
+   "start_ms": 99708,
+   "end_ms": 105916,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 25,
+   "slug": "master-at-the-door",
+   "start_ms": 105916,
+   "end_ms": 108446,
+   "clip": "clips/22.mp4",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 26,
+   "slug": "abundance",
+   "start_ms": 108446,
+   "end_ms": 113566,
+   "clip": "",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 27,
+   "slug": "taken-away",
+   "start_ms": 113566,
+   "end_ms": 119035,
+   "clip": "",
+   "still": "stills/24.png"
+  },
+  {
+   "number": 28,
+   "slug": "the-master-says",
+   "start_ms": 119035,
+   "end_ms": 122605,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 29,
+   "slug": "into-the-outer-darkness",
+   "start_ms": 122605,
+   "end_ms": 127663,
+   "clip": "clips/25.mp4",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 30,
+   "slug": "took-a-risk",
+   "start_ms": 127663,
+   "end_ms": 131453,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 31,
+   "slug": "did-nothing",
+   "start_ms": 131453,
+   "end_ms": 135506,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 32,
+   "slug": "each-answered",
+   "start_ms": 135506,
+   "end_ms": 141206,
+   "clip": "",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 33,
+   "slug": "house-at-night",
+   "start_ms": 141206,
+   "end_ms": 146137,
+   "clip": "",
+   "still": "stills/28.png"
+  }
+ ]
+}

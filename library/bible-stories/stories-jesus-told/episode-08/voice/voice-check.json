@@ -1,0 +1,9 @@
+{
+ "method": "each file transcribed with a local speech model (faster-whisper small.en, pipeline/listen_back.py) and compared word for word with production.json (case, punctuation and quotation marks ignored)",
+ "checked": "2026-12-31",
+ "files": 22,
+ "differ": 0,
+ "all_match": true,
+ "re_recorded": [],
+ "limits": "The local model cannot tell some near-identical sounds apart and can miss a soft word ending. Nothing was heard by a person."
+}

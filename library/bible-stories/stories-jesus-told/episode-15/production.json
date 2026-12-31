@@ -1,0 +1,666 @@
+{
+  "subject": "bible-stories",
+  "series": "stories-jesus-told",
+  "series_title": "Stories Jesus Told",
+  "slug": "the-hidden-treasure-and-the-pearl",
+  "number": 15,
+  "title": "The Hidden Treasure and the Pearl",
+  "description": "Two pictures of the Kingdom of Heaven, each one sentence long. A man finds treasure in a field. A merchant finds one pearl. Both sell all they have.",
+  "honest_line": "A dramatized retelling of Matthew 13:44-46",
+  "bible_ref": "Matthew 13:44-46",
+  "storyteller": "sean",
+  "is_free": false,
+  "poster_still": "13",
+  "voices": {
+    "sean": "NOpBlnGInO9m6vDvFkFC"
+  },
+  "lines": [
+    {
+      "parts": [
+        {
+          "text": "Walk with me. Jesus had sent the crowds away and gone into the house. His disciples were with him."
+        }
+      ],
+      "gap": 0.6
+    },
+    {
+      "parts": [
+        {
+          "text": "He gave them two more pictures of the Kingdom. Each is only a sentence long."
+        }
+      ],
+      "gap": 0.7
+    },
+    {
+      "parts": [
+        {
+          "text": "the Kingdom of Heaven is like treasure hidden in the field, which a man found and hid.",
+          "ref": "Matthew 13:44"
+        }
+      ],
+      "gap": 0.6
+    },
+    {
+      "parts": [
+        {
+          "text": "The story does not say what he was doing in that field. Only that he found it, and covered it over again."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "In his joy, he goes and sells all that he has and buys that field.",
+          "ref": "Matthew 13:44"
+        }
+      ],
+      "gap": 0.7
+    },
+    {
+      "parts": [
+        {
+          "text": "Everything he owned, for one field. And Jesus says he did it in his joy."
+        }
+      ],
+      "gap": 0.8
+    },
+    {
+      "parts": [
+        {
+          "text": "Then the second picture."
+        }
+      ],
+      "gap": 0.5
+    },
+    {
+      "parts": [
+        {
+          "text": "the Kingdom of Heaven is like a man who is a merchant seeking fine pearls,",
+          "ref": "Matthew 13:45"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "This man was looking. Pearls were his trade."
+        }
+      ],
+      "gap": 0.5
+    },
+    {
+      "parts": [
+        {
+          "text": "who having found one pearl of great price, he went and sold all that he had and bought it.",
+          "ref": "Matthew 13:46"
+        }
+      ],
+      "gap": 0.8
+    },
+    {
+      "parts": [
+        {
+          "text": "One man came upon it. One man searched for it."
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "text": "Both saw what it was worth. Both let go of everything else to have it."
+        }
+      ],
+      "gap": 0.6
+    },
+    {
+      "parts": [
+        {
+          "text": "Jesus does not count what they sold. He tells us what they found."
+        }
+      ],
+      "gap": 0.8
+    },
+    {
+      "parts": [
+        {
+          "text": "What are you wondering? Ask me."
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "slug": "crowd-walks-away",
+      "end": [
+        "word",
+        1,
+        8
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "disciples-in-the-house",
+      "end": [
+        "line",
+        2,
+        0.3
+      ],
+      "still": "02",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "03",
+      "slug": "oil-lamp-in-the-niche",
+      "end": [
+        "line",
+        3,
+        -0.1
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "man-in-the-field",
+      "end": [
+        "word",
+        3,
+        6,
+        -0.1
+      ],
+      "still": "04",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "05",
+      "slug": "treasure-in-the-jar",
+      "end": [
+        "line",
+        4,
+        -0.1
+      ],
+      "still": "05",
+      "push": "in",
+      "zoom": 0.08
+    },
+    {
+      "id": "04b",
+      "slug": "man-in-the-field-again",
+      "end": [
+        "word",
+        4,
+        12,
+        -0.1
+      ],
+      "still": "04",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "06",
+      "slug": "covering-it-over",
+      "end": [
+        "line",
+        5,
+        -0.1
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "hurrying-away",
+      "end": [
+        "word",
+        5,
+        6,
+        -0.05
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "everything-laid-out",
+      "end": [
+        "word",
+        5,
+        11,
+        -0.1
+      ],
+      "still": "08",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "09",
+      "slug": "standing-at-the-field",
+      "end": [
+        "line",
+        6,
+        -0.1
+      ],
+      "still": "09",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "08b",
+      "slug": "everything-he-owned",
+      "end": [
+        "word",
+        6,
+        3,
+        -0.1
+      ],
+      "still": "08",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "17s",
+      "slug": "the-field-at-evening",
+      "end": [
+        "line",
+        7,
+        -0.2
+      ],
+      "still": "17",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "10",
+      "slug": "market-street",
+      "end": [
+        "line",
+        8,
+        -0.1
+      ],
+      "still": "10",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "11",
+      "slug": "merchant-walks-the-market",
+      "end": [
+        "word",
+        8,
+        12,
+        -0.1
+      ]
+    },
+    {
+      "id": "12",
+      "slug": "small-pearls-on-cloth",
+      "end": [
+        "line",
+        10,
+        -0.1
+      ],
+      "still": "12",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "13",
+      "slug": "one-pearl",
+      "end": [
+        "word",
+        10,
+        8,
+        -0.1
+      ],
+      "still": "13",
+      "push": "in",
+      "zoom": 0.08
+    },
+    {
+      "id": "14",
+      "slug": "goods-carried-away",
+      "end": [
+        "word",
+        10,
+        16,
+        -0.1
+      ]
+    },
+    {
+      "id": "15",
+      "slug": "pearl-in-the-box",
+      "end": [
+        "line",
+        11,
+        -0.1
+      ],
+      "still": "15",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "09b",
+      "slug": "the-man-who-came-upon-it",
+      "end": [
+        "word",
+        11,
+        5,
+        -0.1
+      ],
+      "still": "09",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "11b",
+      "slug": "the-man-who-searched",
+      "end": [
+        "line",
+        12,
+        -0.1
+      ],
+      "still": "11",
+      "push": "in",
+      "zoom": 0.06
+    },
+    {
+      "id": "17",
+      "slug": "field-in-evening-light",
+      "end": [
+        "line",
+        13,
+        -0.1
+      ]
+    },
+    {
+      "id": "02b",
+      "slug": "back-in-the-house",
+      "end": [
+        "word",
+        13,
+        7,
+        -0.1
+      ],
+      "still": "02",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "13b",
+      "slug": "what-they-found",
+      "end": [
+        "line",
+        14,
+        -0.2
+      ],
+      "still": "13",
+      "push": "out",
+      "zoom": 0.06
+    },
+    {
+      "id": "18",
+      "slug": "house-at-night",
+      "end": [
+        "end"
+      ],
+      "still": "18",
+      "push": "in",
+      "zoom": 0.06
+    }
+  ],
+  "music": [
+    {
+      "file": "audio/musA.mp3",
+      "from": [
+        "start"
+      ],
+      "to": [
+        "line",
+        7,
+        1.5
+      ],
+      "level": -42,
+      "fade_in": 1.2,
+      "fade_out": 4
+    },
+    {
+      "file": "audio/musB.mp3",
+      "from": [
+        "line",
+        7,
+        -0.5
+      ],
+      "to": [
+        "end"
+      ],
+      "level": -40,
+      "align": "tail",
+      "fade_in": 3,
+      "fade_out": 2.2
+    }
+  ],
+  "sound": [
+    {
+      "file": "audio/lake.mp3",
+      "from": [
+        "start"
+      ],
+      "to": [
+        "shotend",
+        "01",
+        0.6
+      ],
+      "level": -41,
+      "fade": 1.0
+    },
+    {
+      "file": "audio/murmur.mp3",
+      "from": [
+        "start"
+      ],
+      "to": [
+        "shotend",
+        "01",
+        0.6
+      ],
+      "level": -45,
+      "fade": 1.0
+    },
+    {
+      "file": "audio/fire.mp3",
+      "from": [
+        "shot",
+        "02"
+      ],
+      "to": [
+        "shotend",
+        "03",
+        0.3
+      ],
+      "level": -40,
+      "fade": 0.8
+    },
+    {
+      "file": "audio/breeze.mp3",
+      "from": [
+        "shot",
+        "04"
+      ],
+      "to": [
+        "shotend",
+        "17s",
+        0.3
+      ],
+      "level": -43,
+      "fade": 1.2
+    },
+    {
+      "file": "audio/birdsong.mp3",
+      "from": [
+        "shot",
+        "04"
+      ],
+      "to": [
+        "shotend",
+        "17s",
+        0.3
+      ],
+      "level": -43,
+      "fade": 1.2
+    },
+    {
+      "file": "audio/footsteps.mp3",
+      "from": [
+        "shot",
+        "07"
+      ],
+      "to": [
+        "shotend",
+        "07"
+      ],
+      "level": -40,
+      "fade": 0.5
+    },
+    {
+      "file": "audio/murmur.mp3",
+      "from": [
+        "shot",
+        "10",
+        -0.3
+      ],
+      "to": [
+        "shotend",
+        "11",
+        0.4
+      ],
+      "level": -42,
+      "fade": 0.8
+    },
+    {
+      "file": "audio/murmur.mp3",
+      "from": [
+        "shot",
+        "14",
+        -0.2
+      ],
+      "to": [
+        "shotend",
+        "14",
+        0.3
+      ],
+      "level": -43,
+      "fade": 0.6
+    },
+    {
+      "file": "audio/breeze.mp3",
+      "from": [
+        "shot",
+        "09b"
+      ],
+      "to": [
+        "shotend",
+        "09b"
+      ],
+      "level": -44,
+      "fade": 0.6
+    },
+    {
+      "file": "audio/murmur.mp3",
+      "from": [
+        "shot",
+        "11b"
+      ],
+      "to": [
+        "shotend",
+        "11b"
+      ],
+      "level": -44,
+      "fade": 0.6
+    },
+    {
+      "file": "audio/breeze.mp3",
+      "from": [
+        "shot",
+        "17",
+        -0.2
+      ],
+      "to": [
+        "shotend",
+        "17",
+        0.3
+      ],
+      "level": -43,
+      "fade": 1.0
+    },
+    {
+      "file": "audio/fire.mp3",
+      "from": [
+        "shot",
+        "02b"
+      ],
+      "to": [
+        "shotend",
+        "02b",
+        0.3
+      ],
+      "level": -40,
+      "fade": 0.6
+    },
+    {
+      "file": "audio/night.mp3",
+      "from": [
+        "shot",
+        "18",
+        -0.3
+      ],
+      "to": [
+        "end"
+      ],
+      "level": -40,
+      "fade": 1.0
+    }
+  ],
+  "answers": [
+    {
+      "slug": "why-hide-it-again",
+      "question": "Why did the man hide the treasure again?",
+      "verse_refs": [
+        "Matthew 13:44",
+        "Matthew 25:25"
+      ],
+      "text": "The story does not explain it. People in that time sometimes buried valuables in the ground to keep them safe, as a servant in another of Jesus’ stories does with his master’s money. Jesus is not teaching about how to buy land. The picture is about what the man was willing to give once he saw the treasure."
+    },
+    {
+      "slug": "was-it-honest",
+      "question": "Was it honest to buy the field?",
+      "verse_refs": [
+        "Matthew 13:44",
+        "Luke 18:6"
+      ],
+      "text": "Jesus does not say, and the story is not about that. His parables sometimes use people whose conduct is not a model, such as an unrighteous judge. The single point here is the man’s joy and what he gave for the field. We should be careful not to build rules about buying land from one sentence."
+    },
+    {
+      "slug": "what-is-the-treasure",
+      "question": "What is the treasure?",
+      "verse_refs": [
+        "Matthew 13:44",
+        "Matthew 6:33",
+        "Matthew 6:21"
+      ],
+      "text": "Jesus says the Kingdom of Heaven is like it. Elsewhere he tells people to seek first God’s Kingdom, and says that where your treasure is, there your heart will be also. So the treasure is God’s Kingdom itself, life under God’s rule, worth more than everything a person owns."
+    },
+    {
+      "slug": "do-i-have-to-sell-everything",
+      "question": "Do I have to sell everything I own?",
+      "verse_refs": [
+        "Matthew 19:21-22"
+      ],
+      "text": "These two sentences are pictures of worth, not instructions about property. Jesus did tell one rich young man to sell what he had, and that man went away sad. He did not say it to everyone he met. What both pictures ask is whether anything matters more to you than the Kingdom."
+    },
+    {
+      "slug": "why-two-stories",
+      "question": "Why tell two stories that say the same thing?",
+      "verse_refs": [
+        "Matthew 13:44-46"
+      ],
+      "text": "They are not quite the same. The first man found treasure he was not seeking, as far as the story tells. The merchant had been seeking fine pearls. People come to the Kingdom both ways, by surprise and after long searching. In both pictures the response is the same: he sold all that he had."
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 109188,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4500,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Some of the people listening to",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4500,
+   "end_ms": 7460,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Jesus were sure of their own goodness,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 7460,
+   "end_ms": 9659,
+   "line": 1,
+   "speaker": "sean",
+   "text": "and looked down on everyone else.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 10259,
+   "end_ms": 12979,
+   "line": 2,
+   "speaker": "sean",
+   "text": "So he told them a story.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 12979,
+   "end_ms": 16499,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“Two men went up into the temple to pray; one",
+   "verse_ref": "Luke 18:10"
+  },
+  {
+   "start_ms": 16499,
+   "end_ms": 19299,
+   "line": 2,
+   "speaker": "sean",
+   "text": "was a Pharisee, and the other was a tax",
+   "verse_ref": "Luke 18:10"
+  },
+  {
+   "start_ms": 19299,
+   "end_ms": 20055,
+   "line": 2,
+   "speaker": "sean",
+   "text": "collector.”",
+   "verse_ref": "Luke 18:10"
+  },
+  {
+   "start_ms": 20505,
+   "end_ms": 23545,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Pharisees were respected for keeping God’s law",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 23545,
+   "end_ms": 26985,
+   "line": 3,
+   "speaker": "sean",
+   "text": "with great care. Tax collectors gathered money",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 26985,
+   "end_ms": 30536,
+   "line": 3,
+   "speaker": "sean",
+   "text": "under Rome, and had a name for taking too much.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 30986,
+   "end_ms": 34852,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“The Pharisee stood and prayed by himself like this:”",
+   "verse_ref": "Luke 18:11"
+  },
+  {
+   "start_ms": 35252,
+   "end_ms": 38332,
+   "line": 5,
+   "speaker": "pharisee",
+   "text": "“God, I thank you that I am not like the rest",
+   "verse_ref": "Luke 18:11"
+  },
+  {
+   "start_ms": 38332,
+   "end_ms": 41452,
+   "line": 5,
+   "speaker": "pharisee",
+   "text": "of men: extortionists, unrighteous,",
+   "verse_ref": "Luke 18:11"
+  },
+  {
+   "start_ms": 41452,
+   "end_ms": 44578,
+   "line": 5,
+   "speaker": "pharisee",
+   "text": "adulterers, or even like this tax collector.”",
+   "verse_ref": "Luke 18:11"
+  },
+  {
+   "start_ms": 45078,
+   "end_ms": 48438,
+   "line": 6,
+   "speaker": "pharisee",
+   "text": "“I fast twice a week. I give tithes of all",
+   "verse_ref": "Luke 18:12"
+  },
+  {
+   "start_ms": 48438,
+   "end_ms": 49284,
+   "line": 6,
+   "speaker": "pharisee",
+   "text": "that I get.”",
+   "verse_ref": "Luke 18:12"
+  },
+  {
+   "start_ms": 50084,
+   "end_ms": 52724,
+   "line": 7,
+   "speaker": "sean",
+   "text": "All of it may well have been true.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 52724,
+   "end_ms": 55569,
+   "line": 7,
+   "speaker": "sean",
+   "text": "But listen to who his prayer is about.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 56019,
+   "end_ms": 59379,
+   "line": 8,
+   "speaker": "sean",
+   "text": "“But the tax collector, standing far away,",
+   "verse_ref": "Luke 18:13"
+  },
+  {
+   "start_ms": 59379,
+   "end_ms": 62179,
+   "line": 8,
+   "speaker": "sean",
+   "text": "wouldn’t even lift up his eyes to heaven,",
+   "verse_ref": "Luke 18:13"
+  },
+  {
+   "start_ms": 62179,
+   "end_ms": 64379,
+   "line": 8,
+   "speaker": "sean",
+   "text": "but beat his chest, saying,”",
+   "verse_ref": "Luke 18:13"
+  },
+  {
+   "start_ms": 64779,
+   "end_ms": 67939,
+   "line": 9,
+   "speaker": "taxman",
+   "text": "“God, be merciful to me, a sinner!”",
+   "verse_ref": "Luke 18:13"
+  },
+  {
+   "start_ms": 68939,
+   "end_ms": 71819,
+   "line": 10,
+   "speaker": "sean",
+   "text": "No list. No comparison.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 71819,
+   "end_ms": 74503,
+   "line": 10,
+   "speaker": "sean",
+   "text": "Seven words, and nothing to offer.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 75203,
+   "end_ms": 77763,
+   "line": 11,
+   "speaker": "sean",
+   "text": "Then Jesus gave his verdict.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 77763,
+   "end_ms": 81203,
+   "line": 11,
+   "speaker": "sean",
+   "text": "“I tell you, this man went down to his house",
+   "verse_ref": "Luke 18:14"
+  },
+  {
+   "start_ms": 81203,
+   "end_ms": 83641,
+   "line": 11,
+   "speaker": "sean",
+   "text": "justified rather than the other;”",
+   "verse_ref": "Luke 18:14"
+  },
+  {
+   "start_ms": 84091,
+   "end_ms": 87051,
+   "line": 12,
+   "speaker": "sean",
+   "text": "Justified. Right with God.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 87051,
+   "end_ms": 89080,
+   "line": 12,
+   "speaker": "sean",
+   "text": "The one nobody expected.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 89680,
+   "end_ms": 92320,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“for everyone who exalts himself will be",
+   "verse_ref": "Luke 18:14"
+  },
+  {
+   "start_ms": 92320,
+   "end_ms": 96760,
+   "line": 13,
+   "speaker": "sean",
+   "text": "humbled, but he who humbles himself will be exalted.”",
+   "verse_ref": "Luke 18:14"
+  },
+  {
+   "start_ms": 97660,
+   "end_ms": 100780,
+   "line": 14,
+   "speaker": "sean",
+   "text": "One man told God how good he was.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 100780,
+   "end_ms": 104007,
+   "line": 14,
+   "speaker": "sean",
+   "text": "The other asked for mercy, and went home with it.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 104457,
+   "end_ms": 106808,
+   "line": 15,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

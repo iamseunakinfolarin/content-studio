@@ -1,0 +1,683 @@
+{
+ "subject": "bible-stories",
+ "series": "stories-jesus-told",
+ "series_title": "Stories Jesus Told",
+ "slug": "the-persistent-widow",
+ "number": 11,
+ "title": "The Persistent Widow",
+ "description": "A widow with no one to speak for her keeps coming to a judge who cares for nobody. Jesus told the story so his friends would keep praying and not give up.",
+ "honest_line": "A dramatized retelling of Luke 18:1-8",
+ "bible_ref": "Luke 18:1-8",
+ "storyteller": "sean",
+ "is_free": false,
+ "poster_still": "12",
+ "voices": {
+  "sean": "NOpBlnGInO9m6vDvFkFC",
+  "widow": "5PRck20KwgjnuRwGS7v0",
+  "judge": "ugIEyVF4FK9teC09rv0D"
+ },
+ "lines": [
+  {
+   "parts": [
+    {
+     "text": "Walk with me. Jesus knew his friends would grow tired of praying. So he told them a story."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "parts": [
+    {
+     "text": "He also spoke a parable to them that they must always pray and not give up",
+     "ref": "Luke 18:1"
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "There was a judge in a certain city who didn’t fear God and didn’t respect man.",
+     "ref": "Luke 18:2"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "He answered to no one. And he was in no hurry."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "A widow was in that city, and she often came to him",
+     "ref": "Luke 18:3"
+    },
+    {
+     "text": "In that world, a widow often had no one to speak for her."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Defend me from my adversary!",
+     "ref": "Luke 18:3"
+    }
+   ],
+   "speaker": "widow",
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "He wouldn’t for a while",
+     "ref": "Luke 18:4"
+    },
+    {
+     "text": "So she came back. And back. And back again."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Defend me from my adversary!",
+     "ref": "Luke 18:3"
+    }
+   ],
+   "speaker": "widow",
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "At last the judge spoke, but only to himself."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "parts": [
+    {
+     "text": "Though I neither fear God nor respect man, yet because this widow bothers me, I will defend her, or else she will wear me out by her continual coming.",
+     "ref": "Luke 18:4-5"
+    }
+   ],
+   "speaker": "judge",
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "She won. Not because he was good, but because she would not stop."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "parts": [
+    {
+     "text": "Then the Lord said,"
+    },
+    {
+     "text": "Listen to what the unrighteous judge says.",
+     "ref": "Luke 18:6"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Won’t God avenge his chosen ones who are crying out to him day and night, and yet he exercises patience with them?",
+     "ref": "Luke 18:7"
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "I tell you that he will avenge them quickly.",
+     "ref": "Luke 18:8"
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "parts": [
+    {
+     "text": "The judge is not a picture of God. He is the opposite. If even he answered in the end, how much more will God."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "Jesus ended with a question."
+    },
+    {
+     "text": "Nevertheless, when the Son of Man comes, will he find faith on the earth?",
+     "ref": "Luke 18:8"
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "parts": [
+    {
+     "text": "So keep praying. Do not give up."
+    }
+   ]
+  },
+  {
+   "parts": [
+    {
+     "text": "What are you wondering? Ask me."
+    }
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "01",
+   "slug": "road-above-the-lake",
+   "end": [
+    "line",
+    2,
+    -0.2
+   ]
+  },
+  {
+   "id": "02",
+   "slug": "teacher-from-behind",
+   "end": [
+    "line",
+    3,
+    -0.2
+   ],
+   "still": "18",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "03",
+   "slug": "the-city",
+   "end": [
+    "word",
+    3,
+    8
+   ],
+   "still": "03",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "04",
+   "slug": "the-judge",
+   "end": [
+    "line",
+    4,
+    -0.2
+   ]
+  },
+  {
+   "id": "05",
+   "slug": "his-table",
+   "end": [
+    "line",
+    5,
+    -0.2
+   ],
+   "still": "05",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "06",
+   "slug": "the-widow-walks",
+   "end": [
+    "word",
+    5,
+    12
+   ],
+   "still": "06",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "07",
+   "slug": "no-one-to-speak",
+   "end": [
+    "line",
+    6,
+    -0.1
+   ],
+   "still": "07",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "08",
+   "slug": "defend-me",
+   "end": [
+    "line",
+    7,
+    -0.2
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "he-walks-away",
+   "end": [
+    "word",
+    7,
+    5
+   ],
+   "still": "09",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "10",
+   "slug": "back-at-dusk",
+   "end": [
+    "word",
+    7,
+    9
+   ],
+   "still": "10",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "11",
+   "slug": "back-at-dawn",
+   "end": [
+    "line",
+    8,
+    -0.1
+   ],
+   "still": "15",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "12",
+   "slug": "defend-me-again",
+   "end": [
+    "line",
+    9,
+    -0.2
+   ],
+   "still": "08",
+   "push": "in",
+   "zoom": 0.12
+  },
+  {
+   "id": "13",
+   "slug": "the-judge-alone",
+   "end": [
+    "line",
+    10,
+    -0.2
+   ]
+  },
+  {
+   "id": "14",
+   "slug": "at-the-window",
+   "end": [
+    "word",
+    10,
+    14
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "she-will-wear-me-out",
+   "end": [
+    "line",
+    11,
+    -0.2
+   ],
+   "still": "12",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "17",
+   "slug": "she-walks-out",
+   "end": [
+    "line",
+    12,
+    -0.2
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "the-empty-seat",
+   "end": [
+    "line",
+    13,
+    -0.2
+   ],
+   "still": "22",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "19",
+   "slug": "crying-out-by-night",
+   "end": [
+    "word",
+    13,
+    15
+   ]
+  },
+  {
+   "id": "20",
+   "slug": "before-dawn",
+   "end": [
+    "line",
+    14,
+    -0.2
+   ],
+   "still": "20",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "21",
+   "slug": "sunrise",
+   "end": [
+    "line",
+    15,
+    -0.2
+   ],
+   "still": "21",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "22",
+   "slug": "not-a-picture-of-god",
+   "end": [
+    "word",
+    15,
+    12
+   ],
+   "still": "04",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "23",
+   "slug": "how-much-more",
+   "end": [
+    "line",
+    16,
+    -0.2
+   ],
+   "still": "23",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "24a",
+   "slug": "a-question",
+   "end": [
+    "word",
+    16,
+    5
+   ],
+   "still": "18",
+   "push": "out",
+   "zoom": 0.06
+  },
+  {
+   "id": "24",
+   "slug": "the-empty-road",
+   "end": [
+    "line",
+    17,
+    -0.2
+   ]
+  },
+  {
+   "id": "25",
+   "slug": "keep-praying",
+   "end": [
+    "line",
+    18,
+    -0.2
+   ],
+   "still": "25",
+   "push": "in",
+   "zoom": 0.06
+  },
+  {
+   "id": "26",
+   "slug": "ask-me",
+   "end": [
+    "end"
+   ],
+   "still": "01",
+   "push": "out",
+   "zoom": 0.06
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/musA.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "line",
+    9,
+    0.5
+   ],
+   "level": -42,
+   "fade_in": 1.2,
+   "fade_out": 4
+  },
+  {
+   "file": "audio/musB.mp3",
+   "from": [
+    "line",
+    9,
+    -0.5
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -41,
+   "fade_in": 3,
+   "fade_out": 2.5
+  }
+ ],
+ "sound": [
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "start"
+   ],
+   "to": [
+    "shotend",
+    "03"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/crowd.mp3",
+   "from": [
+    "shot",
+    "04"
+   ],
+   "to": [
+    "shotend",
+    "05"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "06",
+    0.2
+   ],
+   "once": true,
+   "max": 3.5,
+   "level": -36
+  },
+  {
+   "file": "audio/crowd.mp3",
+   "from": [
+    "shot",
+    "07"
+   ],
+   "to": [
+    "shotend",
+    "09"
+   ],
+   "level": -43,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "10",
+    0.1
+   ],
+   "once": true,
+   "max": 1.6,
+   "level": -37
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "13"
+   ],
+   "to": [
+    "shotend",
+    "14"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/steps.mp3",
+   "from": [
+    "shot",
+    "17",
+    0.2
+   ],
+   "once": true,
+   "max": 5,
+   "level": -36
+  },
+  {
+   "file": "audio/night.mp3",
+   "from": [
+    "shot",
+    "19"
+   ],
+   "to": [
+    "shotend",
+    "20"
+   ],
+   "level": -42,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/birdsong.mp3",
+   "from": [
+    "shot",
+    "21"
+   ],
+   "to": [
+    "shotend",
+    "23"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/wind.mp3",
+   "from": [
+    "shot",
+    "24"
+   ],
+   "to": [
+    "shotend",
+    "24"
+   ],
+   "level": -44,
+   "fade": 1.0
+  },
+  {
+   "file": "audio/birdsong.mp3",
+   "from": [
+    "shot",
+    "25"
+   ],
+   "to": [
+    "end"
+   ],
+   "level": -44,
+   "fade": 1.5
+  }
+ ],
+ "answers": [
+  {
+   "slug": "is-god-like-the-judge",
+   "question": "Is God like the unjust judge?",
+   "verse_refs": [
+    "Luke 18:6-7"
+   ],
+   "text": "No. Jesus calls him the unrighteous judge, and the story works by contrast. If a man who cares for no one will finally do right because he is worn down, Jesus asks how much more God will act for his own people who cry to him. The judge is the opposite of God, not a picture of him."
+  },
+  {
+   "slug": "why-a-widow",
+   "question": "Why did Jesus choose a widow?",
+   "verse_refs": [
+    "Luke 18:3",
+    "Exodus 22:22"
+   ],
+   "text": "In the Bible, widows are often named among those most easily wronged, and God’s law told Israel not to take advantage of them. A widow with an adversary and no one to speak for her had little power. Jesus chose the person a careless judge would find easiest to ignore."
+  },
+  {
+   "slug": "should-i-nag-god",
+   "question": "Does this mean I should nag God?",
+   "verse_refs": [
+    "Luke 18:1",
+    "Matthew 6:8"
+   ],
+   "text": "Jesus is not saying God must be worn down. Luke tells us the point before the story begins: they must always pray and not give up. Elsewhere Jesus says your Father knows what you need before you ask. Keeping on is not about changing God’s mind. It is about not losing heart while you wait."
+  },
+  {
+   "slug": "why-quickly",
+   "question": "Why does he say quickly, when prayer can feel slow?",
+   "verse_refs": [
+    "Luke 18:7-8"
+   ],
+   "text": "Jesus holds two things together. God exercises patience with his people, and he will avenge them quickly. The passage does not explain how long the waiting may feel. It does promise that God has not forgotten those who cry to him day and night. Jesus told this story for people who feel the delay."
+  },
+  {
+   "slug": "what-does-the-last-question-mean",
+   "question": "What does the last question mean?",
+   "verse_refs": [
+    "Luke 18:8"
+   ],
+   "text": "After promising that God will act, Jesus turns the question round. When the Son of Man comes, will he find faith on the earth? Son of Man is a name Jesus often used for himself. The doubt is not whether God will be faithful. It is whether people will still be trusting and praying."
+  }
+ ]
+}

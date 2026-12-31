@@ -1,0 +1,344 @@
+{
+ "version": 1,
+ "locale": "en",
+ "duration_ms": 127772,
+ "note": "Cue times are measured against the episode video. Each cue is one caption screen; split text into at most two lines when rendering.",
+ "cues": [
+  {
+   "start_ms": 1300,
+   "end_ms": 4820,
+   "line": 1,
+   "speaker": "sean",
+   "text": "Walk with me. Jesus was teaching the crowds by",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 4820,
+   "end_ms": 8222,
+   "line": 1,
+   "speaker": "sean",
+   "text": "the lake, in stories about seeds and soil.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 8822,
+   "end_ms": 11782,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“The Kingdom of Heaven is like a man who sowed",
+   "verse_ref": "Matthew 13:24"
+  },
+  {
+   "start_ms": 11782,
+   "end_ms": 14022,
+   "line": 2,
+   "speaker": "sean",
+   "text": "good seed in his field,”",
+   "verse_ref": "Matthew 13:24"
+  },
+  {
+   "start_ms": 14022,
+   "end_ms": 17142,
+   "line": 2,
+   "speaker": "sean",
+   "text": "“but while people slept, his enemy came and",
+   "verse_ref": "Matthew 13:25"
+  },
+  {
+   "start_ms": 17142,
+   "end_ms": 20102,
+   "line": 2,
+   "speaker": "sean",
+   "text": "sowed darnel weeds also among the wheat,",
+   "verse_ref": "Matthew 13:25"
+  },
+  {
+   "start_ms": 20102,
+   "end_ms": 21100,
+   "line": 2,
+   "speaker": "sean",
+   "text": "and went away.”",
+   "verse_ref": "Matthew 13:25"
+  },
+  {
+   "start_ms": 21550,
+   "end_ms": 24670,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Darnel looks like wheat while it is young.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 24670,
+   "end_ms": 25912,
+   "line": 3,
+   "speaker": "sean",
+   "text": "Nobody could tell.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 26362,
+   "end_ms": 28762,
+   "line": 4,
+   "speaker": "sean",
+   "text": "“But when the blade sprang up and produced",
+   "verse_ref": "Matthew 13:26"
+  },
+  {
+   "start_ms": 28762,
+   "end_ms": 32240,
+   "line": 4,
+   "speaker": "sean",
+   "text": "grain, then the darnel weeds appeared also.”",
+   "verse_ref": "Matthew 13:26"
+  },
+  {
+   "start_ms": 32840,
+   "end_ms": 35531,
+   "line": 5,
+   "speaker": "sean",
+   "text": "The servants came to the master of the house.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 35931,
+   "end_ms": 39371,
+   "line": 6,
+   "speaker": "servant",
+   "text": "“Sir, didn’t you sow good seed in your field?",
+   "verse_ref": "Matthew 13:27"
+  },
+  {
+   "start_ms": 39371,
+   "end_ms": 41573,
+   "line": 6,
+   "speaker": "servant",
+   "text": "Where did these darnel weeds come from?”",
+   "verse_ref": "Matthew 13:27"
+  },
+  {
+   "start_ms": 42173,
+   "end_ms": 44132,
+   "line": 7,
+   "speaker": "master",
+   "text": "“An enemy has done this.”",
+   "verse_ref": "Matthew 13:28"
+  },
+  {
+   "start_ms": 44732,
+   "end_ms": 47005,
+   "line": 8,
+   "speaker": "servant",
+   "text": "“Do you want us to go and gather them up?”",
+   "verse_ref": "Matthew 13:28"
+  },
+  {
+   "start_ms": 47605,
+   "end_ms": 50325,
+   "line": 9,
+   "speaker": "master",
+   "text": "“No, lest perhaps while you gather up the",
+   "verse_ref": "Matthew 13:29"
+  },
+  {
+   "start_ms": 50325,
+   "end_ms": 53605,
+   "line": 9,
+   "speaker": "master",
+   "text": "darnel weeds, you root up the wheat with them.”",
+   "verse_ref": "Matthew 13:29"
+  },
+  {
+   "start_ms": 53605,
+   "end_ms": 56356,
+   "line": 9,
+   "speaker": "master",
+   "text": "“Let both grow together until the harvest,”",
+   "verse_ref": "Matthew 13:30"
+  },
+  {
+   "start_ms": 56956,
+   "end_ms": 59516,
+   "line": 10,
+   "speaker": "sean",
+   "text": "And at the harvest, he said, he would tell the",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 59516,
+   "end_ms": 60636,
+   "line": 10,
+   "speaker": "sean",
+   "text": "reapers,",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 60636,
+   "end_ms": 63356,
+   "line": 10,
+   "speaker": "sean",
+   "text": "“First, gather up the darnel weeds,",
+   "verse_ref": "Matthew 13:30"
+  },
+  {
+   "start_ms": 63356,
+   "end_ms": 66196,
+   "line": 10,
+   "speaker": "sean",
+   "text": "and bind them in bundles to burn them; but",
+   "verse_ref": "Matthew 13:30"
+  },
+  {
+   "start_ms": 66196,
+   "end_ms": 68345,
+   "line": 10,
+   "speaker": "sean",
+   "text": "gather the wheat into my barn.”",
+   "verse_ref": "Matthew 13:30"
+  },
+  {
+   "start_ms": 69245,
+   "end_ms": 72365,
+   "line": 11,
+   "speaker": "sean",
+   "text": "Later, in the house, his disciples asked him",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 72365,
+   "end_ms": 75776,
+   "line": 11,
+   "speaker": "sean",
+   "text": "to explain. And Jesus told them plainly.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 76376,
+   "end_ms": 80056,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“He who sows the good seed is the Son of Man,”",
+   "verse_ref": "Matthew 13:37"
+  },
+  {
+   "start_ms": 80056,
+   "end_ms": 83256,
+   "line": 12,
+   "speaker": "sean",
+   "text": "“the field is the world, the good seeds are",
+   "verse_ref": "Matthew 13:38"
+  },
+  {
+   "start_ms": 83256,
+   "end_ms": 85896,
+   "line": 12,
+   "speaker": "sean",
+   "text": "the children of the Kingdom, and the darnel",
+   "verse_ref": "Matthew 13:38"
+  },
+  {
+   "start_ms": 85896,
+   "end_ms": 88340,
+   "line": 12,
+   "speaker": "sean",
+   "text": "weeds are the children of the evil one.”",
+   "verse_ref": "Matthew 13:38"
+  },
+  {
+   "start_ms": 88790,
+   "end_ms": 91910,
+   "line": 13,
+   "speaker": "sean",
+   "text": "“The enemy who sowed them is the devil.",
+   "verse_ref": "Matthew 13:39"
+  },
+  {
+   "start_ms": 91910,
+   "end_ms": 94630,
+   "line": 13,
+   "speaker": "sean",
+   "text": "The harvest is the end of the age,",
+   "verse_ref": "Matthew 13:39"
+  },
+  {
+   "start_ms": 94630,
+   "end_ms": 96757,
+   "line": 13,
+   "speaker": "sean",
+   "text": "and the reapers are angels.”",
+   "verse_ref": "Matthew 13:39"
+  },
+  {
+   "start_ms": 97207,
+   "end_ms": 100167,
+   "line": 14,
+   "speaker": "sean",
+   "text": "“As therefore the darnel weeds are gathered up",
+   "verse_ref": "Matthew 13:40"
+  },
+  {
+   "start_ms": 100167,
+   "end_ms": 103607,
+   "line": 14,
+   "speaker": "sean",
+   "text": "and burned with fire; so will it be at the end",
+   "verse_ref": "Matthew 13:40"
+  },
+  {
+   "start_ms": 103607,
+   "end_ms": 104678,
+   "line": 14,
+   "speaker": "sean",
+   "text": "of this age.”",
+   "verse_ref": "Matthew 13:40"
+  },
+  {
+   "start_ms": 105478,
+   "end_ms": 109078,
+   "line": 15,
+   "speaker": "sean",
+   "text": "“Then the righteous will shine like the sun in",
+   "verse_ref": "Matthew 13:43"
+  },
+  {
+   "start_ms": 109078,
+   "end_ms": 110886,
+   "line": 15,
+   "speaker": "sean",
+   "text": "the Kingdom of their Father.”",
+   "verse_ref": "Matthew 13:43"
+  },
+  {
+   "start_ms": 111786,
+   "end_ms": 114986,
+   "line": 16,
+   "speaker": "sean",
+   "text": "The servants wanted to pull the weeds at once.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 114986,
+   "end_ms": 118473,
+   "line": 16,
+   "speaker": "sean",
+   "text": "The master said wait, for the sake of the wheat.",
+   "verse_ref": null
+  },
+  {
+   "start_ms": 118923,
+   "end_ms": 122319,
+   "line": 17,
+   "speaker": "sean",
+   "text": "“He who has ears to hear, let him hear.”",
+   "verse_ref": "Matthew 13:43"
+  },
+  {
+   "start_ms": 123119,
+   "end_ms": 125392,
+   "line": 18,
+   "speaker": "sean",
+   "text": "What are you wondering? Ask me.",
+   "verse_ref": null
+  }
+ ]
+}

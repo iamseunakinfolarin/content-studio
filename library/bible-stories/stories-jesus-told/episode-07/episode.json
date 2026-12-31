@@ -1,0 +1,298 @@
+{
+ "version": 1,
+ "series": "stories-jesus-told",
+ "slug": "the-pharisee-and-the-tax-collector",
+ "number": 7,
+ "title": "The Pharisee and the Tax Collector",
+ "series_title": "Stories Jesus Told",
+ "description": "Two men go up to the temple to pray. One lists what he has done. The other can only ask for mercy. Jesus says which of them went home right with God.",
+ "honest_line": "A dramatized retelling of Luke 18:9-14",
+ "translation_credit": "Scripture: World English Bible",
+ "bible_ref": "Luke 18:9-14",
+ "storyteller": "sean",
+ "locale": "en",
+ "is_free": false,
+ "duration_ms": 109188,
+ "video": "video/episode-app-clean.mp4",
+ "video_master_captioned": "video/episode-master-captioned.mp4",
+ "poster": "video/poster.jpg",
+ "captions": "captions.json",
+ "title_card": {
+  "start_ms": 300,
+  "end_ms": 4000,
+  "title": "Stories Jesus Told",
+  "subtitle": "Episode 7 · The Pharisee and the Tax Collector"
+ },
+ "end_credit": {
+  "start_ms": 107058,
+  "end_ms": 109188
+ },
+ "verses": [
+  {
+   "ref": "Luke 18:10",
+   "translation": "WEB",
+   "quoted_text": "Two men went up into the temple to pray; one was a Pharisee, and the other was a tax collector.",
+   "line": 2
+  },
+  {
+   "ref": "Luke 18:11",
+   "translation": "WEB",
+   "quoted_text": "The Pharisee stood and prayed by himself like this:",
+   "line": 4
+  },
+  {
+   "ref": "Luke 18:11",
+   "translation": "WEB",
+   "quoted_text": "God, I thank you that I am not like the rest of men: extortionists, unrighteous, adulterers, or even like this tax collector.",
+   "line": 5
+  },
+  {
+   "ref": "Luke 18:12",
+   "translation": "WEB",
+   "quoted_text": "I fast twice a week. I give tithes of all that I get.",
+   "line": 6
+  },
+  {
+   "ref": "Luke 18:13",
+   "translation": "WEB",
+   "quoted_text": "But the tax collector, standing far away, wouldn’t even lift up his eyes to heaven, but beat his chest, saying,",
+   "line": 8
+  },
+  {
+   "ref": "Luke 18:13",
+   "translation": "WEB",
+   "quoted_text": "God, be merciful to me, a sinner!",
+   "line": 9
+  },
+  {
+   "ref": "Luke 18:14",
+   "translation": "WEB",
+   "quoted_text": "I tell you, this man went down to his house justified rather than the other;",
+   "line": 11
+  },
+  {
+   "ref": "Luke 18:14",
+   "translation": "WEB",
+   "quoted_text": "for everyone who exalts himself will be humbled, but he who humbles himself will be exalted.",
+   "line": 13
+  }
+ ],
+ "questions": [
+  "who-were-the-pharisees",
+  "why-were-tax-collectors-disliked",
+  "was-the-pharisee-lying",
+  "what-does-justified-mean",
+  "does-doing-good-not-matter"
+ ],
+ "answers_file": "answers/answers.json",
+ "scenes": [
+  {
+   "number": 1,
+   "slug": "hillside-listeners",
+   "start_ms": 0,
+   "end_ms": 4910,
+   "clip": "clips/01.mp4",
+   "still": "stills/01.png"
+  },
+  {
+   "number": 2,
+   "slug": "sure-of-themselves",
+   "start_ms": 4910,
+   "end_ms": 10059,
+   "clip": "",
+   "still": "stills/02.png"
+  },
+  {
+   "number": 3,
+   "slug": "two-men-go-up",
+   "start_ms": 10059,
+   "end_ms": 16029,
+   "clip": "clips/03.mp4",
+   "still": "stills/03.png"
+  },
+  {
+   "number": 4,
+   "slug": "the-pharisee",
+   "start_ms": 16029,
+   "end_ms": 17669,
+   "clip": "",
+   "still": "stills/04.png"
+  },
+  {
+   "number": 5,
+   "slug": "the-tax-collector",
+   "start_ms": 17669,
+   "end_ms": 20305,
+   "clip": "",
+   "still": "stills/05.png"
+  },
+  {
+   "number": 6,
+   "slug": "respected-in-the-street",
+   "start_ms": 20305,
+   "end_ms": 25155,
+   "clip": "",
+   "still": "stills/06.png"
+  },
+  {
+   "number": 7,
+   "slug": "toll-table",
+   "start_ms": 25155,
+   "end_ms": 30786,
+   "clip": "",
+   "still": "stills/07.png"
+  },
+  {
+   "number": 8,
+   "slug": "stands-in-the-court",
+   "start_ms": 30786,
+   "end_ms": 35052,
+   "clip": "clips/08.mp4",
+   "still": "stills/08.png"
+  },
+  {
+   "number": 9,
+   "slug": "arms-raised",
+   "start_ms": 35052,
+   "end_ms": 39182,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 10,
+   "slug": "the-rest-of-men",
+   "start_ms": 39182,
+   "end_ms": 42462,
+   "clip": "clips/10.mp4",
+   "still": "stills/10.png"
+  },
+  {
+   "number": 11,
+   "slug": "this-tax-collector",
+   "start_ms": 42462,
+   "end_ms": 44878,
+   "clip": "",
+   "still": "stills/11.png"
+  },
+  {
+   "number": 12,
+   "slug": "fasts-and-tithes",
+   "start_ms": 44878,
+   "end_ms": 49884,
+   "clip": "",
+   "still": "stills/12.png"
+  },
+  {
+   "number": 13,
+   "slug": "alone-in-the-court",
+   "start_ms": 49884,
+   "end_ms": 55819,
+   "clip": "",
+   "still": "stills/13.png"
+  },
+  {
+   "number": 14,
+   "slug": "standing-far-away",
+   "start_ms": 55819,
+   "end_ms": 59229,
+   "clip": "clips/14.mp4",
+   "still": "stills/14.png"
+  },
+  {
+   "number": 15,
+   "slug": "eyes-down",
+   "start_ms": 59229,
+   "end_ms": 62029,
+   "clip": "",
+   "still": "stills/15.png"
+  },
+  {
+   "number": 16,
+   "slug": "beats-his-chest",
+   "start_ms": 62029,
+   "end_ms": 64579,
+   "clip": "",
+   "still": "stills/16.png"
+  },
+  {
+   "number": 17,
+   "slug": "be-merciful",
+   "start_ms": 64579,
+   "end_ms": 68739,
+   "clip": "",
+   "still": "stills/17.png"
+  },
+  {
+   "number": 18,
+   "slug": "two-prayers",
+   "start_ms": 68739,
+   "end_ms": 75003,
+   "clip": "",
+   "still": "stills/18.png"
+  },
+  {
+   "number": 19,
+   "slug": "jesus-gives-verdict",
+   "start_ms": 75003,
+   "end_ms": 78813,
+   "clip": "clips/19.mp4",
+   "still": "stills/19.png"
+  },
+  {
+   "number": 20,
+   "slug": "went-down-justified",
+   "start_ms": 78813,
+   "end_ms": 83891,
+   "clip": "clips/20.mp4",
+   "still": "stills/20.png"
+  },
+  {
+   "number": 21,
+   "slug": "at-his-door",
+   "start_ms": 83891,
+   "end_ms": 89480,
+   "clip": "",
+   "still": "stills/21.png"
+  },
+  {
+   "number": 22,
+   "slug": "exalts-himself",
+   "start_ms": 89480,
+   "end_ms": 93210,
+   "clip": "",
+   "still": "stills/22.png"
+  },
+  {
+   "number": 23,
+   "slug": "humbles-himself",
+   "start_ms": 93210,
+   "end_ms": 97460,
+   "clip": "clips/23.mp4",
+   "still": "stills/23.png"
+  },
+  {
+   "number": 24,
+   "slug": "told-god-how-good",
+   "start_ms": 97460,
+   "end_ms": 100630,
+   "clip": "",
+   "still": "stills/09.png"
+  },
+  {
+   "number": 25,
+   "slug": "home-with-mercy",
+   "start_ms": 100630,
+   "end_ms": 104257,
+   "clip": "clips/25.mp4",
+   "still": "stills/25.png"
+  },
+  {
+   "number": 26,
+   "slug": "ask-me",
+   "start_ms": 104257,
+   "end_ms": 109188,
+   "clip": "",
+   "still": "stills/26.png"
+  }
+ ]
+}

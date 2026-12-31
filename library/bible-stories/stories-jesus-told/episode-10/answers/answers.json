@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "answers": [
+  {
+   "id": "A01",
+   "slug": "how-much-was-a-talent",
+   "question": "How much was a talent?",
+   "storyteller": "sean",
+   "audio": "answers/A01-how-much-was-a-talent.mp3",
+   "duration_ms": 22596,
+   "verse_refs": [
+    "Matthew 25:15"
+   ],
+   "transcript": "A talent was a weight of silver or gold, not a coin. It was worth about six thousand denarii, and a denarius was a day’s wage, so one talent was roughly twenty years of work. Even the servant given one was trusted with a fortune. Our word talent, meaning an ability, comes from this story."
+  },
+  {
+   "id": "A02",
+   "slug": "why-different-amounts",
+   "question": "Why did they get different amounts?",
+   "storyteller": "sean",
+   "audio": "answers/A02-why-different-amounts.mp3",
+   "duration_ms": 20846,
+   "verse_refs": [
+    "Matthew 25:15",
+    "Matthew 25:23"
+   ],
+   "transcript": "The story says each received according to his own ability. The master knew his servants. Notice that the servant with two talents hears exactly the same praise as the servant with five. The reward is not for the size of the result. It is for being faithful with what was placed in his hands."
+  },
+  {
+   "id": "A03",
+   "slug": "why-was-the-third-servant-afraid",
+   "question": "Why was the third servant afraid?",
+   "storyteller": "sean",
+   "audio": "answers/A03-why-was-the-third-servant-afraid.mp3",
+   "duration_ms": 21002,
+   "verse_refs": [
+    "Matthew 25:24-27"
+   ],
+   "transcript": "He says he knew his master as a hard man, and that fear made him bury the money. The master does not argue about the description. He answers the servant from his own words: if you believed that, even the bankers would have been better than a hole in the ground. Fear became his reason for doing nothing."
+  },
+  {
+   "id": "A04",
+   "slug": "is-this-about-money",
+   "question": "Is this story about money?",
+   "storyteller": "sean",
+   "audio": "answers/A04-is-this-about-money.mp3",
+   "duration_ms": 21708,
+   "verse_refs": [
+    "Matthew 25:13-14"
+   ],
+   "transcript": "Not only. In the story the talents are money, but Jesus told it while teaching his disciples to be ready for his return. Many readers understand the talents as everything a person is trusted with: time, abilities, opportunities. The question is what we do with them while the master is away."
+  },
+  {
+   "id": "A05",
+   "slug": "why-is-the-ending-so-severe",
+   "question": "Why is the ending so severe?",
+   "storyteller": "sean",
+   "audio": "answers/A05-why-is-the-ending-so-severe.mp3",
+   "duration_ms": 23066,
+   "verse_refs": [
+    "Matthew 25:26-30"
+   ],
+   "transcript": "Jesus often ended a story with a warning strong enough to be remembered. The master calls the servant wicked and slothful, takes back the talent, and has him put out into the outer darkness. The picture is of being shut outside the joy the others entered. Jesus wanted his hearers to take doing nothing seriously."
+  }
+ ]
+}

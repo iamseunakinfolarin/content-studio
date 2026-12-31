@@ -1,0 +1,25 @@
+{
+ "method": "pipeline/listen_back.py (faster-whisper small.en), flagged lines rechecked with medium.en word timestamps",
+ "files": 23,
+ "result": "pass",
+ "flagged": [
+  {
+   "file": "voice/L07-sean.mp3",
+   "small_en": "oxen heard as oxum",
+   "recheck": "medium.en hears 'oxen' (0.98)",
+   "verdict": "no fault"
+  },
+  {
+   "file": "voice/L09-sean.mp3",
+   "small_en": "'every one' written 'everyone'",
+   "verdict": "spelling only"
+  },
+  {
+   "file": "voice/L15-sean.mp3",
+   "small_en": "inserted 'have'",
+   "recheck": "medium.en hears the line word for word",
+   "verdict": "no fault"
+  }
+ ],
+ "re_records": 0
+}
