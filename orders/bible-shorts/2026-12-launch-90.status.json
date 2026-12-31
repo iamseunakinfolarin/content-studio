@@ -274,9 +274,8 @@
    "status": "ordered"
   },
   "54": {
-   "status": "held",
-   "since": "2026-12-31",
-   "reason": "One recorded answer (why-mention-the-head-cloth) seems to say 'Remember, John only says the other disciples saw' where the script says 'John only says the other disciple saw'. Needs a listen, and a re-record of that one answer if confirmed. The video itself passed."
+   "status": "ready",
+   "since": "2026-12-31"
   },
   "55": {
    "status": "ordered"

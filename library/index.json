@@ -464,7 +464,7 @@
    "episode": 18,
    "title": "The Empty Tomb",
    "language": "en",
-   "status": "held",
+   "status": "ready",
    "ordered_by": {
     "app": "bible-shorts",
     "order": "2026-12-launch-90",
@@ -500,8 +500,7 @@
       "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FsC69ylv4KjBR7BTUcHdf5cfXn/a64b72c8-0d65-4abe-b02c-8724338919f4.zip"
      }
     }
-   ],
-   "held_reason": "One recorded answer (why-mention-the-head-cloth) seems to say 'Remember, John only says the other disciples saw' where the script says 'John only says the other disciple saw'. Needs a listen, and a re-record of that one answer if confirmed. The video itself passed."
+   ]
   },
   {
    "label": "bible-stories_059_beginnings_e01_in-the-beginning",

@@ -88,3 +88,5 @@ Sounds: look in `production/library/sfx/` first (sheep-flock, lamb-cry, crowd-mu
 ## Voice check: use the local listen-back, not the transcribe tool
 
 Found on 30 December 2026: `creative_transcribe_audio` connected to a speech node returns the node's own text and timings. It does not listen, so it proves nothing. Use `python3 pipeline/listen_back.py <series>/episode-NN` instead (free, runs here). On 31 December it was run over all 15 episodes made so far: every voice line and answer matched except one answer in The Empty Tomb.
+
+Limits of the listen-back: it cannot tell a word ending in s from the same word followed by a word starting with s ("disciple saw" and "disciples saw"), and in a pause it can report a word that is not there. Before re-recording, transcribe with `word_timestamps=True` and check that the doubtful word has a time of its own.
